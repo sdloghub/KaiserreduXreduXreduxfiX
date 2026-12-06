@@ -1,0 +1,4881 @@
+##############
+# Taiwan
+##############
+ideas = {
+	country = {
+		JAP_civilwar_lose = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_civilwar_lose"}
+			picture = chi_war_of_resistance
+			modifier = {
+				surrender_limit = -0.3
+				land_reinforce_rate = -0.05
+				army_org_factor = -0.05
+				army_morale_factor = -0.1
+				army_attack_factor = -0.1
+				army_defence_factor = -0.1
+				attrition = 0.15
+				experience_loss_factor = 0.08
+				training_time_factor = 0.5
+				global_building_slots_factor = -0.5
+				production_speed_buildings_factor = -0.5
+				industry_repair_factor = -0.5
+				repair_speed_factor = -0.5
+				industry_free_repair_factor = -0.5
+				production_speed_industrial_complex_factor = -0.5
+				production_speed_arms_factory_factor = -0.5
+			}
+		}
+		JAP_black_monday_0 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = HOL_black_monday
+			modifier = {
+				trade_opinion_factor = -0.75
+				political_power_cost = 0.15
+				license_purchase_cost_factor = 1
+				consumer_goods_factor = 0.5
+				industrial_capacity_dockyard = -0.5
+				industrial_capacity_factory = -0.5
+				production_speed_industrial_complex_factor = -0.5
+				production_speed_arms_factory_factor = -0.5
+				production_speed_infrastructure_factor = -0.5 
+				supply_node_range = -0.2
+			}
+		}
+		JAP_black_monday_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = HOL_black_monday
+			modifier = {
+				trade_opinion_factor = -0.7
+				political_power_cost = 0.1
+				license_purchase_cost_factor = 1
+				consumer_goods_factor = 0.45
+				industrial_capacity_dockyard = -0.45
+				industrial_capacity_factory = -0.45
+				production_speed_industrial_complex_factor = -0.45
+				production_speed_arms_factory_factor = -0.45
+				production_speed_infrastructure_factor = -0.45 
+				supply_node_range = -0.15
+			}
+		}
+		
+		JAP_black_monday_statist_0 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = state_economy
+			modifier = {
+				trade_opinion_factor = -0.2
+				political_power_cost = 0.075
+				consumer_goods_factor = 0.3
+				industrial_capacity_dockyard = -0.2
+				industrial_capacity_factory = -0.2
+				production_speed_industrial_complex_factor = -0.2
+				production_speed_arms_factory_factor = -0.2
+				production_speed_infrastructure_factor = -0.2 
+				supply_node_range = -0.075
+			}
+		}
+		
+		JAP_black_monday_statist_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = state_economy
+			modifier = {
+				trade_opinion_factor = -0.2
+				political_power_cost = 0.025
+				consumer_goods_factor = 0.15
+				industrial_capacity_dockyard = -0.1
+				industrial_capacity_factory = -0.1
+				production_speed_industrial_complex_factor = -0.1
+				production_speed_arms_factory_factor = -0.1
+				production_speed_infrastructure_factor = -0.1 
+				supply_node_range = -0.015
+			}
+		}
+		
+		JAP_black_monday_statist_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = state_economy
+			modifier = {
+				trade_opinion_factor = -0.2
+				political_power_cost = 0.01
+				consumer_goods_factor = -0.05
+				industrial_capacity_dockyard = 0.05
+				industrial_capacity_factory = 0.05
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_infrastructure_factor = 0.1 
+				supply_node_range = 0.015
+			}
+		}
+		JAP_black_monday_statist_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = state_economy
+			modifier = {
+				trade_opinion_factor = -0.15
+				political_power_cost = 0.01
+				consumer_goods_factor = -0.075
+				industrial_capacity_dockyard = 0.075
+				industrial_capacity_factory = 0.075
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+				production_speed_infrastructure_factor = 0.15 
+				supply_node_range = 0.02
+			}
+		}
+		
+		JAP_black_monday_statist_4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = state_economy
+			modifier = {
+				trade_opinion_factor = -0.2
+				political_power_cost = 0.05
+				consumer_goods_factor = -0.1
+				industrial_capacity_dockyard = 0.1
+				industrial_capacity_factory = 0.1
+				production_speed_industrial_complex_factor = 0.2
+				production_speed_arms_factory_factor = 0.05
+				production_speed_infrastructure_factor = 0.1 
+				supply_node_range = 0.025
+			}
+		}
+		
+		JAP_black_monday_natsynd = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = generic_totalist_revolution
+			modifier = {
+				trade_opinion_factor = -0.1
+				political_power_cost = 0.01
+				consumer_goods_factor = -0.024
+				industrial_capacity_dockyard = 0.015
+				industrial_capacity_factory = 0.045
+				production_speed_industrial_complex_factor = 0.015
+				production_speed_arms_factory_factor = 0.035
+				production_speed_infrastructure_factor = 0.015
+				supply_node_range = 0.05
+			}
+		}
+		
+		JAP_black_monday_natsynd_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = generic_totalist_revolution
+			modifier = {
+				political_power_cost = 0.05
+				consumer_goods_factor = -0.15
+				industrial_capacity_dockyard = 0.05
+				industrial_capacity_factory = 0.075
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_infrastructure_factor = 0.1
+				supply_node_range = 0.1
+			}
+		}
+		
+		JAP_black_monday_dirigisme = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = "GFX_idea_rger"
+			modifier = {
+				trade_opinion_factor = -0.1
+				political_power_cost = 0.01
+				consumer_goods_factor = 0.025
+				industrial_capacity_dockyard = 0.025
+				industrial_capacity_factory = 0.025
+				production_speed_industrial_complex_factor = 0.025
+				production_speed_arms_factory_factor = 0.025
+				production_speed_infrastructure_factor = 0.025
+				supply_node_range = 0.01
+			}
+		}
+		
+		JAP_black_monday_dirigisme_1 = {
+		picture = JAP_black_monday_dirigisme
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = "GFX_idea_rger"
+			modifier = {
+				trade_opinion_factor = -0.2
+				political_power_cost = 0.2
+				consumer_goods_factor = 0.1
+				industrial_capacity_dockyard = 0.025
+				industrial_capacity_factory = 0.025
+				production_speed_industrial_complex_factor = 0.05
+				production_speed_arms_factory_factor = 0.05
+				production_speed_infrastructure_factor = 0.005
+				supply_node_range = 0.001
+			}
+		}
+		
+		
+		JAP_black_monday_seiyukai = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_integration
+			modifier = {
+				trade_opinion_factor = 0.1
+				political_power_cost = 0.025
+				consumer_goods_factor = 0.15
+				industrial_capacity_dockyard = 0.1
+				industrial_capacity_factory = 0.025
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.025
+				production_speed_infrastructure_factor = 0.025
+				supply_node_range = -0.025
+			}
+		}
+		
+		JAP_black_monday_zaibatsu = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_integration
+			modifier = {
+				trade_opinion_factor = 0.1
+				political_power_cost = 0.025
+				consumer_goods_factor = 0.15
+				industrial_capacity_dockyard = 0.1
+				industrial_capacity_factory = 0.025
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.025
+				production_speed_infrastructure_factor = 0.025
+				supply_node_range = -0.025
+			}
+		}
+		
+		JAP_seiyukai_zaibatsu = { #财阀联盟
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_integration
+			modifier = {
+				trade_opinion_factor = 0.1
+				political_power_cost = 0.025
+				consumer_goods_factor = 0.1
+				industrial_capacity_dockyard = 0.1
+				industrial_capacity_factory = 0.1
+				
+			}
+		}
+		
+		JAP_small_companies = { #小企业补贴
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = laissez_faires_economy
+			modifier = {
+				trade_opinion_factor = 0.15
+				consumer_goods_factor = 0.1
+				industrial_capacity_dockyard = 0.12
+				industrial_capacity_factory = 0.12
+				
+			}
+		}
+		
+		JAP_small_companies_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = laissez_faires_economy
+			modifier = {
+				trade_opinion_factor = 0.3
+				consumer_goods_factor = 0.15
+				industrial_capacity_dockyard = 0.2
+				industrial_capacity_factory = 0.2
+				production_factory_efficiency_gain_factor = 0.2
+				production_speed_buildings_factor = 0.2
+				
+			}
+		}
+		JAP_black_monday_zaibatsu_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = laissez_faires_economy
+			modifier = {
+				trade_opinion_factor = 0.15
+				political_power_cost = 0.001
+				consumer_goods_factor = 0.05
+				industrial_capacity_dockyard = 0.05
+				industrial_capacity_factory = 0.05
+				production_speed_industrial_complex_factor = -0.05
+				production_speed_arms_factory_factor = 0.035
+				production_speed_infrastructure_factor = 0.035
+				supply_node_range = -0.03
+			}
+		}
+		JAP_black_monday_zaibatsu_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = laissez_faires_economy
+			modifier = {
+				trade_opinion_factor = 0.2
+				political_power_cost = 0.001
+				consumer_goods_factor = -0.05
+				industrial_capacity_dockyard = 0.05
+				industrial_capacity_factory = 0.05
+				production_speed_industrial_complex_factor = -0.025
+				production_speed_arms_factory_factor = 0.05
+				production_speed_infrastructure_factor = 0.05
+				supply_node_range = -0.01
+			}
+		}
+		
+		JAP_army_build_up = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = advisors_japan
+			modifier = {
+				army_defence_factor = 0.075
+				army_morale = 1
+				army_morale_factor = 0.05
+			}
+		}
+		
+		JAP_china_strategy = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_china_strategy
+			modifier = {
+				army_defence_factor = 0.025
+				army_morale = 0.25
+				army_morale_factor = 0.025
+			}
+		}
+		
+		JAP_pending_investigation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = generic_investigation
+			modifier = {
+				army_defence_factor = -0.075
+				army_morale = -1
+				army_morale_factor = -0.05
+				stability_factor = 0.05
+				war_support_factor = -0.05
+			}
+		}
+		
+		JAP_not_pending_investigation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = corruption_paralysis
+			modifier = {
+				army_defence_factor = -0.075
+				army_morale_factor = 0.05
+				stability_factor = -0.1
+				war_support_factor = 0.05
+			}
+		}
+		
+		JAP_peasant_education = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = peasant_councils
+			modifier = {
+				research_speed_factor = 0.01
+				social_democrat_drift = 0.01
+			}
+		}
+		
+		JAP_united_against_syndies = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = socialist_purge
+			modifier = {
+				army_defence_factor = 0.015
+				army_morale_factor = 0.015
+				stability_weekly = 0.01
+				war_support_factor = 0.05
+			}
+		}
+		JAP_colonial_units = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_Model_Colony
+			modifier = {
+				conscription = 0.02
+				army_org_factor = 0.015
+				army_org_regain = -0.01
+			}
+		}
+		
+		JAP_industrialists_favoured = { #推动财阀利益
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_integration
+			modifier = {
+				army_morale_factor = -0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1 
+				consumer_goods_factor = 0.1
+			}
+		}
+		
+		JAP_peasants_favoured = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = peasants_favoured
+			modifier = {
+				army_morale_factor = 0.025
+				army_org_factor = 0.015
+				production_factory_max_efficiency_factor = -0.05
+				production_factory_start_efficiency_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.05 
+				consumer_goods_factor = -0.01
+			}
+		}
+		JAP_peasants_pleased = { #幸福的农民
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = peasants_favoured
+			modifier = {
+				army_morale_factor = 0.05
+				army_org_factor = 0.05
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_start_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15 
+				consumer_goods_factor = 0.012
+			}
+		}
+		
+		JAP_a_last_stand = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_influence_1
+			modifier = {
+				army_morale_factor = 0.1
+				army_org_factor = 0.1
+				
+			}
+		}
+		
+		JAP_overlord_investment = { #指明投资
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_pacific_trade
+			modifier = {
+				mic_to_overlord_factor = 0.5
+				cic_to_overlord_factor = 0.5
+				
+			}
+		}
+		
+		JAP_colonial_loans = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_pacific_trade
+			modifier = {
+				consumer_goods_factor = 0.05
+				
+			}
+		}
+		
+		JAP_recieving_colonial_loans = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_pacific_trade
+			modifier = {
+				consumer_goods_factor = -0.05
+				
+			}
+		}
+		
+		JAP_loyal_collaboration = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_loyalism
+			modifier = {
+				local_non_core_manpower = 0.075
+				compliance_gain = 0.01
+				resistance_growth = 0.1
+				state_resources_factor = 0.02
+				resistance_garrison_penetration_chance = 0.5
+				
+			}
+		}
+		
+		JAP_burn_to_ash = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_influence_3
+			modifier = {
+				local_non_core_manpower = 0.025
+				compliance_gain = -0.01
+				resistance_growth = -0.05
+				state_resources_factor = 0.05
+				resistance_garrison_penetration_chance = 0.05
+				
+			}
+		}
+		
+		JAP_rising_sun_idea_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_1"}
+			picture = imperial_glory_idea
+			modifier = {
+				surrender_limit = 0.1
+			}
+		}
+
+		JAP_rising_sun_idea_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_2"}
+			picture = imperial_glory_idea
+			modifier = {
+				surrender_limit = 0.1
+				justify_war_goal_time = -0.5
+				political_power_gain = 0.25
+			}
+		}
+
+		JAP_rising_sun_idea_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = imperial_glory_idea
+			modifier = {
+				surrender_limit = 0.1
+				justify_war_goal_time = -0.75
+				political_power_gain = 0.5
+				stability_factor = 0.25
+				war_support_factor = 0.25
+				special_forces_min = 48
+			}
+		}
+		
+		JAP_no_navy = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_no_navy
+			modifier = {
+				convoy_raiding_efficiency_factor = -0.5
+				naval_accidents_chance = 0.5
+				navy_anti_air_attack_factor = -0.3
+				naval_morale_factor = -0.3
+				naval_speed_factor = -0.25
+				navy_max_range = -10
+			}
+		}
+		JAP_naval_support = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_naval_support
+			modifier = {
+				convoy_raiding_efficiency_factor = 0.15
+				naval_accidents_chance = 0.15
+				navy_anti_air_attack_factor = 0.1
+				naval_morale_factor = 0.03
+				naval_speed_factor = 0.05
+				navy_max_range = 1
+			}
+		}
+		
+		JAP_workers_of_the_world_unite = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_workers_unite
+			modifier = {
+				war_support_factor = 0.3
+				war_support_weekly = 0.01
+				opinion_gain_monthly_same_ideology = 10
+				request_lease_tension = 0.1
+				army_morale_factor = 0.15
+				
+			}
+		}
+		
+		JAP_imperial_support = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_imperial_support
+			modifier = {
+				war_support_factor = 0.3
+				war_support_factor = 0.1
+				opinion_gain_monthly_same_ideology = 10
+				request_lease_tension = 0.1
+				army_morale_factor = 0.15
+				
+			}
+		}
+		
+		JAP_imperial_regency = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_imperial_regency
+			modifier = {
+				war_support_factor = -0.15
+				
+			}
+		}
+		
+		JAP_no_emperor = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_no_emperor
+			modifier = {
+				stability_factor = -0.15
+				political_power_cost = 0.1
+				war_support_factor = 0.1
+				
+				
+			}
+		}
+		
+		JSR_end_emperor = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_no_emperor
+			modifier = {
+				stability_factor = -0.1
+				political_power_cost = 0.2
+				political_power_gain = -0.3
+				research_speed_factor = 0.05
+			}
+		}
+
+		JAP_pan_asianist_backing = { #泛亚主义者归来
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_pan_asoianism_kita
+			modifier = {
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				political_power_gain = 0.3
+			}
+		}
+		
+		JAP_zaibatsu_backing = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_mitsubishi_support
+			modifier = {
+				stability_factor = 0.03
+				war_support_factor = 0.05
+				political_power_gain = 0.3
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.1 
+			}
+		}
+		
+		JAP_i_am_black_smith = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_rising_sun_idea_3"}
+			picture = JAP_I_blacksmith
+			modifier = {
+				war_support_factor = 0.05
+				political_power_gain = 0.1
+				consumer_goods_factor = -0.1
+			}
+		}
+		
+		JAP_naval_army_comp = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_naval_army_comp
+			modifier = {
+				planning_speed = -0.1
+				production_speed_arms_factory_factor = -0.25
+				production_speed_dockyard_factor = -0.25
+				naval_coordination = -0.1
+				naval_defense_factor = -0.1
+				army_org_factor = -0.1
+				army_org_regain = -0.25
+				coordination_bonus = -0.1
+			}
+		}
+		
+		JAP_naval_army_comp_army_way = { #偏好陆军
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_naval_army_comp
+			modifier = {
+				planning_speed = 0.12
+				production_speed_arms_factory_factor = -0.05
+				production_speed_dockyard_factor = -0.15
+				naval_coordination = -0.075
+				naval_defense_factor = -0.075
+				army_org_factor = 0.12
+				army_org_regain = 0.12
+				coordination_bonus = 0.05
+			}
+		}
+		
+		
+		JAP_naval_army_comp_army_way_1 = { #偏好陆军
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_naval_army_comp
+			modifier = {
+				planning_speed = 0.2
+				naval_coordination = -0.005
+				naval_defense_factor = -0.005
+				army_org_factor = 0.2
+				army_org_regain = 0.2
+				coordination_bonus = 0.1
+			}
+		}
+		
+		JAP_naval_army_comp_navy_way = { #偏好海军
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_naval_army_comp
+			modifier = {
+				planning_speed = -0.05
+				production_speed_arms_factory_factor = -0.15
+				production_speed_dockyard_factor = 0.05
+				naval_coordination = 0.05
+				naval_defense_factor = 0.025
+				army_org_factor = -0.025
+				army_org_regain = -0.025
+				coordination_bonus = -0.01
+			}
+		}
+		
+		JAP_naval_army_comp_navy_way_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_naval_army_comp
+			modifier = {
+				planning_speed = -0.025
+				production_speed_arms_factory_factor = -0.05
+				production_speed_dockyard_factor = 0.2
+				naval_coordination = 0.2
+				naval_defense_factor = 0.2
+				army_org_factor = -0.005
+				army_org_regain = -0.005
+				coordination_bonus = -0.005
+			}
+		}
+		
+		JAP_new_budgets = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = local_budgeting_1
+			modifier = {
+				planning_speed = 0.025
+				production_speed_arms_factory_factor = 0.05
+				production_speed_dockyard_factor = 0.1
+				naval_coordination = 0.1
+				naval_defense_factor = 0.1
+				army_org_factor = 0.005
+				army_org_regain = 0.005
+				coordination_bonus = 0.005
+			}
+		}
+		
+		JAP_new_budgets_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = local_budgeting_1
+			modifier = {
+				planning_speed = 0.05
+				production_speed_arms_factory_factor = 0.075
+				production_speed_dockyard_factor = 0.125
+				naval_coordination = 0.125
+				naval_defense_factor = 0.125
+				army_org_factor = 0.005
+				army_org_regain = 0.025
+				coordination_bonus = 0.015
+			}
+		}
+		
+		JAP_supremacy_of_will = { #意志至上
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_supremacy_of_will
+			modifier = {
+				planning_speed = 0.15
+				research_speed_factor = 0.15
+				army_morale_factor = 0.2
+			}
+		}
+		
+		JAP_stronger_and_more_advanced = { #更强大 更先进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_stronger_and_more_advanced
+			modifier = {
+				planning_speed = 0.15
+				research_speed_factor = 0.15
+				army_morale_factor = 0.15
+				army_defence_factor = 0.15
+				army_offence_factor = 0.15
+			}
+		}
+		JAP_the_army_and_the_people = { #伟大之军
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_the_army_and_the_people
+			modifier = {
+				planning_speed = 0.15
+				army_morale_factor = 0.15
+				army_org_factor = 0.15
+				army_defence_factor = 0.15
+				war_support_weekly = 0.015
+			}
+		}
+		
+		JAP_old_to_new = { #由旧到新
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_research_increase
+			modifier = {
+				research_speed_factor = 0.2
+			}
+		}
+		
+		JAP_dockyard_improvement = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_naval_support
+			modifier = {
+				production_speed_dockyard_factor = 0.1
+				naval_invasion_prep_speed = 0.025
+				repair_speed_dockyard_factor = 0.5 
+			}
+		}
+		
+		JAP_lessons_from_the_ministry_of_munitions = { #军需部的教训
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = GEN_army_artillery
+			modifier = {
+				military_industrial_organization_research_bonus = 0.05
+				military_industrial_organization_funds_gain = 0.03
+				military_industrial_organization_policy_cooldown = 7
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1	
+			}
+		}
+		
+		JAP_lessons_from_the_ministry_of_munitions_1 = { #军需部的教训
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = GEN_army_artillery
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15 	
+			}
+		}
+		
+		JAP_efficient_munitions_manufacturing = { #高效军需制造
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = IRE_medium_industry
+			modifier = {
+				military_industrial_organization_research_bonus = 0.1
+				military_industrial_organization_funds_gain = 0.1
+				military_industrial_organization_policy_cooldown = 5
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15 	
+			}
+		}
+		
+		JAP_reserve_mobilizers = { #动员预备役
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_reserve_mobilizers
+			modifier = {
+				conscription = 0.05	
+				monthly_population = 0.025
+			}
+		}
+		
+		JAP_psychological_warfare = { #心理战
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = cos_psychology_icon
+			modifier = {
+				war_support_weekly = 0.001
+				army_morale_factor = 0.15
+				land_night_attack = 0.15
+			}
+		}
+		
+		JAP_toarenmeiundo = { #东亚同盟运动
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = advisors_japan
+			modifier = {
+				war_support_weekly = 0.01
+				stability_weekly = 0.005
+				army_morale_factor = 0.15
+				national_populist_drift = 0.08
+			}
+		}
+		
+		JAP_hand_guiding_us_forwards = { #国家之手指引我们前进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = japanese_loyalism
+			modifier = {
+				war_support_weekly = 0.01
+				army_morale_factor = 0.15
+				army_defence_factor = 0.15
+				national_populist_drift = 0.05
+			}
+		}
+		
+		JAP_sun_calling = { #太阳在召唤我们
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = japanese_loyalism
+			modifier = {
+				political_power_gain = 0.01
+				war_support_weekly = 0.01
+				army_morale_factor = 0.15
+				army_defence_factor = 0.15
+				national_populist_drift = 0.075
+			}
+		}
+		
+		JAP_zen_imperalism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = japanese_influence_2
+			modifier = {
+				political_power_gain = 0.01
+				monthly_population = 0.005
+				manpower_weekly = 100
+				army_offence_factor = 0.025
+			}
+		}
+		
+		JAP_ethnic_unity = { #民族团结
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_ethnic_unity
+			modifier = {
+				political_power_gain = 0.01
+				monthly_population = 0.015
+				stability_factor = 0.05
+			}
+		}
+		
+		JAP_zaibatsu_nationalization_1 = { #财阀国有化
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = zaibatsu_nationalization
+			modifier = {
+				political_power_cost = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				consumer_goods_factor = 0.15
+			}
+		}
+		JAP_zaibatsu_nationalization_2 = { #财阀国有化
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = zaibatsu_nationalization
+			modifier = {
+				political_power_cost = 0.075
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				consumer_goods_factor = 0.1
+			}
+		}
+		
+		
+		JAP_syncretic_economy = { #融合经济
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = corporatist_economy
+			modifier = {
+				production_speed_buildings_factor = 0.2
+				consumer_goods_factor = -0.15
+			}
+		}
+		
+		JAP_save_peasants = { #拯救农民
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = peasants_favoured
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				war_support_factor = 0.15
+				consumer_goods_factor = -0.1
+			}
+		}
+		
+		JAP_heinan_revised = { #平安时代复活
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_heinan_revised
+			modifier = {
+				stability_factor = 0.05
+				research_speed_factor = 0.15
+			}
+		}
+		
+		JAP_lotus_sutra = { #法华经引领我们
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_lotus_sutra
+			modifier = {
+				radical_socialist_drift = 0.02
+				social_democrat_drift = 0.02
+				totalist_drift = 0.02
+				war_support_factor = 0.1
+				army_morale_factor = 0.12
+				army_defence_factor = 0.12
+			}
+		}
+
+		Red_Nichirenism = { #日莲领导吾等前进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_lotus_sutra
+			modifier = {
+				conscription = 0.2
+				conscription_factor = 0.2
+				monthly_population = 0.15
+				command_power_gain = 0.03
+				supply_factor = 0.15
+				supply_combat_penalties_on_core_factor = -0.2
+			}
+		}
+
+		Red_Nichirenism_1 = { #日莲领导吾等前进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_lotus_sutra
+			modifier = {
+				war_support_factor = 0.35
+				war_support_weekly = 0.005
+				no_supply_grace = 96
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				army_attack_factor = 0.2
+				army_defence_factor = 0.2
+				army_speed_factor = 0.1
+			}
+		}
+
+		Red_Nichirenism_2 = { #日莲领导吾等前进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_lotus_sutra
+			modifier = {
+				research_speed_factor = 0.25
+				local_resources_factor = 0.3
+				stability_factor = 0.1
+				stability_weekly = 0.005
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				line_change_production_efficiency_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+			}
+		}
+		
+		
+		JAP_save_peasants_1 = { #拯救农民
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = peasants_favoured
+			modifier = {
+				production_speed_buildings_factor = 0.2
+				production_factory_max_efficiency_factor = 0.2
+				war_support_factor = 0.075
+				consumer_goods_factor = -0.15
+			}
+		}
+
+		JAP_Kumazawa_Hiromichi_idea = { #真正的南朝天皇回归
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = japanese_loyalism
+			modifier = {
+				war_support_factor = 0.2
+				stability_factor = 0.2
+				max_command_power = 200
+				monthly_population = 0.2
+				mobilization_speed = 0.3
+			}
+		}
+
+		Ishiwara_idea = { #永远的将军
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_supremacy_of_will
+			modifier = {
+				army_org_factor = 0.2
+				army_morale_factor = 0.2
+				no_supply_grace = 76
+				org_loss_when_moving = -0.15
+				breakthrough_factor = 0.1
+				experience_loss_factor = -0.25
+			}
+		}
+
+		Blood_Shall_idea = { #血为佛主
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_lotus_sutra
+			modifier = {
+				research_speed_factor = 0.2
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				army_speed_factor = 0.1
+				planning_speed = 0.15
+				max_planning = 0.2
+				recon_factor = 0.15
+			}
+		}
+
+		Touyama_idea = { #洛里奇光辉照耀你我
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = TIB_agni_yoga
+			modifier = {
+				army_morale_factor = 0.1
+				army_org_factor = 0.1
+			}
+		}
+
+		The_Path_of_War_idea = { #战争之路
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_supremacy_of_will
+			modifier = {
+				mechanized_attack_factor = 0.15
+				mechanized_defence_factor = 0.15
+				heat_attrition_factor = -0.2
+				winter_attrition_factor = -0.2
+				base_fuel_gain = 100 
+			}
+		}
+
+		The_Path_of_War_idea_1 = { #战争之路
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_supremacy_of_will
+			modifier = {
+				mechanized_attack_factor = 0.15
+				mechanized_defence_factor = 0.15
+				heat_attrition_factor = -0.2
+				winter_attrition_factor = -0.2
+				base_fuel_gain = 50 
+			}
+		}
+		
+		The_Path_of_Peace_idea = { #和平之路
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_ethnic_unity
+			modifier = {
+				research_speed_factor = 0.35
+				production_factory_efficiency_gain_factor = 0.25 
+				production_factory_max_efficiency_factor = 0.25
+				local_resources_factor = 0.3
+				production_speed_buildings_factor = 0.5 
+			}
+		}
+		
+		JAP_save_world_buddha = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = YUN_embrace_buddaismgang
+			modifier = {
+				justify_war_goal_time = -0.75
+				send_volunteer_factor = 0.25
+			}
+		}
+		
+		JAP_for_showa = { #天皇天命之下
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_imperial_support
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.18
+				war_support_factor = 0.25
+				stability_factor = 0.05
+				national_populist_drift = 0.05
+				totalist_drift = 0.05
+				political_power_gain = 0.01
+			}
+		}
+		
+		JAP_village_reliance = { #农民的信赖
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = worker_coops
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.2
+				production_speed_buildings_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				supply_node_range = 0.3
+			}
+		}
+
+		Tachibana_Ascension_idea_1 = { #清除工业顽疾
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_imperial_support
+			modifier = {
+				consumer_goods_factor = -0.25
+				production_speed_buildings_factor = -0.2
+				equipment_capture = 0.2
+				unit_upkeep_attrition_factor = -0.3
+				out_of_supply_factor = -0.25
+				monthly_population = 0.2
+			}
+		}
+
+		Tachibana_Ascension_idea_2 = { #遵循大同书之道
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_imperial_support
+			modifier = {
+				consumer_goods_factor = -0.5
+				research_speed_factor = 0.35
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+				stability_factor = 0.3
+			}
+		}
+
+		Tachibana_Ascension_idea_3 = { #神道光芒永沐我心
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_imperial_support
+			modifier = {
+				air_accidents_factor = -1
+				air_attack_factor = 0.25
+				air_defence_factor = 0.25
+				air_mission_xp_gain_factor = 1
+				air_range_factor = 0.8
+			}
+		}
+
+		Tachibana_Ascension_idea = { #自尊,同情,互助
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = worker_coops
+			modifier = {
+				local_resources_factor = 0.35
+				production_lack_of_resource_penalty_factor = -0.25
+				stability_weekly = 0.03
+				consumer_goods_expected_value = -0.2
+				production_speed_buildings_factor = 0.2
+				industry_repair_factor = 0.2
+			}
+		}
+		
+		JAP_Strike_Down_capaitalism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = capital_flight
+			modifier = {
+				war_support_weekly = 0.01
+				totalist_drift = 0.05
+				radical_socialist_drift = 0.05
+				national_populist_drift = 0.01
+				manpower_weekly = -100
+			}
+		}
+		
+		JAP_purge_capitalism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = capital_flight
+			modifier = {
+				war_support_weekly = 0.01
+				totalist_drift = 0.01
+				radical_socialist_drift = 0.01
+				national_populist_drift = 0.05
+				manpower_weekly = -1000
+				monthly_population = -0.001
+				stability_factor = -0.05
+				army_org_factor = -0.025
+			}
+		}
+		
+		JAP_writer_legacy = { #老作家们的遗产
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = writer_legacy
+			modifier = {
+				research_speed_factor = 0.15
+				political_power_gain = 0.025
+			}
+		}
+		
+		JAP_imperial_bortherhood = { #帝国兄弟会
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = japanese_loyalism
+			modifier = {
+				research_speed_factor = 0.1
+				political_power_gain = 0.001
+				monthly_population = 0.01
+			}
+		}
+		
+		JAP_anti_globalization = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_isolation
+			modifier = {
+				political_power_cost = 0.01
+				opinion_gain_monthly_factor = -0.1
+				request_lease_tension = 1
+				opinion_gain_monthly_same_ideology_factor = 0.025
+			}
+		}
+		
+		JAP_pan_asian_realization = { #正当化泛亚主义
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_ethnic_unity
+			modifier = {
+				political_power_gain = 0.01
+				resistance_growth_on_our_occupied_states = 0.04
+				opinion_gain_monthly_same_ideology_factor = 0.05
+				compliance_growth_on_our_occupied_states = 0.05
+			}
+		}
+		
+		JAP_dongak = { #东学叛乱的遗产
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_Korean_Military_Administration
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = 0.05
+				resistance_growth_on_our_occupied_states = 0.008
+				opinion_gain_monthly_same_ideology_factor = 0.01
+				production_factory_efficiency_gain_factor = 0.2
+			}
+		}
+		
+		JAP_new_nationalism = { #改革的民族主义
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				political_power_gain = 0.01
+				stability_factor = 0.1
+				war_support_factor = 0.01
+				army_morale_factor = 0.15
+			}
+		}
+		
+		JAP_new_humanity = { #人性与善良
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = TIB_flaming_heart
+			modifier = {
+				political_power_gain = 0.01
+				stability_factor = 0.015
+				social_democrat_drift = 0.05
+				national_populist_drift = 0.05
+			}
+		}
+		
+		JAP_new_humanity_1 = { #人性与善良
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = TIB_flaming_heart
+			modifier = {
+				political_power_gain = 0.02
+				stability_factor = 0.05
+				social_democrat_drift = 0.075
+				national_populist_drift = 0.025
+			}
+		}
+		
+		JAP_new_esperanto = { #新世界语
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_esperanto
+			modifier = {
+				political_power_gain = 0.01
+				research_speed_factor = 0.1
+			}
+		}
+		
+		JAP_spiritualist_association = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = esoteric_religion
+			modifier = {
+				political_power_gain = 0.025
+				research_speed_factor = 0.2
+			}
+		}
+		JAP_new_national_moralism = { #新道德主义
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				political_power_gain = 0.02
+				research_speed_factor = 0.15
+				army_morale_factor = 0.15
+				army_org_factor = 0.15
+			}
+		}
+		
+		JAP_urbanization_program = { #城市化计划
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = IRE_heavy_industry
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.01
+				research_speed_factor = 0.1
+			}
+		}
+		
+		JAP_power_secured_yakuza = { #黑帮掌控了国家
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_power_secured_yakuza
+			modifier = {
+				opinion_trade_factor = -0.1
+				consumer_goods_factor = 0.1
+				stability_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.2
+				production_factory_max_efficiency_factor = 0.2
+			}
+		}
+		
+		JAP_new_members = { #欢迎新成员
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = SIC_organized_crime_idea
+			modifier = {
+				monthly_population = 0.3
+				conscription = 0.02
+				conscription_factor = 0.03
+			}
+		}
+		
+		JAP_fixers = {  #话事人
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_fixers
+			modifier = {
+				stability_weekly = 0.001
+				political_power_cost = 0.2
+			}
+		}
+
+		JAP_fixers_2 = {  #话事人
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_fixers
+			modifier = {
+				stability_weekly = 0.004
+				political_power_cost = 0.2
+				local_building_slots_factor = 0.2
+				production_speed_buildings_factor = 0.3
+			}
+		}
+
+		JAP_fixers_3 = {  #稻川会隐于幕后
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_fixers
+			modifier = {
+				stability_weekly = 0.004
+				political_power_cost = 0.2
+				local_building_slots_factor = 0.2
+				production_speed_buildings_factor = 0.3
+			}
+		}
+
+		JAP_fixers_4 = {  #黑手党操纵下的昭和维新
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_fixers
+			modifier = {
+				stability_weekly = 0.004
+				political_power_cost = 0.2
+				local_building_slots_factor = 0.2
+				production_speed_buildings_factor = 0.3
+			}
+		}
+
+		JAP_memories_from_the_rice_riots = { #米骚乱的记忆
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_era_yak
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+				consumer_goods_factor = -0.2
+			}
+		}
+		
+		JAP_new_era_yak = { #无法无天
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_era_yak
+			modifier = {
+				political_power_gain = 0.5
+				army_morale_factor = 0.25
+				army_org_factor = 0.25
+				army_attack_factor = 0.25
+				army_defence_factor = 0.25
+			}
+		}
+		
+		JAP_new_dom_yak = { #支配新国家
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_fixers
+			modifier = {
+				stability_weekly = 0.001
+				national_populist_drift = 0.01
+				totalist_drift = 0.01
+				paternal_autocrat_drift = 0.01
+				army_org_factor = 0.25
+				army_attack_factor = 0.25
+				army_defence_factor = 0.25
+			}
+		}
+		
+		JAP_organ_emperor = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_no_emperor
+			modifier = {
+				research_speed_factor = 0.075
+				stability_factor = -0.25
+			}
+		}
+		
+		JAP_socialist_evolution = { #净化社会主义
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = ikki_kita_icon
+			modifier = {
+				research_speed_factor = 0.12
+				totalist_drift = 0.025
+			}
+		}
+
+		JAP_Pronouncing_the_New_Kokutairon_idea = { #新国体论
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = ikki_kita_icon
+			modifier = {
+				army_morale_factor = 0.05
+				army_org_factor = 0.05
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+			}
+		}
+
+		JAP_Pronouncing_the_New_Kokutairon_idea_1 = { #新国体论
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = ikki_kita_icon
+			modifier = {
+				army_morale_factor = 0.15
+				army_org_factor = 0.15
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+			}
+		}
+		
+		JAP_impure_purge = { #清洗反动污秽
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_purge_idea
+			modifier = {
+				monthly_population = -0.01
+				stability_factor = 0.15
+				war_support_weekly = 0.01
+				totalist_drift = 0.05
+			}
+		}
+
+		JAP_Support_the_Red_Emperor = { #赤色天皇
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_no_emperor
+			modifier = {
+				stability_factor = 0.15
+				political_power_factor = 0.01
+			}
+		}
+
+		JAP_Support_the_Red_Emperor_1 = { #只是傀儡
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_no_emperor
+			modifier = {
+				totalist_drift = 0.05
+				stability_factor = 0.05
+				war_support_factor = 0.2
+				political_power_factor = 0.01
+			}
+		}
+
+		JAP_Turanism_idea = { #图兰主义之火正熊熊燃烧
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_reserve_mobilizers
+			modifier = {
+				national_populist_drift = 0.04
+				army_morale_factor = 0.15
+				army_org_factor = 0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				monthly_population = 0.1
+				mobilization_speed = 0.1
+				acclimatization_hot_climate_gain_factor = 0.2
+				acclimatization_cold_climate_gain_factor = 0.2
+				no_supply_grace = 48
+				experience_loss_factor = -0.2
+			}
+		}
+
+		JAP_Kita_Ikki_idea = { #北一辉思想散光芒
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = ikki_kita_icon
+			modifier = {
+				totalist_drift = 0.05
+				army_core_defence_factor = 0.25
+				army_core_attack_factor = 0.25
+				army_org_factor = 0.2
+			}
+		}
+
+		JAP_1984_idea = { #战争即和平，自由即奴役，无知即力量
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_1984
+
+			modifier = {
+				army_morale_factor = 0.2
+				army_org_factor = 0.2
+				army_attack_factor = 0.2
+				army_defence_factor = 0.2
+				breakthrough_factor = 0.2
+				recon_factor = 0.2
+				land_reinforce_rate = 0.2
+				army_speed_factor = 0.2
+				max_command_power = 150
+				command_power_gain_mult = 0.2
+				training_time_army_factor = -0.3
+			}
+		}
+		
+		JAP_economic_integration = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = state_economy
+			targeted_modifier = {
+					tag = JAP
+					cic_to_target_factor = 0.25
+					mic_to_target_factor = 0.25
+					trade_cost_for_target_factor = -0.05
+				}
+		}
+		
+		JAP_political_integration = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = hamiltonian_constitution
+			modifier = {
+					totalist_drift = 0.05
+					stability_weekly = 0.025
+					war_support_weekly = -0.025
+				}
+		}
+		
+		JAP_economic_socialism = { #经济社会主义
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_radical_socialist_revolution
+			modifier = {
+					totalist_drift = 0.05
+					production_factory_efficiency_gain_factor = 0.15
+					production_factory_max_efficiency_factor = 0.15
+					production_factory_start_efficiency_factor = 0.15
+					consumer_goods_factor = 0.1
+				}
+		}
+		
+		JAP_agrarian_reforms = { #土地改革
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = RUS_land_reforms
+			modifier = {
+					political_power_gain = 0.05
+					production_factory_start_efficiency_factor = 0.2
+					consumer_goods_factor = 0.1
+				}
+		}
+		
+		JAP_are_ya_ready = { #全面战争
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				air_superiority_bonus_in_combat = 0.25
+				army_attack_against_major_factor = 0.25
+				army_breakthrough_against_major_factor = 0.25
+			}
+		}
+		
+		JAP_social_folkdings = { #经济三重政策
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_social_folkdings
+			modifier = {
+					political_power_gain = 0.05
+					production_speed_buildings_factor = 0.3
+					production_speed_industrial_complex_factor = 0.25
+					production_speed_infrastructure_factor = 0.25
+					consumer_goods_factor = -0.25
+				}
+		}
+		
+		JAP_student_unions = { #学联的支持
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_student_unions
+			modifier = {
+					national_populist_drift = 0.05
+					research_speed_factor = 0.15
+				}
+		}
+		
+		JAP_banzai = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+					army_defence_factor = -0.25
+					army_org_regain = -0.15
+					army_attack_speed_factor = 0.25
+					army_speed_factor = 0.15
+				}
+		}
+		
+		JAP_military_leap = { #军事跃进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+			}
+		}
+
+		JAP_economy_leaps = { #经济跃进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.15
+				consumer_goods_factor = -0.1
+			}
+		}
+		
+		JAP_spiritual_leap = { #精神跃进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+					research_speed_factor = 0.15
+					stability_factor = 0.15
+				}
+		}
+
+		JAP_three_leap = { #三大跃进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				research_speed_factor = 0.3
+				production_speed_industrial_complex_factor = 0.3
+				production_speed_infrastructure_factor = 0.3
+				consumer_goods_factor = -0.25
+				army_attack_factor = 0.2
+				army_defence_factor = 0.2
+			}
+		}
+
+		JAP_fist_military = { #军事实力的铁拳
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_the_army_and_the_people
+			modifier = {
+				war_support_weekly = 0.05
+				army_org_factor = 0.2
+				army_morale_factor = 0.2
+			}
+		}
+		
+		JAP_are_ya_ready_war = { #准备好了吗
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				army_attack_against_minor_factor = 0.25
+				army_defence_against_minor_factor = 0.25
+				air_superiority_bonus_in_combat = 0.25
+			}
+		}
+
+		JAP_are_ya_ready_war_2 = { #天皇治下的社会主义天堂
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_heinan_revised
+			modifier = {
+				stability_factor = 0.3
+				totalist_drift = 0.05
+				research_speed_factor = 0.3
+				consumer_goods_factor = -0.3
+				consumer_goods_expected_value = -0.3
+				production_factory_efficiency_gain_factor = 0.3 
+				production_factory_max_efficiency_factor = 0.3
+				line_change_production_efficiency_factor = 0.3
+				industrial_capacity_factory = 0.3
+			}
+		}
+
+		JAP_are_ya_ready_war_3 = { #拥抱泛亚民族浪潮
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_army_jsp
+			modifier = {
+				war_support_factor  = 0.15
+				national_populist_drift = 0.05
+				mobilization_speed = 0.3
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				planning_speed = 0.1 
+				max_planning = 0.12
+				experience_gain_army_factor = 0.3
+				monthly_population = 0.3
+			}
+		}
+
+		JAP_are_ya_ready_war_1 = { #圣战！
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = secularism
+			modifier = {
+				combat_width_factor = -0.3
+				army_core_defence_factor = 0.2
+				army_core_attack_factor = 0.2
+				acclimatization_hot_climate_gain_factor = 1
+				acclimatization_cold_climate_gain_factor = 0.1
+			}
+		}
+
+		JAP_The_Blossoms_Bloom_idea = { #春风轻抚过，樱花瓣瓣舞空中，刹那芳华里。
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = cherry_trees
+			modifier = {
+				combat_width_factor = -0.3
+				planning_speed = 0.3 
+				max_planning = 0.3
+				totalist_drift = 0.05
+				research_speed_factor = 0.3
+				national_populist_drift = 0.05
+			}
+		}
+
+		JAP_The_Blossoms_Bloom_idea_1 = { #樱花飘落时，战争记忆消散去，春风静无声。
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = cherry_trees
+			modifier = {
+				army_attack_factor = 0.2
+				army_defence_factor = 0.2
+				national_populist_drift = 0.05
+				out_of_supply_factor = -0.3
+				attrition = -0.3
+				no_supply_grace = 96
+				combat_width_factor = -0.3
+			}
+		}
+
+		JAP_The_Blossoms_Bloom_idea_2 = { #樱花飘落处，大和精神永留存，春之舞动中。
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = cherry_trees
+			modifier = {
+				monthly_population = 0.25
+				mobilization_speed = 0.15
+				defensive_war_stability_factor = 0.15
+				drift_defence_factor = 0.15
+				experience_loss_factor = -0.2
+				experience_gain_army_factor = 0.2
+			}
+		}
+
+		Showa_Rises_For_National_Salvation_idea = { #救亡图存
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_control_the_unions
+			modifier = {
+				consumer_goods_factor = -0.2
+				production_factory_efficiency_gain_factor = 0.3 
+				production_factory_max_efficiency_factor = 0.3
+			}
+		}
+		
+		JAP_crush_aristocracy = { #打倒腐败贵族
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = FSA_southern_aristocracy
+			modifier = {
+				monthly_population = -0.005
+				political_power_gain = 0.04
+				stability_factor = -0.075
+			}
+		}
+
+		JAP_militaristic_social_justice = { #社会军国主义
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = cherry_trees
+			modifier = {
+				totalist_drift = 0.05
+				war_support_factor = 0.3
+				national_populist_drift = 0.05
+				planning_speed = 0.25 
+				max_planning = 0.25
+			}
+		}
+		
+		JAP_cherry_trees = { #樱花带来快乐
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = cherry_trees
+			modifier = {
+				research_speed_factor = 0.2
+				political_power_gain = 0.04
+				stability_factor = 0.1
+			}
+		}
+
+		JAP_rally_the_tonarigumi = { #国体明征
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = cherry_trees
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.15 
+				production_factory_max_efficiency_factor = 0.15
+			}
+		}
+
+		JAP_rally_the_tonarigumi_1 = { #国体明征
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = cherry_trees
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.3
+				production_factory_max_efficiency_factor = 0.3
+			}
+		}
+
+		JAP_spiritual_army = { #精神军队
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+					research_speed_factor = 0.075
+					army_attack_speed_factor = 0.1
+					army_defence_factor = 0.1
+				}
+		}
+
+		JAP_spiritual_army_1 = { #精神军队
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+					research_speed_factor = 0.15
+					army_attack_speed_factor = 0.2
+					army_defence_factor = 0.2
+				}
+		}
+
+		JAP_new_shogunate = { #荒木幕府
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				paternal_autocrat_drift = 0.05
+				supply_consumption_factor = -0.4
+				no_supply_grace = 72
+				org_loss_when_moving = -0.4
+				experience_loss_factor = -0.4
+			}
+		}
+
+		JAP_new_shogunate_2 = { #荒木派掌控全局
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				monthly_population = 0.2
+				army_bonus_air_superiority_factor = 0.3
+				planning_speed = 0.25
+				max_planning = 0.25
+				local_resources_factor = 0.4
+				global_building_slots = 4
+			}
+		}
+
+		JAP_new_shogunate_1 = { #东方的普鲁士
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.2
+				stability_weekly = 0.001
+				command_power_gain_mult = 0.05
+				max_command_power_mult = 0.05
+				authoritarian_democrat_drift = 0.1
+				army_attack_factor = 0.1
+				org_loss_when_moving = -0.1
+				breakthrough_factor = 0.1
+			}
+		}
+		
+		JAP_bamboo_army = { #竹枪论
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_bamboo_army
+			modifier = {
+					political_power_gain = 0.025
+					army_attack_speed_factor = 0.15
+					army_defence_factor = 0.15
+					army_morale_factor = 0.15
+				}
+		}
+		
+		JAP_peoples_showa_connections = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_imperial_support
+			modifier = {
+				war_support_factor = 0.05
+				paternal_autocrat_drift = 0.02
+				political_power_gain = 0.01
+				stability_factor = 0.05
+			}
+		}
+		
+		JAP_peoples_showa_connections_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_imperial_support
+			modifier = {
+				war_support_factor = 0.1
+				paternal_autocrat_drift = 0.004
+				political_power_gain = 0.03
+				stability_weekly = 0.1
+			}
+		}
+		
+		
+		JAP_peoples_showa_connections_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_imperial_support
+			modifier = {
+				war_support_factor = 0.15
+				paternal_autocrat_drift = 0.1
+				political_power_gain = 0.55
+				stability_weekly = 0.15
+			}
+		}
+		
+		
+		JAP_pan_asian_guidelines_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_pan_asian_guidelines_1
+			modifier = {
+				war_support_factor = 0.05
+				compliance_growth_on_our_occupied_states = 0.05
+				required_garrison_factor = 0.025
+				resistance_growth_on_our_occupied_states = -0.005
+			}
+		}
+		
+		JAP_pan_asian_guidelines_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_pan_asian_guidelines_1
+			modifier = {
+				war_support_factor = 0.075
+				compliance_growth_on_our_occupied_states = 0.075
+				required_garrison_factor = 0.05
+				resistance_growth_on_our_occupied_states = -0.025
+			}
+		}
+		
+		JAP_purgeing_enemies = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_purge_idea
+			modifier = {
+				manpower_weekly = -100
+				monthly_population = -0.005
+				political_power_gain = 0.01
+			}
+		}
+		
+		JAP_tojo_shogunate = { #东条幕府
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_tojo_icon
+			modifier = {
+				monthly_population = -0.005
+				national_populist_drift = 0.05
+				army_org_factor = 0.2
+				political_power_gain = 0.01
+			}
+		}
+		
+		JAP_nagata_shogunate = { #永田幕府
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_nagata_shogunate
+			modifier = {
+				research_speed_factor = 0.2
+				paternal_autocrat_drift = 0.02
+				totalist_drift = 0.02
+				army_org_factor = 0.2
+				political_power_gain = 0.01
+			}
+		}
+
+		JAP_Sumihisa_idea = { #池田式社会主义幕府
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JSR_cultural_revolution
+			modifier = {
+				research_speed_factor = 0.35
+				paternal_autocrat_drift = 0.02
+				totalist_drift = 0.02
+				consumer_goods_expected_value = -0.3
+				production_factory_efficiency_gain_factor = 0.3 
+				production_factory_max_efficiency_factor = 0.3
+				line_change_production_efficiency_factor = 0.3
+			}
+		}
+		
+		JAP_koa_cannon = { #观音
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_koa_cannon
+			modifier = {
+				research_speed_factor = 0.1
+				political_power_cost = 0.05
+				war_support_factor = 0.05
+				production_speed_industrial_complex_factor = 0.1
+			}
+		}
+		
+		JAP_anti_european_ideas = { #与欧洲外来者作战
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = CRE_legacy_german_rule
+			modifier = {
+				national_populist_drift = 0.05
+				war_support_factor = 0.15
+			}
+		}
+		
+		JAP_military_research = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = CSA_experimental_research
+			modifier = {
+				research_speed_factor = 0.05
+				political_power_cost = 0.025
+				
+			}
+		}
+		
+		JAP_ideology_research = { #国防研究
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = educational_spending
+			modifier = {
+				research_speed_factor = 0.15
+				political_power_cost = 0.025
+				national_populist_drift = 0.075
+				army_defence_factor = 0.05
+			}
+		}
+		
+		
+		JAP_military_legacy = { #军事遗产
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_nationalism
+			modifier = {
+				research_speed_factor = 0.1
+				political_power_cost = 0.025
+				army_morale_factor = 0.15
+			}
+		}
+		
+		JAP_ultra_militarism = { #极端军国主义
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_ultra_militarism
+			modifier = {
+				monthly_population = 0.005
+				paternal_autocrat_drift = 0.05
+				army_org_factor = 0.15
+				army_morale_factor = 0.15
+				political_power_gain = 0.01
+				army_defence_factor = 0.15
+				army_attack_speed_factor = 0.15
+			}
+		}
+		
+		JAP_navy_backing = { #海军后援
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_naval_support
+			modifier = {
+				war_support_factor = 0.05
+				national_populist_drift = 0.05
+				experience_gain_navy_unit = 0.2
+				naval_morale_factor = 0.15
+			}
+		}
+		
+		JAP_national_defense_state = { #安保国家
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_ultra_militarism
+			modifier = {
+				war_support_factor = 0.15
+				army_defence_factor = 0.25
+				army_org_factor = 0.25
+				army_core_defence_factor = 0.2
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+				production_factory_start_efficiency_factor = 0.25
+				production_speed_arms_factory_factor = 0.05
+				production_speed_industrial_complex_factor = 0.25
+			}
+		}
+		JAP_national_planned_economy = { #池田的新计划
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = NOR_syndicalist_industry_idea
+			modifier = {
+				research_speed_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				consumer_goods_factor = 0.15
+			}
+		}
+		
+		JAP_national_planned_economy_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = NOR_syndicalist_industry_idea
+			modifier = {
+				research_speed_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				consumer_goods_factor = 0.05
+			}
+		}
+		
+		JAP_national_will_power = { #国家意志之力
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_naval_army_comp
+			modifier = {
+				war_support_factor = 0.2
+				army_defence_factor = 0.3
+				army_org_factor = 0.3
+				army_core_defence_factor = 0.25
+				production_factory_efficiency_gain_factor = 0.3
+				production_factory_max_efficiency_factor = 0.3
+				production_factory_start_efficiency_factor = 0.3
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.3
+			}
+		}
+		
+		JAP_national_emperor_support = { #为天皇举枪
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_ultra_militarism
+			modifier = {
+				war_support_factor = 0.075
+				army_defence_factor = 0.15
+				army_org_factor = 0.15
+				army_core_defence_factor = 0.3
+				
+			}
+		}
+		
+		JAP_industrial_mantetsu = { #满铁的工作
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = mantetsu_industrial_subsidiaries
+			modifier = {
+				
+				production_factory_efficiency_gain_factor = 0.2
+				production_factory_max_efficiency_factor = 0.2
+				production_factory_start_efficiency_factor = 0.2
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+			}
+		}
+		
+		JAP_maximist_japan = { #准则派理念
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_maximist_japan
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+			}
+		}
+		
+		JAP_kempeitai_reforms = { #宪兵队改革
+			
+			picture = JAP_kempeitai_reforms
+			modifier = {
+				stability_weekly = 0.005
+				encryption_factor = 0.15
+				intel_network_gain_factor = 0.15
+				operative_slot = 3
+			}
+		}
+		
+		JAP_under_red_sun = { #在菊之下
+			
+			picture = japanese_loyalism
+			modifier = {
+				totalist_drift = 0.05
+				political_power_gain = 0.05
+				army_attack_factor = 0.2
+				army_defence_factor = 0.2
+				army_speed_factor = 0.2
+				army_bonus_air_superiority_factor = 0.2
+			}
+		}
+
+		JAP_under_red_sun_1 = { #国家社会主义的传道者
+			
+		picture = japanese_loyalism
+		modifier = {
+			totalist_drift = 0.05
+			political_power_gain = 0.05
+			army_attack_factor = 0.15
+			army_defence_factor = 0.1
+			army_speed_factor = 0.15
+			army_bonus_air_superiority_factor = 0.4
+		}
+	}
+		
+		JAP_universal_sufferage = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = COR_universal_rights
+			modifier = {
+				radical_socialist_drift = 0.01
+				stability_factor = 0.1
+				political_power_cost = 0.1
+			}
+		}
+		
+		JAP_path_of_peace = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = peace
+			modifier = {
+				stability_factor = 0.5
+				puppet_cost_factor = 0.5
+				annex_cost_factor = 0.25
+				justify_war_goal_time = 0.6
+				political_power_gain = 0.1
+			}
+		}
+		
+		JAP_path_of_peace_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = peace
+			modifier = {
+				stability_factor = 0.1
+				puppet_cost_factor = 0.25
+				annex_cost_factor = 0.1
+				justify_war_goal_time = 0.3
+				political_power_gain = 0.05
+				send_volunteer_size = 5
+				send_volunteers_tension = -0.1
+			}
+		}
+		
+		JAP_path_of_peace_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = peace
+			modifier = {
+				stability_factor = 0.05
+				puppet_cost_factor = -0.01
+				annex_cost_factor = -0.05
+				justify_war_goal_time = -0.2
+				political_power_gain = 0.1
+				send_volunteer_size = 10
+				send_volunteers_tension = -0.3
+			}
+		}
+		
+		JAP_new_agrarian_reforms = { #农村改革
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = peasants_favoured
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_factory_start_efficiency_factor = 0.15
+				research_speed_factor = 0.15
+			}
+		}
+		
+		JAP_new_age_japanese_socialism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_age_japanese_socialism
+			modifier = {
+				totalist_drift = 0.1
+				war_support_weekly = 0.005
+				consumer_goods_factor = -0.2
+				political_power_gain = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		JAP_Vanguard_proles = { #先锋队
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = democratic_centralism_2
+			modifier = {
+				political_power_gain = -0.30
+				political_power_cost = 0.20
+				stability_factor = -0.004
+				conscription_factor = -0.15
+				production_factory_max_efficiency_factor = 0.5
+				production_factory_efficiency_gain_factor = 0.5
+				production_speed_arms_factory_factor = 0.5
+			}
+		}
+		JAP_peasant_corruption = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_agrarian_reform
+			modifier = {
+				attrition = -0.4
+				party_popularity_stability_factor = 0.10
+				monthly_population = 0.4
+				production_speed_industrial_complex_factor = 0.4
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+			support_equipment = {
+					build_cost_ic = 0.1
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = 0.1
+					instant = yes
+				}
+			}
+		}
+		JAP_love_owners = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = class_collaboration 
+			modifier = {
+				consumer_goods_factor = 0.12
+				production_lack_of_resource_penalty_factor = -0.27
+				research_speed_factor = 0.4
+			}
+		}
+		JAP_new_age_japanese_socialism_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_age_japanese_socialism
+			modifier = {
+				social_democrat_drift = 0.1
+				radical_socialist_drift = 0.1
+				war_support_weekly = 0.075
+				consumer_goods_factor = -0.3
+				political_power_gain = 0.1
+				production_factory_efficiency_gain_factor = 0.2
+			}
+		}
+		
+		JAP_party_split_jsp = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_party_split_jsp
+			modifier = {
+				social_democrat_drift = 0.1
+				radical_socialist_drift = 0.1
+				war_support_weekly = -0.005
+				stability_factor = -0.25
+				political_power_gain = 0.05
+			}
+		}
+		
+		JAP_new_army_jsp = { #国家征兵令
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_new_army_jsp
+			modifier = {
+				social_democrat_drift = 0.1
+				army_attack_speed_factor = 0.2
+				army_morale_factor = 0.2
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.15
+				production_speed_arms_factory_factor = 0.2
+				consumer_goods_factor = -0.15
+			}
+		}
+		
+		JAP_no_new_army_jsp = { #肢解军工复合体
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_no_new_army_jsp
+			modifier = {
+				radical_socialist_drift = 0.1
+				army_attack_speed_factor = 0.15
+				army_morale_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+				consumer_goods_factor = 0.1
+			}
+		}
+		
+		JAP_new_foreign_exchange = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_trade
+			modifier = {
+				lend_lease_tension = 0.1
+				opinion_gain_monthly_same_ideology_factor = 0.03
+				embargo_cost_factor = 0.5
+				license_purchase_cost_factor = -0.05 
+				consumer_goods_factor = 0.15
+				
+			}
+		}
+		
+		JAP_control_the_unions = { #控制工会
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_control_the_unions
+			modifier = {
+				consumer_goods_factor = -0.15
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				research_speed_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				
+			}
+		}
+		
+		
+		JAP_control_the_unions_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_control_the_unions
+			modifier = {
+				consumer_goods_factor = -0.2
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				research_speed_factor = 0.1
+				production_factory_start_efficiency_factor = 0.15
+				
+			}
+		}
+		
+		JAP_control_the_unions_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_control_the_unions
+			modifier = {
+				consumer_goods_factor = -0.25
+				production_factory_efficiency_gain_factor = 0.2
+				production_factory_max_efficiency_factor = 0.2
+				research_speed_factor = 0.2
+				production_factory_start_efficiency_factor = 0.2
+				
+			}
+		}
+		
+		JAP_economic_protectionism = { #贸易保护
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_control_the_unions
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				research_speed_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				military_industrial_organization_funds_gain = 0.15
+				
+			}
+		}
+		
+		JAP_controling_interest_rates = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = keynesian_econ
+			modifier = {
+				consumer_goods_factor = -0.1
+				stability_factor = 0.05
+				military_industrial_organization_research_bonus = -0.1
+				military_industrial_organization_policy_cost = 50
+				
+			}
+		}
+		
+		JAP_controling_interest_rates_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = keynesian_econ
+			modifier = {
+				consumer_goods_factor = 0.1
+				stability_factor = 0.055
+				military_industrial_organization_research_bonus = -0.025
+				military_industrial_organization_policy_cost = 10
+				research_speed_factor = 0.1
+				
+			}
+		}
+		JAP_strengthen_government = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_strengthen_government
+			modifier = {
+				war_support_weekly = 0.02
+				political_power_gain = 0.05
+				authoritarian_democrat_drift = 0.05
+				research_speed_factor = 0.12
+				
+			}
+		}
+		
+		
+		JAP_railway_investment = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_Shitty_Tracks
+			modifier = {
+				consumer_goods_factor = -0.05
+				market_liberal_drift = 0.05
+				stability_factor = -0.05
+				production_speed_infrastructure_factor = 0.1
+			}
+		}
+		
+		JAP_railway_success = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_Shitty_Tracks
+			modifier = {
+				consumer_goods_factor = -0.05
+				social_conservative_drift = 0.05
+				stability_factor = 0.01
+				production_speed_infrastructure_factor = 0.1
+			}
+		}
+		
+		JAP_national_unity_government = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_national_unity_government
+			modifier = {
+				war_support_factor = 0.015
+				political_power_cost = 0.5
+				political_power_gain = 0.005
+			}
+		}
+		
+		JAP_national_unity_government_kenzo = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = kenzo_total_power_icon
+			modifier = {
+				war_support_factor = 0.005
+				political_power_cost = 0.49
+				political_power_gain = 0.015
+				social_conservative_drift = 0.05
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+			}
+		}
+		
+		JAP_national_unity_government_kenzo_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = kenzo_total_power_icon
+			modifier = {
+				war_support_factor = 0.2
+				political_power_cost = 0.3
+				political_power_gain = 0.025
+				social_conservative_drift = 0.1
+				paternal_autocrat_drift = 0.1
+				national_populist_drift = 0.1
+			}
+		}
+		
+		
+		JAP_national_unity_government_kazami = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_national_unity_government_kazami
+			modifier = {
+				war_support_factor = 0.01
+				political_power_cost = 0.45
+				political_power_gain = 0.01
+				social_liberal_drift = 0.05
+				social_democrat_drift = 0.05
+				totalist_drift = 0.05
+			}
+		}
+		
+		JAP_national_unity_government_kazami_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_national_unity_government_kazami
+			modifier = {
+				war_support_factor = 0.02
+				political_power_cost = 0.2
+				political_power_gain = 0.02
+				social_liberal_drift = 0.1
+				social_democrat_drift = 0.1
+				totalist_drift = 0.1
+			}
+		}
+		
+		JAP_new_peace_laws = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = socialist_purge
+			modifier = {
+				political_power_cost = 0.5
+				stability_factor = 0.15
+				war_support_factor = 0.15
+				manpower_weekly = -100
+			}
+		}
+		
+		JAP_union_support_nakano_1 = { #工会支持
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = nakano_total_power_icon
+			modifier = {
+				stability_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.15
+			}
+		}
+		
+		JAP_satsuma_nakano_1 = { #萨摩的遗产
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_satsuma_nakano_1
+			modifier = {
+				war_support_factor = 0.15
+				totalist_drift = 0.01
+				national_populist_drift = 0.01
+				political_power_gain = 0.05
+			}
+		}
+		
+		JAP_popular_support = { #建设大众运动
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = nakano_total_power_icon
+			modifier = {
+				war_support_factor = 0.1
+				stability_weekly = 0.1
+				monthly_population = 0.1
+			}
+		}
+		
+		JAP_popular_support_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = nakano_total_power_icon
+			modifier = {
+				war_support_factor = 0.2
+				stability_weekly = 0.2
+				monthly_population = 0.15
+				totalist_drift = 0.05
+				national_populist_drift = 0.05
+			}
+		}
+		
+		JAP_nation_agriculture_reserve = { #国家农业保护
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_nation_agriculture_reserve
+			modifier = {
+				consumer_goods_factor = 0.1
+				military_industrial_organization_funds_gain = 0.1
+			}
+		}
+		
+		JAP_nakano_visit_europe = { #访欧的遗产
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = nakano_total_power_icon
+			modifier = {
+				research_speed_factor = 0.15
+				political_power_cost = 0.1
+				totalist_drift = 0.05
+			}
+		}
+		
+		JAP_national_reconstruction_plan = { #新经济重建
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = social_planning_3
+			modifier = {
+				consumer_goods_factor = 0.2
+				production_speed_arms_factory_factor = 0.25
+				production_speed_buildings_factor = 0.25
+				production_speed_dockyard_factor = 0.25
+				production_speed_industrial_complex_factor = 0.25
+			}
+		}
+		
+		JAP_land_lord_purge = { #地主
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_agrarian_reform
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_start_efficiency_factor = 0.15
+			}
+		}
+		
+		JAP_peasant_wage_increase = { #增加农民薪水
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_agrarian_reform
+			modifier = {
+				stability_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.2
+			}
+		}
+		
+		JAP_farming_for_the_nation = { #为了国家种地
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_nation_agriculture_reserve
+			modifier = {
+				production_factory_max_efficiency_factor = 0.2
+			}
+		}
+		
+		JAP_farmer_liberation = { #强大的农会
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_agrarian_reform
+			modifier = {
+				production_factory_max_efficiency_factor = 0.2
+				production_factory_max_efficiency_factor = 0.2
+				consumer_goods_factor = 0.1
+				war_support_factor = 0.2
+			}
+		}
+		
+		JAP_national_planning_board = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = CSA_social_units
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				production_speed_buildings_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.05
+				totalist_drift = 0.01
+				national_populist_drift = 0.01
+				research_speed_factor = 0.1
+			}
+		}
+		
+		JAP_inukai_legacy = { #犬养的遗产
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = inukai_icon
+			modifier = {
+				research_speed_factor = 0.15
+				political_power_cost = 0.05
+				war_support_factor = -0.15
+				social_conservative_drift = 0.05
+				trade_opinion_factor = 0.05
+				embargo_cost_factor = 0.15
+			}
+		}
+		
+		JAP_colonial_assumilation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_ethnic_unity
+			modifier = {
+				stability_factor = -0.05
+				local_non_core_manpower = 0.15
+				local_resources = 0.15
+			}
+		}
+		
+		JAP_koa_domei = { #大东亚联盟
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_ethnic_unity
+			modifier = {
+				war_support_factor = 0.15
+				political_power_gain = 0.05
+			}
+		}
+		
+		JAP_party_factionalism_seiyukai = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = japanese_aid_cut
+			modifier = {
+				political_power_cost = 0.1
+				stability_factor = -0.15
+				social_conservative_drift = -0.05
+			}
+		}
+		
+		JAP_party_seiyukai = { #政友会永存
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_party_seiyukai
+			modifier = {
+				political_power_gain = 0.2
+				stability_factor = 0.15
+				social_conservative_drift = 0.05
+			}
+		}
+		
+		JAP_party_seiyukai_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_party_seiyukai
+			modifier = {
+				political_power_gain = 0.4
+				war_support_weekly = 0.1
+				research_speed_factor = 0.15
+				stability_factor = 0.2
+				social_conservative_drift = 0.075
+			}
+		}
+		
+		JAP_local_clubs = { #本地俱乐部
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_party_seiyukai
+			modifier = {
+				political_power_gain = 0.1
+				war_support_factor = 0.05
+				social_conservative_drift = 0.05
+				research_speed_factor = 0.1
+			}
+		}
+		
+		JAP_military_expansionism = { #军事扩张主义
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_the_army_and_the_people
+			modifier = {
+				war_support_factor = 0.05
+				army_morale_factor = 0.15
+				army_defence_factor = 0.15
+			}
+		}
+		JAP_innovation_alliance = { #革新联盟
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_research_increase
+			modifier = {
+				research_speed_factor = 0.15
+				stability_factor = 0.15
+				social_conservative_drift = 0.05
+			}
+		}
+		
+		JAP_worker_uprisings = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = MEX_revolutionary_army
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_max_efficiency_factor = -0.1
+				stability_factor = -0.1
+			}
+		}
+		
+		JAP_war_socialism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = MEX_revolutionary_army
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_max_efficiency_factor = -0.025
+				war_support_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		
+		JAP_crushing_capital = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = liquidating_the_Bourgeosie
+			modifier = {
+				monthly_population = 0.1
+				army_org_factor = 0.15
+				radical_socialist_drift = 0.05
+				political_power_gain = 0.01
+			}
+		}
+		
+		JAP_revolution_of_young = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = MEX_revolutionary_army
+			modifier = {
+				radical_socialist_drift = 0.01
+				war_support_weekly = 0.01
+				research_speed_factor = 0.15
+			}
+		}
+		
+		JAP_uniting_unions = { #统一工会
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = MEX_revolutionary_army
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.2
+				production_factory_max_efficiency_factor = 0.2
+				stability_factor = 0.05
+			}
+		}
+		
+		JAP_dont_miss_bus = { #别错过巴士
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_dont_miss_bus
+			modifier = {
+				research_speed_factor = 0.15
+				research_sharing_per_country_bonus_factor = 0.12
+				production_factory_max_efficiency_factor = 0.15
+			}
+		}
+		
+		JAP_coop_movement = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = worker_coops
+			modifier = {
+				syndicalist_drift = 0.05
+				production_factory_efficiency_gain_factor = 0.15
+				consumer_goods_factor = 0.05
+			}
+		}
+		
+		JAP_proletarian_councils = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = SOV_syndicate_decentralization
+			modifier = {
+				radical_socialist_drift = 0.05
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+				consumer_goods_factor = 0.11
+			}
+		}
+		
+		
+		JAP_liberation_path = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = MEX_revolutionary_army
+			modifier = {
+				justify_war_goal_time = -0.3
+				opinion_gain_monthly_factor = 0.1
+				political_power_gain = 0.01
+				war_support_factor = 0.05
+			}
+		}
+		
+		JAP_pure_anarhcism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = SOV_anarchism
+			modifier = {
+				research_speed_factor = 0.1
+				radical_socialist_drift = 0.03
+			}
+		}
+		
+		JAP_mutalist_program = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = SOV_anarchism
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = 0.015
+			}
+		}
+		
+		JAP_mutalist_program_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = SOV_anarchism
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.35
+				production_factory_max_efficiency_factor = 0.35
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.25
+				radical_socialist_drift = 0.025
+			}
+		}
+		
+		JAP_communalist_stuff = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = communal_management
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.2
+				consumer_goods_factor = 0.1
+			}
+		}
+		
+		JAP_syncretic_ethos = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = communal_management
+			modifier = {
+				syndicalist_drift = 0.01
+				radical_socialist_drift = 0.01
+				war_support_factor = 0.05
+				stability_weekly = 0.001
+				political_power_gain = 0.1
+			}
+		}
+		
+		JAP_liberate_lifestyle = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = communal_democracy
+			modifier = {
+				radical_socialist_drift = 0.01
+				stability_factor = 0.05
+				research_speed_factor = 0.15
+				research_sharing_per_country_bonus_factor = 0.2
+			}
+		}
+		
+		JAP_reading_revolution = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = anarcho_marxist_economy
+			modifier = {
+				political_power_gain = 0.05
+				research_speed_factor = 0.15
+			}
+		}
+		JAP_purginf_monks = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = VIN_No_Monks_No_Masters
+			modifier = {
+				manpower_weekly = -100
+				political_power_gain = 0.01
+				war_support_factor = 0.01
+				stability_weekly = -0.05
+				
+			}
+		}
+		
+		JAP_love_monks = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = YUN_embrace_buddaismgang
+			modifier = {
+				manpower_weekly = 10
+				political_power_cost = 0.01
+				war_support_factor = -0.05
+				stability_factor = 0.05
+				
+			}
+		}
+		
+		JAP_i_am_tengu = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_i_am_tengu
+			modifier = {
+				war_support_factor = 0.05
+				army_attack_factor = 0.2
+				army_morale_factor = 0.25
+				army_org_factor = 0.3
+				
+			}
+		}
+		
+		JAP_tsuji_clubs = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_i_am_tengu
+			modifier = {
+				army_morale_factor = 0.2
+				research_speed_factor = 0.15
+				radical_socialist_drift = 0.01
+				political_power_gain = 0.01
+				
+			}
+		}
+		
+		JAP_zaibatsu_backing_minseito = { #保证财阀支持
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = laissez_faires_economy
+			modifier = {
+				military_industrial_organization_funds_gain = 0.15
+				military_industrial_organization_research_bonus = 0.15
+				production_factory_efficiency_gain_factor = -0.05
+				consumer_goods_factor = -0.08
+				
+			}
+		}
+		
+		JAP_parliament_centric_system = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_democracy
+			modifier = {
+				political_power_gain = 0.05
+				market_liberal_drift = 0.025
+				social_liberal_drift = 0.025
+				stability_factor = 0.05
+				
+			}
+		}
+		
+		JAP_parliament_centric_system_1 = { #中间路线
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_democracy
+			modifier = {
+				political_power_gain = 0.08
+				market_liberal_drift = 0.075
+				social_liberal_drift = 0.075
+				stability_factor = 0.2
+				
+			}
+		}
+		
+		JAP_fair_distribution = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = equal_distribution
+			modifier = {
+				consumer_goods_factor = 0.05
+				stability_factor = 0.05
+				
+			}
+		}
+		
+		JAP_new_farmer_laws = { #新土地政策
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_nation_agriculture_reserve
+			modifier = {
+				consumer_goods_factor = 0.05
+				war_support_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.15
+				
+			}
+		}
+		
+		JAP_invest_in_manchuria = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = backward_industry
+			targeted_modifier = {
+					tag = JAP
+					cic_to_target_factor = 0.05
+					mic_to_target_factor = 0.1
+					trade_cost_for_target_factor = -0.075
+				}
+		}
+		
+		JAP_party_factionalism_minseito = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = japanese_aid_cut
+			modifier = {
+				political_power_cost = 0.1
+				stability_factor = -0.15
+				social_liberal_drift = -0.05
+				market_liberal_drift = -0.05
+			}
+		}
+		
+		JAP_peace_minseito_promotion = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = peace
+			modifier = {
+				war_support_factor = -0.25
+				justify_war_goal_time = 0.15
+				political_power_gain = 0.2
+				stability_weekly = 0.001
+			}
+		}
+		
+		JAP_our_goal_minseito = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = generic_liberalism
+			modifier = {
+				research_speed_factor = 0.1
+				political_power_gain = 0.2
+				stability_weekly = 0.001
+				social_liberal_drift = 0.05
+			}
+		}
+		
+		JAP_new_mass_production = { #新的大生产
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = IRE_medium_industry
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		
+		JAP_banning_unions = { #禁止工会
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = HOL_banned_unions
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.15
+				totalist_drift = -0.05
+				syndicalist_drift = -0.05
+				radical_socialist_drift = -0.05
+				stability_factor = -0.15
+			}
+		}
+		
+		JAP_economic_natsyn_new = { #国家工团主义建设
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = generic_totalist_revolution
+			modifier = {
+				consumer_goods_factor = 0.4
+				production_factory_efficiency_gain_factor = 0.12
+				production_factory_max_efficiency_factor = 0.12
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		
+		JAP_kiatnomics = { #北经济学
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = total_economics_idea
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_speed_buildings_factor = 0.12
+			}
+		}
+		
+		JAP_new_youth_leagues = { #支持青年协会
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = HOL_totalist_military
+			modifier = {
+				monthly_population = 0.1
+				political_power_gain = 0.3
+				totalist_drift = 0.05
+			}
+		}
+		
+		JAP_new_red_sun = { #赤旗比旭日更闪耀
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = japanese_loyalism
+			modifier = {
+				war_support_weekly = 0.01
+				production_factory_efficiency_gain_factor = 0.15
+				political_power_gain = 0.1
+				totalist_drift = 0.05
+			}
+		}
+		
+		JAP_important_industry_control_act = { #重要企业管制法
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = state_economy
+			modifier = {
+				consumer_goods_factor = -0.25
+				production_speed_arms_factory_factor = 0.3
+			}
+		}
+		
+		JAP_national_research_service = { #全国文学协会
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = generic_research_increase
+			modifier = {
+				research_speed_factor = 0.2
+			}
+		}
+		
+		JAP_national_railway_service = { #国家铁路计划
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_Shitty_Tracks
+			modifier = {
+				production_speed_infrastructure_factor = 0.3
+				production_speed_supply_node_factor = 0.3
+				production_speed_rail_way_factor = 0.3
+			}
+		}
+
+		JAP_Konoe_Controls_the_Center = { #向着国家工团道路齐头并进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_moving_golden_gears
+			modifier = {
+				totalist_drift = 0.05
+				production_speed_infrastructure_factor = 0.45
+				production_speed_supply_node_factor = 0.45
+				roduction_speed_buildings_factor = 0.3
+				production_speed_arms_factory_factor = 0.3
+				production_speed_industrial_complex_factor = 0.3
+				production_speed_infrastructure_factor = 0.3
+				production_oil_factor = 0.4
+				army_fuel_consumption_factor = -0.4
+			}
+		}
+
+		JAP_Konoe_Controls_the_Center_1 = { #遵循本土化的法团民族道路
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_strengthen_government
+			modifier = {
+				national_populist_drift = 0.05
+				production_speed_infrastructure_factor = 0.45
+				production_speed_supply_node_factor = 0.45
+				roduction_speed_buildings_factor = 0.3
+				production_speed_arms_factory_factor = 0.3
+				production_speed_industrial_complex_factor = 0.3
+				production_speed_infrastructure_factor = 0.3
+				production_oil_factor = 0.4
+				army_fuel_consumption_factor = -0.4
+			}
+		}
+		
+		JAP_strengthen_the_bia = { #加强bla
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = Mitsui_Zaibatsu
+			modifier = {
+				consumer_goods_factor = -0.2
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_start_efficiency_factor = 0.25
+				production_speed_industrial_complex_factor = 0.25
+			}
+		}
+		
+		JAP_no_longer_weak_premier = { #不再是软弱总理
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_no_longer_weak_premier
+			modifier = {
+				war_support_weekly = 0.01
+				stability_factor = 0.25
+				political_power_gain = 0.05
+				research_speed_factor = 0.2
+				army_morale_factor = 0.25
+				research_sharing_per_country_bonus_factor = 0.2
+			}
+		}
+		
+		JAP_new_corporatism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = state_economy
+			modifier = {
+				trade_opinion_factor = 0.01
+				consumer_goods_factor = 0.15
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.05
+				military_industrial_organization_funds_gain = 0.01
+			}
+		}
+		
+		JAP_new_economic_freedom = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = laissez_faire
+			modifier = {
+				trade_opinion_factor = 0.05
+				consumer_goods_factor = -0.1
+				industrial_capacity_factory = 0.025
+				production_speed_buildings_factor = 0.05
+				military_industrial_organization_funds_gain = 0.05
+				military_industrial_organization_research_bonus = 0.025
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_start_efficiency_factor = -0.025
+			}
+		}
+		
+		JAP_new_economic_nationalization = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = state_economy
+			modifier = {
+				trade_opinion_factor = 0.025
+				consumer_goods_factor = 0.075
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.025
+				military_industrial_organization_funds_gain = 0.015
+				military_industrial_organization_research_bonus = 0.03
+				production_factory_max_efficiency_factor = -0.01
+				production_factory_start_efficiency_factor = -0.01
+			}
+		}
+		
+		JAP_the_tokko = { #特高
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = advisors_japan
+			modifier = {
+				stability_factor = 0.1
+				intelligence_agency_defense = 0.15
+				intel_network_gain_factor = 0.15
+				operative_slot = 2
+			}
+		}
+		
+		JAP_the_invisible_market = { #无形大手！
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_yen
+			modifier = {
+				trade_opinion_factor = 0.15
+				opinion_gain_monthly_same_ideology_factor = 0.15
+				min_export = 0.05
+				military_industrial_organization_funds_gain = 0.05
+			}
+		}
+		
+		JAP_the_invisible_market_1 = { #无形大手！
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_yen
+			modifier = {
+				trade_opinion_factor = 0.3
+				opinion_gain_monthly_same_ideology_factor = 0.3
+				min_export = 0.1
+				military_industrial_organization_funds_gain = 0.1
+			}
+		}
+
+		JAP_the_new_market = { #新激励措施
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_yen
+			modifier = {
+				research_sharing_per_country_bonus_factor = 0.15
+				research_speed_factor = 0.17
+				military_industrial_organization_research_bonus = 0.15
+			}
+		}
+		
+		JAP_the_hands_off = { #甩手政策
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = laissez_faire
+			modifier = {
+				stability_factor = -0.1
+				production_factory_max_efficiency_factor = -0.1
+				consumer_goods_factor = -0.2
+				military_industrial_organization_funds_gain = 0.1
+			}
+		}
+		
+		JAP_realpolitik = { #现实政治
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = SRI_worldconquestidea
+			modifier = {
+				war_support_factor = 0.1
+				trade_opinion_factor = 0.17
+				opinion_gain_monthly_factor = 0.12
+			}
+		}
+		
+		JAP_roll_back_labour_regulations = { #取消劳动法
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = HOL_banned_unions
+			modifier = {
+				stability_factor = -0.15
+				consumer_goods_factor = -0.25
+				production_factory_efficiency_gain_factor = -0.15
+				production_factory_max_efficiency_factor = -0.15
+				military_industrial_organization_funds_gain = 0.1
+			}
+		}
+		
+		JAP_privatisation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = laissez_faire
+			modifier = {
+				consumer_goods_factor = -0.2
+				military_industrial_organization_research_bonus = 0.15
+			}
+		}
+		
+		JAP_new_construction_contracts = { #新建筑合同
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = laissez_faire
+			modifier = {
+				production_speed_arms_factory_factor = 0.2
+				production_speed_dockyard_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+			}
+		}
+		
+		JAP_hiranumasshogunate = { #平沼幕府
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_hiranumasshogunate
+			modifier = {
+				political_power_gain = 0.3
+				paternal_autocrat_drift = 0.2
+				stability_weekly = 0.15
+				war_support_weekly = 0.25
+				production_factory_efficiency_gain_factor = 0.3
+				production_factory_max_efficiency_factor = 0.3
+				production_factory_start_efficiency_factor = 0.2
+			}
+		}
+		
+		JAP_new_economic_miracle = { #新经济奇迹
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = HOL_black_monday
+			modifier = {
+				trade_opinion_factor = 0.12
+				consumer_goods_factor = -0.15
+				industrial_capacity_factory = 0.15
+				production_speed_buildings_factor = 0.15
+				military_industrial_organization_funds_gain = 0.2
+				military_industrial_organization_research_bonus = 0.2
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_start_efficiency_factor = 0.1
+			}
+		}
+		
+		
+		JAP_new_economic_miracle_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = HOL_black_monday
+			modifier = {
+				trade_opinion_factor = 0.2
+				consumer_goods_factor = -0.25
+				industrial_capacity_factory = 0.2
+				production_speed_buildings_factor = 0.25
+				military_industrial_organization_funds_gain = 0.4
+				military_industrial_organization_research_bonus = 0.3
+				production_factory_max_efficiency_factor = 0.3
+				production_factory_start_efficiency_factor = 0.2
+			}
+		}
+		
+		JAP_moving_golden_gears = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_moving_golden_gears
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				production_speed_buildings_factor = 0.15
+				required_garrison_factor = 0.1
+				research_speed_factor = -0.12
+			}
+		}
+		
+		JAP_green_fuel = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = FNG_japan_money
+			modifier = {
+				military_industrial_organization_funds_gain = 0.2
+				military_industrial_organization_research_bonus = 0.2
+			}
+		}
+		
+		JAP_integrate_second_tier = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = IRE_medium_industry
+			modifier = {
+				military_industrial_organization_policy_cost = -0.12
+				military_industrial_organization_funds_gain = 0.15
+				conversion_cost_mil_to_civ_factor = -0.15
+				conversion_cost_civ_to_mil_factor = -0.15
+				consumer_goods_factor = -0.1
+			}
+		}
+		
+		
+		JAP_vertically_integrated_nation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = IRE_medium_industry
+			modifier = {
+				political_power_gain = 0.05
+				war_support_weekly = 0.01
+				paternal_autocrat_drift = 0.05
+			}
+		}
+		
+		JAP_imperial_labour_unions = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = industrial_army
+			modifier = {
+				political_power_gain = 0.05
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_start_efficiency_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+		
+		JAP_riches_and_prosperity_of_the_conquered_lands = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_ethnic_unity
+			modifier = {
+				political_power_gain = 0.05
+				compliance_growth_on_our_occupied_states = 0.1
+				stability_factor = 0.05
+				resistance_activity = 0.05
+			}
+		}
+		
+		JAP_daikokutent_blessings = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_daikokutent_blessings
+			modifier = {
+				political_power_gain = 0.05
+				war_support_factor = 0.15
+				paternal_autocrat_drift = 0.1
+				
+			}
+		}
+		
+		JAP_fordists_idea = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea COR_southern_fordists_idea"}
+			allowed = { always = no }
+			removal_cost = -1
+			picture = corporatist_economy
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = -0.05
+				consumer_goods_factor = 0.13
+				local_factories = 0.15
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+			}
+		}
+		
+		JAP_fordists_idea_1 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea COR_southern_fordists_idea"}
+			allowed = { always = no }
+			removal_cost = -1
+			picture = corporatist_economy
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = -0.1
+				consumer_goods_factor = 0.8
+				local_factories = 0.3
+				production_speed_buildings_factor = 0.25
+				industrial_capacity_factory = 0.15
+			}
+		}
+		
+		JSR_economic_woes = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = HOL_black_monday
+			modifier = {
+				trade_opinion_factor = -0.75
+				political_power_cost = 0.15
+				license_purchase_cost_factor = 1
+				consumer_goods_factor = 0.5
+				industrial_capacity_dockyard = -0.5
+				industrial_capacity_factory = -0.5
+				production_speed_industrial_complex_factor = -0.5
+				production_speed_arms_factory_factor = -0.5
+				production_speed_infrastructure_factor = -0.5 
+				supply_node_range = -0.2
+			}
+		}
+		
+		JSR_centralized_recovery = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = MON_central_industralization
+			modifier = {
+				trade_opinion_factor = -0.25
+				political_power_cost = 0.025
+				license_purchase_cost_factor = 1
+				consumer_goods_factor = 0.25
+				industrial_capacity_dockyard = 0.1
+				industrial_capacity_factory = 0.1
+				production_speed_industrial_complex_factor = -0.1
+				production_speed_arms_factory_factor = -0.05
+				production_speed_infrastructure_factor = -0.15 
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_start_efficiency_factor = -0.05
+				production_factory_max_efficiency_factor = 0.025
+			}
+		}
+		
+		JSR_centralized_recovery_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = MON_central_industralization
+			modifier = {
+				trade_opinion_factor = -0.1
+				political_power_cost = 0.025
+				license_purchase_cost_factor = 1
+				consumer_goods_factor = 0.05
+				industrial_capacity_dockyard = 0.1
+				industrial_capacity_factory = 0.1
+				production_speed_industrial_complex_factor = 0.25
+				production_speed_arms_factory_factor = 0.25
+				production_speed_infrastructure_factor = 0.25 
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_start_efficiency_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+			}
+		}
+		
+		JSR_decentralized_recovery = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = free_communes
+			modifier = {
+				trade_opinion_factor = -0.3
+				political_power_cost = 0.025
+				license_purchase_cost_factor = 1
+				consumer_goods_factor = 0.1
+				industrial_capacity_dockyard = 0.125
+				industrial_capacity_factory = 0.055
+				production_speed_industrial_complex_factor = -0.15
+				production_speed_arms_factory_factor = 0.05
+				production_speed_infrastructure_factor = -0.015 
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		JSR_decentralized_recovery_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = free_communes
+			modifier = {
+				political_power_cost = 0.025
+				license_purchase_cost_factor = 1
+				consumer_goods_factor = 0.1
+				industrial_capacity_dockyard = 0.175
+				industrial_capacity_factory = 0.075
+				production_speed_industrial_complex_factor = 0.025
+				production_speed_arms_factory_factor = 0.075
+				production_speed_infrastructure_factor = 0.05 
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.075
+			}
+		}
+		JSR_decentralized_recovery_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = free_communes
+			modifier = {
+				political_power_cost = 0.025
+				license_purchase_cost_factor = 1
+				consumer_goods_factor = 0.1
+				industrial_capacity_dockyard = 0.25
+				industrial_capacity_factory = 0.1
+				production_speed_industrial_complex_factor = 0.24
+				production_speed_arms_factory_factor = 0.2
+				production_speed_infrastructure_factor = 0.25 
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_start_efficiency_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+			}
+		}
+
+		JSR_Kyuchi_Tokuda_idea = { #为人民无期待献身
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.3
+				production_factory_start_efficiency_factor = 0.3
+				production_factory_max_efficiency_factor = 0.3
+				send_volunteer_size = 12
+			}				
+
+		}
+		
+		JSR_Kyuchi_Tokuda_idea_1 = { #同志加兄弟
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				production_speed_industrial_complex_factor = 0.35
+				production_speed_arms_factory_factor = 0.35
+				production_speed_infrastructure_factor = 0.35
+				production_speed_buildings_factor = 0.35
+				production_speed_nuclear_reactor_factor = 0.35
+				production_speed_synthetic_refinery_factor = 0.35
+				production_speed_dockyard_factor = 0.35
+				production_speed_bunker_factor = 0.35				
+			}
+		}
+
+		JSR_Kyuchi_Tokuda_idea_2 = { #砸碎帝国主义铁链
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				army_org_factor = 0.3
+				army_morale_factor = 0.3
+				supply_consumption_factor = -0.3
+				no_supply_grace = 90
+				army_attack_factor = 0.3
+				army_defence_factor = 0.3
+				army_speed_factor = 0.3
+				army_bonus_air_superiority_factor = 0.3
+			}
+		}
+
+		JSR_Kazuo_Fukumoto_idea = { #从市民社会到社会主义社会
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				research_speed_factor = 0.4
+				local_resources_factor = 0.4
+				stability_factor = 0.25
+				consumer_goods_factor = -0.3
+				consumer_goods_expected_value = -0.3
+				global_building_slots = 5
+				industrial_capacity_factory = 0.3
+				industrial_capacity_dockyard = 0.3
+				supply_node_range = 0.25
+
+
+			}
+		}
+
+		JSR_Kenji_Miyamoto_idea = { #镰锤下的旭日
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				army_attack_factor = 0.3
+				army_defence_factor = 0.3
+				own_operative_intel_extraction_rate = 0.5
+				enemy_operative_detection_chance = 20
+				operative_slot = 3
+			}
+		}
+
+		JSR_Kenji_Miyamoto_idea_1 = { #性别平等下的闪耀灯塔
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				stability_weekly = 0.05
+				conscription = 0.12
+				conscription_factor = 0.1
+				non_core_manpower = 0.1
+				monthly_population = 0.4
+				mobilization_speed = 0.4
+			}
+		}
+
+		JSR_Kenji_Miyamoto_idea_2 = { #时代在前进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_moving_golden_gears
+			modifier = {
+				research_speed_factor = 0.3
+				production_factory_efficiency_gain_factor = 0.6
+				production_factory_start_efficiency_factor = 0.6
+				production_factory_max_efficiency_factor = 0.6
+				global_building_slots = 8
+			}
+		}
+
+		JSR_Kenji_Miyamoto_idea_3 = { #赤红色彩的未来愿景
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = writer_legacy
+			modifier = {
+				research_speed_factor = 0.6
+				production_factory_efficiency_gain_factor = 0.3
+				production_factory_start_efficiency_factor = 0.3
+				production_factory_max_efficiency_factor = 0.3
+			}
+		}
+
+		JSR_Hitoshi_Yamakawa_idea = { #从农民中来
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.3
+				production_factory_start_efficiency_factor = 0.3
+				totalist_acceptance = 100
+				syndicalist_acceptance = 100
+				radical_socialist_acceptance = 100
+				production_speed_buildings_factor = 0.3
+			}
+		}
+
+		JSR_Hitoshi_Yamakawa_idea_1 = { #无政府工团新理念
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.3
+				production_factory_start_efficiency_factor = 0.3
+				production_factory_max_efficiency_factor = 0.3
+				production_speed_industrial_complex_factor = 0.3
+				production_speed_arms_factory_factor = 0.3
+				production_speed_infrastructure_factor = 0.3
+				production_speed_buildings_factor = 0.3
+				global_building_slots = 5
+			}
+		}
+
+		JSR_Nosaka_Sanzo_idea = { #赤菊比旭日更闪耀
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_imperial_support
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.3
+				production_factory_start_efficiency_factor = 0.3
+				stability_factor = 0.3
+				stability_weekly = 0.002
+				defensive_war_stability_factor = 0.2
+				political_power_gain = 0.05
+				consumer_goods_factor = -0.25
+			}
+		}
+
+		JSR_Nosaka_Sanzo_idea_1 = { #迈向新乌托邦
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				stability_factor = 0.2
+				stability_weekly = 0.002
+				research_speed_factor = 0.4
+				monthly_population = 0.2
+				local_building_slots_factor = 0.25
+				local_resources_factor = 0.2
+			}
+		}
+
+		JSR_Kenzo_Yamamoto_idea = { #发扬巴黎公社精神
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				totalist_acceptance = 60
+				syndicalist_acceptance = 100
+				radical_socialist_acceptance = 100
+				send_volunteer_size = 6
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_start_efficiency_factor = 0.25
+
+			}
+		}
+
+		JSR_Kenzo_Yamamoto_idea_1 = { #革命民族主义
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_theory_emphasis
+			modifier = {
+				totalist_acceptance = 100
+				army_org_factor = 0.25
+				army_morale_factor = 0.25
+				army_attack_factor = 0.3
+				army_defence_factor = 0.3
+				army_speed_factor = 0.2
+				totalist_drift = 0.05
+			}
+		}
+
+		JSR_the_council_idea = { #反对一切暴政
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = FRA_black_guard_insurgency_idea
+			modifier = {
+				army_attack_factor = 0.3
+				army_defence_factor = 0.3
+				army_speed_factor = 0.2
+				army_core_attack_factor = 0.2
+				army_core_defence_factor = 0.2
+			}
+		}
+
+		JSR_Ishikawa_Sanshiro_idea = { #天皇与无政府齐头并进
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JAP_imperial_support
+			modifier = {
+				stability_factor = 0.2
+				stability_weekly = 0.02
+				research_speed_factor = 0.3
+				political_power_gain = 0.1
+				consumer_goods_factor = -0.3
+				monthly_population = 0.2
+			}
+		}
+
+		JSR_Jun_Tsuji_idea = { #疯狂，迷乱，安娜其
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = FRA_black_guard_insurgency_idea
+			modifier = {
+				army_morale = 10
+				army_org = 10
+				stability_factor = -0.7
+			}
+		}
+
+		JSR_industrial_coops = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = communal_management
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_factory_efficiency_gain_factor = -0.05
+				production_speed_arms_factory_factor = -0.15
+				consumer_goods_factor = -0.05
+			}
+		}
+		
+		JSR_industrial_coops_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = communal_management
+			modifier = {
+				production_speed_buildings_factor = 0.25
+				production_factory_efficiency_gain_factor = 0.25
+				production_speed_arms_factory_factor = 0.2
+				consumer_goods_factor = -0.1
+			}
+		}
+		
+		JSR_radical_redistribution = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = communal_management
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.2
+			}
+		}
+		
+		JSR_collectivism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = HOL_mass_collectivisation
+			modifier = {
+				consumer_goods_factor = -0.2
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_max_efficiency_factor = 0.2
+				production_factory_start_efficiency_factor = 0.25
+			}
+		}
+		
+		
+		JSR_communalism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = communal_democracy
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_factory_efficiency_gain_factor = 0.2
+				production_factory_max_efficiency_factor = 0.25
+				production_factory_start_efficiency_factor = 0.25
+			}
+		}
+		
+		JSR_communal_cafe = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = communal_democracy
+			modifier = {
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		
+		JSR_land_tiller = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = generic_agrarian_reform
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_factory_efficiency_gain_factor = 0.25
+				production_speed_buildings_factor = 0.2
+				social_democrat_drift = 0.05
+			}
+		}
+		
+		
+		JSR_dadaism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea arm_ottoman_occupation"}
+			picture = JSR_dadaism
+			modifier = {
+				research_speed_factor = 0.2
+				political_power_gain = 0.05
+			}
+		}
+
+		JSR_weakened_military = {
+		picture = japanese_aid_cut
+			modifier = {
+				army_attack_factor = -0.15
+				army_morale_factor = -0.15
+				army_org_factor = -0.15
+				army_core_defence_factor = -0.15
+			}
+		}
+		
+		JSR_red_army = {
+		picture = generic_syndicalist_militia	
+			modifier = {
+				army_attack_factor = 0.15
+				army_morale_factor = 0.15
+				army_org_factor = 0.15
+				coordination_bonus = 0.15
+				army_core_defence_factor = 0.25
+				dig_in_speed_factor = 0.25
+			}
+		}
+		
+		JSR_red_army_1 = {
+		picture = generic_syndicalist_militia	
+			modifier = {
+				army_attack_factor = 0.25
+				army_morale_factor = 0.25
+				army_org_factor = 0.25
+				coordination_bonus = 0.25
+				army_core_defence_factor = 0.35
+				dig_in_speed_factor = 0.35
+			}
+		}
+		JSR_red_militias = {
+		picture = MEX_revolutionary_army
+			modifier = {
+				army_attack_factor = 0.25
+				army_morale_factor = 0.25
+				army_org_factor = 0.25
+			}
+		}
+		
+		JSR_red_militias_1 = {
+		picture = MEX_revolutionary_army
+			modifier = {
+				army_attack_factor = 0.4
+				army_morale_factor = 0.4
+				army_org_factor = 0.4
+			}
+		}
+		
+		
+		JSR_global_revolution = {
+			picture = global_revolution_jap
+			modifier = {
+				research_sharing_per_country_bonus_factor = 0.15
+				surrender_limit = 0.35
+				trade_opinion_factor = -0.5
+				war_support_factor = 0.5
+				justify_war_goal_time = -0.75
+				opinion_gain_monthly_same_ideology_factor = 0.3
+			}
+		}
+		
+		JSR_asian_revolution = {
+			picture = asian_revolution_jap
+			modifier = {
+				research_sharing_per_country_bonus_factor = 0.3
+				surrender_limit = 0.1
+				trade_opinion_factor = -0.1
+				war_support_factor = 0.2
+				justify_war_goal_time = -0.5
+				opinion_gain_monthly_same_ideology_factor = 0.15
+			}
+		}
+		
+		JSR_literary_left_struggle = {
+			picture = radical_education
+			
+			modifier = {
+				totalist_drift = -0.05
+				political_power_cost = 0.1
+				research_speed_factor = 0.075
+			}
+		}
+		
+		JSR_joint_revolution_struggle = { #联合革命斗争
+			picture = MEX_revolutionary_army
+			
+			modifier = {
+				syndicalist_drift = 0.05
+				war_support_factor = 0.05
+				stability_factor = -0.05
+				supply_node_range = 0.2
+			}
+		}
+		
+		JSR_social_revolution = { #推动社会革命
+			picture = social_cleanliness
+			
+			modifier = {
+				syndicalist_drift = 0.05
+				political_power_gain = 0.01
+				war_support_factor = 0.05
+				research_speed_factor = 0.15
+			}
+		}
+		
+		JSR_student_labour_society = { #学生劳工协会
+		picture = radical_education
+			
+			modifier = {
+				syndicalist_drift = 0.05
+				stability_weekly = 0.001
+				research_speed_factor = 0.15
+			}
+		}
+		
+		JSR_peasant_livelehood = { #农民生计
+			picture = JAP_nation_agriculture_reserve
+			
+			modifier = {
+				syndicalist_drift = 0.05
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+				consumer_goods_factor = -0.25
+			}
+		}
+		
+		JSR_three_stage = { #三阶段计划
+			picture = fukumotonoics
+			
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				political_power_gain = 0.025
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+				consumer_goods_factor = 0.025
+			}
+		}
+		
+		JSR_party_and_revolution = {
+			picture = generic_syndicalist_militia
+			
+			modifier = {
+				war_support_factor = 0.2
+				political_power_cost = -0.5
+				radical_socialist_drift = 0.05
+				syndicalist_drift = 0.05
+			}
+		}
+		
+		JSR_kanto_womens_league = {
+			picture = UoB_women_soldiers
+			
+			modifier = {
+				research_speed_factor = 0.01
+				stability_factor = 0.01
+				manpower_weekly = 100
+				monthly_population = 0.025
+			}
+		}
+		
+		JSR_youth_league = {
+			picture = generic_syndicalist_militia
+			
+			modifier = {
+				research_speed_factor = 0.25
+				army_defence_factor = 0.25
+				monthly_population = 0.2
+			}
+		}
+		
+		JSR_honour_martyr = {
+		picture = JSR_honour_martyr
+			
+			modifier = {
+				army_morale_factor = 0.25
+				army_defence_factor = 0.25
+				war_support_weekly = 0.01
+			}
+		}
+		
+		
+		JSR_fukumotoist_resistance = {
+		picture = fukumotonoics
+			
+			modifier = {
+				totalist_drift = 0.01
+				political_power_cost = 0.1
+				stability_factor = -0.2
+				research_speed_factor = -0.1
+			}
+		}
+		
+		JSR_fukumotoist_pacifism = {
+		picture = fukumotonoics
+			
+			modifier = {
+				totalist_drift = 0.009
+				political_power_cost = 0.005
+				stability_factor = -0.01
+				research_speed_factor = -0.025
+			}
+		}
+		
+		JSR_yamakawaist_resistance = {
+		
+			picture = JSR_yamakawaist_resistance
+			modifier = {
+				syndicalist_drift = 0.01
+				radical_socialist_drift = 0.01
+				political_power_cost = 0.1
+				stability_factor = -0.2
+				research_speed_factor = -0.1
+			}
+		}
+		
+		JSR_yamakawaist_pacifism = {
+			picture = JSR_yamakawaist_resistance
+			
+			modifier = {
+				syndicalist_drift = 0.005
+				radical_socialist_drift = 0.005
+				political_power_cost = 0.005
+				stability_factor = -0.01
+				research_speed_factor = -0.025
+			}
+		}
+		
+		JSR_struggle_against_spies = {
+		picture = JSR_nkvd_2
+			
+			modifier = {
+				stability_factor = 0.05
+				intelligence_agency_defense = 0.20
+				enemy_operative_capture_chance_factor = 0.5
+				own_operative_intel_extraction_rate = -0.15
+				
+			}
+		}
+		
+		JSR_struggle_against_spies_1 = {
+		picture = JSR_nkvd_2
+			
+			modifier = {
+				stability_factor = 0.15
+				intelligence_agency_defense = 0.3
+				enemy_operative_capture_chance_factor = 0.6
+				own_operative_intel_extraction_rate = -0.25
+				
+			}
+		}
+		
+		
+		
+		JSR_reaching_out_too_the_masses = {
+		picture = generic_radical_socialist_revolution
+			
+			modifier = {
+				war_support_factor = 0.15
+				political_power_gain = 0.025
+				
+			}
+		}
+		
+		JSR_red_cherry_blossumss = {
+			picture = JSR_red_cherry_blossumss
+			
+			modifier = {
+				war_support_factor = 0.15
+				political_power_gain = 0.025
+				totalist_drift = 0.05
+				
+			}
+		}
+		
+		JSR_agitative_propaganda = {
+		picture = generic_totalist_revolution
+			
+			modifier = {
+				war_support_weekly = 0.001
+				political_power_gain = 0.025
+				manpower_weekly = 100
+				monthly_population = 0.01
+				
+			}
+		}
+		
+		
+		JSR_revolutionary_intellectuals_1 = {
+		picture = writer_legacy
+			
+			modifier = {
+				totalist_drift = 0.05
+				research_sharing_per_country_bonus_factor = 0.15
+				research_speed_factor = 0.25
+				
+			}
+		}
+		
+		
+		JSR_industrial_labour_institute = {
+		picture = GRU_SOCIALIST_MARKET_ECONOMICS
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.2
+				production_factory_start_efficiency_factor = 0.2
+				consumer_goods_factor = 0.075
+				research_speed_factor = 0.2
+				
+			}
+		}
+		
+		JSR_party_re_construction = {
+
+			picture = JSR_party_re_construction
+			modifier = {
+				stability_factor = 0.15
+				political_power_gain = 0.025
+				totalist_drift = -0.025
+				
+			}
+		}
+		
+		JSR_scientific_socialism = {
+		picture = writer_legacy
+			
+			modifier = {
+				research_speed_factor = 0.15
+				totalist_drift = 0.025
+				production_factory_efficiency_gain_factor = 0.2
+			}
+		}
+		
+		JSR_theory_emphasis = {
+
+			picture = JSR_theory_emphasis
+			modifier = {
+				political_power_cost = 0.05
+				totalist_drift = 0.075
+			}
+		}
+		
+		JSR_actions_group_legacy = {
+
+			picture = generic_syndicalist_militia
+			modifier = {
+				political_power_cost = 0.05
+				totalist_drift = 0.075
+				conscription = 0.15
+			}
+		}
+		
+		JSR_longing_for_armed_struggle = {
+
+			picture = MEX_revolutionary_army
+			modifier = {
+				political_power_cost = 0.05
+				totalist_drift = 0.075
+				conscription = 0.05
+				army_core_defence_factor = 0.25
+				army_morale_factor = 0.25
+			}
+		}
+		
+		JSR_marxist_concious = {
+			picture = GER_praise_marx
+			
+			modifier = {
+				research_speed_factor = 0.15
+				totalist_drift = 0.075
+				army_core_defence_factor = 0.2
+				army_morale_factor = 0.25
+			}
+		}
+		
+		JSR_writers_revolution = {
+
+			picture = writer_legacy
+			modifier = {
+				research_speed_factor = 0.2
+				totalist_drift = 0.01
+				war_support_factor = 0.15
+			}
+		}
+		
+		JSR_peasant_revolution = {
+			picture = JSR_peasant_revolution
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.2
+				production_speed_buildings_factor = 0.2
+				consumer_goods_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				totalist_drift = 0.01
+				war_support_factor = 0.05
+			}
+		}
+		
+		JSR_cultural_revolution = {
+			picture = JSR_cultural_revolution
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.25
+				political_power_gain = 0.5
+				war_support_weekly = 0.001
+				stability_factor = -0.2
+				totalist_drift = 0.3
+				army_morale_factor = 0.25
+			}
+		}
+		
+		
+		JSR_world_contacts = {
+		picture = global_revolution_jap
+			targeted_modifier  = {
+					tag = FRA
+					extra_trade_to_target_factor = 0.55
+				}
+			targeted_modifier  = {
+					tag = ENG
+					extra_trade_to_target_factor = 0.55
+				}
+				targeted_modifier  = {
+					tag = SRI
+					extra_trade_to_target_factor = 0.55
+				}
+			
+		}
+		
+		JAP_seize_the_means = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				communism_drift = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		
+		JAP_land_reforms = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				communism_drift = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		JAP_land_reforms_2 = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		
+		JAP_land_reforms_3 = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.105
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.105
+				production_factory_max_efficiency_factor = -0.01
+			}
+		}
+		
+		
+		JAP_statist_land_reforms = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				production_speed_industrial_complex_factor = 0.05
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.05
+				production_factory_max_efficiency_factor = 0.025 
+			}
+		}
+		
+		JAP_revolutionary_industrialism = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.075
+				production_speed_industrial_complex_factor = 0.05
+				consumer_goods_factor = 0.15
+				production_speed_buildings_factor = 0.05
+				production_factory_max_efficiency_factor = -0.025 
+			}
+		}
+		
+		JAP_revolutionary_industrialism_1 = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.025
+				production_speed_industrial_complex_factor = 0.075
+				consumer_goods_factor = 0.1
+				production_speed_buildings_factor = 0.075
+				production_factory_max_efficiency_factor = -0.005 
+			}
+		}
+		
+		JAP_syndies_support = {
+
+		
+			modifier = {
+				research_speed_factor = 0.2
+				production_factory_efficiency_gain_factor = 0.25
+				political_power_gain = 0.01
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = 0.25
+			}
+		}
+		JAP_collectivisation = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				research_speed_factor = 0.03
+				production_factory_efficiency_gain_factor = -0.025
+				political_power_gain = 0.01
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		
+		JAP_marxist_economics = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				research_speed_factor = 0.025
+				production_factory_efficiency_gain_factor = -0.05
+				political_power_gain = 0.01
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.1
+				production_factory_start_efficiency_factor = 0.05 
+			}
+		}
+		
+		JAP_fukomoto_economics = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				research_speed_factor = 0.075
+				production_factory_efficiency_gain_factor = -0.025
+				political_power_gain = 0.01
+				consumer_goods_factor = -0.025
+				production_speed_buildings_factor = 0.05
+				production_factory_start_efficiency_factor = 0.025 
+			}
+		}
+		JAP_war_communism = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				production_factory_efficiency_gain_factor = -0.05
+				political_power_gain = 0.01
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		
+		JAP_purge_socialist_1 = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				monthly_population = -0.01
+				weekly_manpower = -500
+				army_attack_factor = 0.15
+				army_org_factor = 0.15
+			}
+		}
+		
+		JAP_purge_socialist_2 = {
+
+			modifier = {
+				monthly_population = -0.025
+				weekly_manpower = -50
+				army_attack_factor = 0.25
+				army_org_factor = 0.25
+				stability_factor = 0.15
+				political_power_gain = 0.01
+			}
+		}
+		JSR_rehablitate_army = {
+
+			modifier = {
+				monthly_population = 0.025
+				weekly_manpower = 50
+				army_attack_factor = 0.15
+				army_org_factor = 0.15
+			}
+		}
+		
+		JSR_commissars = {
+
+			modifier = {
+				army_morale_factor = 0.15
+				army_org_regain = 0.15
+				political_power_gain = 0.01
+			}
+		}
+		
+		JSR_night_raids = {
+
+			modifier = {
+				cas_damage_reduction = 0.2
+				army_org_factor = 0.15
+				army_org_regain = 0.25
+				recon_factor = 0.2
+				
+			}
+		}
+		
+		JAP_emperor_dead_1 = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				stability_factor = -0.1
+				stability_weekly = -0.05
+				war_support_factor = -0.15
+				war_support_weekly = -0.05
+			}
+		}
+		
+		JAP_emperor_exile = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				stability_factor = -0.05
+				stability_weekly = -0.025
+				war_support_factor = -0.1
+				war_support_weekly = -0.025
+			}
+		}
+		
+		JAP_kanson_communism = {
+
+			
+			picture = state_shintoism1
+			allowed = {
+
+			}
+
+			
+
+			removal_cost = -1
+
+
+			modifier = {
+				monthly_population = 0.01
+				weekly_manpower = 10
+				army_attack_factor = 0.1
+				army_org_factor = 0.05
+				research_speed_factor = 0.075
+				political_power_gain = 0.11
+			}
+		}
+		
+		JAP_japan_shall_be_free = {
+
+			
+			picture = state_shintoism1
+			
+			modifier = {
+				monthly_population = 0.1
+				weekly_manpower = 10
+				stability_factor = -0.1
+				army_attack_factor = 0.25
+				army_org_factor = 0.25
+				research_speed_factor = 0.2
+				political_power_gain = 0.11
+				radical_socialist_drift = 0.05
+			}
+		}
+		
+		
+		JAP_red_army_resistance_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_red_army_resistance_1
+			modifier = {
+				manpower_weekly = -10
+				monthly_population = -0.005
+				production_speed_buildings_factor = -0.1
+				industry_free_repair_factor = -0.1
+				industry_repair_factor = -0.1
+			}
+		}
+		
+		JAP_iraa_split = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_iraa_split
+			modifier = {
+				manpower_weekly = -10
+				stability_factor = -0.15
+				monthly_population = -0.005
+				production_speed_buildings_factor = -0.01
+			}
+		}
+		
+		
+		JAP_reactionary_army_resistance_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_supremacy_of_will
+			modifier = {
+				manpower_weekly = -100
+				army_org_factor = -0.05
+				army_speed_factor = -0.05
+				monthly_population = -0.05
+				production_speed_buildings_factor = -0.5
+				industry_free_repair_factor = -0.1
+				industry_repair_factor = -0.2
+			}
+		}
+		
+		JAP_increased_warship_cost = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea JAP_no_army_focus"}
+			picture = JAP_naval_army_comp
+			
+			equipment_bonus = {
+				bb_tech = {
+					build_cost_ic = 0.075
+					instant = yes
+				}
+			}
+		}
+		
+		JAP_economic_yen_block = {
+		picture = JAP_yen
+		targeted_modifier = {
+				tag = JAP
+				mic_to_target_factor = 0.05
+				cic_to_target_factor = 0.15
+				trade_cost_for_target_factor = 0.15
+			}
+		}
+			JAP_manchurian_exploiation = {
+			picture = JAP_yen
+			targeted_modifier = {
+				tag = JAP
+				mic_to_target_factor = 0.05
+				cic_to_target_factor = 0.15
+				trade_cost_for_target_factor = 0.15
+				}
+			}
+		
+	}	
+}
+
+##############
+# Companies
+##############
+

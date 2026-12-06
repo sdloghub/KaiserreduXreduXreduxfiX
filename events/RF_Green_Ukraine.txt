@@ -1,0 +1,18 @@
+add_namespace = GUK
+
+country_event = {
+	id = GUK.1
+	title = GUK.1.t
+	desc = GUK.1.desc
+	is_triggered_only = yes
+	
+	option = {
+		name = GUK.1.a
+		complete_national_focus = FNG_president_myronovych
+	}
+
+	option = {
+		name = GUK.1.b
+		complete_national_focus = FNG_strike_from_upa
+	}
+}

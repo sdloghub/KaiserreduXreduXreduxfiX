@@ -1,0 +1,5 @@
+###########
+HNG = "countries/WestEur.txt"
+SKS = "countries/SKS.txt"
+FRE = "countries/FRE.txt"
+STB = "countries/STB.txt"

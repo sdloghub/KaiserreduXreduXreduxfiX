@@ -1,0 +1,1738 @@
+add_namespace = belarus
+
+# Constitution of Belarus #
+country_event = {
+	id = belarus.1
+	title = belarus.1.t
+	desc = belarus.1.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.1.a
+	}
+}
+
+# Ataman's decision #
+country_event = {
+	id = belarus.2
+	title = belarus.2.t
+	desc = belarus.2.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.2.a
+		ai_chance = {
+			factor = 3
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = BLR_ai_route
+					option = DICTATORSHIP
+				}
+			}
+		}
+		set_country_flag = BLR_stilldictatorship
+	}
+
+	option = {
+		name = belarus.2.b
+		ai_chance = {
+			factor = 7
+			modifier = {
+				factor = 1000
+				NOT = {
+					has_game_rule = {
+						rule = BLR_ai_route
+						option = DICTATORSHIP
+					}
+				}
+				NOT = {
+					has_game_rule = {
+						rule = BLR_ai_route
+						option = RANDOM
+					}
+				}
+			}
+		}
+		hidden_effect = {
+		country_event = {
+			id = belarus.3
+			days = 7
+		}
+		}
+		
+	}
+}
+
+# What now #
+country_event = {
+	id = belarus.3
+	title = belarus.3.t
+	desc = belarus.3.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.3.a
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 1000
+				NOT = {
+					has_game_rule = {
+						rule = BLR_ai_route
+						option = DEMOCRACY
+					}
+				}
+				NOT = {
+					has_game_rule = {
+						rule = BLR_ai_route
+						option = RANDOM
+					}
+				}
+			}
+		}
+		country_event = {
+			id = belarus.5
+			days = 3
+		}
+	}
+
+	option = {
+		name = belarus.3.b
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = BLR_ai_route
+					option = DEMOCRACY
+				}
+			}
+		}
+		
+	}
+}
+
+# Constitutional agreement #
+country_event = {
+	id = belarus.4
+	title = belarus.4.t
+	desc = belarus.4.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.4.a
+		set_country_flag = BLR_democracypath
+	}
+}
+
+# Evening at Albin's #
+country_event = {
+	id = belarus.5
+	title = belarus.5.t
+	desc = belarus.5.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = belarus.5.a
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = BLR_ai_route
+					option = EMPIRE
+				}
+			}
+		}
+		country_event = {
+			id = belarus.6
+			days = 1
+		}
+		
+	}
+
+	option = {
+		name = belarus.5.b
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = BLR_ai_route
+					option = SAVINKOV
+				}
+			}
+		}
+		country_event = {
+			id = belarus.7
+			days = 1
+		}
+
+		
+	}
+
+	option = {
+		name = belarus.5.c
+		ai_chance = {
+			factor = 2
+			modifier = {
+				factor = 1000
+				OR = {
+					has_game_rule = {
+						rule = BLR_ai_route
+						option = VITUSKA
+					}
+					has_game_rule = {
+						rule = BLR_ai_route
+						option = BOGDANOV
+					}
+				}
+			}
+		}
+		country_event = {
+			id = belarus.8
+			days = 1
+		}
+		
+	}
+}
+
+# Just as planned #
+country_event = {
+	id = belarus.6
+	title = belarus.6.t
+	desc = belarus.6.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.6.a
+		set_politics = {
+			ruling_party = syndicalist
+			elections_allowed = no
+		}
+		set_cosmetic_tag = WHR_christsoc
+		create_country_leader = {
+			name = "迪米特里·梅列日科夫斯基"
+			picture = "gfx/leaders/WHR/Portrait_WHR_Dmitry_Merezhkovsky.dds"
+			expire = "1965.1.1"
+			ideology = christian_syndicalism_subtype
+		}
+		complete_national_focus = WHR_hands_of_gods
+		remove_all_ministers = yes
+		add_ideas = {
+			WHR_Ilya_Itskovich_Fundaminsky_hog_syn
+			WHR_Alexei_Dmitrievich_Scaldin_for_syn
+			WHR_Valentin_Aleksandrovich_Ternavtsev_eco_syn
+			WHR_Aleksandr_Arkadievich_Dikhoff_sec_syn
+		}
+		add_popularity = {
+			ideology = syndicalist
+			popularity = 0.2
+		}
+		set_party_name = {
+			ideology = syndicalist
+			long_name = "弥赛亚普世教会"
+			name = "弥赛亚普世教会"
+		}
+		create_corps_commander = {
+			name = "Alexander Dolgorukov"
+			picture = "Portrait_Dolgorukov.tga"
+			traits = { cavalry_officer }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		create_corps_commander = {
+			name = "Juliusz Rommel"
+			picture = "Portrait_Juliusz_Rommel.tga"
+			traits = { cavalry_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		create_corps_commander = {
+			name = "Eugeniusz Tinz"
+			picture = "Portrait_Eugeniusz_Tinz.tga"
+			traits = { cavalry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+}
+
+# The Pale Horse #
+country_event = {
+	id = belarus.7
+	title = belarus.7.t
+	desc = belarus.7.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.7.a
+		create_country_leader = {
+			name = "阿列克谢·乌斯季诺夫"
+			picture = "gfx/leaders/WHR/RUS_aleksey_ustinov.dds"
+			expire = "2000.1.1"
+			ideology = tot_narodism_subtype
+			
+		}
+		set_country_flag = BLR_savinkovpath
+		set_cosmetic_tag = BLR_revisionist_socialism
+		set_party_name = {
+			ideology = totalist
+			long_name = "白俄罗斯社会革命党（最高纲领派）"
+			name = "社革（最高纲领派）"
+		}
+		complete_national_focus = ORE_pale_horse
+		create_corps_commander = {
+			name = "Vadim Rudnev"
+			picture = "gfx/leaders/WHR/Portrait_Rudnev.dds"
+			traits = { infantry_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+}
+
+# The Beast rules #
+country_event = {
+	id = belarus.8
+	title = belarus.8.t
+	desc = belarus.8.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.8.a
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = BLR_ai_route
+					option = VITUSKA
+				}
+			}
+		}
+		set_country_flag = BLR_vituskapath
+		complete_national_focus = BLR_actions_of_vituska
+		
+		create_country_leader = {
+			name = "米哈尔·维图什卡"
+			picture = "gfx/leaders/WHR/Portrait_WHR_Michal_Vituska.png"
+			expire = "2000.1.1"
+			ideology = natpop_neo_feudalism_subtype
+			
+		}
+		set_party_name = {
+			ideology = national_populist
+			long_name = "国家人民党"
+			name = "国家人民党"
+		}
+		hidden_effect = {
+			country_event = {
+				id = belarus.48
+				days = 1
+			}
+		}
+		
+		create_corps_commander = {
+			name = "Uladzislav Kazlouski"
+			picture = "gfx/leaders/WHR/Portrait_Kazlouski.dds"
+			traits = { politically_connected }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	option = {
+		name = belarus.8.b
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = BLR_ai_route
+					option = BOGDANOV
+				}
+			}
+		}
+		country_event = {
+			id = belarus.9
+			days = 1
+		}
+	}
+}
+
+# An insignificant cult #
+country_event = {
+	id = belarus.9
+	title = belarus.9.t
+	desc = belarus.9.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.9.a
+		country_event = {
+			id = belarus.10
+			days = 1
+		}
+	}
+}
+
+# The Madman's Revolution #
+country_event = {
+	id = belarus.10
+	title = belarus.10.t
+	desc = belarus.10.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.10.a
+		set_country_flag = BLR_bogdanovpath
+		set_politics = {
+			ruling_party = totalist
+		}
+		create_country_leader = {
+			name = "亚历山大·波格丹诺夫"
+			picture = "gfx/leaders/ZHR/Portrait_ZHR_Alexander_Bogdanov.dds"
+			expire = "2000.1.1"
+			ideology = technocratic_socialism_subtype
+			
+		}
+		create_corps_commander = {
+			name = "Iazep Adamovic"
+			picture = "gfx/leaders/WHR/Portrait_Adamovic.dds"
+			traits = { infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+}
+
+# Elections #
+country_event = {
+	id = belarus.11
+	title = belarus.11.t
+	desc = belarus.11.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.11.a
+		set_politics = {
+			ruling_party = progressivism
+		}
+		ai_chance = {
+			factor = 4
+		}
+	}
+	option = {
+		name = belarus.11.b
+		set_politics = {
+			ruling_party = liberalism
+		}
+		ai_chance = {
+			factor = 2
+		}
+	}
+	option = {
+		name = belarus.11.c
+		set_politics = {
+			ruling_party = conservatism
+		}
+		ai_chance = {
+			factor = 4
+		}
+	}
+}
+
+# A Humble Citizen's Day #
+country_event = {
+	id = belarus.12
+	title = belarus.12.t
+	desc = belarus.12.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.12.a
+	}
+}
+
+# Coronation #
+country_event = {
+	id = belarus.13
+	title = belarus.13.t
+	desc = belarus.13.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.13.a
+		create_country_leader = {
+				name = "Uladzimir I"
+				#desc = "politics_andrew_mellon_desc"
+				picture = "Portrait_Uladzimir_I.tga"
+				expire = "2000.1.1"
+				ideology = absolute_monarchy
+				traits = {
+					##
+				}
+			}
+	}
+}
+
+# Manifesto #
+country_event = {
+	id = belarus.14
+	title = belarus.14.t
+	desc = belarus.14.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.14.a
+	}
+}
+
+# Unbelievable Times #
+country_event = {
+	id = belarus.15
+	title = belarus.15.t
+	desc = belarus.15.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.15.a
+		hidden_effect = {
+			random_country = {
+				limit = {
+					is_ai = no
+				}
+				country_event = {
+					id = news.50
+				}
+			}
+		}
+	}
+}
+
+# A Letter to Comrades #
+country_event = {
+	id = belarus.16
+	title = belarus.16.t
+	desc = belarus.16.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.16.a
+
+		country_event = {
+			id = belarus.17
+			days = 3
+		}
+	}
+}
+
+# Dinner with Black Cat #
+country_event = {
+	id = belarus.17
+	title = belarus.17.t
+	desc = belarus.17.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.17.a
+
+		add_ideas = BLR_alliance_with_black_cat
+	}
+}
+
+# A Telegram to Le Soleil #
+country_event = {
+	id = belarus.18
+	title = belarus.18.t
+	desc = belarus.18.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.18.a
+
+		add_equipment_to_stockpile = {
+  				type = infantry_equipment
+   				amount = 2000
+    			producer = FRA
+		}
+		add_equipment_to_stockpile = {
+  				type = artillery_equipment
+   				amount = 800
+    			producer = FRA
+		}
+		add_equipment_to_stockpile = {
+  				type = motorized_equipment
+   				amount = 200
+    			producer = FRA
+		}
+	}
+}
+
+# Meeting Old Comrades #
+country_event = {
+	id = belarus.19
+	title = belarus.19.t
+	desc = belarus.19.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.19.a
+
+		add_ideas = BLR_united_again
+	}
+}
+
+# Task That Requires Caution #
+country_event = {
+	id = belarus.20
+	title = belarus.20.t
+	desc = belarus.20.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.20.a
+
+		add_war_support = 0.05
+		add_political_power = 10
+	}
+}
+
+# Down with Golden Bulls and False Idols! #
+country_event = {
+	id = belarus.21
+	title = belarus.21.t
+	desc = belarus.21.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.21.a
+	}
+}
+
+# Bogdanov's Speech: The Deliverance #
+country_event = {
+	id = belarus.22
+	title = belarus.22.t
+	desc = belarus.22.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.22.a
+	}
+}
+
+# Bogdanov's Speech: Modern Gods #
+country_event = {
+	id = belarus.23
+	title = belarus.23.t
+	desc = belarus.23.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.23.a
+	}
+}
+
+# Alchemy of God-Building #
+country_event = {
+	id = belarus.24
+	title = belarus.24.t
+	desc = belarus.24.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.24.a
+	}
+}
+
+# State Machine, First Class #
+country_event = {
+	id = belarus.25
+	title = belarus.25.t
+	desc = belarus.25.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.25.a
+	}
+}
+
+# Vituska - alliance #
+country_event = {
+	id = belarus.26
+	title = belarus.26.t
+	desc = belarus.26.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = { #Swe
+		name = belarus.26.a
+		trigger = {
+			SWE = {
+				has_government = national_populist
+			}
+		}
+		SWE = {
+			country_event = {
+				id = belarus.27
+			}
+		}
+	}
+	option = { #Yug
+		name = belarus.26.b
+		trigger = {
+			SER = {
+				has_government = national_populist
+			}
+		}
+		SER = {
+			country_event = {
+				id = belarus.27
+			}
+		}
+	}
+	option = { #Fin
+		name = belarus.26.c
+		trigger = {
+			FIN = {
+				has_government = national_populist
+			}
+		}
+		FIN = {
+			country_event = {
+				id = belarus.27
+			}
+		}
+	}
+	option = { #Rom
+		name = belarus.26.d
+		trigger = {
+			ARM = {
+				has_government = national_populist
+			}
+		}
+		ARM = {
+			country_event = {
+				id = belarus.27
+			}
+		}
+	}
+	option = {
+		name = belarus.26.e
+	}
+}
+
+country_event = {
+	id = belarus.27
+	title = belarus.27.t
+	desc = belarus.27.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = no
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.27.a
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 0
+				is_in_faction = yes
+			}
+		}
+		WHR = {
+			create_faction_from_template = { 
+				template = faction_template_regional   
+				name = BELARUS_ALLIANCE
+				icon = GFX_faction_logo_generic_fascist
+			}	
+
+		}
+		if = {
+			limit = {
+				original_tag = SWE
+			}
+			WHR = {
+				add_to_faction = SWE
+			}
+		}
+		else_if = {
+		    limit = {
+		        original_tag = SER
+		    }
+		    WHR = {
+				add_to_faction = SER
+			}
+		}
+		else_if = {
+		    limit = {
+		        original_tag = FIN
+		    }
+		    WHR = {
+				add_to_faction = FIN
+			}
+		}
+		else_if = {
+		    limit = {
+		        original_tag = ARM
+		    }
+		    WHR = {
+				add_to_faction = ARM
+			}
+		}
+	}
+	option = {
+		name = belarus.27.b
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+# Bogdanov - Białystok 1 #
+country_event = {
+	id = belarus.28
+	title = belarus.28.t
+	desc = belarus.28.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.28.a
+		BLR = {
+			transfer_state = 97
+		}
+		add_stability = -0.05
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = belarus.28.b
+		BLR = {
+			country_event = {
+				id = belarus.29
+			}
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+# Bogdanov - Białystok 2 #
+country_event = {
+	id = belarus.29
+	title = belarus.29.t
+	desc = belarus.29.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.29.a
+		add_political_power = -50
+		ai_chance = {
+			factor = 3
+		}
+	}
+	option = {
+		name = belarus.29.b
+		if = {
+			limit = {
+				is_in_faction_with = POL
+			}
+			leave_faction = yes
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+# Puppet baltics placeholder #
+country_event = {
+	id = belarus.30
+	title = belarus.30.t
+	desc = belarus.30.desc
+	#picture = GFX_report_event_BRA_pajama_coup
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.30.a
+		LAT = {
+				set_state_owner = 190
+				set_state_owner = 12
+				set_state_owner = 210
+				set_state_controller = 190
+				set_state_controller = 12
+				set_state_controller = 210
+				load_oob = "LAT_rebelion"
+		}
+		EST = {
+				set_state_owner = 13
+				set_state_owner = 191
+				set_state_controller = 191
+				set_state_controller = 13
+				load_oob = "EST_rebelion"
+		}
+	}
+}
+
+#International Futurist Chess Tournament#
+country_event = {
+	id = belarus.31
+	title = belarus.31.t
+	desc = belarus.31.desc
+	picture = GFX_report_event_BLR_tournament
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.31.a
+		hidden_effect = {
+			country_event = {
+				id = belarus.32
+				days = 5
+			}
+		}
+	}
+	option = {
+		name = belarus.31.b
+		hidden_effect = {
+			country_event = {
+				id = belarus.33
+				days = 5
+			}
+		}
+	}
+	option = {
+		name = belarus.31.c
+		hidden_effect = {
+			country_event = {
+				id = belarus.34
+				days = 5
+			}
+		}
+	}
+}
+country_event = {
+	id = belarus.32
+	title = belarus.32.t
+	desc = belarus.32.desc
+	picture = GFX_report_event_BLR_minsk
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.32.a
+		hidden_effect = {
+			every_other_country = {
+				limit = {
+					has_socialist_government = yes
+				}
+				country_event = {
+					id = belarus.400
+					days = 1
+				}
+			}
+			country_event = {
+				id = belarus.35
+				days = 5
+			}
+		}
+	}
+}
+country_event = {
+	id = belarus.33
+	title = belarus.33.t
+	desc = belarus.33.desc
+	picture = GFX_report_event_BLR_brest
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.33.a
+		hidden_effect = {
+			every_other_country = {
+				limit = {
+					has_socialist_government = yes
+				}
+				country_event = {
+					id = belarus.400
+					days = 1
+				}
+			}
+			country_event = {
+				id = belarus.35
+				days = 5
+			}
+		}
+	}
+}
+country_event = {
+	id = belarus.34
+	title = belarus.34.t
+	desc = belarus.34.desc
+	picture = GFX_report_event_BLR_mahiliou
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.34.a
+		hidden_effect = {
+			every_other_country = {
+				limit = {
+					has_socialist_government = yes
+				}
+				country_event = {
+					id = belarus.400
+					days = 1
+				}
+			}
+			country_event = {
+				id = belarus.35
+				days = 5
+			}
+		}
+	}
+}
+country_event = {
+	id = belarus.35
+	title = belarus.35.t
+	desc = belarus.35.desc
+	picture = GFX_report_event_BLR_day1
+	fire_only_once = no
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.35.a
+		hidden_effect = {
+			country_event = {
+				id = belarus.36
+				days = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = belarus.36
+	title = belarus.36.t
+	desc = belarus.36.desc
+	picture = GFX_report_event_BLR_day2
+	fire_only_once = no
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.36.a
+		hidden_effect = {
+			country_event = {
+				id = belarus.37
+				days = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = belarus.37
+	title = belarus.37.t
+	desc = belarus.37.desc
+	picture = GFX_report_event_BLR_day3
+	fire_only_once = no
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.37.a
+		hidden_effect = {
+			country_event = {
+				id = belarus.38
+				days = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = belarus.38
+	title = belarus.38.t
+	desc = belarus.38.desc
+	picture = GFX_report_event_BLR_day4
+	fire_only_once = no
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.38.a
+		hidden_effect = {
+			country_event = {
+				id = belarus.39
+				days = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = belarus.39
+	title = belarus.39.t
+	desc = belarus.39.desc
+	picture = GFX_report_event_BLR_day5
+	fire_only_once = no
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.39.a
+		add_stability = 0.01
+	}
+}
+country_event = {
+	id = belarus.400
+	title = belarus.400.t
+	desc = belarus.400.desc
+	picture = GFX_report_event_BLR_invitation
+	fire_only_once = no
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.400.a
+		add_stability = 0.01
+		hidden_effect = {
+			country_event = {
+				id = belarus.35
+				days = 4
+			}
+		}
+	}
+	option = {
+		name = belarus.400.b
+	}
+}
+
+country_event = {
+	id = belarus.41
+	title = belarus.41.t
+	desc = belarus.41.desc
+	#picture = GFX_report_event_BLR_day2
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = belarus.41.a
+	}
+}
+country_event = {
+	id = belarus.42
+	title = belarus.42.t
+	desc = belarus.42.desc
+	#picture = GFX_report_event_BLR_day2
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = belarus.42.a
+		create_country_leader = {
+			name = "亚历山大·雅罗斯拉夫斯基"
+			picture = "gfx/leaders/FCR/Portrait_yaroslavsky.dds"
+			desc = FCR_alexander_yaroslavsky_desc
+			expire = "1965.1.1"
+			ideology = social_futurism_subtype
+			traits = { for_biased_intellectual }
+		}
+		complete_national_focus = WHR_message_for_mankind
+	}
+}
+country_event = {
+	id = belarus.43 #fate of monbol
+	title = belarus.43.t
+	desc = belarus.43.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.43.a
+		set_country_flag = WHR_AUTHDEM_MONBOL
+	}
+	option = {
+		name = belarus.43.b
+		set_country_flag = WHR_RADSOC_MONBOL
+	}
+	option = {
+		name = belarus.43.c
+		set_country_flag = WHR_TOT_MONBOL
+	}
+}
+country_event = {
+	id = belarus.44 #coupy
+	title = belarus.44.t
+	desc = belarus.44.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.44.a
+		add_popularity = { 
+			ideology = totalist
+			popularity = -0.25
+		}
+		add_popularity = { 
+			ideology = authoritarian_democrat
+			popularity = 0.1
+		}
+		add_popularity = { 
+			ideology = social_democrat
+			popularity = 0.1
+		}
+		set_politics = {
+			ruling_party = authoritarian_democrat
+			elections_allowed = yes
+		}
+		remove_all_ministers = yes
+		clr_country_flag = KXX_LEADER_GUI_VISIBLE
+		clr_country_flag = WHR_Jazep_Adamovic_VISIBLE
+		create_country_leader = {
+			name = "弗拉基米尔"
+			desc = "POLITICS_VLADIMIR_DESC"
+			picture = "gfx/leaders/WHR/Portrait_WHR_Uladzimir_2.png"
+			expire = "1965.1.1"
+			ideology = authdem_monsoc_subtype
+		}
+	}
+	
+}
+country_event = {
+	id = belarus.45 #change governor
+	title = belarus.45.t
+	desc = belarus.45.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.45.a
+		set_politics = {
+			ruling_party = national_populist
+			elections_allowed = no
+		}
+		add_popularity = { 
+			ideology = national_populist
+			popularity = 0.2
+		}
+		create_country_leader = {
+			name = "威廉·库贝"
+			picture = "gfx/leaders/WHR/Portrait_WHR_Wilhelm_Kube.dds"
+			expire = "1965.1.1"
+			ideology = volkism_subtype
+		}
+		set_party_name = {
+			ideology = national_populist
+			name = "明斯克总督府"
+			long_name = "明斯克总督府"
+		}
+	}
+	option = {
+		name = belarus.45.b
+		
+		add_stability = 0.05
+		
+	}
+}
+country_event = {
+	id = belarus.46 #bnsp
+	title = belarus.46.t
+	desc = belarus.46.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.46.a
+		set_politics = {
+			ruling_party = national_populist
+			elections_allowed = no
+		}
+		add_popularity = { 
+			ideology = national_populist
+			popularity = 0.1
+		}
+		add_popularity = { 
+			ideology = totalist
+			popularity = 0.1
+		}
+		remove_all_ministers = yes
+		leave_faction = yes
+		set_cosmetic_tag = WHR_nazilol
+		complete_national_focus = WHR_dawn_of_new_belarus
+		GER = { end_puppet = WHR }
+		add_ideas = {
+			WHR_Fabijan_Akincyc_hog_npo
+			WHR_Uladzislau_Kazlouski_for_npo
+			WHR_Ivan_Jermacenka_eco_npo
+		}
+		add_tot_to_coalition = yes
+		create_country_leader = {
+			name = "法比扬·阿金契奇"
+			picture = "gfx/leaders/WHR/Portarit_WHR_Fabijan_Akincyc.dds"
+			expire = "1965.1.1"
+			ideology = right_syndicalism_subtype
+		}
+		create_country_leader = {
+			name = "法比扬·阿金契奇"
+			picture = "gfx/leaders/WHR/Portarit_WHR_Fabijan_Akincyc.dds"
+			expire = "1965.1.1"
+			ideology = natsynd_subtype
+		}
+		set_party_name = {
+			ideology = totalist
+			name = "白俄罗斯国家工团党"
+			long_name = "白俄罗斯国家工团党"
+		}
+		set_party_name = {
+			ideology = national_populist
+			name = "白俄罗斯国家工团党"
+			long_name = "白俄罗斯国家工团党"
+		}
+	}
+	
+}
+country_event = {
+	id = belarus.47 #ideo picker
+	title = belarus.47.t
+	desc = belarus.47.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	picture = GFX_news_event_The_surge_of_the_crimson_tributaries
+	option = {
+		name = belarus.47.a
+		set_country_leader_ideology = sorelianism_subtype
+	}
+	option = {
+		name = belarus.47.b
+		set_country_leader_ideology = tot_reformed_natsynd_subtype
+	}
+	option = {
+		name = belarus.47.c
+		set_country_leader_ideology = spanish_syndicalism
+	}
+	option = {
+		name = belarus.47.d
+	}
+}
+country_event = {
+	id = belarus.48 #heliostate
+	title = belarus.48.t
+	desc = belarus.48.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.48.a
+		country_event = {
+			id = belarus.49
+			days = 3
+		}
+	}
+	option = {
+		name = belarus.48.b
+		
+	}
+	
+}
+country_event = {
+	id = belarus.49 #heliostate
+	title = belarus.49.t
+	desc = belarus.49.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.49.a
+		set_politics = {
+			ruling_party = totalist
+		}
+		create_country_leader = {
+			name = "亚历山大·奇热夫斯基"
+			picture = "gfx/leaders/WHR/Portrait_Alexander_Chizhevsky.dds"
+			expire = "2000.1.1"
+			ideology = chizhevskyism_subtype
+			
+		}
+		complete_national_focus = WHR_workers_heliostate
+		add_popularity = {
+			ideology = totalist
+		 popularity = 0.2
+	 	}
+	 set_party_name = {
+		 ideology = totalist
+		 name = "宇宙生物学研究所"
+		 long_name = "宇宙生物学研究所"
+	 }
+	 set_cosmetic_tag = WHR_heliostate
+	 
+		 remove_all_ministers = yes
+		 add_ideas = WHR_janka_kupala_hog_tot
+		 add_ideas = WHR_larysa_hienijus_for_tot
+		 add_ideas = WHR_dzmitryj_pryshchepau_eco_tot
+		 add_ideas = WHR_vasiliy_korzh_sec_tot
+	}
+	
+	
+}
+country_event = {
+	id = belarus.50 #annex
+	title = belarus.50.t
+	desc = belarus.50.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	picture = GFX_news_event_The_surge_of_the_crimson_tributaries
+	option = {
+		name = belarus.50.a
+		ai_chance = {
+			factor = 100
+		}
+		WHR = {
+			annex_country = {
+			target = ROOT
+			transfer_troops = yes
+		}
+		}
+	}
+	option = {
+		name = belarus.50.b
+		
+	}
+	
+}
+country_event = {
+	id = belarus.51 #WHO FUCKING CHANGED ON ACTIONS
+	title = belarus.51.t
+	desc = belarus.51.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	picture = GFX_news_event_The_surge_of_the_crimson_tributaries
+	option = {
+		name = belarus.51.a
+		set_cosmetic_tag = POL_gengov_2
+	}
+	
+	
+}
+country_event = {
+	id = belarus.52 #germans 
+	title = belarus.52.t
+	desc = belarus.52.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.52.a
+		
+	}
+	option = {
+		name = belarus.52.b
+		custom_effect_tooltip = WHR_YOU_ARE_MAD
+		set_country_flag = ROS_RETALIATION
+	}
+	
+}
+country_event = {
+	id = belarus.53 #bund
+	title = belarus.53.t
+	desc = belarus.53.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = { #socdem
+		name = belarus.53.a
+			set_politics = {
+				ruling_party = social_democrat
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = social_democrat
+				popularity = 0.2
+	 		}
+			add_popularity = {
+				ideology = radical_socialist
+				popularity = 0.2
+	 		}
+			create_country_leader = {
+				name = "亨里克·埃里希"
+				picture = "gfx/leaders/WHR/Portrait_WHR_Henrik_Erlich.jpg"
+				expire = "1965.1.1"
+				ideology = austromarxism_subtype
+			}
+			create_country_leader = {
+				name = "米哈伊尔·利贝尔"
+				picture = "gfx/leaders/WHR/Portrait_WHR_Mihail_Liber.jpg"
+				expire = "1965.1.1"
+				ideology = radsoc_austromarxism_subtype
+			}
+			set_party_name = {
+				 ideology = social_democrat
+				 name = "崩得"
+				 long_name = "犹太劳工总联盟"
+			 }
+			 set_party_name = {
+				 ideology = radical_socialist
+				 name = "崩得"
+				 long_name = "犹太劳工总联盟"
+			 }
+			 add_radsoc_to_coalition = yes
+	}
+	option = { #radsoc
+		name = belarus.53.b
+			set_politics = {
+				ruling_party = radical_socialist
+				elections_allowed = no
+			}
+			create_country_leader = {
+				name = "米哈伊尔·利贝尔"
+				picture = "gfx/leaders/WHR/Portrait_WHR_Mihail_Liber.jpg"
+				expire = "1965.1.1"
+				ideology = radsoc_austromarxism_subtype
+			}
+			create_country_leader = {
+				name = "亨里克·埃里希"
+				picture = "gfx/leaders/WHR/Portrait_WHR_Henrik_Erlich.jpg"
+				expire = "1965.1.1"
+				ideology = austromarxism_subtype
+			}
+			add_popularity = {
+				ideology = social_democrat
+				popularity = 0.2
+	 		}
+			add_popularity = {
+				ideology = radical_socialist
+				popularity = 0.2
+	 		}
+			add_socdem_to_coalition = yes
+			set_party_name = {
+				 ideology = social_democrat
+				 name = "崩得"
+				 long_name = "犹太劳工总联盟"
+			 }
+			 set_party_name = {
+				 ideology = radical_socialist
+				 name = "崩得"
+				 long_name = "犹太劳工总联盟"
+			 }
+	}
+	
+}
+country_event = {
+	id = belarus.54 #lastouski defect to hramada
+	title = belarus.54.t
+	desc = belarus.54.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.54.a 
+		set_country_flag = WHR_kyrvia_socialist
+			add_popularity = {
+				ideology = national_populist
+				popularity = -0.2
+	 		}
+			add_stability = -0.1
+			add_popularity = {
+				ideology = radical_socialist
+				popularity = 0.2
+	 		}
+	}
+	
+	
+}
+country_event = {
+	id = belarus.55 #schizo - ugric
+	title = belarus.55.t
+	desc = belarus.55.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.55.a 
+		set_country_flag = WHR_schziopath_finno
+		set_country_flag = WHR_schziopath_unlocked
+		custom_effect_tooltip = WHR_SCHZIO_WARNING
+	}
+	option = {
+		name = belarus.55.b
+		
+	}
+	
+}
+country_event = {
+	id = belarus.56 #schizo - roman
+	title = belarus.56.t
+	desc = belarus.56.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.56.a 
+		set_country_flag = WHR_schziopath_roman
+		set_country_flag = WHR_schziopath_unlocked
+		custom_effect_tooltip = WHR_SCHZIO_WARNING
+	}
+	option = {
+		name = belarus.56.b
+		
+	}
+	
+}
+country_event = {
+	id = belarus.57 #schizo - pagan
+	title = belarus.57.t
+	desc = belarus.57.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.57.a 
+		set_country_flag = WHR_schziopath_pagan
+		set_country_flag = WHR_schziopath_unlocked
+		custom_effect_tooltip = WHR_SCHZIO_WARNING
+	}
+	option = {
+		name = belarus.57.b
+		
+	}
+	
+}
+country_event = {
+	id = belarus.58 #
+	title = belarus.58.t
+	desc = belarus.58.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.58.a	
+		add_popularity = {
+			ideology = paternal_autocrat
+			popularity = 0.15
+		}
+	}
+	option = {
+		name = belarus.58.b
+		set_politics = {
+			ruling_party = totalist
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = totalist
+			popularity = 0.15
+		}
+		add_pataut_to_coalition = yes
+		add_radsoc_to_coalition = yes
+		add_natpop_to_coalition = yes
+	}
+	
+}
+country_event = {
+	id = belarus.59 #meli poland
+	title = belarus.59.t
+	desc = belarus.59.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.59.a 
+		trigger = {
+			POL = {
+				has_country_flag = plx_zlp_rules
+			}
+		}
+		
+		annex_country = { target = POL transfer_troops = yes }
+		
+		
+	}
+	option = {
+		name = belarus.59.b
+		create_wargoal = { target = POL type = annex_everything }
+	}
+	
+}
+country_event = {
+	id = belarus.60 #meli rus
+	title = belarus.60.t
+	desc = belarus.60.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = belarus.60.a 
+		trigger = {
+			RUS = {
+				OR = {
+					psr_in_power = yes
+					RUS_savinkov_in_power = yes
+					nsnp_in_power = yes
+				}
+				
+			}
+		}
+		
+		annex_country = { target = RUS transfer_troops = yes }
+		
+		
+	}
+	option = {
+		name = belarus.60.b
+		create_wargoal = { target = RUS type = annex_everything }
+	}
+	
+}

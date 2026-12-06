@@ -1,0 +1,315 @@
+###########################
+# Slovakia Decisions
+###########################
+
+SVK_Mobilize_Slovakia = {
+	SVK_Slovak_National_Uprising = {
+		icon = radar
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		fire_only_once = yes
+		days_remove = 15
+		
+		available = {
+			OR = {
+				CZE = {
+					has_war_with = AUS
+				}
+				HUN = {
+					has_war_with = AUS
+				}
+				CRO = {
+					has_war_with = AUS
+				}
+				date > 1939.1.1
+			}
+		}
+		
+		visible = {
+		}
+		
+		remove_effect = {
+			leave_faction = yes
+			declare_war_on = { target = HUN type = annex_everything }
+			add_state_core = 1119
+			add_state_core = 73
+		}
+	}
+	SVK_larger_federation = {
+		icon = government_up
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		cost = 50
+		fire_only_once = yes
+		days_remove = 7
+		
+		available = {
+			has_country_flag = SVK_slovakia_poland_tt
+			owns_state = 1124
+			owns_state = 91
+			owns_state = 10
+		}
+		
+		visible = {
+			has_country_flag = SVK_slovakia_poland_tt
+		}
+		
+		remove_effect = {
+			add_state_core = 1329
+			add_state_core = 86
+			add_state_core = 67
+			add_state_core = 776
+			add_state_core = 777
+			add_state_core = 5
+			add_state_core = 188
+			add_state_core = 1131
+		}
+	}
+	SVK_Rebuilding_Great_Moravia = {
+		icon = government_up
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		cost = 100
+		fire_only_once = yes
+		days_remove = 7
+		
+		available = {
+			has_completed_focus = SVK_official_neutrality
+			NOT = {
+				has_country_flag = SVK_alternative_choice_tt
+			}
+		}
+		
+		visible = {
+			has_completed_focus = SVK_official_neutrality
+			NOT = {
+				has_country_flag = SVK_alternative_choice_tt
+			}
+		}
+		
+		remove_effect = {
+			add_state_core = 75
+			add_state_core = 74
+			add_state_core = 1131
+			add_state_core = 71
+			add_state_core = 786
+			add_state_core = 9
+			add_state_core = 1132
+			add_state_core = 1134
+			add_state_core = 1138
+			add_state_core = 69
+			add_state_core = 1133
+			add_state_core = 1130
+			add_state_core = 71
+			add_state_core = 1139
+			add_state_core = 1129
+			add_state_core = 65
+			add_state_core = 66
+			add_state_core = 67
+			add_state_core = 88
+			add_state_core = 1314
+			add_state_core = 1124
+			add_state_core = 784
+			add_state_core = 155
+			add_state_core = 1111
+			add_state_core = 1106
+			add_state_core = 45
+			add_state_core = 875
+			add_state_core = 1107
+			add_state_core = 43
+			add_state_core = 1109
+			add_state_core = 154
+			add_state_core = 1108
+			add_state_core = 1110
+			add_state_core = 1137
+			add_state_core = 4
+			set_cosmetic_tag = SVK_moravia
+			create_wargoal = { target = GER type = annex_everything }
+			create_wargoal = { target = AUS type = annex_everything }
+			create_wargoal = { target = HUN type = annex_everything }
+			create_wargoal = { target = SLO type = annex_everything }
+			create_wargoal = { target = GAL type = annex_everything }
+		}
+	}
+	SVK_Establish_the_Hungarian_Soviet = {
+		icon = government_up
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		cost = 50
+		fire_only_once = yes
+		days_remove = 7
+		
+		available = {
+			has_country_leader = { ruling_only = yes name = "安东宁·亚瑙谢克" }
+		}
+		
+		visible = {
+			has_country_leader = { ruling_only = yes name = "安东宁·亚瑙谢克" }
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = { is_core_of = HUN }
+				add_core_of = SVK
+			}
+			set_cosmetic_tag = SVK_hungarian_soviet
+			set_country_flag = SVK_Establish_the_Hungarian_Soviet_flag
+			create_wargoal = { target = HUN type = annex_everything }
+		}
+	}
+	
+	SVK_Seize_Southern_Europe = {
+		icon = government_up
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		cost = 150
+		fire_only_once = yes
+		days_remove = 7
+		
+		available = {
+			has_country_leader = { ruling_only = yes name = "安东宁·亚瑙谢克" }
+			owns_state = 43
+		}
+		
+		visible = {
+			has_country_leader = { ruling_only = yes name = "安东宁·亚瑙谢克" }
+			has_country_flag = SVK_Establish_the_Hungarian_Soviet_flag
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = { is_core_of = ROM }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = CRO }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = MNT }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = BOS }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = SLO }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = ALB }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = SER }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = BUL }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = GRE }
+				add_core_of = SVK
+			}
+			add_state_core = 341
+			add_state_core = 773
+			set_cosmetic_tag = SVK_southern_europe_soviet
+			create_wargoal = { target = ROM type = annex_everything }
+			create_wargoal = { target = CRO type = annex_everything }
+			create_wargoal = { target = MNT type = annex_everything }
+			create_wargoal = { target = BOS type = annex_everything }
+			create_wargoal = { target = SLO type = annex_everything }
+			create_wargoal = { target = ALB type = annex_everything }
+			create_wargoal = { target = SER type = annex_everything }
+			create_wargoal = { target = BUL type = annex_everything }
+			create_wargoal = { target = GRE type = annex_everything }
+			create_wargoal = { target = TUR type = annex_everything }
+		}
+	}
+	SVK_Liberate_Ukraine = {
+		icon = government_up
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		cost = 150
+		fire_only_once = yes
+		days_remove = 7
+		
+		available = {
+			has_country_leader = { ruling_only = yes name = "米哈伊洛·杜达" }
+			has_completed_focus = SVK_The_Glory_of_Revenge
+		}
+		
+		visible = {
+			has_country_leader = { ruling_only = yes name = "米哈伊洛·杜达" }
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = { is_core_of = GAL }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = UKR }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = DKB }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = KLY }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = KUB }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = MTR }
+				add_core_of = SVK
+			}
+			every_state = {
+				limit = { is_core_of = CRM }
+				add_core_of = SVK
+			}
+			add_state_core = 1088
+			add_state_core = 95
+			add_state_core = 194
+			add_state_core = 224
+			add_state_core = 220
+			add_state_core = 821
+			add_state_core = 240
+			add_state_core = 236
+			set_cosmetic_tag = SVK_ukrainian_state
+			create_wargoal = { target = GAL type = annex_everything }
+			create_wargoal = { target = POL type = annex_everything }
+			create_wargoal = { target = CRM type = annex_everything }
+			create_wargoal = { target = UKR type = annex_everything }
+			create_wargoal = { target = RUS type = annex_everything }
+			create_wargoal = { target = MTR type = annex_everything }
+			create_wargoal = { target = KUB type = annex_everything }
+			create_wargoal = { target = KLY type = annex_everything }
+			create_wargoal = { target = DKB type = annex_everything }
+		}
+	}
+}

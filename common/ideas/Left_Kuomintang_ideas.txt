@@ -1,0 +1,1458 @@
+ideas = {
+
+	###############################
+	## STARTING NATIONAL SPIRITS ##
+	###############################
+
+	country = {
+		CHI_contact_resistence = {
+			picture = CRE_resistance_idea
+			modifier = {
+				resistance_target_on_our_occupied_states = 1
+				resistance_growth_on_our_occupied_states = 1
+			}
+			targeted_modifier = {
+				tag = NFA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = FRP
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = FRG
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = BRI
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = NRM
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = OCC
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = LRE
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = NFA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+				breakthrough_bonus_against = 0.25
+			}
+		}
+		CHI_urgent_navy_construction = {
+			picture = generic_navy
+			modifier = {
+				industrial_capacity_dockyard = 0.5
+				invasion_preparation = -0.5
+				amphibious_invasion = 0.5
+			}
+		}
+		CHI_FRA_global_investment = {
+			picture = give_money
+			modifier = {
+				local_resources_factor = 0.15
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+			}
+		}
+		 CHI_FRA_syndie_eco3 = {
+			picture = SOV_syndicate_decentralization
+			modifier = {
+				global_building_slots_factor = 0.15
+				production_speed_buildings_factor = 0.1
+				line_change_production_efficiency_factor = 0.15
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+			}
+		}
+		 CHI_FRA_syndie_eco2 = {
+			picture = SOV_syndicate_decentralization
+			modifier = {
+				line_change_production_efficiency_factor = 0.15
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+			}
+		}
+		 CHI_FRA_syndie_eco = {
+			picture = SOV_syndicate_decentralization
+			modifier = {
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+			}
+		}
+		CHI_FRA_smuggle2 = {
+			picture = LEC_high_reserves
+			modifier = {
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				armor = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		CHI_FRA_smuggle = {
+			picture = LEC_high_reserves
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		CHI_unpopular_rule = {
+			picture = generic_scars_of_civil_war
+			modifier = {
+				political_power_cost = 0.2
+				stability_weekly = -0.02
+				war_support_weekly = -0.02
+			}
+		}
+		CHI_FRA_loyal_syndies = {
+			picture = orthodox_syndicalism
+			modifier = {
+				resistance_target = -0.15
+				compliance_growth = 0.15
+				industrial_capacity_factory = 0.15
+			}
+		}
+		CHI_FRA_red_legations = {
+			picture = LEC_passports
+			modifier = {
+				political_power_factor = 0.1
+				production_speed_buildings_factor = 0.15
+				syndicalist_drift = 0.03
+				radical_socialist_drift = 0.03
+				totalist_drift = 0.03
+			}
+		}
+		CHI_FRA_bureaucracy = {
+			picture = NFA_revolving_door
+			modifier = {
+				political_power_gain = 0.1
+				stability_weekly = 0.02
+				conscription_factor = 0.05
+				monthly_population = 0.2
+				command_power_gain = 0.1
+				max_command_power = 200
+
+			}
+		}
+		CHI_FRA_army = {
+			picture = NFA_native_pacification
+			modifier = {
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				breakthrough_factor = 0.1
+				recon_factor = 0.1
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				attrition = -0.15
+
+			}
+		}
+		CHI_nra_demobilized = {
+			picture = CHI_demobilised_nra
+			modifier = {
+				experience_gain_army = -0.1
+				experience_gain_air = -0.1
+				experience_gain_navy = -0.1
+				army_org_factor = -0.1
+				army_morale_factor = -0.1
+			}
+		}
+
+		CHI_MMIC_2_idea = {
+			name = CHI_MMIC_theorist
+			modifier = {
+				experience_gain_army = 0.05
+				experience_gain_air = 0.05
+				experience_gain_navy = 0.05
+				land_doctrine_cost_factor = -0.05
+				air_doctrine_cost_factor = -0.05
+				naval_doctrine_cost_factor = -0.05
+
+			}
+		}
+
+		CHI_economic_blockade_event = {
+			available = {
+				country_exists = LEC
+			}
+			modifier = {
+				economy_cost_factor = 0.25
+				consumer_goods_factor = 0.60
+				min_export = -0.75
+			}
+		}
+
+		KR_CHI_popular_support_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_popular_support_1" }
+			picture = chi_warlord_integration
+			allowed = { always = no }
+
+			modifier = {
+				stability_factor = -0.25
+				war_support_factor = -0.25
+				conscription_factor = -0.15
+				resistance_damage_to_garrison = 0.10
+			}
+		}
+
+		KR_CHI_popular_support_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_popular_support_2" }
+			picture = chi_warlord_integration2
+			allowed = { always = no }
+
+			modifier = {
+				stability_factor = -0.20
+				war_support_factor = -0.20
+				conscription_factor = -0.10
+				resistance_damage_to_garrison = 0.05
+			}
+		}
+
+		KR_CHI_popular_support_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_popular_support_3" }
+			picture = chi_warlord_integration3
+			allowed = { always = no }
+
+			modifier = {
+				stability_factor = -0.10
+				war_support_factor = -0.10
+				conscription_factor = -0.05
+			}
+		}
+
+		KR_CHI_popular_support_4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_popular_support_4" }
+			picture = chi_warlord_integration4
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = -0.05
+				resistance_damage_to_garrison = -0.05
+			}
+		}
+
+		KR_CHI_popular_support_5 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_popular_support_5" }
+			picture = chi_warlord_integration5
+			allowed = { always = no }
+
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				resistance_damage_to_garrison = 0.10
+			}
+		}
+
+		###### STARTING MILITARY IDEA
+
+		KR_CHI_start_army = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_start_army" }
+			on_remove = { log = "[GetDateText]: [Root.GetName]: remove idea KR_CHI_start_army" }
+			picture = chi_forced_conscription
+			allowed = { always = no }
+
+			modifier = {
+				army_org_factor = 0.05
+				breakthrough_factor = 0.10
+				army_attack_factor = 0.15
+				supply_consumption_factor = -0.15
+				no_supply_grace = 48
+				unit_limit_bonus = 24
+				ai_focus_aggressive_factor = 0.5
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					maximum_speed = 0.1
+					reliability = 0.1
+					instant = yes
+				}
+			}
+		}
+
+
+		CHI_centralised_command = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_centralised_command " }
+			name = CHI_centralised_command
+			picture = generic_officer
+			allowed = { always = no }
+			modifier = {
+				army_org_factor = 0.1
+				land_reinforce_rate = 0.05
+			}
+		}
+		CHI_revolutionary_spirit_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_revolutionary_spirit_idea " }
+			name = CHI_revolutionary_spirit_idea
+			picture = generic_syndicalist_manpower
+			allowed = { always = no }
+			modifier = {
+				army_morale_factor = 0.05
+				command_abilities_cost_factor = -0.15
+			}
+		}
+		CHI_southern_war_plan_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_southern_war_plan_idea" }
+			name = CHI_southern_war_plan_idea
+			picture = RUS_planning_school
+			allowed = { always = no }
+			targeted_modifier = {
+				tag = GXC
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = HNN
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = YUN
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = SZC
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}
+		CHI_northern_war_plan_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_northern_war_plan_idea " }
+			name = CHI_northern_war_plan_idea
+			picture = RUS_planning_school
+			allowed = { always = no }
+			targeted_modifier = {
+				tag = QIE
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = SHX
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = SQI
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+
+		}
+
+		CHI_air_support = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_air_support" }
+			name = CHI_air_support
+			picture = generic_aircraft_support
+			allowed = { always = no }
+			modifier = {
+				air_close_air_support_attack_factor = 0.05
+				air_close_air_support_defence_factor = 0.05
+			}
+		}
+		KR_focus_CHI_modern_art_of_war1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_modern_art_of_war1" }
+			name = KR_focus_CHI_modern_art_of_war
+			picture = ast_volunteer_defence_corps
+			allowed = { always = no }
+			modifier = {
+				land_doctrine_cost_factor = -0.05
+			}
+		}
+
+		KR_focus_CHI_modern_art_of_war2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_modern_art_of_war2" }
+			name = KR_focus_CHI_modern_art_of_war
+			picture = ast_volunteer_defence_corps
+			allowed = { always = no }
+			modifier = {
+				land_doctrine_cost_factor = -0.1
+			}
+		}
+
+		KR_focus_CHI_modern_art_of_war3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_modern_art_of_war3" }
+			name = KR_focus_CHI_modern_art_of_war
+			picture = ast_volunteer_defence_corps
+			allowed = { always = no }
+			modifier = {
+				land_doctrine_cost_factor = -0.15
+				mechanized_attack_factor = 0.1
+				mechanized_defence_factor = 0.1
+				army_armor_attack_factor = 0.1
+				army_armor_defence_factor = 0.1
+				breakthrough_factor = 0.05
+				army_artillery_attack_factor = 0.1
+			}
+		}
+
+		KR_focus_CHI_mass_production1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_mass_production1" }
+
+			name = KR_focus_CHI_mass_production
+			picture = UK_economy_syn_idea
+			allowed = { always = no }
+
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		}
+
+		KR_focus_CHI_mass_production2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_mass_production2" }
+
+			name = KR_focus_CHI_mass_production
+			picture = UK_economy_syn_idea
+			allowed = { always = no }
+
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		}
+
+		KR_focus_CHI_mass_production3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_mass_production3" }
+
+			name = KR_focus_CHI_mass_production
+			picture = UK_economy_syn_idea
+			allowed = { always = no }
+
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		}
+		CHI_marine_corps_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_marine_corps_idea" }
+
+			name = CHI_marine_corps_idea
+			picture = eng_preparing_the_second_front
+			allowed = { always = no }
+
+			modifier = {
+				amphibious_invasion = 0.1
+				naval_invasion_prep_speed = 0.1
+			}
+		}
+
+		KR_focus_CHI_land_rent1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_land_rent1" }
+
+			name = KR_focus_CHI_land_rent1
+			picture = state_economy
+			allowed = { always = no }
+
+			modifier = {
+				stability_factor = -0.15
+				consumer_goods_factor = -0.30
+			}
+		}
+
+		KR_focus_CHI_land_rent2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_land_rent2" }
+
+			name = KR_focus_CHI_land_rent2
+			picture = state_economy
+			allowed = { always = no }
+
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.1
+			}
+		}
+
+		KR_focus_CHI_land_tax = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_land_tax" }
+
+			name = KR_focus_CHI_land_tax
+			picture = chi_hyper_inflation
+			allowed = { always = no }
+
+			modifier = {
+				consumer_goods_factor = -0.10
+			}
+		}
+
+		KR_focus_CHI_opium1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_opium1" }
+
+			name = KR_focus_CHI_opium1
+			picture = SZC_opium_spread
+			allowed = { always = no }
+
+			modifier = {
+				consumer_goods_factor = 0.10
+				political_power_gain = 0.1
+			}
+		}
+
+		KR_focus_CHI_opium2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_CHI_opium2" }
+
+			name = KR_focus_CHI_opium2
+			picture = prc_permit_opium_trade
+			allowed = { always = no }
+
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_power_gain = -0.1
+				production_speed_buildings_factor = -0.05
+			}
+		}
+
+		KR_focus_new_culture1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_new_culture1" }
+
+			name = KR_focus_new_culture1
+			picture = CHI_high_popular_support
+			allowed = { always = no }
+
+			modifier = {
+				radical_socialist_drift = 0.01
+			}
+		}
+
+		KR_focus_new_culture3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_new_culture3" }
+
+			name = KR_focus_new_culture3
+			picture = CHI_high_popular_support
+			allowed = { always = no }
+
+			modifier = {
+				totalist_drift = 0.01
+			}
+		}
+
+		KR_focus_local_democracy1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_local_democracy1" }
+
+			name = KR_focus_local_democracy1
+			picture = FRA_communard_spirit
+			allowed = { always = no }
+
+			modifier = {
+				army_core_defence_factor = 0.1
+			}
+		}
+
+		KR_focus_local_democracy2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_local_democracy2" }
+
+			name = KR_focus_local_democracy2
+			picture = FRA_communard_spirit
+			allowed = { always = no }
+
+			modifier = {
+				war_support_factor = 0.05
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.1
+			}
+		}
+
+		KR_focus_tutelage1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_tutelage1" }
+
+			name = KR_focus_tutelage1
+			picture = YUN_KMT_idea
+			allowed = { always = no }
+
+			modifier = {
+				political_power_gain = 0.1
+				command_power_gain = 0.10
+			}
+		}
+
+		KR_focus_tutelage2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_tutelage2" }
+
+			name = KR_focus_tutelage2
+			picture = YUN_KMT_idea
+			allowed = { always = no }
+
+			modifier = {
+				political_power_gain = 0.1
+				command_power_gain = 0.10
+				army_core_defence_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_speed_buildings_factor = -0.1
+			}
+		}
+
+		KR_focus_tutelage3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_tutelage3" }
+
+			name = KR_focus_tutelage3
+			picture = YUN_KMT_idea
+			allowed = { always = no }
+
+			modifier = {
+				political_power_gain = 0.2
+				command_power_gain = 0.1
+				army_core_defence_factor = 0.1
+				conscription_factor = 0.02
+				production_factory_start_efficiency_factor = 0.15
+				production_speed_buildings_factor = -0.05
+			}
+		}
+
+		CHI_purged_rivals = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_purged_rivals " }
+
+			name = CHI_purged_rivals
+			picture = generic_oppression
+			allowed = { always = no }
+
+			modifier = {
+				army_org_factor = -0.2
+			}
+		}
+
+		CHI_new_society = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_new_society " }
+
+			name = CHI_new_society
+			picture = generic_syndicalist_manpower
+			allowed = { always = no }
+
+			modifier = {
+				recruitable_population_factor = 0.02
+				army_morale_factor = 0.05
+			}
+		}
+		CHI_new_society2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_new_society " }
+
+			name = CHI_new_society2
+			picture = generic_syndicalist_manpower
+			allowed = { always = no }
+
+			modifier = {
+				conscription_factor = 0.02
+				army_morale_factor = 0.10
+				new_operative_slot_bonus = 1
+			}
+		}
+
+		CHI_revanchism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_revanchism " }
+
+			name = CHI_revanchism
+			picture = generic_syndicalist_militia
+			allowed = { always = no }
+
+			modifier = {
+				army_morale_factor = 0.15
+				new_operative_slot_bonus = 1
+				recruitable_population_factor = 0.02
+				justify_war_goal_time = -0.25
+
+			}
+			targeted_modifier = {
+				tag = JAP
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = GEA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+		}
+		CHI_totalist_economy = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add ideaCHI_totalist_economy " }
+
+			name = CHI_totalist_economy
+			picture = generic_syndicalist_worker
+			allowed = { always = no }
+
+			modifier = {
+				production_factory_start_efficiency_factor = -0.1
+				industrial_capacity_factory = 0.15
+				consumer_goods_factor = -0.05
+			}
+
+		}
+		CHI_fortress_china = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_fortress_china " }
+
+			name = CHI_fortress_china
+			picture = generic_syndicalist_fort
+			allowed = { always = no }
+
+			modifier = {
+				research_speed_factor = -0.05
+				production_speed_buildings_factor = 0.15
+				production_speed_bunker_factor = 0.1
+				production_speed_coastal_bunker_factor = 0.1
+				dig_in_speed_factor = 0.1
+				trade_laws_cost_factor = 10
+			}
+
+		}
+
+		CHI_military_reorganisation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_military_reorganisation " }
+			picture = generic_syndicalist_militia
+			allowed = { always = no }
+			modifier = {
+				army_org_factor = -0.1
+				army_attack_factor = -0.1
+				army_defence_factor = -0.1
+			}
+		}
+
+		CHI_chinese_expeditionary_force = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_chinese_expeditionary_force" }
+			picture = CHI_volunteer_army_pic
+			allowed = { always = no }
+			modifier = {
+				send_volunteer_size = 12
+			}
+		}
+		CHI_march_of_the_volunteers = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_march_of_the_volunteers " }
+			picture = big_entente_idea
+			allowed = { always = no }
+			targeted_modifier = {
+				tag = JAP
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+		}
+
+
+		KR_CHI_event_other_KMT_support = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_event_other_KMT_support" }
+			picture = chi_chinese_support
+			allowed = { always = no }
+
+			modifier = {
+				army_morale_factor = 0.10
+				army_org_factor = 0.05
+			}
+		}
+
+
+		CHI_weakened_war = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_weakened_war"}
+
+			picture = Recruitment_Crisis
+			removal_cost = -1
+
+			modifier = {
+				army_defence_factor = -0.1
+				army_org_factor = -0.1
+			}
+		}
+
+		CHI_weakened_war1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_weakened_war1"}
+
+			picture = Recruitment_Crisis
+			removal_cost = -1
+
+			modifier = {
+				army_defence_factor = -0.2
+				army_org_factor = -0.2
+			}
+		}
+
+		CHI_weakened_war2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_weakened_war2"}
+
+			picture = Recruitment_Crisis
+			removal_cost = -1
+
+			modifier = {
+				army_defence_factor = -0.5
+				army_org_factor = -0.5
+			}
+		}
+		KR_focus_dais_rule1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_dais_rule1"}
+
+			name = KR_focus_dais_rule1
+			picture = GFX_idea_KR_focus_dais_rule1
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			allowed = { always = no }
+            modifier = {
+				army_intel_decryption_bonus = 50
+				civilian_intel_decryption_bonus = 50
+			}
+
+		}
+
+		KR_focus_dais_rule2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_dais_rule2"}
+
+			name = KR_focus_dais_rule2
+			picture = GFX_idea_KR_focus_dais_rule2
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			allowed = { always = no }
+            modifier = {
+				army_intel_decryption_bonus = 50
+				civilian_intel_decryption_bonus = 50
+				new_operative_slot_bonus = 1
+			}
+
+		}
+
+		CHI_NRTA_Influence_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_NRTA_Influence_1"}
+            allowed = { always = no }
+			picture = GFX_idea_CHI_NRTA_Influence_1
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				political_power_gain = -0.02
+				stability_factor = 0.02
+				research_speed_factor = 0.02
+			}
+		}
+
+		CHI_NRTA_Influence_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_NRTA_Influence_2"}
+            allowed = { always = no }
+			picture = GFX_idea_CHI_NRTA_Influence_2
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = 0.11
+				political_power_gain = -0.05
+				stability_factor = 0.03
+				research_speed_factor = 0.05
+			}
+		}
+
+		CHI_NRTA_Influence_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_NRTA_Influence_3"}
+            allowed = { always = no }
+			picture = GFX_idea_CHI_NRTA_Influence_3
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = 0.13
+				political_power_gain = -0.07
+				stability_factor = 0.04
+				war_support_factor = 0.01
+				research_speed_factor = 0.07
+			}
+		}
+
+		CHI_NRTA_Influence_4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_NRTA_Influence_4"}
+            allowed = { always = no }
+			picture = GFX_idea_CHI_NRTA_Influence_4
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = 0.1
+				political_power_gain = -0.10
+				stability_factor = 0.05
+				war_support_factor =0.02
+				research_speed_factor = 0.10
+			}
+		}
+
+
+	################################################
+	###### DAIS RULE AND CHIANGS DICTATORSHIP ######
+	################################################
+
+	### Dai's Rule ###
+
+		KR_focus_dais_rule3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_dais_rule3"}
+            allowed = { always = no }
+			name = KR_focus_dais_rule3
+			picture = GFX_idea_KR_focus_dais_rule3
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.10
+				political_power_gain = -0.05
+				army_intel_decryption_bonus = 50
+				civilian_intel_decryption_bonus = 50
+				new_operative_slot_bonus = 1
+			}
+		}
+
+		KR_focus_dais_rule4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_dais_rule4"}
+            allowed = { always = no }
+			name = KR_focus_dais_rule4
+			picture = GFX_idea_KR_focus_dais_rule4
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = 0.01
+				army_intel_decryption_bonus = 55
+				civilian_intel_decryption_bonus = 55
+				new_operative_slot_bonus = 1
+				army_org_factor = 0.02
+			}
+		}
+
+		KR_focus_dais_rule5 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_dais_rule5"}
+            allowed = { always = no }
+			name = KR_focus_dais_rule5
+			picture = GFX_idea_KR_focus_dais_rule5
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.10
+				army_intel_decryption_bonus = 60
+				civilian_intel_decryption_bonus = 60
+				new_operative_slot_bonus = 2
+				army_org_factor = 0.05
+			}
+		}
+
+		### Chiang's Dictatorship ###
+
+		KR_focus_chiangs_rule1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_chiangs_rule1"}
+            allowed = { always = no }
+			name = KR_focus_chiangs_rule1
+			picture = GFX_idea_KR_focus_chiangs_rule1
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = -0.10
+				army_intel_decryption_bonus = 10
+				civilian_intel_decryption_bonus = 10
+				army_core_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+			}
+
+		}
+
+		KR_focus_chiangs_rule2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_chiangs_rule2"}
+            allowed = { always = no }
+			name = KR_focus_chiangs_rule2
+			picture = GFX_idea_KR_focus_chiangs_rule2
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.01
+				political_power_gain = 0.01
+				army_intel_decryption_bonus = 5
+				civilian_intel_decryption_bonus = 5
+				army_core_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+				army_morale_factor = 0.02
+			}
+
+		}
+
+		KR_focus_chiangs_rule3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_chiangs_rule3"}
+            allowed = { always = no }
+			name = KR_focus_chiangs_rule3
+			picture = GFX_idea_KR_focus_chiangs_rule3
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+				political_power_gain = 0.05
+				army_core_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+				army_morale_factor = 0.02
+				special_forces_cap = 0.05
+			}
+
+		}
+
+		### Kuomintang Democracy ###
+
+		KR_focus_KMT_democracy = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_KMT_democracy"}
+            allowed = { always = no }
+			name = KR_focus_KMT_democracy
+			picture = GFX_idea_KR_focus_KMT_democracy
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+				war_support_factor = 0.10
+				political_power_gain = 0.10
+				army_core_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+				army_morale_factor = 0.05
+				special_forces_cap = 0.05
+			}
+
+		}
+
+
+	##############################################
+	###### ZHONGTEJU TRUCK MURDERS ######
+	##############################################
+
+		CHI_Truck_Murders = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_Truck_Murders"}
+            allowed = { always = no }
+			name = CHI_Truck_Murders
+			picture = GFX_idea_CHI_Truck_Murders
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.05
+				political_power_gain = -0.05
+			}
+
+		}
+
+	##############################################
+	###### HUNDRED FLOWERS MOVEMENT IDEAS ######
+	##############################################
+
+		CHI_Hundred_Flowers_Movement = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHI_Hundred_Flowers_Movement"}
+            allowed = { always = no }
+			name = CHI_Hundred_Flowers_Movement
+			picture = GFX_idea_CHI_Hundred_Flowers_Movement
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.10
+				totalist_drift = -0.02
+				radical_socialist_drift = 0.02
+				social_democrat_drift = 0.02
+				social_liberal_drift = 0.02
+				syndicalist_drift = 0.01
+			}
+
+		}
+
+	##############################################
+	###### Ideology Drift Ideas ######
+	##############################################
+
+		KR_focus_new_culture4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_new_culture4"}
+            allowed = { always = no }
+			name = KR_focus_new_culture4
+			picture = generic_pp_unity_bonus
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				social_liberal_drift = 0.01
+			}
+
+		}
+
+		KR_focus_new_culture5 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_focus_new_culture5"}
+			allowed = { always = no }
+			name = KR_focus_new_culture5
+			picture = generic_pp_unity_bonus
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				market_liberal_drift = 0.01
+			}
+
+		}
+
+	##############################################
+	###### UNREST AFTER THE COUP ######
+	##############################################
+
+		KR_CHI_Unrest_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_1"}
+            allowed = { always = no }
+			name = KR_CHI_Unrest_1
+			picture = CHI_Unrest_1
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.40
+				war_support_factor = -0.40
+				political_power_gain = -0.10
+				conscription_factor = -0.40
+			}
+		}
+		KR_CHI_Unrest_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_2"}
+            allowed = { always = no }
+			name = KR_CHI_Unrest_2
+			picture = CHI_Unrest_2
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.20
+				war_support_factor = -0.20
+				political_power_gain = -0.05
+				conscription_factor = -0.20
+			}
+		}
+		
+		CHI_Build_Upon_National_Marxism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = GRU_PV
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.1
+				totalist_drift = 0.05
+				national_populist_drift = 0.05
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+
+			}
+		}
+		CHI_Follow_Gobbels_Economic_Ideas = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = GRU_NATCORP_ECONOMICS
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+			}
+		}
+		CHI_Found_RTV = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = GRU_SYNTHWAVE
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				political_power_cost = -0.1
+				stability_weekly = 0.005
+				stability_popularity_factor = 0.25
+				research_speed_factor = 0.1
+			}
+		}
+		CHI_Chinese_Corporatism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = FRA_corporate_syndie_idea
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.15
+				
+			}
+		}
+		CHI_Organic_Economic_Growth = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = GRU_DSR_COMITTEE
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.08
+				industrial_capacity_dockyard = 0.08
+				production_factory_max_efficiency_factor = 0.08
+				production_factory_efficiency_gain_factor = 0.12
+				production_factory_start_efficiency_factor = 0.12
+			}
+		}
+		CHI_Utilize_the_Han_Supremacy = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = generic_ultranationalism
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				conscription = 0.02
+				conscription_factor = 0.2
+				army_org_factor = 0.15
+				army_morale_factor = 0.15
+			}
+		}
+		CHI_National_Communes = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = agricultural_revolution 
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_expected_value = -0.15
+				consumer_goods_factor = -0.15
+				supply_consumption_factor = -0.15
+				supply_node_rage = 0.15
+				monthly_population = 0.5
+			}
+		}
+		CHI_Collectivisation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = GEO_collectivised_agriculture_idea
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				global_building_slots_factor = 0.15
+				production_speed_buildings_factor = 0.12
+				global_building_slots = 2
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+			}
+		}
+		CHI_The_Chinese_Autobahn = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = national_railway_corporation
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				army_speed_factor = 0.1
+				army_attack_speed_factor = 0.1
+				production_speed_infrastructure_factor = 0.25
+				production_speed_rail_way_factor = 0.25
+				mobilization_speed = 0.1
+			}
+		}
+		CHI_Form_the_ACTU = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = GRU_RED_PATRIOT
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				experience_loss_factor = -0.15
+				weekly_casualties_war_support = 0.005
+			}
+		}
+		CHI_Developing_the_Motherland = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = CAL_army_without_sons
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 100
+				monthly_population = 0.5
+				research_bonus = 0.1
+				stability_factor = 0.1
+			}
+		}
+		CHI_Exterminate_the_Japanese_Devils = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = FNG_expel_japanese_bandits
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			targeted_modifier = {
+				tag = JAP
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+				breakthrough_bonus_against = 0.15
+			}
+		}
+		CHI_Abolish_the_Minzu_Faction = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = japanese_influence_3 
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				stability_weekly = 0.005
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				cic_to_overlord_factor = 0.50
+				mic_to_overlord_factor = 0.50
+			}
+		}
+		CHI_Expand_Chinese_Education = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = CZE_education
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				resistance_target = -0.2
+				compliance_growth = 0.15
+				required_garrison_factor = -0.15
+				attrition = -0.1
+			}
+		}
+		CHI_The_Red_Sun_Over_A_Black_Sky = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = CHI_high_popular_support
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				research_speed_factor = 0.05
+				production_factory_max_efficiency_factor = 0.07
+				production_factory_efficiency_gain_factor = 0.07
+				command_power_gain = 0.15
+				max_command_power = 150
+				command_power_gain_mult = 0.15
+				max_command_power_mult = 0.15
+
+			}
+		}
+		CHI_Expanding_Greater_Zhongguo = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = CHI_soldier_flag
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				justify_war_goal_time = -0.5
+				army_attack_against_major_factor = 0.1
+				army_attack_against_minor_factor = 0.1
+			}
+		}
+		CHI_Zhongguo_for_Years = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = CHI_Hundred_Flowers_Movement
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				army_core_attack_factor = 0.25
+				army_core_defence_factor = 0.25
+				war_support_weekly = 0.005
+			}
+		}
+
+		CHI_Socialize_NBIS = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea KR_CHI_Unrest_3"}
+            allowed = { always = no }
+			picture = CHI_high_popular_support
+			allowed = { original_tag = CHI }
+			removal_cost = -1
+			modifier = {
+				operative_slot = 2
+				agency_upgrade_time = -0.15
+				intel_network_gain_factor = 0.15
+				intelligence_agency_defense = 0.15
+			}
+		}
+	}
+}

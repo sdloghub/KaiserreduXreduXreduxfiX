@@ -1,0 +1,21 @@
+MVA = "countries/Goebbels.txt"
+MTA = "countries/Goebbels.txt"
+MOA = "countries/Goebbels.txt"
+MZA = "countries/Goebbels.txt"
+GGB = "countries/WestEur.txt"
+CRN = "countries/WestEur.txt"
+RRB = "countries/WestEur.txt"
+IBR = "countries/WestEur.txt"
+ITT = "countries/WestEur.txt"
+RFA = "countries/WestEur.txt"
+HNG = "countries/WestEur.txt"
+VSJ = "countries/VS Judea.txt"
+VST = "countries/VS Turania.txt"
+
+
+ISM = "countries/Asian.txt"
+KST = "countries/Asian.txt"
+BUH = "countries/Asian.txt"
+HRZ = "countries/Asian.txt"
+
+

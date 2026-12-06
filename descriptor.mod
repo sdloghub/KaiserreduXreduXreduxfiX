@@ -1,0 +1,20 @@
+version="1.16-opt"
+tags={
+	"Events"
+	"Fixes"
+	"Utilities"
+}
+dependencies={
+	"Kaiserredux"
+	"KaiserreduX"
+	"Kaiserredux: A Kaiserreich Expansion"
+	"Kaiserredux汉化"
+	"Kaiserredux汉化（旧）"
+	"KX汉化"
+	"test2"
+	"kx旧版本"
+}
+name="KXX优化（替换版）"
+picture="thumbnail.png"
+supported_version="1.20.*"
+remote_file_id="3837199997"

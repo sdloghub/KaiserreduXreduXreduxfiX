@@ -1,0 +1,3100 @@
+############
+# Bulgaria #
+############
+
+ideas = {
+
+##############
+# Country Ideas
+##############
+	country = {
+		BUL_waning_hegemony = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_waning_hegemony" }
+			picture = bul_third_bulgarian_state
+			allowed = { always = no }
+			cancel = {
+				is_subject = yes
+			}
+			modifier = {
+				war_support_factor = -0.3
+			}
+		}
+		BUL_waning_hegemony_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_waning_hegemony_2" }
+			name = BUL_waning_hegemony
+			picture = bul_third_bulgarian_state
+			allowed = { always = no }
+			cancel = {
+				is_subject = yes
+			}
+			modifier = {
+				war_support_factor = -0.1
+			}
+		}
+		BUL_military_league = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_military_league" }
+			picture = bul_zveno
+			allowed = { always = no }
+			cancel = {
+				is_subject = yes
+			}
+			modifier = {
+				conscription_factor = 0.05
+				political_power_factor = -0.1
+			}
+		}
+		BUL_military_league_curtailed = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_military_league_curtailed" }
+			picture = advisors_bulgaria
+			allowed = { always = no }
+			cancel = {
+				is_subject = yes
+			}
+			modifier = {
+				conscription_factor = 0.05
+			}
+		}
+		BUL_military_league_curtailed_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_military_league_curtailed_2" }
+			name = BUL_military_league_curtailed
+			picture = advisors_bulgaria
+			allowed = { always = no }
+			cancel = {
+				is_subject = yes
+			}
+			modifier = {
+				conscription_factor = 0.10
+				army_morale_factor = 0.10
+			}
+		}
+		BUL_military_league_curtailed_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_military_league_curtailed_3" }
+			name = BUL_military_league_curtailed
+			picture = advisors_bulgaria
+			allowed = { always = no }
+			cancel = {
+				is_subject = yes
+			}
+			modifier = {
+				conscription_factor = 0.15
+				army_org_factor = 0.05
+			}
+		}
+		BUL_military_league_empowered = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_military_league_empowered" }
+			picture = advisors_bulgaria
+			allowed = { always = no }
+			cancel = {
+				is_subject = yes
+			}
+			modifier = {
+				conscription_factor = 0.1
+				stability_factor = 0.05
+				political_power_factor = -0.1
+			}
+		}
+		BUL_boris_crown_prince = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_boris_crown_prince" }
+			picture = bul_tsar_boris_positive
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.1
+				consumer_goods_expected_value = -0.1
+			}
+		}
+		BUL_boris_crown_prince_bad = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_boris_crown_prince_bad" }
+			name = BUL_boris_crown_prince
+			picture = bul_tsar_boris_negative
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.10
+				political_power_cost = -0.1
+				industrial_capacity_factory = 0.1
+			}
+		}
+		BUL_state_protection_act = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_state_protection_act" }
+			picture = bul_prussia_of_the_balkans
+			allowed = { always = no }
+			cancel = {
+				is_subject = yes
+			}
+			modifier = {
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				resistance_growth = -0.25
+				compliance_gain = 0.05
+			}
+		}
+		BUL_state_protection_act_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_state_protection_act_2" }
+			name = BUL_state_protection_act
+			picture = bul_prussia_of_the_balkans
+			allowed = { always = no }
+			cancel = {
+				is_subject = yes
+			}
+			modifier = {
+				production_factory_max_efficiency_factor = 0.1
+				resistance_growth = -0.25
+			}
+		}
+		BUL_national_catastrophe = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_national_catastrophe" }
+			picture = bul_second_national_catastrophe
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.3
+				industrial_capacity_factory = -0.25
+				consumer_goods_factor = 0.6
+				war_support_factor = -0.75
+				mobilization_speed = -0.9
+				army_morale_factor = -0.2
+			}
+		}
+		BUL_national_catastrophe_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_national_catastrophe_2" }
+			name = BUL_national_catastrophe
+			picture = bul_second_national_catastrophe
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.25
+				industrial_capacity_factory = -0.2
+				consumer_goods_factor = 0.5
+				war_support_factor = -0.6
+				mobilization_speed = -0.7
+				army_morale_factor = -0.15
+			}
+		}
+		BUL_national_catastrophe_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_national_catastrophe_3" }
+			name = BUL_national_catastrophe
+			picture = bul_second_national_catastrophe
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.2
+				industrial_capacity_factory = -0.15
+				consumer_goods_factor = 0.4
+				war_support_factor = -0.5
+				mobilization_speed = -0.5
+				army_morale_factor = -0.05
+			}
+		}
+		BUL_national_catastrophe_4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_national_catastrophe_4" }
+			name = BUL_national_catastrophe
+			picture = bul_second_national_catastrophe
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.15
+				industrial_capacity_factory = -0.1
+				consumer_goods_factor = 0.3
+				war_support_factor = -0.3
+				mobilization_speed = -0.3
+			}
+		}
+		BUL_national_catastrophe_5 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_national_catastrophe_5" }
+			name = BUL_national_catastrophe
+			picture = bul_second_national_catastrophe
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.1
+				industrial_capacity_factory = -0.05
+				consumer_goods_factor = 0.2
+				war_support_factor = -0.1
+				mobilization_speed = -0.1
+			}
+		}
+
+		#Political game ideas
+		BUL_angry_military = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_angry_military" }
+			picture = tfv_can_conscription_crisis
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = -0.1
+				training_time_army_factor = 0.3
+				land_doctrine_cost_factor = 0.7
+			}
+		}
+		
+		BUL_btb_dominance = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_btb_dominance" }
+			picture = HOL_welfare_state
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.1
+				stability_factor = 0.04
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+		BUL_vast_resistance = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_vast_resistance" }
+			picture = generic_destruction
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = -0.25
+				army_org_factor = -0.2
+				production_factory_max_efficiency_factor = -0.25
+			}
+		}
+		BUL_agrarian_strike = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_agrarian_strike" }
+			picture = DEI_abandoned_ethical_policy
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = -0.15
+				army_org_factor = -0.1
+				production_factory_max_efficiency_factor = -0.2
+				industrial_capacity_factory = -0.2
+			}
+		}
+
+		#Diplomacy ideas
+		BUL_taming_the_powderkeg_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_taming_the_powderkeg_idea" }
+			picture = generic_manpower_bonus
+			allowed = { always = no }
+			modifier = {
+				training_time_army_factor = -0.1
+				conscription = 0.01
+			}
+		}
+		BUL_ottoman_trade = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_ottoman_trade" }
+			picture = generic_trade
+			allowed = { tag = BUL }
+			cancel = {
+				OR = {
+					NOT = { country_exists = TUR }
+					has_war_with = TUR
+				}
+			}
+			modifier = {
+				consumer_goods_factor = -0.12
+			}
+			targeted_modifier = {
+				tag = TUR
+				trade_cost_for_target_factor = -0.1
+			}
+		}
+		BUL_ottoman_trade_OTT = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_ottoman_trade_OTT" }
+			name = BUL_ottoman_trade
+			picture = generic_trade
+			allowed = { tag = TUR }
+			cancel = {
+				OR = {
+					NOT = { country_exists = BUL }
+					has_war_with = BUL
+				}
+			}
+			modifier = {
+				consumer_goods_factor = -0.12
+			}
+			targeted_modifier = {
+				tag = BUL
+				trade_cost_for_target_factor = -0.1
+			}
+		}
+		BUL_war_reparations_fund_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_war_reparations_fund_idea" }
+			picture = LEC_medium_reserves
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.15
+				industrial_capacity_factory = 0.1
+			}
+		}
+		BUL_war_reparations_fund_idea_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_war_reparations_fund_idea_2" }
+			name = BUL_war_reparations_fund_idea
+			picture = LEC_high_reserves
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.15
+				industrial_capacity_factory = 0.1
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		BUL_danube_mouth_commission_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_danube_mouth_commission_1" }
+			name = BUL_danube_mouth_commission
+			picture = liberty_ships_focus
+			allowed = { always = no }
+			available = {
+				
+			}
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				convoy_escort_efficiency = 0.25
+			}
+		}
+		BUL_danube_mouth_commission_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_danube_mouth_commission_2" }
+			name = BUL_danube_mouth_commission
+			picture = liberty_ships_focus
+			allowed = { always = no }
+			available = {
+				
+			}
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				convoy_escort_efficiency = 0.15
+			}
+		}
+		BUL_ROM_mission = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_ROM_mission" }
+			picture = advisors_bulgaria
+			allowed = { always = no }
+			modifier = {
+				army_org_factor = 0.1
+				experience_gain_army_factor = 0.15
+				weekly_manpower = -100
+			}
+		}
+		BUL_the_dream_of_yugoslavia = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_the_dream_of_yugoslavia" }
+			picture = YUG_local_militias
+			allowed = { always = no }
+			modifier = {
+				unit_limit_bonus = 8
+			}
+			targeted_modifier = {
+				tag = CRO
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = HUN
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = AUS
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}
+		BUL_austria_war_preparations_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_austria_war_preparations_1" }
+			name = BUL_austria_war_preparations
+			picture = generic_war_preparation
+			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = BUL_YUG_hej_sloveni
+					is_subject = yes
+				}
+			}
+			modifier = {
+				compliance_growth = 0.1
+				resistance_target = -0.05
+			}
+		}
+		BUL_austria_war_preparations_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_austria_war_preparations_2" }
+			name = BUL_austria_war_preparations
+			picture = generic_war_preparation
+			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = BUL_YUG_hej_sloveni
+					is_subject = yes
+				}
+			}
+			modifier = {
+				conscription = 0.005
+				army_morale_factor = 0.05
+			}
+		}
+		BUL_austria_war_preparations_10 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_austria_war_preparations_10" }
+			name = BUL_austria_war_preparations
+			picture = generic_war_preparation
+			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = BUL_YUG_hej_sloveni
+					is_subject = yes
+				}
+			}
+			modifier = {
+				compliance_growth = 0.1
+				resistance_target = -0.05
+				weekly_manpower = 75
+			}
+			targeted_modifier = {
+				tag = AUS
+				breakthrough_bonus_against = 0.1
+			}
+		}
+		BUL_austria_war_preparations_20 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_austria_war_preparations_20" }
+			name = BUL_austria_war_preparations
+			picture = generic_war_preparation
+			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = BUL_YUG_hej_sloveni
+					is_subject = yes
+				}
+			}
+			modifier = {
+				conscription = 0.005
+				army_morale_factor = 0.05
+				weekly_manpower = 75
+			}
+			targeted_modifier = {
+				tag = AUS
+				breakthrough_bonus_against = 0.1
+			}
+		}
+		BUL_austria_war_preparations_11 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_austria_war_preparations_11" }
+			name = BUL_austria_war_preparations
+			picture = generic_war_preparation
+			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = BUL_YUG_hej_sloveni
+					is_subject = yes
+				}
+			}
+			modifier = {
+				compliance_growth = 0.1
+				resistance_target = -0.05
+				army_org_factor = 0.05
+			}
+			targeted_modifier = {
+				tag = AUS
+				attack_bonus_against = 0.1
+			}
+		}
+		BUL_austria_war_preparations_21 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_austria_war_preparations_21" }
+			name = BUL_austria_war_preparations
+			picture = generic_war_preparation
+			allowed = { always = no }
+			cancel = {
+				OR = {
+					has_completed_focus = BUL_YUG_hej_sloveni
+					is_subject = yes
+				}
+			}
+			modifier = {
+				conscription = 0.005
+				army_morale_factor = 0.05
+				army_org_factor = 0.05
+			}
+			targeted_modifier = {
+				tag = AUS
+				attack_bonus_against = 0.1
+			}
+		}
+		BUL_imperfect_union_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_imperfect_union_1" }
+			name = BUL_imperfect_union
+			picture = bul_the_fate_of_the_balkans
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.25
+				stability_factor = -0.4
+				compliance_growth = -0.4
+				industrial_capacity_factory = -0.4
+			}
+		}
+		BUL_imperfect_union_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_imperfect_union_2" }
+			name = BUL_imperfect_union
+			picture = bul_the_fate_of_the_balkans
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.2
+				stability_factor = -0.3
+				compliance_growth = -0.3
+				industrial_capacity_factory = -0.3
+			}
+		}
+		BUL_imperfect_union_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_imperfect_union_3" }
+			name = BUL_imperfect_union
+			picture = bul_the_fate_of_the_balkans
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.15
+				stability_factor = -0.2
+				compliance_growth = -0.2
+				industrial_capacity_factory = -0.2
+			}
+		}
+		BUL_imperfect_union_4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_imperfect_union_4" }
+			name = BUL_imperfect_union
+			picture = bul_the_fate_of_the_balkans
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.1
+				stability_factor = -0.1
+				compliance_growth = -0.1
+				industrial_capacity_factory = -0.1
+			}
+		}
+
+		#Military ideas
+		BUL_wartime_directorates = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_wartime_directorates" }
+			picture = backward_industry
+			allowed = { always = no }
+			modifier = {
+				conversion_cost_civ_to_mil_factor = -0.4
+			}
+		}
+		BUL_emergency_conscription_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_emergency_conscription_idea" }
+			name = BUL_emergency_conscription
+			picture = chi_army_corruption2
+			allowed = { always = no }
+			modifier = {
+				conscription = 0.02
+			}
+		}
+		BUL_military_credit = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_military_credit" }
+			picture = generic_license_production
+			allowed = { always = no }
+			available = {
+				
+			}
+			modifier = {
+				consumer_goods_factor = 0.1
+				military_factory_donations = 3
+			}
+		}
+		BUL_decisive_artillery_doctrine = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_decisive_artillery_doctrine" }
+			picture = generic_artillery_regiments
+			allowed = { always = no }
+			modifier = {
+				army_attack_factor = 0.1
+				army_org_factor = 0.05
+				land_doctrine_cost_factor = -0.1
+			}
+		}
+		BUL_decisive_artillery_doctrine_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_decisive_artillery_doctrine_2" }
+			name = BUL_decisive_artillery_doctrine
+			picture = generic_artillery_regiments
+			allowed = { always = no }
+			modifier = {
+				army_attack_factor = 0.1
+				army_org_factor = 0.1
+				land_doctrine_cost_factor = -0.1
+			}
+			equipment_bonus = {
+				artillery_equipment = {
+					breakthrough = 0.15
+					instant = yes
+				}
+				rocket_artillery_equipment = {
+					breakthrough = 0.15
+					instant = yes
+				}
+			}
+		}
+		BUL_equipment_standards_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_equipment_standards_idea" }
+			name = BUL_equipment_standards
+			picture = ast_volunteer_defence_corps
+			allowed = { always = no }
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.2
+					instant = yes
+				}
+			}
+		}
+
+		#Economy ideas
+		BUL_modernization_drive = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_modernization_drive" }
+			picture = bul_national_industry
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+			}
+			research_bonus = {
+				industry = 0.1
+			}
+		}
+		BUL_modernization_drive_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_modernization_drive_2" }
+			name = BUL_modernization_drive
+			picture = bul_national_industry
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+			}
+			research_bonus = {
+				industry = 0.1
+				electronics = 0.05
+			}
+		}
+		BUL_tourism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_tourism" }
+			picture = NOR_passport_union_idea
+			allowed = { always = no }
+			modifier = {
+				monthly_population = 0.05
+				consumer_goods_factor = -0.06
+			}
+		}
+		BUL_tourism_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_tourism_2" }
+			name = BUL_tourism
+			picture = NOR_passport_union_idea
+			allowed = { always = no }
+			modifier = {
+				monthly_population = 0.1
+				consumer_goods_factor = -0.12
+			}
+		}
+		BUL_agrarian_revolution = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_agrarian_revolution" }
+			picture = RUS_land_reforms
+			allowed = { always = no }
+			modifier = {
+				monthly_population = 0.1
+				conscription_factor = 0.05
+			}
+		}
+		BUL_agrarian_revolution_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_agrarian_revolution_2" }
+			name = BUL_agrarian_revolution
+			picture = RUS_land_reforms
+			allowed = { always = no }
+			modifier = {
+				monthly_population = 0.2
+				conscription_factor = 0.05
+				consumer_goods_factor = -0.15
+			}
+		}
+		BUL_belgium_of_the_balkans = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_belgium_of_the_balkans" }
+			picture = bul_national_industry
+			allowed = { always = no }
+			modifier = {
+				production_factory_max_efficiency_factor = 0.25
+			}
+		}
+
+		#Royal ideas
+		BUL_disciplined_state_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_disciplined_state_1" }
+			name = BUL_disciplined_state
+			picture = CAN_exile_government
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.05
+			}
+		}
+		BUL_disciplined_state_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_disciplined_state_2" }
+			name = BUL_disciplined_state
+			picture = CAN_exile_government
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				conscription = 0.02
+			}
+		}
+		BUL_disciplined_state_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_disciplined_state_3" }
+			name = BUL_disciplined_state
+			picture = CAN_exile_government
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor = 0.1
+				conscription = 0.02
+			}
+		}
+		BUL_disciplined_state_4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_disciplined_state_4" }
+			name = BUL_disciplined_state
+			picture = CAN_exile_government
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor = 0.1
+				conscription = 0.02
+				production_factory_efficiency_gain_factor = 0.10
+			}
+		}
+		BUL_women_suffrage = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_women_suffrage" }
+			picture = UoB_women_soldiers
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.03
+			}
+		}
+		BUL_cult_of_tsar_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_cult_of_tsar_1" }
+			name = BUL_cult_of_tsar
+			picture = bul_tsar_boris_positive
+			allowed = { always = no }
+			modifier = {
+				resistance_target_on_our_occupied_states = 0.1
+			}
+		}
+		BUL_cult_of_tsar_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_cult_of_tsar_2" }
+			name = BUL_cult_of_tsar
+			picture = bul_tsar_boris_positive
+			allowed = { always = no }
+			modifier = {
+				resistance_target_on_our_occupied_states = 0.1
+				research_speed_factor = 0.01
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		BUL_state_corporatism_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_state_corporatism_1" }
+			name = BUL_state_corporatism_idea
+			picture = state_economy
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.1
+			}
+		}
+		BUL_state_corporatism_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_state_corporatism_2" }
+			name = BUL_state_corporatism_idea
+			picture = state_economy
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_speed_buildings_factor = 0.1
+			}
+		}
+
+		#Zveno ideas
+		BUL_ministry_of_national_economy_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_ministry_of_national_economy_idea" }
+			picture = man_five_year_plan_industry
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.1
+				production_factory_efficiency_gain_factor = 0.1
+				industrial_capacity_factory = 0.05
+			}
+		}
+		BUL_ministry_of_national_economy_idea_vel = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_ministry_of_national_economy_idea_vel" }
+			name = BUL_ministry_of_national_economy_idea
+			picture = tur_etatism
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.1
+				production_factory_efficiency_gain_factor = 0.15
+				industrial_capacity_factory = 0.1
+			}
+		}
+		BUL_ministry_of_national_economy_idea_zla = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_ministry_of_national_economy_idea_zla" }
+			name = BUL_ministry_of_national_economy_idea
+			picture = man_five_year_plan_industry
+			allowed = { always = no }
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				industrial_capacity_factory = 0.05
+			}
+		}
+		BUL_general_directorate_of_renewal_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_general_directorate_of_renewal_idea" }
+			picture = bul_bulgarian_irredentism
+			allowed = { always = no }
+			modifier = {
+				training_time_army_factor = -0.1
+			}
+		}
+		BUL_general_directorate_of_renewal_idea_vel = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_general_directorate_of_renewal_idea_vel" }
+			name = BUL_general_directorate_of_renewal_idea
+			picture = bul_bulgarian_irredentism
+			allowed = { always = no }
+			modifier = {
+				army_org_factor = 0.1
+				training_time_army_factor = -0.15
+			}
+		}
+		BUL_general_directorate_of_renewal_idea_zla = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_general_directorate_of_renewal_idea_zla" }
+			name = BUL_general_directorate_of_renewal_idea
+			picture = bul_bulgarian_irredentism
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				training_time_army_factor = -0.1
+			}
+		}
+		BUL_general_directorate_of_renewal_idea_zla_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_general_directorate_of_renewal_idea_zla_2" }
+			name = BUL_general_directorate_of_renewal_idea
+			picture = bul_bulgarian_irredentism
+			allowed = { always = no }
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				political_power_factor = 0.1
+				training_time_army_factor = -0.1
+			}
+		}
+		BUL_zveno_centralisation_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_zveno_centralisation_idea" }
+			picture = bul_prussia_of_the_balkans
+			allowed = { always = no }
+			modifier = {
+				production_factory_max_efficiency_factor = 0.1
+				resistance_growth = -0.25
+			}
+		}
+		BUL_yellow_unions_vel = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_yellow_unions_vel" }
+			name = BUL_yellow_unions
+			picture = HOL_banned_unions
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		BUL_yellow_unions_zla = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_yellow_unions_zla" }
+			name = BUL_yellow_unions
+			picture = HOL_banned_unions
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory = 0.1
+			}
+		}
+		BUL_zveno_corporatism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_zveno_corporatism" }
+			picture = generic_heavy_industry
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.15
+				production_factory_max_efficiency_factor = 0.1
+				consumer_goods_factor = -0.15
+			}
+		}
+		BUL_new_welded_state_vel = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_new_welded_state_vel" }
+			name = BUL_new_welded_state
+			picture = FRA_scw_intervention_nationalists_focus
+			allowed = { always = no }
+			modifier = {
+				command_power_gain_mult = 0.2
+			}
+		}
+		BUL_new_welded_state_vel_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_new_welded_state_vel_2" }
+			name = BUL_new_welded_state
+			picture = FRA_scw_intervention_nationalists_focus
+			allowed = { always = no }
+			modifier = {
+				command_power_gain_mult = 0.2
+				mobilization_speed = 0.1
+				max_planning = 0.05
+			}
+		}
+		BUL_new_welded_state_zla = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_new_welded_state_zla" }
+			name = BUL_new_welded_state
+			picture = FRA_scw_intervention_nationalists_focus
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.15
+			}
+		}
+		BUL_new_welded_state_zla_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_new_welded_state_zla_2" }
+			name = BUL_new_welded_state
+			picture = FRA_scw_intervention_nationalists_focus
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.2
+				army_core_defence_factor = 0.1
+			}
+		}
+
+		#Constitutionalist ideas
+		BUL_tarnovo_constitution_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_tarnovo_constitution_idea" }
+			picture = generic_constitutional_guarantees
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.15
+				stability_weekly = 0.002
+			}
+		}
+		BUL_tarnovo_constitution_idea_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_tarnovo_constitution_idea_2" }
+			name = BUL_tarnovo_constitution_idea
+			picture = generic_constitutional_guarantees
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.25
+			}
+		}
+		BUL_agrarian_society_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_agrarian_society_1" }
+			name = BUL_agrarian_society
+			picture = generic_agrarian_reform
+			allowed = { always = no }
+			modifier = {
+				monthly_population = 0.25
+				conscription_factor = 0.05
+			}
+		}
+		BUL_agrarian_society_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_agrarian_society_2" }
+			name = BUL_agrarian_society
+			picture = generic_agrarian_reform
+			allowed = { always = no }
+			modifier = {
+				monthly_population = 0.25
+				conscription_factor = 0.05
+				consumer_goods_factor = -0.12
+				industrial_capacity_factory = 0.05
+			}
+		}
+		BUL_economic_progress_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_economic_progress_1" }
+			name = BUL_economic_progress
+			picture = generic_economic_increase
+			allowed = { always = no }
+			modifier = {
+				production_factory_start_efficiency_factor = 0.1
+				consumer_goods_factor = 0.1
+			}
+		}
+		BUL_economic_progress_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_economic_progress_2" }
+			name = BUL_economic_progress
+			picture = generic_economic_increase
+			allowed = { always = no }
+			modifier = {
+				production_factory_start_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				consumer_goods_factor = 0.1
+			}
+		}
+		BUL_economic_consolidation_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_economic_consolidation_1" }
+			name = BUL_economic_consolidation
+			picture = tur_etatism
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		BUL_economic_consolidation_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_economic_consolidation_2" }
+			name = BUL_economic_consolidation
+			picture = tur_etatism
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				political_power_factor = 0.1
+			}
+		}
+		BUL_liberal_nationalism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_liberal_nationalism" }
+			picture = generic_reserve_divisions
+			allowed = { always = no }
+			modifier = {
+				conscription = 0.02
+			}
+		}
+		BUL_territorial_autonomies = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_territorial_autonomies" }
+			picture = bul_prussia_of_the_balkans
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.07
+				compliance_growth = 0.1
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		BUL_natper_autonomy = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_natper_autonomy" }
+			picture = prc_low_popular_support2
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = -0.12
+				compliance_growth = 0.15
+				production_factory_max_efficiency_factor = 0.1
+				army_morale_factor = 0.05
+			}
+		}
+		BUL_peace_with_muslims = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_peace_with_muslims" }
+			picture = raj_marginalized_muslim_community_happy
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				production_factory_max_efficiency_factor = 0.1
+			}
+		}
+
+		#Natpop ideas
+		BUL_legion_start = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = ast_abandon_the_westminster_system
+			allowed = { always = no }
+			name = "民族革命"
+			modifier = {
+				conscription = 0.02
+				training_time_army_factor = -0.15
+				stability_weekly = 0.003
+			}
+		}
+		BUL_legionary_revolution = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_revolution" }
+			picture = BRG_Legionary_Struggle
+			allowed = { always = no }
+			modifier = {
+				conscription = 0.03
+				training_time_army_factor = -0.15
+				army_morale_factor = 0.15
+				stability_weekly = 0.003
+			}
+		}
+		BUL_legionary_revolution_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_revolution_2" }
+			name = BUL_legionary_revolution
+			picture = BRG_Legionary_Struggle
+			allowed = { always = no }
+			modifier = {
+				conscription = 0.03
+				training_time_army_factor = -0.15
+				army_morale_factor = 0.15
+				stability_weekly = 0.003
+				army_org_factor = 0.1
+				experience_loss_factor = -0.1
+				conscription_factor = 0.15
+				breakthrough_factor = 0.1
+				recon_factor = 0.1
+			}
+		}
+		BUL_legionary_revolution_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_revolution_3" }
+			name = BUL_legionary_revolution
+			picture = BRG_Legionary_Struggle
+			allowed = { always = no }
+			modifier = {
+				conscription = 0.03
+				training_time_army_factor = -0.2
+				army_morale_factor = 0.15
+				stability_weekly = 0.003
+				army_org_factor = 0.15
+				experience_loss_factor = -0.15
+				conscription_factor = 0.2
+				breakthrough_factor = 0.15
+				recon_factor = 0.15
+			}
+		}
+		BUL_legionary_economics = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics" }
+			picture = bul_nationalized_industry
+			allowed = { always = no }
+			modifier = {
+				production_speed_arms_factory_factor = 0.2
+				production_factory_start_efficiency_factor = 0.05
+				conscription_factor = 0.1
+				resistance_target = -0.05
+			}
+		}
+		BUL_legionary_economics_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_2" }
+			name = BUL_legionary_economics
+			picture = bul_nationalized_industry
+			allowed = { always = no }
+			modifier = {
+				production_speed_arms_factory_factor = 0.2
+				production_factory_start_efficiency_factor = 0.05
+				conscription_factor = 0.1
+				resistance_target = -0.05
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+			}
+		}
+		BUL_legionary_economics_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			name = BUL_legionary_economics
+			picture = bul_nationalized_industry
+			allowed = { always = no }
+			modifier = {
+				production_speed_arms_factory_factor = 0.25
+				production_factory_start_efficiency_factor = 0.15
+				conscription_factor = 0.1
+				resistance_target = -0.1
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.15
+			}
+		}
+		BUL_primitive_resource_accumulation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = slave_economy
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				global_building_slots_factor = 0.1
+				global_building_slots = 1
+				consumer_goods_expected_value = -0.15
+			}
+		}
+		BUL_society_ceaseless_war = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = SER_Warrior_nation
+			allowed = { always = no }
+			modifier = {
+				army_speed_factor = 0.1
+				attrition = -0.1
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.15
+			}
+		}
+		BUL_unleash_bulgarianness = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = bul_the_fate_of_the_balkans
+			allowed = { always = no }
+			modifier = {
+				planning_speed = 0.15
+				max_planning = 0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+			}
+		}
+		BUL_mass_remilitarization = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = bul_bulgarian_irredentism
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.12
+				industrial_capacity_factory = 0.1
+				consumer_goods_factor = -0.15
+			}
+		}
+		BUL_legionary_state = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = Legionary_values
+			name = "民族军团国"
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.1
+				national_populist_drift = 0.05
+				conscription = 0.02
+			}
+		}
+		BUL_legionary_kingdom = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = Legionary_values
+			name = "民族军团沙皇国"
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				war_support_factor = 0.1
+				national_populist_drift = 0.05
+				industrial_capacity_factory = 0.1
+			}
+		}
+		BUL_ratnik_revolution = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = bul_ratniks
+			name = "拉特尼克革命"
+			modifier = {
+				conscription = 0.02
+				training_time_army_factor = -0.3
+				stability_weekly = 0.003
+				conscription_factor = 0.2
+			}
+		}
+		BUL_ratnik_revolution2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = bul_ratniks
+			name = "拉特尼克革命"
+			modifier = {
+				conscription = 0.02
+				training_time_army_factor = -0.3
+				stability_weekly = 0.003
+				conscription_factor = 0.2
+				army_strength_factor = 0.1
+				army_org_factor = 0.1
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+			}
+		}
+		BUL_ratnik_revolution3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = bul_ratniks
+			name = "拉特尼克革命"
+			modifier = {
+				conscription = 0.02
+				training_time_army_factor = -0.3
+				stability_weekly = 0.005
+				conscription_factor = 0.2
+				army_strength_factor = 0.15
+				army_org_factor = 0.15
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.15
+			}
+		}
+		BUL_ratnik_economy = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = KTG_Industrial_Crisis_Factories
+			name = "战争经济"
+			modifier = {
+				conscription = 0.02
+				production_factory_start_efficiency_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				resistance_target = -0.1
+			}
+		}
+		BUL_ratnik_economy2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = KTG_Industrial_Crisis_Factories
+			name = "战争经济"
+			modifier = {
+				conscription = 0.02
+				production_factory_start_efficiency_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				resistance_target = -0.1
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_lack_of_resource_penalty_factor = -0.1
+			}
+		}
+		BUL_ratnik_economy3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = KTG_Industrial_Crisis_Factories
+			name = "战争经济"
+			modifier = {
+				conscription = 0.02
+				production_factory_start_efficiency_factor = 0.15
+				line_change_production_efficiency_factor = 0.15
+				resistance_target = -0.1
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.15
+			}
+		}
+		BUL_agrarian_commune_corportism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = SER_corporatism
+			allowed = { always = no }
+			modifier = {
+				global_building_slots = 2
+				global_building_slots_factor = 0.2
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+			}
+		}
+		BUL_a_strong_hand = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = generic_strong_chairman
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				local_resources_factor = 0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+			}
+		}
+		BUL_freemasons = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = generic_abolished_parliament
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				research_speed_factor = 0.1
+				monthly_population = 0.5
+			}
+		}
+		BUL_ratnik_state = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = generic_assassination
+			name = "战士之国"
+			allowed = { always = no }
+			modifier = {
+				political_power_cost = -0.1
+				war_support_factor = 0.1
+				supply_consumption_factor = -0.1
+				national_populist_drift = 0.05
+			}
+		}
+		BUL_new_hun_horde = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = MON_True_Khanate
+			allowed = { always = no }
+			name = "新匈奴部落"
+			modifier = {
+				cavalry_attack_factor = 0.3
+				cavalry_defence_factor = 0.3
+				army_speed_factor = 0.15
+				national_populist_drift = 0.05
+			}
+		}
+		BUL_populist_revolution = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = RUS_svobodniks
+			allowed = { always = no }
+			name = "民粹革命"
+			modifier = {
+				conscription = 0.02
+				training_time_army_factor = -0.15
+				stability_weekly = 0.005
+				supply_consumption_factor = -0.1
+			}
+		}
+		BUL_populist_revolution2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = RUS_svobodniks
+			allowed = { always = no }
+			name = "民粹革命"
+			modifier = {
+				conscription = 0.02
+				training_time_army_factor = -0.15
+				stability_weekly = 0.005
+				supply_consumption_factor = -0.1
+				supply_node_range = 0.1
+				no_supply_grace = 24
+				attrition = -0.1
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		BUL_populist_revolution3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_legionary_economics_3" }
+			picture = RUS_svobodniks
+			allowed = { always = no }
+			name = "民粹革命"
+			modifier = {
+				conscription = 0.02
+				training_time_army_factor = -0.15
+				stability_weekly = 0.005
+				supply_consumption_factor = -0.15
+				supply_node_range = 0.15
+				no_supply_grace = 48
+				attrition = -0.15
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		BUL_populist_economy = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = rus_popular_movement
+			name = "民粹经济"
+			modifier = {
+				global_building_slots = 1
+				global_building_slots_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+			}
+		}
+		BUL_populist_economy2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = rus_popular_movement
+			name = "民粹经济"
+			modifier = {
+				global_building_slots = 1
+				global_building_slots_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_supply_node_factor = 0.1
+				production_speed_infrastructure_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		BUL_populist_economy3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = rus_popular_movement 
+			name = "民粹经济"
+			modifier = {
+				global_building_slots = 2
+				global_building_slots_factor = 0.2
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_supply_node_factor = 0.1
+				production_speed_infrastructure_factor = 0.1
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		BUL_militarize_labor = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = RUS_Rangers
+			modifier = {
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+			}
+		}
+		BUL_young_nationalists = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = RUS_republican_guard
+			modifier = {
+				weekly_manpower = 500
+				conscription = 0.02
+				conscription_factor = 0.2
+				experience_loss_factor = -0.1
+			}
+		}
+		BUL_russian_supports = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = RUS_the_russian_cause
+			modifier = {
+				army_armor_attack_factor = 0.1
+				army_armor_defence_factor = 0.1
+			}
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.1
+					reliability = 0.1
+					instant = yes
+				}
+			}
+		}
+		BUL_bulgarian_vozd = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = RUS_pale_horse_idea
+			modifier = {
+				political_power_factor = 0.15
+				war_stability_factor = 0.25
+				national_populist_drift = 0.05
+				army_attack_factor = 0.1
+			}
+		}
+		BUL_russian_exile = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance" }
+			picture = RUS_fighting_for_savinkov
+			modifier = {
+				army_armor_attack_factor = 0.1
+				army_armor_defence_factor = 0.1
+			}
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.1
+					reliability = 0.1
+					instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					reliability = 0.1
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.1
+					reliability = 0.1
+					instant = yes
+				}
+			}
+			targeted_modifier = {
+				tag = RUS
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+				breakthrough_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = TRM
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+				breakthrough_bonus_against = 0.15
+			}
+		}
+		#FF ideas
+		BUL_royalist_resistance_worse = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance_worse" }
+			name = BUL_royalist_resistance_worse
+			picture = LIT_crown_1
+			allowed = { always = no }
+			available = {
+				
+			}
+			modifier = {
+				stability_weekly = -0.003
+				conscription_factor = -0.2
+				consumer_goods_factor = 0.2
+			}
+		}
+
+		BUL_royalist_resistance_worse_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_royalist_resistance_worse_2" }
+			name = BUL_royalist_resistance_worse
+			picture = LIT_crown_1
+			allowed = { always = no }
+			available = {
+				
+			}
+			modifier = {
+				stability_weekly = -0.002
+				conscription_factor = -0.1
+				consumer_goods_factor = 0.2
+			}
+			on_remove = {
+				log = "[GetDateText]: [Root.GetName]: remove idea BUL_royalist_resistance_worse_2"
+				country_event = { id = bulgaria.66 days = 2 }
+			}
+		}
+
+		BUL_socialist_offensive_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_socialist_offensive_1" }
+			name = BUL_socialist_offensive
+			picture = socialist_science_focus
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = -0.25
+				radical_socialist_drift = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+
+		BUL_socialist_offensive_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_socialist_offensive_2" }
+			name = BUL_socialist_offensive
+			picture = socialist_science_focus
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = -0.25
+				radical_socialist_drift = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				research_speed_factor = -0.05
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				war_stability_factor = 0.2
+			}
+		}
+
+		BUL_socialist_offensive_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_socialist_offensive_3" }
+			name = BUL_socialist_offensive
+			picture = socialist_science_focus
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 1
+				production_factory_efficiency_gain_factor = 0.1
+				research_speed_factor = -0.05
+				stability_factor = 0.2
+				war_support_factor = 0.2
+				war_stability_factor = 0.2
+			}
+		}
+
+		BUL_ds_established = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_ds_established" }
+			picture = nkvd_2
+			allowed = { always = no }
+			modifier = {
+				resistance_damage_to_garrison = -0.2
+				decryption = 1
+				encryption = 1
+			}
+		}
+
+		BUL_industrial_transformation_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_industrial_transformation_1" }
+			name = BUL_industrial_transformation
+			picture = man_five_year_plan_industry
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+			}
+			research_bonus = {
+				industry = 0.1
+			}
+		}
+
+		BUL_industrial_transformation_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_industrial_transformation_2" }
+			name = BUL_industrial_transformation
+			picture = man_five_year_plan_industry
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				conscription_factor = 0.05
+				political_power_factor = 0.05
+				consumer_goods_factor = -0.1
+			}
+			research_bonus = {
+				industry = 0.1
+			}
+		}
+
+		BUL_industrial_transformation_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_industrial_transformation_3" }
+			name = BUL_industrial_transformation
+			picture = eng_spirit_of_the_industrial_revolution
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				conscription_factor = 0.1
+				political_power_factor = 0.1
+				consumer_goods_factor = -0.15
+			}
+			research_bonus = {
+				industry = 0.1
+			}
+		}
+
+		BUL_build_for_fatherland = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_build_for_fatherland" }
+			picture = UK_economy_syn_idea
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.25
+				production_speed_buildings_factor = 0.15
+				weekly_manpower = 100
+			}
+			
+		}
+
+		BUL_mass_housing = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_mass_housing" }
+			picture = generic_production_bonus
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = 0.05
+				industrial_capacity_factory = 0.1
+			}
+		}
+
+		BUL_communard_revolution_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_communard_revolution_1" }
+			name = BUL_communard_revolution
+			picture = generic_syndicalism_drift_bonus
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.05
+				mobilization_speed = 0.15
+				syndicalist_drift = 0.1
+				totalist_drift = 0.05
+			}
+		}
+
+		BUL_communard_revolution_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_communard_revolution_2" }
+			name = BUL_communard_revolution
+			picture = generic_syndicalist_medal
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.05
+				mobilization_speed = 0.15
+				syndicalist_drift = 0.1
+				totalist_drift = 0.05
+				army_core_defence_factor = 0.15
+				resistance_target_on_our_occupied_states = 0.15
+				army_org_factor = -0.05
+			}
+		}
+
+		BUL_communard_revolution_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_communard_revolution_3" }
+			name = BUL_communard_revolution
+			picture = generic_syndicalist_medal
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.05
+				mobilization_speed = 0.15
+				army_core_defence_factor = 0.15
+				resistance_target_on_our_occupied_states = 0.15
+				army_org_factor = -0.05
+				mobilization_laws_cost_factor = -0.25
+				conscription = 0.02
+			}
+		}
+
+		BUL_spirit_of_solidarity_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_spirit_of_solidarity_1" }
+			name = BUL_spirit_of_solidarity
+			picture = UK_politics_syn_idea
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.06
+				industrial_capacity_factory = 0.1
+			}
+		}
+
+		BUL_spirit_of_solidarity_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_spirit_of_solidarity_2" }
+			name = BUL_spirit_of_solidarity
+			picture = UK_politics_syn_idea
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.06
+				industrial_capacity_factory = 0.15
+				supply_consumption_factor = -0.1
+			}
+		}
+
+		BUL_bearing_the_torch = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_bearing_the_torch" }
+			picture = FRA_communard_spirit
+			allowed = { always = no }
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				army_morale_factor = 0.05
+			}
+		}
+
+		BUL_consolidation_of_power_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_consolidation_of_power_1" }
+			name = BUL_consolidation_of_power
+			picture = generic_intel_bonus
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.15
+				social_conservative_drift = 0.05
+			}
+		}
+
+		BUL_consolidation_of_power_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_consolidation_of_power_2" }
+			name = BUL_consolidation_of_power
+			picture = generic_intel_bonus
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.25
+				compliance_growth_on_our_occupied_states = -0.25
+			}
+		}
+
+		BUL_peasant_state_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_peasant_state_1" }
+			name = BUL_peasant_state
+			picture = generic_agrarian_society
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = 0.05
+				monthly_population = 0.1
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		BUL_peasant_state_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_peasant_state_2" }
+			name = BUL_peasant_state
+			picture = generic_agrarian_society
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = 0.05
+				monthly_population = 0.25
+				consumer_goods_factor = 0.05
+				supply_consumption_factor = -0.05
+			}
+		}
+
+		BUL_peasant_state_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_peasant_state_3" }
+			name = BUL_peasant_state
+			picture = generic_agrarian_society
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = 0.05
+				monthly_population = 0.25
+				consumer_goods_factor = -0.1
+				supply_consumption_factor = -0.05
+				production_speed_infrastructure_factor = 0.15
+			}
+		}
+
+		BUL_fighting_for_motherland_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_fighting_for_motherland_1" }
+			name = BUL_fighting_for_motherland
+			picture = CAN_darkest_hour
+			allowed = { always = no }
+			modifier = {
+				army_core_attack_factor = 0.1
+			}
+		}
+
+		BUL_fighting_for_motherland_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_fighting_for_motherland_2" }
+			name = BUL_fighting_for_motherland
+			picture = CAN_darkest_hour
+			allowed = { always = no }
+			modifier = {
+				army_core_attack_factor = 0.1
+				training_time_factor = -0.2
+				conscription = 0.02
+			}
+		}
+
+		#Chetnik idea
+		BUL_support_resistance = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea CHT_uprising" }
+			picture = advisors_bulgaria
+			allowed = { always = no }
+			modifier = {
+				conscription_factor = 0.1
+				army_core_defence_factor = 0.10
+				army_morale_factor = 0.15
+			}
+		}
+
+		#Secret ideas
+		BUL_fourth_rome_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_fourth_rome_1" }
+			name = BUL_fourth_rome
+			picture = gre_venerate_the_ancient_hellenes
+			allowed = { always = no }
+			modifier = {
+				justify_war_goal_time = -0.25
+				political_power_factor = 0.1
+			}
+		}
+		BUL_fourth_rome_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_fourth_rome_2" }
+			name = BUL_fourth_rome
+			picture = gre_venerate_the_ancient_hellenes
+			allowed = { always = no }
+			modifier = {
+				justify_war_goal_time = -0.25
+				political_power_factor = 0.1
+				conscription = 0.02
+			}
+		}
+		BUL_patriarchate_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_patriarchate_idea" }
+			picture = FRA_national_resistance_council
+			allowed = { always = no }
+			modifier = {
+				stability_weekly = 0.002
+				conscription_factor = 0.05
+				compliance_growth = 0.15
+			}
+		}
+		BUL_defender_of_balkans = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_defender_of_balkans" }
+			picture = bul_bulgarian_irredentism
+			allowed = { always = no }
+			
+			modifier = {
+				army_org_factor = 0.05
+				conscription = 0.02
+			}
+		}
+		BUL_defender_of_balkans_oth = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_defender_of_balkans_oth" }
+			picture = advisors_bulgaria
+			allowed = { always = no }
+			
+			modifier = {
+				conscription_factor = -0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+		BUL_balkans_peace = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_balkans_peace" }
+			picture = generic_desertion
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.2
+			}
+		}
+
+		#Old ideas
+		BUL_old_guard_training = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_old_guard_training" }
+			picture = UK_military_loyal_idea
+			allowed = { always = no }
+			modifier = {
+				experience_gain_army_factor = 0.15
+				training_time_army_factor = -0.15
+				army_core_defence_factor = 0.10
+			}
+		}
+		BUL_secret_rearmament_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_secret_rearmament_idea" }
+			picture = HUN_secret_rearmament
+			allowed = { always = no }
+			modifier = {
+				unit_limit_bonus = 4
+			}
+			research_bonus = {
+				infantry_weapons = 0.05
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		BUL_AUS_military_cooperation = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = advisors_austria
+			allowed = { always = no }
+			available = {
+				
+			}
+			modifier = {
+				experience_gain_army_factor = 0.1
+				army_org_factor = 0.05
+				land_doctrine_cost_factor = -0.1
+			}
+		}
+		BUL_banu_tot_pol = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_totalist_revolution
+			name = "农民联盟—土地与劳动派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_cost = -0.1
+				production_factory_efficiency_gain_factor = 0.05
+				totalist_drift = 0.05
+			}
+		}
+		BUL_banu_tot_pol2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_totalist_revolution
+			name = "农民联盟—土地与劳动派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_cost = -0.1
+				production_factory_efficiency_gain_factor = 0.1
+				totalist_drift = 0.05
+				stability_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+			}
+		}
+		BUL_banu_tot_pol3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_totalist_revolution
+			name = "农民联盟—土地与劳动派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_cost = -0.1
+				production_factory_efficiency_gain_factor = 0.1
+				totalist_drift = 0.05
+				stability_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				global_building_slots_factor = 0.1
+				supply_consumption_factor = -0.1
+				industrial_capacity_factory = 0.1
+			}
+		}
+		BUL_banu_radsoc_pol = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_radical_socialist_revolution
+			name = "农民联盟—反对派联盟主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				industrial_capacity_factory = 0.05
+				radical_socialist_drift = 0.05
+			}
+		}
+		BUL_banu_radsoc_pol2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_radical_socialist_revolution
+			name = "农民联盟—反对派联盟主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				industrial_capacity_factory = 0.1
+				radical_socialist_drift = 0.05
+				war_stability_factor = 0.15
+				line_change_production_efficiency_factor = 0.1
+
+			}
+		}
+		BUL_banu_radsoc_pol3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_radical_socialist_revolution
+			name = "农民联盟—反对派联盟主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				industrial_capacity_factory = 0.1
+				radical_socialist_drift = 0.05
+				war_stability_factor = 0.15
+				line_change_production_efficiency_factor = 0.1
+				conscription = 0.02
+				conscription_factor = 0.2
+				max_command_power = 200
+			}
+		}
+		BUL_banu_soclib_pol = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_liberalism
+			name = "农民联盟—燕街1号主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				production_speed_buildings_factor = 0.05
+				social_liberal_drift = 0.05
+			}
+		}
+		BUL_banu_soclib_pol2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_liberalism
+			name = "农民联盟—燕街1号主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				social_liberal_drift = 0.05
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+			}
+		}
+		BUL_banu_soclib_pol3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_liberalism
+			name = "农民联盟—燕街1号主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				social_liberal_drift = 0.05
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				army_org_factor = 0.1
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+			}
+		}
+		BUL_banu_soccon_pol = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_traditional_values
+			name = "农民联盟—联合派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_cost = -0.1
+				global_building_slots_factor = 0.1
+				social_conservative_drift = 0.05
+			}
+		}
+		BUL_banu_soccon_pol2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_traditional_values
+			name = "农民联盟—联合派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_cost = -0.1
+				global_building_slots_factor = 0.2
+				social_conservative_drift = 0.05
+				compliance_growth = 0.15
+				production_factory_start_efficiency_factor = 0.1
+			}
+		}
+		BUL_banu_soccon_pol3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_traditional_values
+			name = "农民联盟—联合派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_cost = -0.1
+				global_building_slots_factor = 0.2
+				social_conservative_drift = 0.05
+				compliance_growth = 0.15
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+			}
+		}
+		BUL_banu_socdem_pol = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_social_democracy
+			name = "农民联盟—正午派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				production_factory_max_efficiency_factor = 0.05
+				social_democrat_drift = 0.05
+			}
+		}
+		BUL_banu_socdem_pol2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_social_democracy
+			name = "农民联盟—正午派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				social_democrat_drift = 0.05
+				attrition = -0.1
+				command_power_gain = 0.15
+			}
+		}
+		BUL_banu_socdem_pol3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_social_democracy
+			name = "农民联盟—正午派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				social_democrat_drift = 0.05
+				attrition = -0.1
+				command_power_gain = 0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				army_attack_factor = 0.05
+			}
+		}
+		BUL_banu_marlib_pol = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_economic_liberalism
+			name = "农民联盟—马尔科夫派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				consumer_goods_factor = -0.1
+				market_liberal_drift = 0.05
+			}
+		}
+		BUL_banu_marlib_pol2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_economic_liberalism
+			name = "农民联盟—马尔科夫派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				consumer_goods_factor = -0.2
+				market_liberal_drift = 0.05
+				supply_consumption_factor = -0.1
+				no_supply_grace = 24
+			}
+		}
+		BUL_banu_marlib_pol3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_economic_liberalism
+			name = "农民联盟—马尔科夫派主导"
+			allowed = { always = no }
+			modifier = {
+				political_power_factor = 0.1
+				consumer_goods_factor = -0.2
+				market_liberal_drift = 0.05
+				supply_consumption_factor = -0.1
+				no_supply_grace = 24
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+			}
+		}
+		BUL_banu_authdem_pol = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_iron_fist
+			name = "农民联盟—奥兰治派主导"
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				authoritarian_democrat = 0.05
+			}
+		}
+		BUL_banu_authdem_pol2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_iron_fist
+			name = "农民联盟—奥兰治派主导"
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.15
+				war_support_factor = 0.15
+				authoritarian_democrat = 0.05
+				conscription = 0.02
+				conscription_factor = 0.2
+			}
+		}
+		BUL_banu_authdem_pol3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_iron_fist
+			name = "农民联盟—奥兰治派主导"
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.15
+				war_support_factor = 0.15
+				authoritarian_democrat = 0.05
+				conscription = 0.02
+				conscription_factor = 0.2
+				breakthrough_factor = 0.1
+				recon_factor = 0.1
+				land_reinforce_rate = 0.1
+			}
+		}
+		BUL_expand_youth_union = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = HOL_unemployed_conscription
+			allowed = { always = no }
+			modifier = {
+				weekly_manpower = 100
+				conscription = 0.01
+				conscription_factor = 0.1
+			}
+		}
+		BUL_agraian_corportism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = NFA_agrarian_paternalism
+			allowed = { always = no }
+			modifier = {
+				global_building_slots = 1
+				supply_consumption_factor = -0.1
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		BUL_voice_of_farmer = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = collectivist_media
+			allowed = { always = no }
+			modifier = {
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				consumer_goods_expected_value = -0.1
+			}
+		}
+		BUL_collectivize_progress = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = agricultural_collectivization
+			allowed = { always = no }
+			modifier = {
+				monthly_population = 0.5
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+			}
+		}
+		BUL_restrict_capital = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = Capital_Outflow
+			allowed = { always = no }
+			modifier = {
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				min_export = -0.1
+			}
+		}
+		BUL_restore_constitution = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = Constitution
+			allowed = { always = no }
+			modifier = {
+				stability_weekly = 0.002
+				industrial_capacity_factory = 0.1
+				conscription_factor = 0.1
+			}
+		}
+		BUL_control_grain_trade = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = RUS_land_reforms
+			allowed = { always = no }
+			modifier = {
+				supply_consumption_factor = -0.1
+				supply_node_range = 0.1
+				no_supply_grace = 24
+			}
+		}
+		BUL_seize_church_property = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = NOR_state_church_disbanded
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				industrial_capacity_factory = 0.1
+			}
+		}
+		BUL_socialize_land = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = MEX_archaic_agrarianism_made_modern
+			allowed = { always = no }
+			modifier = {
+				global_building_slots = 1
+				supply_consumption_factor = -0.1
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		BUL_release_terror = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = terror_in_the_knight
+			allowed = { always = no }
+			modifier = {
+				army_attack_against_major_factor = 0.1
+				army_attack_against_minor_factor = 0.1
+				attrition = -0.1
+			}
+		}
+		BUL_unite_againist_tyranny = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_communard_spirit
+			allowed = { always = no }
+			modifier = {
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_when_moving = -0.1
+			}
+		}
+		BUL_green_front = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = farmer_labor_alliance
+			allowed = { always = no }
+			modifier = {
+				political_power_gain = 0.15
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+			}
+		}
+		BUL_rebuild_military_union = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = bul_zveno
+			allowed = { always = no }
+			modifier = {
+				conscription = 0.01
+				conscription_factor = 0.1
+				army_org_factor = 0.1
+			}
+		}
+		BUL_remilitarize = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = bul_national_industry
+			allowed = { always = no }
+			modifier = {
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+
+			}
+		}
+		BUL_stablize_regime = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = HON_bad_stability
+			allowed = { always = no }
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+			}
+		}
+		BUL_da = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = RUS_Democracy_Light
+			allowed = { always = no }
+			name = "民主协议"
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				social_liberal_drift = 0.05
+				market_liberal_drift = 0.05
+				social_conservative_drift = 0.05
+				social_democrat_drift = 0.05
+				party_popularity_stability_factor = 0.2
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+			}
+		}
+		BUL_da2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = RUS_Democracy_Light
+			allowed = { always = no }
+			name = "民主协议"
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				social_liberal_drift = 0.05
+				market_liberal_drift = 0.05
+				social_conservative_drift = 0.05
+				social_democrat_drift = 0.05
+				party_popularity_stability_factor = 0.2
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+
+			}
+		}
+		BUL_da3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = RUS_Democracy_Light
+			allowed = { always = no }
+			name = "民主协议"
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				social_liberal_drift = 0.05
+				market_liberal_drift = 0.05
+				social_conservative_drift = 0.05
+				social_democrat_drift = 0.05
+				party_popularity_stability_factor = 0.2
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		BUL_da4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = RUS_Democracy_Light
+			allowed = { always = no }
+			name = "民主协议"
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				social_liberal_drift = 0.05
+				market_liberal_drift = 0.05
+				social_conservative_drift = 0.05
+				social_democrat_drift = 0.05
+				party_popularity_stability_factor = 0.2
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				consumer_goods_factor = -0.1
+			}
+		}
+		BUL_psm = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_government
+			allowed = { always = no }
+			name = "人民社会运动"
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				authoritarian_democrat_drift = 0.05
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+				conscription = 0.02
+				conscription_factor = 0.2
+				monthly_population = 0.5
+			}
+		}
+		BUL_psm2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_government
+			name = "人民社会运动"
+			allowed = { always = no }
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				authoritarian_democrat_drift = 0.05
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+				conscription = 0.02
+				conscription_factor = 0.2
+				monthly_population = 0.5
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				industrial_capacity_factory = 0.1
+			}
+		}
+		BUL_psm3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_government
+			allowed = { always = no }
+			name = "人民社会运动"
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				authoritarian_democrat_drift = 0.05
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+				conscription = 0.02
+				conscription_factor = 0.2
+				monthly_population = 0.5
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				industrial_capacity_factory = 0.1
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_when_moving = -0.1
+			}
+		}
+		BUL_psm4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_government
+			allowed = { always = no }
+			name = "人民社会运动"
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				authoritarian_democrat_drift = 0.05
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+				conscription = 0.02
+				conscription_factor = 0.2
+				monthly_population = 0.5
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				industrial_capacity_factory = 0.1
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_when_moving = -0.1
+				compliance_growth = 0.1
+				resistance_target = -0.1
+				required_garrison_factor = -0.1
+
+			}
+		}
+		BUL_shield_of_fatherland = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = guns_shield
+			allowed = { always = no }
+			modifier = {
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				attrition = -0.1
+				supply_consumption_factor = -0.1
+			}
+		}
+		BUL_hail_to_vozd = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = death_men
+			allowed = { always = no }
+			modifier = {
+				army_attack_against_major_factor = 0.1
+				army_attack_against_minor_factor = 0.1
+				breakthrough_factor = 0.1
+				recon_factor = 0.1
+			}
+		}
+		BUL_supreme_economy_council = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_autarky
+			allowed = { always = no }
+			modifier = {
+				global_building_slots = 2
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+			}
+		}
+		BUL_white_terror = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = HUN_white_terror_idea
+			allowed = { always = no }
+			modifier = {
+				war_support_weekly = 0.002
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+				experience_loss_factor = -0.1
+			}
+		}
+		BUL_saa = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea BUL_AUS_military_cooperation" }
+			picture = generic_government_reconciliation
+			allowed = { always = no }
+			modifier = {
+				stability_weekly = 0.002
+				party_popularity_stability_factor = 0.2
+				war_stability_factor = 0.2
+				research_speed_factor = 0.1
+			}
+		}
+		BUL_communist_imro = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = UKR_communism_in_20_years
+			allowed = { always = no }
+			name = "共产派主导"
+            modifier = {	
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+			}
+			
+		}
+		BUL_communist_imro2 = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = UKR_communism_in_20_years
+			allowed = { always = no }
+			name = "共产派主导"
+            modifier = {	
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+			}
+			
+		}
+		BUL_communist_imro3 = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = UKR_communism_in_20_years
+			allowed = { always = no }
+			name = "共产派主导"
+            modifier = {	
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+				totalist_drift = 0.05
+			}
+			
+		}
+		BUL_syndicalist_imro = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = orthodox_syndicalism
+			allowed = { always = no }
+			name = "工团派主导"
+            modifier = {	
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+			}
+		}
+		BUL_syndicalist_imro2 = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = orthodox_syndicalism
+			allowed = { always = no }
+			name = "工团派主导"
+            modifier = {	
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				supply_consumption_factor = -0.1
+
+			}
+		}
+		BUL_syndicalist_imro3 = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = orthodox_syndicalism
+			allowed = { always = no }
+			name = "工团派主导"
+            modifier = {	
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				supply_consumption_factor = -0.1
+				attrition = -0.1
+				supply_node_range = 0.15
+				syndicalist_drift = 0.05
+			}
+		}
+		BUL_natpop_imro = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = generic_ultranationalism
+			allowed = { always = no }
+			name = "民粹派主导"
+            modifier = {	
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_speed_factor = 0.1
+
+			}
+		}
+		BUL_natpop_imro2 = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = generic_ultranationalism
+			allowed = { always = no }
+			name = "民粹派主导"
+            modifier = {	
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_speed_factor = 0.1
+				command_power_gain = 0.15
+				max_command_power = 150
+				training_time_army_factor = -0.1
+			}
+		}
+		BUL_natpop_imro3 = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = generic_ultranationalism
+			allowed = { always = no }
+			name = "民粹派主导"
+            modifier = {	
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_speed_factor = 0.1
+				command_power_gain = 0.15
+				max_command_power = 150
+				training_time_army_factor = -0.1
+				command_power_gain_mult = 0.15
+				max_command_power_mult = 0.15
+				national_populist_drift = 0.05
+			}
+		}
+		BUL_pataut_imro = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = authority_caesar
+			allowed = { always = no }
+			name = "专制派主导"
+            modifier = {	
+				conscription = 0.02
+				conscription_factor = 0.2
+				monthly_population = 0.5
+			}
+		}
+		BUL_pataut_imro2 = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = authority_caesar
+			allowed = { always = no }
+			name = "专制派主导"
+            modifier = {	
+				conscription = 0.02
+				conscription_factor = 0.2
+				monthly_population = 0.5
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+				no_supply_grace = 96
+			}
+		}
+		BUL_pataut_imro3 = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = authority_caesar
+			allowed = { always = no }
+			name = "专制派主导"
+            modifier = {	
+				conscription = 0.02
+				conscription_factor = 0.2
+				monthly_population = 0.5
+				production_speed_buildings_factor = 0.1
+				industrial_capacity_factory = 0.1
+				no_supply_grace = 96
+				recon_factor = 0.1
+				land_reinforce_rate = 0.1
+				paternal_autocrat_drift = 0.05
+			}
+		}
+		BUL_formalize_okharana = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = GEN_army_special_forces
+			allowed = { always = no }
+            modifier = {	
+				conscription = 0.02
+				conscription_factor = 0.2
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.15
+				org_loss_when_moving = -0.15
+				breakthrough_factor = 0.1
+				recon_factor = 0.1
+				land_reinforce_rate = 0.1
+			}
+		}
+		BUL_push_for_industrialize = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = GRU_heavy_industry
+			allowed = { always = no }
+            modifier = {	
+				industrial_capacity_factory = 0.1
+				production_factory_start_efficiency_factor = 0.12
+				production_factory_max_efficiency_factor = 0.12
+				production_factory_efficiency_gain_factor = 0.12
+			}
+		}
+		BUL_dye_red_cross_black = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = WHR_anarchist_red_cross
+			allowed = { always = no }
+            modifier = {	
+				experience_loss_factor = -0.15
+				monthly_population = 0.5
+				attrition = -0.1
+				supply_consumption_factor = -0.1
+			}
+		}
+		BUL_decentralize_industry = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = decentralized_planning
+			allowed = { always = no }
+            modifier = {	
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_supply_node_factor = 0.1
+				production_speed_infrastructure_factor = 0.1
+				consumer_goods_expected_value = -0.15
+				consumer_goods_factor = -0.15
+			}
+		}
+		BUL_digging_in = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = ALB_bunker
+			allowed = { always = no }
+            modifier = {	
+				army_attack_speed_factor = 0.1
+				dig_in_speed_factor = 0.15
+				max_dig_in_factor = 0.15
+				army_strength_factor = 0.1
+				terrain_penalty_reduction = 0.1
+				equipment_capture_factor = 0.15
+				pocket_penalty = -0.15
+				production_speed_bunker_factor = 0.15
+			}
+		}
+		BUL_cloak_and_dagger = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = CSA_spy_cat
+			allowed = { always = no }
+            modifier = {	
+				operative_slot = 4
+				intel_network_gain_factor = 0.2
+				intel_from_operatives_factor = 0.25
+				resistance_target = -0.25
+			}
+		}
+		BUL_united_organization = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = GAL_shattered_unity
+			allowed = { always = no }
+            modifier = {	
+				stability_weekly = 0.005
+				war_support_weekly = 0.005
+				research_speed_factor = 0.15
+				political_power_factor = 0.15
+			}
+		}
+		BUL_rebuild_economy = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = state_economy
+			allowed = { always = no }
+            modifier = {	
+				local_resources_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.15
+				global_building_slots = 2
+				military_industrial_organization_funds_gain = 0.15
+				military_industrial_organization_industrial_manufacturer_assign_cost = -0.15
+				military_industrial_organization_research_bonus = 0.15
+				military_factory_donations = 2
+				industrial_factory_donations = 2
+			}
+		}
+		BUL_hristo_botev_radio = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = radio_propaganda
+			allowed = { always = no }
+            modifier = {	
+				
+			}
+			targeted_modifier = {
+				tag = SER
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+				breakthrough_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = GRE
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+				breakthrough_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = ROM
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+				breakthrough_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = TUR
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+				breakthrough_bonus_against = 0.15
+			}
+		}
+		BUL_army_bulgarians = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = army_cooperation
+			allowed = { always = no }
+            modifier = {	
+				conscription = 0.02
+				conscription_factor = 0.2
+				weekly_manpower = 500
+				required_garrison_factor = -0.15
+			}
+		}
+		BUL_support_okrahana = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = GEN_army_core
+			allowed = { always = no }
+            modifier = {	
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+				planning_speed = 0.15
+				max_planning = 0.15
+			}
+		}
+		BUL_spread_chaos = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = generic_broken_champagne
+			allowed = { always = no }
+            modifier = {	
+				breakthrough_factor = 0.1
+				recon_factor = 0.1
+				land_reinforce_rate = 0.1
+				attrition = -0.1
+			}
+		}
+		BUL_revanchism = { 
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea SER_balkan_democracy_1" }
+			picture = bul_imro
+			allowed = { always = no }
+            modifier = {	
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+			}
+		}
+	}
+
+##############
+# Companies
+##############
+
+#### General ####
+	industrial_concern = {
+
+		su_kliment_ohridski = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea su_kliment_ohridski" }
+			allowed = { original_tag = BUL }
+			traits = { electronics_manufacturer }
+			modifier = {
+				production_speed_radar_station_factor = 0.1
+			}
+			research_bonus = {
+				electronics = 0.1
+				industry = 0.1
+			}
+		}
+
+		petrol_ad = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea petrol_ad" }
+			picture = bul_petrol_ad
+			allowed = { original_tag = BUL }
+			traits = { chemical_producer }
+			modifier = {
+				production_speed_synthetic_refinery_factor = 0.1
+			}
+			research_bonus = {
+				synth_resources = 0.1
+				industry = 0.1
+			}
+		}
+	}
+
+	### Materiel Manufacturer ###
+	materiel_manufacturer = {
+		designer = yes
+
+		darzhavna_voenna_fabrika = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea darzhavna_voenna_fabrika" }
+			picture = bul_darzhavna_voenna_fabrika
+			allowed = { original_tag = BUL }
+			traits = { infantry_equipment_producer_offense_1 }
+			research_bonus = {
+				infantry_weapons = 0.1
+			}
+		}
+
+		vmz_sopot = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea vmz_sopot" }
+			allowed = { original_tag = BUL }
+			traits = { artillery_producer_offense_1 }
+			research_bonus = {
+				artillery = 0.1
+			}
+		}
+	}
+
+	### Tank Manufacturer ###
+	tank_manufacturer = {
+		designer = yes
+
+		bdz = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea bdz" }
+			allowed = { original_tag = BUL }
+			traits = { small_tank_producer_mass_1 }
+			research_bonus = {
+				armor = 0.1
+			}
+		}
+	}
+
+	### Naval Manufacturer ###
+	naval_manufacturer = {
+		designer = yes
+
+		varnenska_korabostroitelnitsa = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea varnenska_korabostroitelnitsa" }
+			picture = generic_naval_manufacturer_3
+			allowed = { original_tag = BUL }
+			traits = { small_ship_producer_mass_0 }
+			research_bonus = {
+				naval_equipment = 0.1
+			}
+		}
+	}
+
+	### Aircraft Manufacturer ###
+	aircraft_manufacturer = {
+		designer = yes
+
+		darzhavna_aeroplanna_rabotilnitsa = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea darzhavna_aeroplanna_rabotilnitsa" }
+			picture = bul_dar
+			allowed = { original_tag = BUL }
+			traits = { fighter_producer_defense_1 }
+			research_bonus = {
+				air_equipment = 0.1
+			}
+		}
+
+		kaproni_bulgarski = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea kaproni_bulgarski" }
+			allowed = { original_tag = BUL }
+			picture = bul_kaproni_bulgarski
+			traits = { bomber_producer_offense_1 }
+			research_bonus = {
+				air_equipment = 0.1
+			}
+		}
+	}
+}
+

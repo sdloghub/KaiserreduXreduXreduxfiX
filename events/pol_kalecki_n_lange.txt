@@ -1,0 +1,739 @@
+###########################
+# Kalecki and Lange Events
+###########################
+
+add_namespace = polsoc
+
+### Kalecki and Lange Arrive
+country_event = {
+	id = polsoc.1
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.1" }
+	title = polsoc.1.t
+	desc = polsoc.1.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.1.a
+		country_event = {
+			id = polsoc.2
+			days = 7
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+### Kalecki and Lange Assume Power?
+country_event = {
+	id = polsoc.2
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.2" }
+	title = polsoc.2.t
+	desc = polsoc.2.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.2.a
+		
+		set_cosmetic_tag = POL_soc_fed
+		
+		set_country_flag = pl_kalecki_n_lange_return
+		ai_chance = {
+			factor = 10
+		}
+	}
+
+	option = {
+		name = polsoc.2.b
+	
+		ai_chance = {
+			factor = 90
+		}
+	}
+}
+
+### Kalecki and Lange Assume Power Indeed
+country_event = {
+	id = polsoc.3
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.3" }
+	title = polsoc.3.t
+	desc = polsoc.3.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.3.a
+		add_political_power = 50
+		add_popularity = {
+			ideology = totalist
+			popularity = 0.10
+		}	
+		add_popularity = {
+			ideology = radical_socialist
+			popularity = 0.10
+		}		
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+### Kalecki or Lange?
+country_event = {
+	id = polsoc.4
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.4" }
+	title = polsoc.4.t
+	desc = polsoc.4.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.4.a
+		
+		set_country_flag = pl_kalecki_rules
+		add_popularity = {
+			ideology = totalist
+			popularity = 0.05
+		}	
+		add_popularity = {
+			ideology = radical_socialist
+			popularity = 0.15
+		}		
+		hidden_effect = {
+			set_party_name = {
+				ideology = totalist
+				long_name = POL_pzbs_party_long
+				name = POL_pzbs_party
+			}
+			set_party_name = {
+				ideology = radical_socialist
+				long_name = POL_pzbs_party_long
+				name = POL_pzbs_party
+			}	
+			add_tot_to_coalition = yes
+			remove_all_ministers = yes
+			clr_country_flag = KXX_LEADER_GUI_VISIBLE
+				create_country_leader = {
+					name = "米哈尔·卡莱茨基"
+					picture = "gfx/leaders/POL/Portrait_POL_Michal_Kalecki.dds"
+					expire = "1965.1.1"
+					ideology = market_socialist_subtype
+				}
+			set_politics = {
+				ruling_party = radical_socialist
+				last_election = "1935.11.14"
+				election_frequency = 48
+				elections_allowed = no
+			}			
+			add_ideas = {
+				POL_Michal_Kalecki_hog_rso
+				POL_Czeslaw_Borowski_for_tot
+				POL_Oskar_Lange_eco_tot
+				POL_Hilary_Minc_sec_tot
+			}
+					
+		}		
+		ai_chance = {
+			base = 50
+		}
+	}
+	
+	option = {
+		name = polsoc.4.b
+		ai_chance = {
+			base = 50
+		}
+		
+		set_country_flag = pl_lange_rules
+		add_popularity = {
+			ideology = radical_socialist
+			popularity = 0.05
+		}	
+		add_popularity = {
+			ideology = totalist
+			popularity = 0.15
+		}		
+		hidden_effect = {
+			set_party_name = {
+				ideology = totalist
+				long_name = POL_pzbs_party_long
+				name = "PZBS"
+			}
+			set_party_name = {
+				ideology = radical_socialist
+				long_name = POL_pzbs_party_long
+				name = "PZBS"
+			}		
+			remove_all_ministers = yes
+			clr_country_flag = KXX_LEADER_GUI_VISIBLE
+			
+			set_politics = {
+				ruling_party = totalist
+				last_election = "1935.11.14"
+				election_frequency = 48
+				elections_allowed = no
+			}
+			add_ideas = {
+				POL_Oskar_Lange_hog_tot
+				POL_Czeslaw_Borowski_for_tot
+				POL_Michal_Kalecki_eco_rso
+				POL_Hilary_Minc_sec_tot
+			}	
+				create_country_leader = {
+					name = "奥斯卡·兰格"
+					picture = "gfx/leaders/POL/Portrait_POL_Oskar_Lange.dds"
+					expire = "1965.1.1"
+					ideology = technocratic_socialism_subtype
+				}		
+		}		
+	}
+}
+
+### Housing Issue
+country_event = {
+	id = polsoc.5
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.5" }
+	title = polsoc.5.t
+	desc = polsoc.5.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.5.a
+		add_stability = -0.10
+		country_event = {
+			id = polsoc.7
+			days = 15
+		}
+		add_ideas = SOC_POL_housing_issue_1
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+
+country_event = {
+	id = polsoc.6
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.6" }
+	title = polsoc.6.t
+	desc = polsoc.6.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.6.a
+		add_political_power = 50
+		hidden_effect = {		
+			set_country_flag = soc_pol_unitary
+		}
+		ai_chance = {
+			base = 40
+		}
+	}
+	option = {
+		name = polsoc.6.b
+		add_political_power = 50
+		hidden_effect = {
+			set_country_flag = soc_pol_federal
+			set_cosmetic_tag = POL_soc_fed	
+		}		
+		ai_chance = {
+			base = 60
+		}
+	}	
+}
+### Housing Issue
+country_event = {
+	id = polsoc.7
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.5" }
+	title = polsoc.7.t
+	desc = polsoc.7.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.7.a
+		swap_ideas = {		
+				remove_idea = SOC_POL_rapid_urbanisation_1
+				add_idea = SOC_POL_rapid_urbanisation_2a
+			}
+		remove_ideas = SOC_POL_housing_issue_1
+		ai_chance = {
+			base = 100
+		}
+	}
+	option = {
+		name = polsoc.7.b
+		swap_ideas = {		
+				remove_idea = SOC_POL_rapid_urbanisation_1
+				add_idea = SOC_POL_rapid_urbanisation_2b
+			}	
+		remove_ideas = SOC_POL_housing_issue_1
+		ai_chance = {
+			base = 100
+		}
+	}
+}
+
+### Housing Issue
+country_event = {
+	id = polsoc.8
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.5" }
+	title = polsoc.8.t
+	desc = polsoc.8.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.8.a
+		add_ideas = SOC_POL_engineering_education
+		ai_chance = {
+			base = 100
+		}
+	}
+	
+}
+
+country_event = {
+	id = polsoc.9
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.9" }
+	title = polsoc.9.t
+	desc = polsoc.9.d
+	#picture = GFX_report_event_soldiers_marchins
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.9.a
+		add_political_power = 10		
+		add_ideas = SOC_POL_female_workforce
+		add_ideas = SOC_POL_childcare_2
+	}
+}
+
+country_event = {
+	id = polsoc.10
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.10" }
+	title = polsoc.10.t
+	desc = polsoc.10.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.10.a
+		add_political_power = -5
+	}
+}
+
+country_event = { #Beck Launches a Coup
+	id = polsoc.11
+	title = kxplc.10.t
+	desc = kxplc.10.d
+	
+	picture = GFX_PLC_beck_military
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_ai = no
+		POL = {
+			has_country_flag = pol_beike01
+			has_country_flag = pol_beike02
+			has_country_flag = pol_beike03
+			NOT = {
+				complete_national_focus = PLX_POL_Reborn_Through_Faith
+			}
+		}
+	}
+
+	option = { #Beck seizes control of Poland-Lithuania!
+		name = kxplc.10.a
+		ai_chance = { factor = 0 }
+		set_cosmetic_tag = POL_PLC
+		add_stability = 0.05
+		set_country_flag = PLC_pilsudski
+		clr_country_flag = KXX_LEADER_GUI_VISIBLE
+		create_country_leader = {
+			name = "约瑟夫·贝克"
+			desc = "POLITICS_JOZEF_BECK_DESC"
+			picture = "gfx/leaders/POL/Portrait_POL_Jozef_Beck.png"
+			expire = "1965.1.1"
+			ideology = hamiltonianism_subtype
+		}
+		create_country_leader = {
+			name = "约瑟夫·贝克"
+			desc = "POLITICS_JOZEF_BECK_DESC"
+			picture = "gfx/leaders/POL/Portrait_POL_Jozef_Beck.png"
+			expire = "1965.1.1"
+			ideology = paternal_autocrat_subtype
+		}
+		create_country_leader = {
+			name = "约瑟夫·贝克"
+			desc = "POLITICS_JOZEF_BECK_DESC"
+			picture = "gfx/leaders/POL/Portrait_POL_Jozef_Beck.png"
+			expire = "1965.1.1"
+			ideology = social_conservative_subtype
+		}
+		set_politics = {
+			ruling_party = authoritarian_democrat
+		}
+		clr_country_flag = KXX_LEADER_GUI_VISIBLE
+		add_to_variable = { ROOT.PLC_collapse = -1 }
+		country_event = {
+			id = polsoc.12
+			days = 1
+		}
+		if = {
+			limit = {
+				is_in_faction_with = GER
+			}
+			GER_remove_from_mitteleuropa = yes
+			leave_faction = yes
+			every_unit_leader = {
+				limit = { has_trait = POL_german_commander }
+				set_nationality = GER
+				remove_unit_leader_trait = POL_german_commander
+			}
+			remove_ideas = POL_warsaw_garrison
+		}
+		
+	}	
+	option = { #Beck's soldiers are halted and beaten!
+		name = kxplc.10.b
+		ai_chance = { factor = 100 }
+		add_stability = 0.1
+		add_to_variable = { ROOT.PLC_collapse = -1 }
+	}
+}
+
+country_event = {
+	id = polsoc.12
+	immediate = { log = "[GetDateText]: [Root.GetName]: event polsoc.10" }
+	title = poland.7.t
+	desc = poland.7.d
+	#picture = GFX_report_event_soldiers_marching
+
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = polsoc.12.a
+		add_political_power = -5
+
+	}
+	option = {
+		name = poland.7.c
+		complete_national_focus = PLX_POL_Reborn_Through_Faith
+		set_politics = {
+			ruling_party = national_populist
+			elections_allowed = no
+		}
+		set_party_name = {
+			ideology = national_populist
+			name = POL_national_populist_rebirth_party
+			long_name = POL_national_populist_rebirth_party_long
+		}
+		create_country_leader = {
+			name = "波兰复兴联盟"
+			picture = "gfx/leaders/POL/Portrait_POL_Rada_Odrodzenia_Polski.png"
+			expire = "1.1.1"
+			ideology = militarism_subtype
+		}
+		set_cosmetic_tag = POL_RESURRECTIONIST
+		mark_focus_tree_layout_dirty = yes
+		set_country_flag = POL_christian_takeover
+		set_country_flag = POL_meme_options
+	}
+}
+
+country_event = {
+	id = polsoc.13
+  	immediate = {
+    	log = "[GetDateText]: [Root.GetName]: event poland.52"
+  	}
+  	title = polsoc.13.t
+  	desc = polsoc.13.d
+ 	picture = GFX_POL_rebels
+  	is_triggered_only = yes
+  	fire_only_once = yes
+  	option = {
+    	name = polsoc.13.a
+    	ai_chance = {
+      		factor = 30
+    		modifier = {
+       	 		factor = 0
+      		}
+    	}
+		create_country_leader = {
+			name = "尤利安·莱什琴斯基"
+			picture = "gfx/leaders/POL/Portrait_POL_Julian_Leszczynski.png"
+			expire = "1.1.1"
+			ideology = authcom_subtype
+		}
+		add_popularity = {
+			ideology = totalist
+			popularity = 0.1
+		}
+		set_country_flag = POL_Julian
+  	}
+  	option = {
+    name = polsoc.13.b
+    ai_chance = {
+      	factor = 30
+      	modifier = {
+        		factor = 0
+      		}
+    	}
+		set_country_flag = POL_Adolf_Warski
+		create_country_leader = {
+			name = "阿道夫·瓦尔斯基"
+			picture = "gfx/leaders/POL/Portrait_POL_Adolf_Warski.png"
+			expire = "1.1.1"
+			ideology = radsoc_communism_subtype
+		}
+		add_popularity = {
+			ideology = radical_socialist
+			popularity = 0.1
+		}
+		set_politics = {
+			ruling_party = radical_socialist
+			elections_allowed = no
+		}
+  	}	
+  	option = {
+    	name = polsoc.13.c
+    	ai_chance = {
+      		factor = 30
+    		modifier = {
+        		factor = 0
+      		}
+    	}
+		create_country_leader = {
+			name = "阿尔弗雷德·兰佩"
+			picture = "gfx/leaders/POL/Portrait_POL_Alfred_Lampe.png"
+			expire = "1.1.1"
+			ideology = centralized_syndicalism_subtype
+		}
+		add_popularity = {
+			ideology = syndicalist
+			popularity = 0.1
+		}
+		set_politics = {
+			ruling_party = syndicalist
+			elections_allowed = no
+		}
+		set_country_flag = POL_Alfred_Lampe
+  	}
+}
+
+country_event = {
+  id = polsoc.14
+  	immediate = {
+    	log = "[GetDateText]: [Root.GetName]: event poland.20"
+  	}
+  	title = polsoc.14.t
+  	desc = polsoc.14.d
+  	picture = GFX_POL_council
+  	is_triggered_only = yes
+	fire_only_once = yes
+  	option = {
+    	name = polsoc.14.a
+		set_country_flag = POL_centro_committee_win
+    	country_event = polsoc.13
+  	}
+	option = {
+		name = polsoc.14.b
+		country_event = plxv2.111
+		set_country_flag = POL_futurists_win
+	}
+	option = {
+		name = polsoc.14.c
+		set_country_flag = POL_economists_win
+		country_event = polsoc.4
+	}
+	option = {
+		name = polsoc.14.e
+		set_country_flag = POL_natolinists_win
+		country_event = plxv2.110
+	}
+	option = {
+		name = polsoc.14.f
+		set_country_flag = POL_lux_win
+		country_event = plxv2.112
+	}
+}
+
+country_event = { # The decision of Mendog
+	id = polsoc.15
+	immediate = { log = "[GetDateText]: [Root.GetName]: event poland.36" }
+	title = poland.36.t
+	desc = poland.36.d
+	picture = GFX_POL_kingdom_flag
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = poland.36.a
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = POL_the_great_debate
+					option = POL_THE_GREAT_DEBATE_KING_LITHUANIAN_COMMONWEALTH
+				}
+			}
+		}
+		add_stability = 0.05
+	}
+
+	option = {
+		name = poland.36.b
+		ai_chance = {
+			factor = 90
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = POL_the_great_debate
+					option = POL_THE_GREAT_DEBATE_KING_LITHUANIAN_SEPERATE
+				}
+			}
+		}
+		set_cosmetic_tag = POL_PLC
+		hidden_effect = {
+			LIT = {
+				POL = { transfer_technology = yes }
+				every_unit_leader = {
+					set_unit_leader_flag = LIT_leader
+					set_nationality = ROOT
+				}
+			}
+			annex_country = {
+				target = LIT
+				transfer_troops = yes
+			}
+			every_owned_state = {
+				limit = { is_core_of = LIT }
+				add_core_of = ROOT
+			}
+			add_ideas = {
+				PLC_scattered_bureaucracy_idea
+				PLC_cultural_tensions_idea
+			}
+			set_party_name = {
+				ideology = authoritarian_democrat
+				name = POL_authoritarian_democrat_monarchist_party
+				long_name = POL_authoritarian_democrat_monarchist_party_long
+			}
+			set_party_name = {
+				ideology = national_populist
+				name = POL_national_populist_rnr_party
+				long_name = POL_national_populist_rnr_party_long
+			}
+			news_event = {
+				id = worldnews.23
+				days = 1
+			}
+			country_event = {
+			id = kxplc.4
+			days = 6
+		    }
+		}
+	}
+}
+
+country_event = { # The decision of Mendog
+	id = polsoc.16
+	immediate = { log = "[GetDateText]: [Root.GetName]: event poland.36" }
+	title = polsoc.16.t
+	desc = polsoc.16.d
+	picture = GFX_POL_kingdom_flag
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = poland.36.a
+		ai_chance = {
+			factor = 10
+		}
+		add_stability = 0.05
+	}
+
+	option = {
+		name = poland.36.b
+		ai_chance = {
+			factor = 90
+		}
+		set_cosmetic_tag = POL_PLC
+		hidden_effect = {
+			LIT = {
+				POL = { transfer_technology = yes }
+				every_unit_leader = {
+					set_unit_leader_flag = LIT_leader
+					set_nationality = ROOT
+				}
+			}
+			annex_country = {
+				target = LIT
+				transfer_troops = yes
+			}
+			every_owned_state = {
+				limit = { is_core_of = LIT }
+				add_core_of = ROOT
+			}
+			add_ideas = {
+				PLC_scattered_bureaucracy_idea
+				PLC_cultural_tensions_idea
+			}
+			set_party_name = {
+				ideology = authoritarian_democrat
+				name = POL_authoritarian_democrat_monarchist_party
+				long_name = POL_authoritarian_democrat_monarchist_party_long
+			}
+			set_party_name = {
+				ideology = national_populist
+				name = POL_national_populist_rnr_party
+				long_name = POL_national_populist_rnr_party_long
+			}
+			news_event = {
+				id = worldnews.23
+				days = 1
+			}
+			country_event = {
+			id = kxplc.4
+			days = 6
+		    }
+		}
+	}
+}

@@ -1,0 +1,4 @@
+GEO_recalculate_aftermath_effects = {
+	# KXX fix: upstream Georgia calls this ~20 times but never shipped a
+	# definition.  Kept as a no-op so the focus effects around it still run.
+}

@@ -1,0 +1,93 @@
+operations = { 
+	FRA_surviving_Farmer_Revolution = {
+		icon = generic_army_support
+
+		allowed = { always = no } #manually activated
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		selectable_mission = no
+		days_mission_timeout = 120
+		is_good = no
+		fire_only_once = yes
+
+		cancel_trigger = {
+			NOT = { country_exists = CHP }
+		}
+		
+		timeout_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision timeout PLX_surviving_german_invasion_ger"
+			remove_ideas = FRA_Fruit_Farmer_Revolution	
+			remove_ideas = FRA_The_supply_of_wine_is_obstructed_2
+			if = {
+				limit = {
+					CHP = {
+						is_ai = no
+					}
+				}
+				CHP = {
+					country_event = kxxfrance.90
+				}
+				
+			}
+			else_if = {
+				limit = {
+					DOB = {
+						is_ai = no
+					}
+				}
+				DOB = {
+					country_event = kxxfrance.90
+				}
+				
+				
+			}
+			else_if = {
+				limit = {
+					PRO = {
+						is_ai = no
+					}
+				}
+				PRO = {
+					country_event = kxxfrance.90
+				}
+				
+				
+				
+			}
+			else_if = {
+				limit = {
+					PDL = {
+						is_ai = no
+					}
+				}
+				PDL = {
+					country_event = kxxfrance.90
+				}
+				
+				
+			}
+			else = {
+				FRA = {
+					country_event = kxxfrance.90
+				}
+			}
+			add_political_power = -100
+			add_stability = -0.2
+			add_war_support = -0.2
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision PLX_surviving_german_invasion_ger"
+			remove_ideas = FRA_Fruit_Farmer_Revolution	
+			remove_ideas = FRA_The_supply_of_wine_is_obstructed_2
+		}
+
+		ai_will_do = {
+			factor = 100
+		}
+	}	
+
+}

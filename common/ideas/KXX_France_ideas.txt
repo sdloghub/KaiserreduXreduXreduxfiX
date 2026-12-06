@@ -1,0 +1,5131 @@
+##############
+# Commune of France
+##############
+ideas = {
+
+	country = {
+		FRA_return_to_land5 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_return_to_land
+			allowed = { always = yes }
+			picture = UKR_polish_landowners
+			modifier = {
+				political_power_cost = -0.2
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				consumer_goods_expected_value = -0.2
+				consumer_goods_factor = -0.2
+				totalist_drift = 0.01
+				authoritarian_democrat_drift = 0.02
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+				line_change_production_efficiency_factor = 0.15
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				global_building_slots_factor = 0.2
+				global_building_slots = 2
+				production_speed_buildings_factor = 0.2
+				production_speed_infrastructure_factor = 0.2
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				supply_consumption_factor = -0.2
+				supply_node_range = 0.25
+				no_supply_grace = 48
+				out_of_supply_factor = -0.25
+			}
+		}
+		FRA_return_to_land4 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_return_to_land
+			allowed = { always = yes }
+			picture = UKR_polish_landowners
+			modifier = {
+				political_power_cost = -0.2
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				consumer_goods_expected_value = -0.2
+				consumer_goods_factor = -0.2
+				totalist_drift = 0.01
+				authoritarian_democrat_drift = 0.02
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				global_building_slots_factor = 0.15
+				global_building_slots = 2
+				production_speed_buildings_factor = 0.2
+				production_speed_infrastructure_factor = 0.2
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				supply_consumption_factor = -0.15
+				supply_node_range = 0.15
+				no_supply_grace = 36
+				out_of_supply_factor = -0.2
+			}
+		}
+		FRA_return_to_land3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_return_to_land
+			allowed = { always = yes }
+			picture = UKR_polish_landowners
+			modifier = {
+				political_power_cost = -0.2
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				consumer_goods_expected_value = -0.2
+				consumer_goods_factor = -0.2
+				totalist_drift = 0.01
+				authoritarian_democrat_drift = 0.02
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				global_building_slots_factor = 0.15
+				global_building_slots = 2
+				production_speed_buildings_factor = 0.2
+				production_speed_infrastructure_factor = 0.2
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+
+			}
+		}
+		FRA_return_to_land2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_return_to_land
+			allowed = { always = yes }
+			picture = UKR_polish_landowners
+			modifier = {
+				political_power_cost = -0.2
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				consumer_goods_expected_value = -0.2
+				consumer_goods_factor = -0.2
+				totalist_drift = 0.01
+				authoritarian_democrat_drift = 0.02
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+
+			}
+		}
+		FRA_return_to_land = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = UKR_polish_landowners
+			modifier = {
+				political_power_cost = -0.2
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				consumer_goods_expected_value = -0.2
+				consumer_goods_factor = -0.2
+				totalist_drift = 0.01
+				authoritarian_democrat_drift = 0.02
+				paternal_autocrat_drift = 0.05
+				national_populist_drift = 0.05
+			}
+		}
+		FRA_loyal_to_god = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = BBR_interracial_churches
+			modifier = {
+				conscription = 0.04
+				conscription_factor = 0.4
+				consumer_goods_expected_value = -0.2
+				consumer_goods_factor = -0.2
+			}
+		}
+		FRA_defend_bargain_rights = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = corporatist_economy
+			modifier = {
+				consumer_goods_expected_value = -0.2
+				consumer_goods_factor = -0.2
+				min_export = 0
+				production_speed_arms_factory_factor = 0.25
+				production_speed_industrial_complex_factor = 0.25
+
+			}
+		}
+		FRA_defend_church2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_defend_church
+			allowed = { always = yes }
+			picture = CAN_church_idea
+			modifier = {
+				political_power_cost = -0.1
+				stability_weekly = 0.001
+				war_support_weekly = 0.001
+				weekly_manpower = 1000
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				planning_speed = 0.2
+				max_planning = 0.2
+				experience_loss_factor = -0.2
+				resistance_target = -0.2
+				totalist_drift = 0.02
+				radical_socialist_drift = 0.01
+				authoritarian_democrat_drift = 0.02
+				paternal_autocrat_drift = 0.02
+				social_conservative_drift = 0.05
+				national_populist_drift = 0.05
+			}
+		}
+		FRA_defend_church = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = CAN_church_idea
+			modifier = {
+				political_power_cost = -0.1
+				stability_weekly = 0.001
+				war_support_weekly = 0.001
+				weekly_manpower = 1000
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+				totalist_drift = 0.02
+				radical_socialist_drift = 0.01
+				authoritarian_democrat_drift = 0.02
+				paternal_autocrat_drift = 0.02
+				social_conservative = 0.05
+				national_populist_drift = 0.05
+			}
+		}
+		FRA_legacy_of_proclamation_paysan3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_legacy_of_proclamation_paysan
+			allowed = { always = yes }
+			picture = hamiltonian_constitution
+			modifier = {
+				global_building_slots_factor = 0.25
+				production_factory_start_efficiency_factor = 0.25
+				production_factory_max_efficiency_factor = 0.25
+				production_factory_efficiency_gain_factor = 0.25
+				line_change_production_efficiency_factor = 0.25
+				industrial_capacity_factory = 0.25
+				production_speed_buildings_factor = 0.25
+				local_resources_factor = 0.25
+			}
+		}
+		FRA_legacy_of_proclamation_paysan2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_legacy_of_proclamation_paysan
+			allowed = { always = yes }
+			picture = hamiltonian_constitution
+			modifier = {
+				global_building_slots_factor = 0.2
+				production_factory_start_efficiency_factor = 0.2
+				production_factory_max_efficiency_factor = 0.2
+				production_factory_efficiency_gain_factor = 0.2
+				line_change_production_efficiency_factor = 0.2
+				industrial_capacity_factory = 0.2
+				production_speed_buildings_factor = 0.2
+			}
+		}
+		FRA_legacy_of_proclamation_paysan = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = hamiltonian_constitution
+			modifier = {
+				global_building_slots_factor = 0.2
+				production_factory_start_efficiency_factor = 0.2
+				production_factory_max_efficiency_factor = 0.2
+				production_factory_efficiency_gain_factor = 0.2
+
+			}
+		}
+		FRA_cgt_support = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = generic_syndicalist_revolution
+			modifier = {
+				political_power_cost = -0.1
+				war_support_factor = 0.1
+				planning_speed = 0.15
+				max_planning = 0.1
+				syndicalist_drift = 0.05
+				production_factory_start_efficiency_factor = 0.15
+				dig_in_speed_factor = 0.15
+				max_dig_in_factor = 0.15
+				army_attack_speed_factor = 0.1
+			}
+		}
+		FRA_sfio_support = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = MEX_mexican_labourism_idea
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_stability_factor = 0.1
+				party_popularity_stability_factor = 0.1
+				radical_socialist_drift = 0.05
+				social_democrat_drift = 0.05
+				production_factory_max_efficiency_factor = 0.15
+				conscription = 0.02
+				conscription_factor = 0.2
+				army_speed_factor = 0.1
+			}
+		}
+		FRA_revitalize_agrian_culture = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = CEA_synd_culture_idea
+			modifier = {
+				supply_consumption_factor = -0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				no_supply_grace = 24
+				supply_node_range = 0.15
+				research_speed_factor = 0.1
+			}
+		}
+		FRA_enpower_cooperatives3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = "FRA_enpower_cooperatives"
+			allowed = { always = yes }
+			picture = KUB_cooperatives
+			modifier = {
+				global_building_slots_factor = 0.2
+				global_building_slots = 2
+				production_speed_buildings_factor = 0.2
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				consumer_goods_expected_value = -0.15
+				consumer_goods_factor = -0.15
+				local_resources_factor = 0.2
+				monthly_population = 0.5
+			}
+		}
+		FRA_enpower_cooperatives2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = "FRA_enpower_cooperatives"
+			allowed = { always = yes }
+			picture = KUB_cooperatives
+			modifier = {
+				global_building_slots_factor = 0.1
+				global_building_slots = 1
+				production_speed_buildings_factor = 0.2
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+
+			}
+		}
+		FRA_enpower_cooperatives = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = KUB_cooperatives
+			modifier = {
+				global_building_slots_factor = 0.1
+				global_building_slots = 1
+				production_speed_buildings_factor = 0.2
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				
+			}
+		}
+		FRA_comites_de_action_defence_paysan = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = UKR_peasant_idea
+			modifier = {
+				conscription = 0.03
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				experience_loss_factor = -0.15
+				command_power_gain = 0.1
+				max_command_power = 200
+				command_power_gain_mult = 0.15
+				max_command_power_mult = 0.15
+				attrition = -0.1
+				army_strength_factor = 0.1
+			}
+		}
+		FRA_encourage_collectivization2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_encourage_collectivization
+			allowed = { always = yes }
+			picture = SOV_workers
+			modifier = {
+				line_change_production_efficiency_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				global_building_slots = 2
+				production_speed_buildings_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+			}
+		}
+		FRA_encourage_collectivization = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = SOV_workers
+			modifier = {
+				line_change_production_efficiency_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				global_building_slots = 1
+				
+			}
+		}
+		FRA_establish_demo_cent = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = BBR_all_for_the_party_idea
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				party_popularity_stability_factor = 0.1
+				offensive_war_stability_factor = 0.1
+				defensive_war_stability_factor = 0.1
+				totalist_drift = 0.05
+				research_speed_factor = 0.1
+			}
+		}
+		FRA_balanced_development = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = NFL_balanced_budget_idea
+			modifier = {
+				conscription = 0.02
+				conscription_factor = 0.2
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				industrial_capacity_factory = 0.1
+				totalist_drift = 0.05
+				syndicalist = 0.01
+				radical_socialist_drift = 0.02
+				social_democrat_drift = 0.02
+			}
+		}
+		FRA_agrian_cartel3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_agrian_cartel
+			allowed = { always = yes }
+			picture = farmer_labor_alliance
+			modifier = {
+				monthly_population = 0.5
+				global_building_slots = 1
+				supply_consumption_factor = -0.1
+				local_resources_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.15
+				line_change_production_efficiency_factor = 0.12
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.15
+				production_speed_buildings_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.12
+				production_factory_efficiency_gain_factor = 0.12
+			}
+		}
+		FRA_agrian_cartel2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			name = FRA_agrian_cartel
+			allowed = { always = yes }
+			picture = farmer_labor_alliance
+			modifier = {
+				monthly_population = 0.5
+				global_building_slots = 1
+				supply_consumption_factor = -0.1
+				local_resources_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.15
+				line_change_production_efficiency_factor = 0.12
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.15
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		FRA_agrian_cartel = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_union_loyalty2"}
+			allowed = { always = yes }
+			picture = farmer_labor_alliance
+			modifier = {
+				monthly_population = 0.5
+				global_building_slots = 1
+				supply_consumption_factor = -0.1
+				local_resources_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.15
+			}
+		}
+		FRA_natjac_support2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			name = FRA_natjac_support
+			allowed = { always = yes }
+			picture = FRA_rev_idea
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				conscription_factor = 0.1
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+				army_org_Factor = 0.1
+				no_supply_grace = 24
+				org_loss_when_moving = -0.1
+				breakthrough_factor = 0.1
+				combat_width_factor = -0.05
+			}
+		}
+		FRA_natjac_support = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = FRA_rev_idea
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				conscription_factor = 0.1
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+
+			}
+		}
+		FRA_compensation_farmer = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = give_money
+			modifier = {
+				political_power_cost = 0.1
+				consumer_goods_expected_value = 0.2
+				repair_speed_factor = 0.5
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.15
+			}
+		}
+		FRA_no_experience = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = CMR_clueless_socialism_idea
+			modifier = {
+				stability_weekly = -0.007
+				war_support_weekly = -0.007
+				political_power_gain = -0.1
+			}
+		}
+		FRA_agrians = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = NFA_agrarian_paternalism
+			modifier = {
+				party_popularity_stability_factor = 0.15
+				political_power_gain = 0.1
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				global_building_slots_factor = 0.1
+			}
+		}
+		FRA_agrians2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = NFA_agrarian_paternalism
+			modifier = {
+				party_popularity_stability_factor = 0.15
+				political_power_gain = 0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				global_building_slots_factor = 0.2
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				army_speed_factor = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		FRA_social_catholic_enlightment = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = KIV_social_christian_capitalism_idea
+			modifier = {
+				conscription = 0.03
+				conscription_factor = 0.03
+				line_change_production_efficiency_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				consumer_goods_expected_value = -0.15
+				consumer_goods_factor = -0.15
+				mobilization_speed = 0.3
+				social_conservative_drift = 0.02
+				social_democrat_drift = 0.05
+			}
+		}
+		FRA_ally_millitary = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = BAN_gray_army_mobilize
+			modifier = {
+				modifier_army_sub_unit_infantry_attack_factor = 0.1
+				modifier_army_sub_unit_infantry_defence_factor = 0.1
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_speed_factor = 0.1
+			}
+		}
+		FRA_land_and_fatherland = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = UKR_polish_landowners
+			modifier = {
+				global_building_slots_factor = 0.15
+				production_speed_buildings_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				global_building_slots = 2
+			}
+		}
+		FRA_agrian_group3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			name = FRA_agrian_group
+			allowed = { always = yes }
+			picture = agricultural_committee
+			modifier = {
+				local_resources_factor = 0.2
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.15
+				research_speed_factor = 0.1
+				industrial_capacity_factory = 0.15
+				global_building_slots_factor = 0.15
+				production_speed_buildings_factor = 0.2
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				monthly_population = 0.5
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+
+			}
+		}
+		FRA_agrian_group2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			name = FRA_agrian_group
+			allowed = { always = yes }
+			picture = agricultural_committee
+			modifier = {
+				local_resources_factor = 0.2
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_infrastructure_factor = 0.1
+				research_speed_factor = 0.1
+				industrial_capacity_factory = 0.1
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				monthly_population = 0.5
+
+			}
+		}
+		FRA_agrian_group = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = agricultural_committee
+			modifier = {
+				local_resources_factor = 0.2
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_infrastructure_factor = 0.1
+				research_speed_factor = 0.1
+				industrial_capacity_factory = 0.1
+			}
+		}
+		FRA_economical_protectism = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = agricultural_collectivization
+			modifier = {
+				min_export = 0
+				consumer_goods_factor = -0.15
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				supply_consumption_factor = -0.1
+
+			}
+		}
+		FRA_destroy_urbanism = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = GAL_rural_society
+			modifier = {
+				global_building_slots_factor = 0.15
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				global_building_slots = 2
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				supply_consumption_factor = -0.15
+				no_supply_grace = 48
+				supply_node_range = 0.15
+			}
+		}
+		FRA_reform_the_parlament = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = KIV_constant_electoral_sucsess_idea
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				radical_socialist_drift = 0.05
+				totalist_drift = 0.05
+				command_power_gain = 0.1
+				max_command_power = 100
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+				required_garrison_factor = -0.25
+				production_lack_of_resource_penalty_factor = -0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+
+			}
+		}
+		FRA_peace_prosperity = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = TEX_blessed_are_peacebois
+			modifier = {
+				war_support_factor = -0.1
+				war_stability_factor = -0.1
+				defensive_war_stability_factor = 0.1
+				offensive_war_stability_factor = -0.1
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.2
+				industrial_capacity_dockyard = 0.2
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+
+			}
+		}
+		FRA_green_shirts2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			name = FRA_green_shirts
+			allowed = { always = yes }
+			picture = agro_industrial_army
+			modifier = {
+				monthly_population = 0.2
+				conscription = 0.02
+				mobilization_speed = 0.1
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				war_support_factor = 0.1
+				training_time_army_factor = -0.1
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				breakthrough_factor = 0.1
+				recon_factor = 0.1
+				land_reinforce_rate = 0.1
+				org_loss_at_low_org_factor = -0.1
+			}
+		}
+		FRA_green_shirts = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = agro_industrial_army
+			modifier = {
+				monthly_population = 0.2
+				conscription = 0.02
+				mobilization_speed = 0.1
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				war_support_factor = 0.1
+				training_time_army_factor = -0.1
+			}
+		}
+		FRA_declare_national_unity_government = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				party_popularity_stability_factor = 0.15
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				army_speed_factor = 0.1
+				planning_speed = 0.25
+				max_planning = 0.25
+				dig_in_speed_factor = 0.1
+				max_dig_in_factor = 0.1
+				totalist_drift = 0.05
+				syndicalist_drift = 0.05
+				radical_socialist_drift = 0.05
+				social_democrat_drift = 0.05
+				social_liberal_drift = 0.02
+				market_liberal_drift = 0.02
+				social_conservative_drift = 0.02
+				authoritarian_democrat_drift = 0.01
+				paternal_autocrat_drift = 0.01
+				national_populist_drift = 0.01
+			}
+			
+			picture = NFA_unity_gov
+		}
+		FRA_social_national_liberal_revolution = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				research_speed_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.15
+			}
+			
+			picture = BRG_Republican_Spirit
+		}
+		FRA_support_from_church = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.03
+				conscription_factor = 0.25
+				army_org_factor = 0.15
+				army_morale_factor = 0.15
+				monthly_population = 0.5
+
+			}
+			
+			picture = BRG_Christian_Unity
+		}
+		FRA_expand_intellgence_bureau = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				stability_weekly = 0.002
+				intel_network_gain_factor = 0.15
+				operative_slot = 4
+				compliance_growth = 0.2
+				resistance_target = -0.2
+				attrition = -0.1
+			}
+			
+			picture = CAN_allied_intelligence_sharing
+		}
+		FRA_united_against_radicalism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				party_popularity_stability_factor = 0.15
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				totalist_drift = 0.05
+				syndicalist_drift = 0.05
+				radical_socialist_drift = 0.05
+				social_democrat_drift = 0.05
+			}
+			
+			picture = NFA_unity_gov
+		}
+		FRA_force_ouviere = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				industrial_capacity_factory = 0.15
+				production_speed_arms_factory_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+			}
+			
+			picture = BBR_workers_market
+		}
+		FRA_moralism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_weekly = 0.01
+				war_support_weekly = 0.01
+				social_democrat_drift = 0.05
+				social_conservative_drift = 0.02
+			}
+			
+			picture = NFA_social_catholic
+		}
+		FRA_agriculture_family_youth = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				supply_consumption_factor = -0.15
+				global_building_slots_factor = 0.15
+				monthly_population = 0.75
+				conscription = 0.04
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+			}
+			
+			picture = generic_catholic_corporatism_spirit
+		}
+		FRA_new_social_order3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				party_popularity_stability_factor = 0.2
+				local_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				defensive_war_stability_factor = 0.2
+				offensive_war_stability_factor = 0.2
+				research_speed_factor = 0.1
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+			}
+			
+			picture = generic_totalist_revolution
+		}
+		FRA_new_social_order2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				party_popularity_stability_factor = 0.2
+				local_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+
+			}
+			
+			picture = generic_totalist_revolution
+		}
+		FRA_new_social_order = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				party_popularity_stability_factor = 0.2
+				local_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+
+			}
+			
+			picture = generic_totalist_revolution
+		}
+		FRA_revolutionary_extremism4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.04
+				conscription_factor =  0.4
+				weekly_manpower = 1000
+				monthly_population = 0.5
+				mobilization_speed = 0.2
+				attrition = -0.1
+				army_infantry_attack_factor = 0.15
+				org_loss_at_low_org_factor = -0.15
+				dig_in_speed_factor = 0.1
+				max_dig_in_factor = 0.15
+				army_strength_factor = 0.1
+				army_infantry_defence_factor = 0.15
+				experience_loss_factor = -0.1
+				command_power_gain = 0.1
+				max_command_power = 150
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+				training_time_army_factor = -0.1
+				minimum_training_level = -0.1
+			}
+			
+			picture = revolutionary_guards
+		}
+		FRA_revolutionary_extremism3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.04
+				conscription_factor =  0.4
+				weekly_manpower = 1000
+				monthly_population = 0.5
+				mobilization_speed = 0.2
+				attrition = -0.1
+				army_infantry_attack_factor = 0.15
+				org_loss_at_low_org_factor = -0.15
+				dig_in_speed_factor = 0.1
+				max_dig_in_factor = 0.15
+				army_strength_factor = 0.1
+				army_infantry_defence_factor = 0.15
+				experience_loss_factor = -0.1
+			}
+			
+			picture = revolutionary_guards
+		}
+		FRA_revolutionary_extremism2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.04
+				conscription_factor =  0.4
+				weekly_manpower = 1000
+				monthly_population = 0.5
+				mobilization_speed = 0.2
+				attrition = -0.1
+				army_infantry_attack_factor = 0.15
+				org_loss_at_low_org_factor = -0.15
+			}
+			
+			picture = revolutionary_guards
+		}
+		FRA_revolutionary_extremism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.02
+				conscription_factor =  0.2
+				weekly_manpower = 1000
+			}
+			
+			picture = revolutionary_guards
+		}
+		FRA_futurism4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				stability_weekly = 0.005
+				war_support_factor = 0.1
+				war_support_weekly = 0.005
+				radical_socialist_drift = 0.05
+				army_speed_factor = 0.15
+				army_org_factor = 0.15
+				army_morale_factor = 0.15
+				drift_defence_factor = 1
+				justify_war_goal_time = -0.5
+				weekly_casualties_war_support = 0.005
+				surrender_limit = 0.1
+				required_garrison_factor = -0.1
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_attack_speed_factor = 0.1
+				industrial_capacity_factory = 0.2
+
+			}
+			equipment_bonus = {
+				motorized_equipment  = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				armor = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+
+			picture = SOV_social_futurism
+		}
+		FRA_futurism3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				stability_weekly = 0.005
+				war_support_factor = 0.1
+				war_support_weekly = 0.005
+				radical_socialist_drift = 0.05
+				army_speed_factor = 0.15
+				army_org_factor = 0.15
+				army_morale_factor = 0.15
+				drift_defence_factor = 1
+				justify_war_goal_time = -0.5
+				weekly_casualties_war_support = 0.005
+				surrender_limit = 0.1
+				required_garrison_factor = -0.1
+			}
+			equipment_bonus = {
+				motorized_equipment  = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				armor = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+
+			picture = SOV_social_futurism
+		}
+		FRA_futurism2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				stability_weekly = 0.005
+				war_support_factor = 0.1
+				war_support_weekly = 0.005
+				radical_socialist_drift = 0.05
+				army_speed_factor = 0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+			}
+			equipment_bonus = {
+				motorized_equipment  = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				armor = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+
+			picture = SOV_social_futurism
+		}
+		FRA_futurism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				stability_weekly = 0.005
+				war_support_factor = 0.1
+				war_support_weekly = 0.005
+				radical_socialist_drift = 0.05
+			}
+			
+			picture = SOV_social_futurism
+		}
+		FRA_intervene_economics = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				industrial_capacity_factory = 0.15
+				supply_consumption_factor = -0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				research_speed_factor = 0.2
+				local_resources_factor = 0.1
+				production_lack_of_resource_penalty_factor = -0.1
+			}
+			equipment_bonus = {
+				infantry_equipment  = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				} 
+				armor = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		
+			picture = GRU_SOCIALIST_MARKET_ECONOMICS
+		}
+		FRA_union_of_socialist_party = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				party_popularity_stability_factor = 0.2
+				conscription_factor = 0.2
+				conscription = 0.02
+				command_power_gain = 0.15
+				max_command_power = 150
+				command_power_gain_mult = 0.15
+				max_command_power_mult = 0.15
+				radical_socialist_drift = 0.05
+				social_democrat_drift = 0.05
+			}
+			picture = medicare
+		}
+		FRA_medical_care = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_cost = -0.15
+				war_support_factor =  0.1
+				global_building_slots_factor = 0.15
+				production_speed_buildings_factor = 0.15
+				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+			}
+			picture = medicare
+		}
+		FRA_pauls_agrianism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_cost = -0.15
+				war_support_factor =  0.1
+				global_building_slots_factor = 0.15
+				production_speed_buildings_factor = 0.15
+				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+			}
+			picture = agricultural_revolution
+		}
+		FRA_edgars_orthodoxism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				production_factory_start_efficiency_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				line_change_production_efficiency_factor = 0.15
+			}
+			picture = ALB_vanguard_reborn_leninism
+		}
+		FRA_transhumanism6 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 超人类主义
+			modifier = {
+				military_leader_cost_factor = -0.50 
+				army_leader_start_level = 3
+				acclimatization_hot_climate_gain_factor = 0.5 
+				acclimatization_cold_climate_gain_factor = 0.5 
+				experience_gain_army = 0.05
+				experience_loss_factor = -0.3
+				required_garrison_factor = -0.1
+				attrition = -0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.15
+				org_loss_when_moving = -0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				org_loss_at_low_org_factor = -0.1
+				army_attack_speed_factor = 0.15
+				monthly_population = 0.5
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				equipment_capture_factor = 0.1
+				winter_attrition_factor = -0.2
+				heat_attrition_factor = -0.2
+				terrain_penalty_reduction = -0.2
+				supply_consumption_factor = -0.2
+				no_supply_grace = 96
+				army_speed_factor = 0.2
+				max_dig_in_factor = 0.15
+				dig_in_speed_factor = 0.1
+				research_speed_factor = 0.25
+				local_resources_factor = 0.2
+				production_lack_of_resource_penalty_factor = -0.1
+				consumer_goods_expected_value = -0.1
+			}
+			picture = CSA_technocratic_new_deal
+		
+		}
+		FRA_transhumanism5 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 超人类主义
+			modifier = {
+				military_leader_cost_factor = -0.50 
+				army_leader_start_level = 3
+				acclimatization_hot_climate_gain_factor = 0.5 
+				acclimatization_cold_climate_gain_factor = 0.5 
+				experience_gain_army = 0.05
+				experience_loss_factor = -0.3
+				required_garrison_factor = -0.1
+				attrition = -0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.15
+				org_loss_when_moving = -0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				org_loss_at_low_org_factor = -0.1
+				army_attack_speed_factor = 0.15
+				monthly_population = 0.5
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				equipment_capture_factor = 0.1
+				winter_attrition_factor = -0.2
+				heat_attrition_factor = -0.2
+				terrain_penalty_reduction = -0.2
+				supply_consumption_factor = -0.2
+				no_supply_grace = 96
+				army_speed_factor = 0.2
+				max_dig_in_factor = 0.15
+				dig_in_speed_factor = 0.1
+				
+			}
+			picture = CSA_technocratic_new_deal
+		}
+		FRA_transhumanism4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 超人类主义
+			modifier = {
+				military_leader_cost_factor = -0.50 
+				army_leader_start_level = 3
+				acclimatization_hot_climate_gain_factor = 0.5 
+				acclimatization_cold_climate_gain_factor = 0.5 
+				experience_gain_army = 0.05
+				experience_loss_factor = -0.3
+				required_garrison_factor = -0.1
+				attrition = -0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.15
+				org_loss_when_moving = -0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				org_loss_at_low_org_factor = -0.1
+				army_attack_speed_factor = 0.15
+				monthly_population = 0.5
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				equipment_capture_factor = 0.1
+				winter_attrition_factor = -0.2
+				heat_attrition_factor = -0.2
+				terrain_penalty_reduction = -0.2
+				supply_consumption_factor = -0.2
+				no_supply_grace = 96
+
+			}
+			picture = CSA_technocratic_new_deal
+		}
+		FRA_transhumanism3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 超人类主义
+			modifier = {
+				military_leader_cost_factor = -0.50 
+				army_leader_start_level = 3
+				acclimatization_hot_climate_gain_factor = 0.5 
+				acclimatization_cold_climate_gain_factor = 0.5 
+				experience_gain_army = 0.05
+				experience_loss_factor = -0.2
+				required_garrison_factor = -0.1
+				attrition = -0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.15
+				org_loss_when_moving = -0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				org_loss_at_low_org_factor = -0.1
+				army_attack_speed_factor = 0.15
+				monthly_population = 0.5
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				equipment_capture_factor = 0.1
+			}
+			picture = CSA_technocratic_new_deal
+		}
+		FRA_transhumanism3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 超人类主义
+			modifier = {
+				military_leader_cost_factor = -0.50 
+				army_leader_start_level = 3
+				acclimatization_hot_climate_gain_factor = 0.5 
+				acclimatization_cold_climate_gain_factor = 0.5 
+				experience_gain_army = 0.05
+				experience_loss_factor = -0.1
+				required_garrison_factor = -0.1
+				attrition = -0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.15
+				org_loss_when_moving = -0.15
+				monthly_population = 0.5
+				production_speed_arms_factory_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				equipment_capture_factor = 0.1
+			}
+			picture = CSA_technocratic_new_deal
+		}
+		FRA_transhumanism2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 超人类主义
+			modifier = {
+				military_leader_cost_factor = -0.50 
+				army_leader_start_level = 3
+				acclimatization_hot_climate_gain_factor = 0.5 
+				acclimatization_cold_climate_gain_factor = 0.5 
+				experience_gain_army = 0.05
+				experience_loss_factor = -0.1
+				required_garrison_factor = -0.1
+				attrition = -0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.15
+				org_loss_when_moving = -0.15
+			}
+			picture = CSA_technocratic_new_deal
+		}
+		FRA_transhumanism_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 超人类主义
+			modifier = {
+				military_leader_cost_factor = -0.50 
+				army_leader_start_level = 3
+				acclimatization_hot_climate_gain_factor = 0.5 
+				acclimatization_cold_climate_gain_factor = 0.5 
+				experience_gain_army = 0.05
+				experience_loss_factor = -0.1
+			}
+			picture = CSA_technocratic_new_deal
+		}
+		FRA_COST = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = COST
+			modifier = {
+				political_power_factor = 0.15
+				stability_weekly = 0.001
+				war_support_weekly = 0.001
+				totalist_drift = 0.05
+			}
+			picture = dialectical_science
+		}
+		FRA_era_of_prosper = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				non_core_manpower = 0.5
+				monthly_population = 0.5
+				mobilization_speed = 0.1
+				stability_weekly = 0.001
+			}
+			picture = social_capitalism_3
+		}
+		FRA_rebuild_union_system2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = FRA_rebuild_union_system
+			modifier = {
+				line_change_production_efficiency_factor = 0.15
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				
+			}
+			picture = GER_socdem_unions
+		}
+		FRA_rebuild_union_system = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				
+			}
+			picture = GER_socdem_unions
+		}
+		FRA_new_monied_system2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = FRA_new_monied_system
+			modifier = {
+				
+				global_building_slots_factor = 0.1
+				global_building_slots = 1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				consumer_goods_expected_value = -0.25
+				consumer_goods_factor = -0.25
+				supply_consumption_factor = -0.1
+				supply_node_range = 0.15
+			}
+			picture = COR_progressive_capitalist_economics
+		}
+		FRA_new_monied_system = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				
+				global_building_slots_factor = 0.05
+				production_speed_buildings_factor = 0.05
+				production_speed_arms_factory_factor = 0.05
+				production_speed_industrial_complex_factor = 0.05
+
+			}
+			picture = COR_progressive_capitalist_economics
+		}
+		FRA_new_state2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 新国家
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				social_democrat_drift = 0.05
+				radical_socialist_drift = 0.02
+				conscription = 0.02
+				conscription_factor = 0.2
+				war_stability_factor = 0.2
+				compliance_growth = 0.25
+				required_garrison_factor = -0.1
+				resistance_target = -0.15
+			}
+			picture = state_economy
+		}
+		FRA_new_state = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 新国家
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				social_democrat_drift = 0.05
+				conscription = 0.02
+				conscription_factor = 0.2
+
+			}
+			picture = state_economy
+		}
+		FRA_perfect_system = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+				compliance_growth = 0.15
+			}
+			picture = referendum_voting
+		}
+		FRA_order_strong_ration = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				experience_loss_factor = -0.15
+				monthly_population = 0.1
+				weekly_manpower = 100
+				conscription = 0.025
+				conscription_factor = 0.25
+				army_org_factor = 0.15
+				army_morale_factor = 0.15
+				org_loss_when_moving = 0.15
+				supply_consumption_factor = -0.15
+				planning_speed = 0.25
+				max_planning = 0.25
+				breakthrough_factor = 0.1
+			}
+			picture = ALB_renewed_vision_albania
+		}
+		FRA_pure_race2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				experience_loss_factor = -0.15
+				monthly_population = 0.1
+				weekly_manpower = 100
+				conscription = 0.025
+				conscription_factor = 0.25
+				army_org_factor = 0.15
+				army_morale_factor = 0.15
+				org_loss_when_moving = 0.15
+
+			}
+			picture = ZAM_segregation_idea
+		}
+		FRA_pure_race = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				experience_loss_factor = -0.15
+				monthly_population = 0.1
+				weekly_manpower = 100
+				conscription = 0.015
+				conscription_factor = 0.15
+			}
+			picture = ZAM_segregation_idea
+		}
+		FRA_geometry_hyigene_purity = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				totalist_drift = 0.05
+				research_speed_factor = 0.15
+				local_resources_factor = 0.15
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				global_building_slots_factor = 0.15
+				line_change_production_efficiency_factor = 0.07
+				industrial_capacity_factory = 0.07
+				industrial_capacity_dockyard = 0.07
+				production_factory_start_efficiency_factor = 0.12
+				production_factory_max_efficiency_factor = 0.12
+				production_factory_efficiency_gain_factor = 0.12
+
+			}
+			picture = authority_caesar
+		}
+		FRA_pure_order2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				totalist_drift = 0.05
+				research_speed_factor = 0.15
+				local_resources_factor = 0.15
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				global_building_slots_factor = 0.15
+
+			}
+			picture = NFA_moral_order
+		}
+		FRA_pure_order = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_gain = 0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				totalist_drift = 0.05
+				research_speed_factor = 0.15
+				local_resources_factor = 0.15
+			}
+			picture = NFA_moral_order
+		}
+		FRA_power_safety_honor = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				industrial_capacity_factory = 0.1
+				mobilization_speed = 0.1
+				compliance_growth = 0.25
+			}
+			picture = CSA_iron_brigades_rigged
+		}
+		FRA_machiaville_enlightment = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+				stability_factor = 0.1
+				war_stability_factor = 0.1
+			}
+			picture = CSA_pcc
+		}
+		FRA_manageism_system2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = FRA_manageism_system
+			modifier = {
+				production_factory_max_efficiency_factor = 0.2
+				production_factory_efficiency_gain_factor = 0.2
+				line_change_production_efficiency_factor = 0.2
+				production_factory_start_efficiency_factor = 0.2
+
+			}
+			picture = CSA_technocrat_council
+		}
+		FRA_manageism_system = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				production_factory_max_efficiency_factor = 0.2
+				production_factory_efficiency_gain_factor = 0.2
+			}
+			picture = CSA_technocrat_council
+		}
+		FRA_patriotic_socialism2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.02
+				conscription_factor = 0.25
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				supply_consumption_factor = -0.1
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				attrition = -0.1
+			}
+			picture = HOL_totalist_military
+		}
+		FRA_patriotic_socialism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.02
+				conscription_factor = 0.25
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				supply_consumption_factor = -0.1
+
+			}
+			picture = HOL_totalist_military
+		}
+		FRA_atlantic_totalism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_weekly = 0.001
+				war_support_weekly = 0.001
+				totalist_drift = 0.05
+				command_power_gain = 0.01
+				max_command_power = 150
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+
+			}
+			picture = generic_totalist_revolution
+		}
+		FRA_atlantic_totalism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_weekly = 0.001
+				war_support_weekly = 0.001
+				totalist_drift = 0.05
+				command_power_gain = 0.01
+				max_command_power = 150
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+
+			}
+			picture = generic_totalist_revolution
+		}
+		FRA_perfect_technate = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				war_stability_factor = 0.1
+				totalist_drift = 0.05
+				paternal_autocrat_drift = 0.02
+				conscription_factor = 0.2
+				required_garrison_factor = -0.1
+			}
+			picture = CSA_twenty_four_techno_hours
+		}
+		FRA_revitalize_car_industry = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			equipment_bonus = {
+				motorized_equipment  = {
+					build_cost_ic = -0.15
+					instant = yes
+				} 
+				mechanized_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				armor = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		
+			picture = BBR_patterson_motorization_spirit
+		}
+		FRA_Charte_du_travail = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				industrial_capacity_factory = 0.1
+				production_lack_of_resource_penalty_factor = -0.1
+				min_export = -0.1
+				repair_speed_factor = 0.1
+			}
+			picture = MAF_labour_charter
+		}
+		FRA_fordism2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 福特主义
+			modifier = {
+				line_change_production_efficiency_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				industrial_capacity_factory = 0.05
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+			}
+			picture = Oil_Oligarchy_1
+		}
+		FRA_fordism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 福特主义
+			modifier = {
+				line_change_production_efficiency_factor = 0.07
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.07
+			}
+			picture = Oil_Oligarchy_1
+		}
+		FRA_scottism2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 斯科特主义
+			modifier = {
+				global_building_slots = 1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				research_speed_factor = 0.15
+				local_resources_factor = 0.15
+				global_building_slots_factor = 0.1
+			}
+			picture = CSA_burnham_economic_policy
+		}
+		FRA_scottism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			name = 斯科特主义
+			modifier = {
+				global_building_slots = 1
+				production_speed_buildings_factor = 0.07
+				production_speed_arms_factory_factor = 0.12
+				production_speed_industrial_complex_factor = 0.12
+
+			}
+			picture = CSA_burnham_economic_policy
+		}
+		FRA_aryan_socialism = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				totalist_drift = 0.05
+				radical_socialist_drift = 0.03
+				supply_consumption_factor = -0.1
+				supply_node_range = 0.1
+				no_supply_grace = 24
+				production_speed_arms_factory_factor = 0.25
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				command_power_gain = 0.1
+				max_command_power = 150
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+				training_time_army_factor = -0.1
+				weekly_casualties_war_support = 0.005
+				attrition = -0.1
+			}
+			picture = NFA_emperors_legion
+		}
+		FRA_renaissence_of_france = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				totalist_drift = 0.05
+				radical_socialist_drift = 0.03
+				supply_consumption_factor = -0.1
+				supply_node_range = 0.1
+				no_supply_grace = 24
+			}
+			picture = NFA_emperors_legion
+		}
+		FRA_legionary_state = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.025
+				conscription_factor = 0.25
+				combat_width_factor = -0.1
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.15
+				experience_gain_army_factor = 0.02
+				experience_loss_factor = -0.15
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_when_moving = -0.1
+				breakthrough_factor = 0.1
+				recon_factor = 0.1
+				land_reinforce_rate = 0.05
+				army_speed_factor = 0.1
+				army_attack_speed_factor = 0.1
+
+			}
+			picture = BRG_Legionary_Struggle
+		}
+		FRA_reestablish_templar = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.025
+				conscription_factor = 0.25
+				combat_width_factor = -0.1
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.15
+				experience_gain_army_factor = 0.02
+				experience_loss_factor = -0.15
+
+			}
+			picture = BRG_Legionary_Struggle
+		}
+		FRA_christian_spirit = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_gain = 0.1
+				stability_weekly = 0.001
+				compliance_growth = 0.1
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+			}
+			picture = BRG_Christian_Unity
+		}
+		FRA_industral_democracy = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				armor = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		
+			picture = MON_central_industralization
+		}
+		FRA_duty_of_national_defence = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				conscription = 0.02
+				conscription_factor = 0.2
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				supply_node_range = 0.15
+				planning_speed = 0.25
+				max_planning = 0.25
+				experience_loss_factor = -0.25
+				army_org_factor = 0.15
+
+			}
+			picture = GRU_RED_GUARD
+		}
+		FRA_dream_of_sansimon2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				radical_socialist_drift = 0.05
+				totalist_drift = 0.02
+				social_democrat_drift = 0.02
+				social_liberal_drift = 0.01
+				paternal_autocrat_drift = 0.01
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				line_change_production_efficiency_factor = 0.1
+				global_building_slots_factor = 0.1
+				industrial_capacity_factory = 0.1
+
+			}
+			picture = NFA_empire_of_people
+		}
+		FRA_dream_of_sansimon = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				radical_socialist_drift = 0.05
+				totalist_drift = 0.02
+				social_democrat_drift = 0.02
+				social_liberal_drift = 0.01
+				paternal_autocrat_drift = 0.01
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+			
+			}
+			picture = NFA_empire_of_people
+		}
+		FRA_techno_committees = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				industrial_capacity_factory = 0.15
+				research_speed_factor = 0.25
+				global_building_slots = 1
+			}
+			picture = NFL_technocratic_ministry
+		}
+		FRA_BS = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				agency_upgrade_time = -0.1
+				operative_slot = 2
+				intel_network_gain_factor = 0.1
+				encryption = 0.1
+				decryption = 0.1
+				
+			}
+			picture = SIC_organized_crime_idea
+		}
+		FRA_new_order_of_humanity = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				army_attack_against_major_factor = 0.1
+				army_attack_against_minor_factor = 0.1
+				land_night_attack = 0.1
+				terrain_penalty_reduction = 0.1
+
+			}
+			picture = FRA_expansionism
+		}
+		FRA_hete_and_homo3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				totalist_drift = 0.05
+				justify_war_goal_time = -1
+				surrender_limit = 0.1
+				research_speed_factor = 0.1
+				training_time_factor = -0.1
+				max_training = -0.1
+				combat_width_factor = -0.05
+			}
+			picture = FRA_centralised_corporate
+		}
+		FRA_hete_and_homo2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				totalist_drift = 0.05
+				justify_war_goal_time = -1
+				surrender_limit = 0.1
+				research_speed_factor = 0.1
+			}
+			picture = FRA_centralised_corporate
+		}
+		FRA_hete_and_homo = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				totalist_drift = 0.05
+			}
+			picture = FRA_centralised_corporate
+		}
+		FRA_beauty_of_destruction4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				army_attack_factor = 0.25
+				army_defence_factor = -0.15
+				army_armor_attack_factor = 0.1
+				army_artillery_attack_factor = 0.1
+				army_infantry_attack_factor = 0.1
+				army_attack_speed_factor = 0.2
+				attrition = -0.1
+				breakthrough_factor = 0.1
+				air_cas_present_factor = 0.15
+				air_attack_factor = 0.15
+				air_cas_efficiency = 0.15
+				air_strategic_bomber_bombing_factor = 0.15
+				dig_in_speed_factor = -0.1
+				max_dig_in_factor = -0.1
+				recon_factor = 0.1
+				land_reinforce_rate = 0.05
+				initiative_factor = 0.05
+				army_strength_factor = -0.1
+				mobilization_speed = 0.1
+				weekly_casualties_war_support = 0.005
+				required_garrison_factor = -0.1
+				offensive_war_stability_factor = 0.1
+				pocket_penalty = -0.1
+
+			}
+			picture = FRA_dream_of_death
+		}
+		FRA_beauty_of_destruction3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				army_attack_factor = 0.25
+				army_defence_factor = -0.15
+				army_armor_attack_factor = 0.1
+				army_artillery_attack_factor = 0.1
+				army_infantry_attack_factor = 0.1
+				army_attack_speed_factor = 0.2
+				attrition = -0.1
+				breakthrough_factor = 0.1
+				air_cas_present_factor = 0.15
+				air_attack_factor = 0.15
+				air_cas_efficiency = 0.15
+				air_strategic_bomber_bombing_factor = 0.15
+				dig_in_speed_factor = -0.1
+				max_dig_in_factor = -0.1
+				recon_factor = 0.1
+				land_reinforce_rate = 0.05
+				initiative_factor = 0.05
+				army_strength_factor = -0.1
+			}
+			picture = FRA_dream_of_death
+		}
+		FRA_beauty_of_destruction2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				army_attack_factor = 0.1
+				attrition = -0.1
+				breakthrough_factor = 0.1
+				air_cas_present_factor = 0.15
+				air_attack_factor = 0.15
+				air_cas_efficiency = 0.15
+				air_strategic_bomber_bombing_factor = 0.15
+				dig_in_speed_factor = -0.1
+				max_dig_in_factor = -0.1
+				recon_factor = 0.1
+				land_reinforce_rate = 0.05
+				initiative_factor = 0.05
+
+			}
+			picture = FRA_dream_of_death
+		}
+		FRA_beauty_of_destruction = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				army_attack_factor = 0.1
+				attrition = -0.1
+				breakthrough_factor = 0.1
+
+			}
+			picture = FRA_dream_of_death
+		}
+		FRA_universal_economics4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				conversion_cost_civ_to_mil_factor = 0.1
+				conversion_cost_mil_to_civ_factor = 0.1
+				production_factory_max_efficiency_factor = 0.07
+				production_factory_efficiency_gain_factor = 0.07
+				production_factory_start_efficiency_factor = 0.07
+				line_change_production_efficiency_factor = 0.07
+				industrial_capacity_factory = 0.1
+				global_building_slots = 1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.1
+				monthly_population = 0.5
+				local_resources_factor = 0.1
+				supply_consumption_factor = -0.1
+				supply_node_range = 0.1
+			}
+			picture = FRA_trade_powerhouse
+		}
+		FRA_universal_economics3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				conversion_cost_civ_to_mil_factor = 0.1
+				conversion_cost_mil_to_civ_factor = 0.1
+				production_factory_max_efficiency_factor = 0.07
+				production_factory_efficiency_gain_factor = 0.07
+				production_factory_start_efficiency_factor = 0.07
+				line_change_production_efficiency_factor = 0.07
+				industrial_capacity_factory = 0.1
+				global_building_slots = 1
+				production_speed_arms_factory_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.1
+			}
+			picture = FRA_trade_powerhouse
+		}
+		FRA_universal_economics2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				conversion_cost_civ_to_mil_factor = 0.1
+				conversion_cost_mil_to_civ_factor = 0.1
+				production_factory_max_efficiency_factor = 0.07
+				production_factory_efficiency_gain_factor = 0.07
+				production_factory_start_efficiency_factor = 0.07
+				line_change_production_efficiency_factor = 0.07
+				industrial_capacity_factory = 0.1
+				global_building_slots = 1
+
+			}
+			picture = FRA_trade_powerhouse
+		}
+		FRA_universal_economics = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				conversion_cost_civ_to_mil_factor = 0.1
+				conversion_cost_mil_to_civ_factor = 0.1
+			}
+			picture = FRA_trade_powerhouse
+		}
+		FRA_society_acephale4 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				weekly_manpower = 1000
+				conscription = 0.02
+				conscription_factor = 0.2
+				org_loss_when_moving = -0.1
+				experience_loss_factor = -0.15
+				experience_gain_army_factor = 0.15
+				army_speed_factor = 0.1
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_at_low_org_factor = -0.1
+				command_power_gain = 0.1
+				max_command_power = 100
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+
+			}
+			picture = FRA_hedonistic_society
+		}
+		FRA_society_acephale3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				weekly_manpower = 1000
+				conscription = 0.02
+				conscription_factor = 0.2
+				org_loss_when_moving = -0.1
+				experience_loss_factor = -0.15
+				experience_gain_army_factor = 0.15
+				army_speed_factor = 0.1
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_at_low_org_factor = -0.1
+
+			}
+			picture = FRA_hedonistic_society
+		}
+		FRA_society_acephale2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				weekly_manpower = 1000
+				conscription = 0.02
+				conscription_factor = 0.2
+				org_loss_when_moving = -0.1
+				experience_loss_factor = -0.15
+				experience_gain_army_factor = 0.15
+				army_speed_factor = 0.1
+			}
+			picture = FRA_hedonistic_society
+		}
+		FRA_society_acephale = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				weekly_manpower = 500
+				conscription = 0.02
+				conscription_factor = 0.2
+			}
+			picture = FRA_hedonistic_society
+		}
+		###Sorelian###
+		FRA_last_chapter_of_myth = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				army_attack_against_major_factor = 0.15
+				army_defence_against_major_factor = 0.15
+				army_attack_against_minor_factor = 0.075
+				army_defence_against_minor_factor = 0.075
+			}
+			picture = LPD_global_freedom_idea
+		}
+		FRA_sorelian_nationalism_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				local_manpower = 0.03
+				war_support_weekly = 0.01
+				recruitable_population_factor = 0.02
+				surrender_limit = 0.03
+				army_core_attack_factor	= 0.01
+				party_popularity_stability_factor = 0.03
+				war_stability_factor = 0.05
+			}
+			picture = NFA_veterans
+		}
+		FRA_sorelian_nationalism_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_nationalism_1_idea"}
+			modifier = {
+				local_manpower = 0.05
+				war_support_weekly = 0.02
+				recruitable_population_factor = 0.03
+				surrender_limit = 0.05
+				army_core_attack_factor	= 0.02
+				party_popularity_stability_factor = 0.08
+				war_stability_factor = 0.1
+			}
+			picture = NFA_veterans
+		}
+		FRA_sorelian_command_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_command_1_idea"}
+			modifier = {
+				political_power_cost = -5
+				conversion_cost_civ_to_mil_factor = -0.05
+				max_command_power = 10
+				mobilization_speed = 0.05
+				political_power_gain = 0.05
+				command_power_gain = 0.01
+				stability_weekly = -0.01
+			}
+			picture = BBR_vanguard_party
+		}
+		FRA_sorelian_command_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_command_1_idea"}
+			modifier = {
+				political_power_cost = -10
+				conversion_cost_civ_to_mil_factor = -0.08
+				max_command_power = 15
+				mobilization_speed = 0.08
+				political_power_gain = 0.08
+				command_power_gain = 0.02
+			}
+			picture = BBR_vanguard_party
+		}
+		FRA_sorelian_command_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_command_3_idea"}
+			modifier = {
+				political_power_cost = -10
+				war_support_weekly = 0.01
+				local_manpower = 0.05
+				industrial_capacity_factory = 0.03
+				conversion_cost_civ_to_mil_factor = -0.1
+				production_speed_arms_factory_factor = 0.15
+				max_command_power = 35
+				mobilization_speed = 0.15
+				political_power_gain = 0.12
+				command_power_gain = 0.05
+			}
+			picture = BBR_vanguard_party
+		}
+		FRA_sorelian_command_4_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_command_4_idea"}
+			modifier = {
+				political_power_cost = -15
+				war_support_weekly = 0.02
+				local_manpower = 0.1
+				industrial_capacity_factory = 0.04
+				conversion_cost_civ_to_mil_factor = -0.15
+				production_speed_arms_factory_factor = 0.15
+				max_command_power = 50
+				mobilization_speed = 0.25
+				political_power_gain = 0.15
+				command_power_gain = 0.08
+			}
+			picture = BBR_vanguard_party
+		}
+		FRA_sorelian_productiveness_idea_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_productiveness_idea_1"}
+			modifier = {
+				conversion_cost_mil_to_civ_factor = -0.05
+				production_lack_of_resource_penalty_factor = 0.05
+				drift_defence_factor = -0.1
+				research_speed_factor = 0.02
+				industry_repair_factor = 0.05
+				local_resources_factor = 0.05
+				political_power_gain = 0.03
+				production_factory_start_efficiency_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.03
+				production_factory_max_efficiency_factor = 0.05
+				surrender_limit = -0.02
+			}
+			picture = national_ownership_2
+		}
+		FRA_sorelian_productiveness_idea_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_productiveness_idea_2"}
+			modifier = {
+				conversion_cost_mil_to_civ_factor = -0.05
+				production_lack_of_resource_penalty_factor = 0.03
+				drift_defence_factor = -0.1
+				research_speed_factor = 0.03
+				industry_repair_factor = 0.05
+				local_resources_factor = 0.05
+				political_power_gain = 0.03
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+			}
+			picture = national_ownership_2
+		}
+		FRA_sorelian_productiveness_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_productiveness_3_idea"}
+			modifier = {
+				conversion_cost_mil_to_civ_factor = -0.05
+				production_lack_of_resource_penalty_factor = 0.03
+				drift_defence_factor = -0.2
+				research_speed_factor = 0.04
+				industry_repair_factor = 0.08
+				local_resources_factor = 0.05
+				political_power_gain = 0.05
+				production_factory_max_efficiency_factor = 0.12
+				production_factory_efficiency_gain_factor = 0.05
+			}
+			picture = national_ownership_2
+		}
+		FRA_sorelian_warriors_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_warriors_1_idea"}
+			modifier = {
+				war_support_weekly = 0.01
+				recruitable_population = 0.04
+				experience_gain_army = 0.1
+				no_supply_grace	= 6
+				max_training = 0.1
+				attrition = -0.05
+				army_speed_factor = 0.05
+				breakthrough_factor	= 0.1
+			}
+			picture = NFA_native_pacification
+		}
+		FRA_sorelian_warriors_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_warriors_2_idea"}
+			modifier = {
+				war_support_weekly = 0.02
+				recruitable_population = 0.06
+				experience_gain_army = 0.1
+				no_supply_grace	= 12
+				pocket_penalty = -0.1
+				max_training = 0.1
+				attrition = -0.1
+				army_speed_factor = 0.1
+				breakthrough_factor	= 0.1
+			}
+			picture = NFA_native_pacification
+		}
+		FRA_sorelian_warriors_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_warriors_3_idea"}
+			modifier = {
+				war_support_weekly = 0.03
+				recruitable_population = 0.08
+				experience_gain_army = 0.1
+				no_supply_grace	= 14
+				pocket_penalty = -0.1
+				max_training = 0.1
+				attrition = -0.1
+				army_speed_factor = 0.1
+				breakthrough_factor	= 0.1
+			}
+			picture = NFA_native_pacification
+		}
+		FRA_sorelian_expansion_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_expansion_1_idea"}
+			modifier = {
+				offensive_war_stability_factor = 0.1
+				military_leader_cost_factor	= -0.2
+				army_leader_start_attack_level = 1
+				justify_war_goal_time = -0.15
+				max_commander_army_size = 4
+				experience_gain_army_factor	= 0.1
+				political_power_gain = 0.05
+				recruitable_population = 0.01
+				promote_cost_factor = -0.3
+			}
+			picture = generic_ultranationalism
+		}
+		FRA_sorelian_expansion_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_expansion_2_idea"}
+			modifier = {
+				offensive_war_stability_factor = 0.2
+				military_leader_cost_factor	= -0.3
+				army_leader_start_attack_level = 1
+				justify_war_goal_time = -0.5
+				max_commander_army_size = 5
+				experience_gain_army_factor	= 0.2
+				political_power_gain = 0.08
+				recruitable_population = 0.03
+				promote_cost_factor = -0.3
+				naval_invasion_prep_speed = -0.2
+				production_speed_dockyard_factor = 0.03
+			}
+			picture = generic_ultranationalism
+		}
+		FRA_sorelian_expansion_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_sorelian_expansion_3_idea"}
+			modifier = {
+				offensive_war_stability_factor = 0.4
+				military_leader_cost_factor	= -0.4
+				army_leader_start_attack_level = 1
+				justify_war_goal_time = -0.8
+				max_commander_army_size = 6
+				experience_gain_army_factor	= 0.3
+				political_power_gain = 0.1
+				recruitable_population = 0.05
+				promote_cost_factor = -0.4
+				naval_invasion_prep_speed = -0.3
+				production_speed_dockyard_factor = 0.08
+			}
+			picture = generic_ultranationalism
+		}
+		
+		###Jacobins###
+		FRA_caretaker_government = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = american_guildism
+			modifier = {
+				political_power_cost = -0.1
+				command_power_gain = 0.1
+				max_command_power = 100
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+				attrition = -0.1
+				conscription = 0.015
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				global_building_slots = 1
+				industrial_capacity_factory = 0.1
+			}
+			
+		
+		}
+		FRA_republican_schooling = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = educational_spending
+			modifier = {
+				research_speed_factor = 0.25
+			}
+			research_bonus = {
+				armor = 0.1
+				electronics = 0.1
+				construction_tech = 0.1
+				excavation_tech = 0.1
+				industry = 0.1
+				infantry_weapons = 0.1
+				support_tech = 0.1
+				land_doctrine = 0.1
+				motorized_equipment = 0.1		
+				artillery = 0.1
+
+			}
+		
+		}
+		FRA_finacial_reform3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = give_money
+			modifier = {
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_factory_start_efficiency_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_speed_buildings_factor = 0.15
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		
+		}
+		FRA_finacial_reform2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = give_money
+			modifier = {
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_factory_start_efficiency_factor = 0.03
+				line_change_production_efficiency_factor = 0.03
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+
+			}
+		}
+		FRA_finacial_reform = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = give_money
+			modifier = {
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_factory_start_efficiency_factor = -0.1
+				line_change_production_efficiency_factor = -0.1
+
+			}
+		}
+		FRA_SFIO_hegemony3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = MEX_social_democracy_idea
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_stability_factor = 0.1
+				war_support_factor = 0.1
+				required_garrison_factor = -0.1
+				conscription = 0.02
+				conscription_factor = 0.2
+				party_popularity_stability_factor = 0.1
+				equipment_capture_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.1
+				supply_node_range = 0.1
+				conversion_cost_civ_to_mil_factor = -0.15
+				conversion_cost_mil_to_civ_factor = -0.15
+				military_industrial_organization_policy_cost = -0.1
+				military_industrial_organization_funds_gain = 0.1
+				no_supply_grace = 24
+
+			}
+		}
+		FRA_SFIO_hegemony2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = MEX_social_democracy_idea
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_stability_factor = 0.1
+				war_support_factor = 0.1
+				required_garrison_factor = -0.1
+				conscription = 0.01
+				conscription_factor = 0.1
+				party_popularity_stability_factor = 0.1
+				weekly_casualties_war_support = 0.005
+				equipment_capture_factor = 0.1
+				production_lack_of_resource_penalty_factor = -0.1
+				supply_node_range = 0.1
+			}
+		}
+		FRA_SFIO_hegemony = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = MEX_social_democracy_idea
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = 0.1
+				war_stability_factor = 0.1
+				war_support_factor = 0.1
+				required_garrison_factor = -0.1
+			}
+		}
+		FRA_emancipatory_education_idea = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = GRU_SPD_EDUCATION_GRANTS
+			modifier = {
+				command_power_gain = 0.1
+				max_command_power = 100
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+				training_time_army_factor = -0.1
+				mobilization_speed = 0.1
+			}
+		}
+		FRA_SFIO_labourism_3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = NEE_union_peace
+			modifier = {
+				consumer_goods_factor = -0.2
+				consumer_goods_expected_value = -0.2
+				monthly_population = 0.75
+				industrial_capacity_factory = 0.15
+				compliance_growth = 0.1
+				supply_consumption_factor = -0.15
+				global_building_slots = 1
+				stability_factor = 0.15
+				military_industrial_organization_funds_gain = 0.1
+				military_industrial_organization_research_bonus = 0.1
+			}
+		}
+		FRA_SFIO_labourism_2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = NEE_union_peace
+			modifier = {
+				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+				monthly_population = 0.5
+				industrial_capacity_factory = 0.1
+				compliance_growth = 0.1
+				supply_consumption_factor = -0.1
+				global_building_slots = 1
+				stability_factor = 0.1
+
+			}
+		}
+		FRA_SFIO_labourism = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = NEE_union_peace
+			modifier = {
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+				monthly_population = 0.5
+				industrial_capacity_factory = 0.05
+				compliance_growth = 0.1
+			}
+		}
+		FRA_universal_unionization_idea_3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = KIV_unionism_idea
+			modifier = {
+				production_speed_buildings_factor = 0.03
+				production_speed_arms_factory_factor = 0.12
+				production_speed_industrial_complex_factor = 0.12
+				global_building_slots_factor = 0.1
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				research_speed_factor = 0.1
+				local_resources_factor = 0.1
+				trade_opinion_factor = 0.25
+
+			}
+		}
+		FRA_universal_unionization_idea_2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = KIV_unionism_idea
+			modifier = {
+				production_speed_buildings_factor = 0.03
+				production_speed_arms_factory_factor = 0.12
+				production_speed_industrial_complex_factor = 0.12
+				global_building_slots_factor = 0.1
+				production_factory_start_efficiency_factor = 0.03
+				production_factory_max_efficiency_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.03
+				line_change_production_efficiency_factor = 0.03
+
+			}
+		}
+		FRA_universal_unionization_idea_1 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = KIV_unionism_idea
+			modifier = {
+				production_speed_buildings_factor = -0.1
+				production_speed_arms_factory_factor = 0.12
+				production_speed_industrial_complex_factor = 0.12
+				global_building_slots_factor = 0.05
+			}
+		}
+		FRA_sword_of_islam = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = NGR_at_islam
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_attack_speed_factor = 0.1
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+				army_speed_factor = 0.1
+
+			}
+		}
+		FRA_pan_islam_commitee = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = OTT_institutionalised_islam
+			modifier = {
+				weekly_manpower = 1000
+				non_core_manpower = 0.5
+				conscription = 0.025
+				conscription_factor = 0.25
+				compliance_growth = 0.25
+
+			}
+		}
+		FRA_spirtual_humanism = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = NEE_sci_fi
+			modifier = {
+				research_speed_factor = 0.25
+				local_resources_factor = 0.15
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+
+			}
+		}
+		FRA_islamic_france2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = TUR_golden_age_of_islam
+			modifier = {
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				command_power_gain = 0.1
+				max_command_power = 150
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				supply_consumption_factor = -0.1
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.1
+			
+			}
+		}
+		FRA_islamic_france = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = TUR_golden_age_of_islam
+			modifier = {
+				consumer_goods_expected_value = -0.1
+				consumer_goods_factor = -0.1
+				command_power_gain = 0.1
+				max_command_power = 150
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+			}
+		}
+		FRA_red_green_alliance = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = UK_politics_syn_idea
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = 0.1
+				war_stability_factor = 0.1
+				war_support_factor = 0.1
+				totalist_drift = 0.05
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+
+			}
+		}
+		FRA_bonds_of_friendship = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = BBR_socialist_civic_identity
+			modifier = {
+				send_volunteer_divisions_required = -0.1
+				opinion_gain_monthly_factor = 0.25
+				min_export = 0.1
+				trade_opinion_factor = 0.25
+				compliance_starting_value = 0.1
+				compliance_growth = 0.25
+			
+			}
+		}
+		FRA_automous_web_committe = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = BBR_top_down_autonomy
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.1
+				war_support_factor = 0.1
+				required_garrison_factor = -0.1
+				attrition = -0.1
+
+			}
+		}
+		FRA_embrace_ancom = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = anarcho_marxist_economy
+			modifier = {
+				production_speed_buildings_factor = 0.03
+				production_speed_arms_factory_factor = 0.03
+				production_speed_industrial_complex_factor = 0.03
+				research_speed_factor = 0.05
+				political_power_gain = 0.15
+			}
+		}
+		FRA_legacy_of_upa = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = UKR_peasant_idea
+			modifier = {
+				org_loss_at_low_org_factor = -0.1
+				army_attack_speed_factor = 0.1
+				mobilization_speed = 0.25
+				army_speed_factor = 0.1
+				experience_loss_factor = -0.1
+			}
+		}
+		FRA_platform_anarchism4 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = SOV_communes
+			modifier = {
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_when_moving = -0.1
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				recon_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = -0.03
+				production_speed_arms_factory_factor = -0.03
+				production_speed_industrial_complex_factor = -0.03
+				war_support_weekly = 0.02
+				breakthrough_factor = 0.05
+				conscription = 0.015
+
+			}
+		}
+		FRA_platform_anarchism3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = SOV_communes
+			modifier = {
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_when_moving = -0.1
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				recon_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = -0.1
+				production_speed_arms_factory_factor = -0.1
+				production_speed_industrial_complex_factor = -0.1
+
+			}
+		}
+		FRA_platform_anarchism2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = SOV_communes
+			modifier = {
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_when_moving = -0.1
+				production_factory_max_efficiency_factor = -0.05
+				production_factory_efficiency_gain_factor = -0.05
+				production_factory_start_efficiency_factor = -0.05
+				recon_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.05
+
+			}
+		}
+		FRA_platform_anarchism = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = SOV_communes
+			modifier = {
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				org_loss_when_moving = -0.1
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_start_efficiency_factor = -0.1
+				recon_factor = 0.05
+			}
+		}
+		FRA_pursue_autarky = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = generic_autarky
+			modifier = {
+				min_export = -0.1
+				conscription_factor = 0.2
+				production_speed_bunker_factor = 0.2
+				production_speed_infrastructure_factor = 0.2
+
+			}
+		}
+		FRA_economic_rationalization = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = generic_autarky
+			modifier = {
+				min_export = -0.1
+				conscription_factor = 0.2
+				production_speed_bunker_factor = 0.2
+				production_speed_infrastructure_factor = 0.2
+				supply_consumption_factor = -0.1
+				production_factory_max_efficiency_factor = 0.04
+				production_factory_efficiency_gain_factor = 0.04
+			}	
+		}
+		FRA_scientist_unions = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = new_sciences
+			modifier = {
+				research_speed_factor = 0.1
+				supply_node_range = 0.1
+				military_industrial_organization_research_bonus = 0.1
+				military_industrial_organization_funds_gain = 0.1
+				army_fuel_consumption_factor = -0.1
+			}
+		}
+		FRA_single_and_equal_pay = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = WHR_goods_vouchers_community
+			modifier = {
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+				production_factory_max_efficiency_factor = -0.02
+				production_factory_efficiency_gain_factor = -0.03
+				industrial_capacity_factory = 0.05
+				stability_factor = 0.1
+			}
+		}
+		FRA_push_decentralize = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = decentralized_planning
+			modifier = {
+				line_change_production_efficiency_factor = -0.02
+				industrial_capacity_factory = -0.03
+				production_speed_arms_factory_factor = 0.08
+				production_speed_industrial_complex_factor = 0.08
+				global_building_slots_factor = 0.1
+
+			}
+		}
+		FRA_push_decentralize2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = decentralized_planning
+			modifier = {
+				line_change_production_efficiency_factor = 0.02
+				industrial_capacity_factory = 0.03
+				production_speed_arms_factory_factor = 0.08
+				production_speed_industrial_complex_factor = 0.08
+				global_building_slots_factor = 0.1
+				local_resources_factor = 0.05
+			}
+		}
+		FRA_pure_syndicalism = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = generic_syndicalist_revolution
+			modifier = {
+				consumer_goods_factor = 0.05
+				consumer_goods_expected_value = 0.05
+				production_factory_max_efficiency_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.03
+				local_resources_factor = 0.03
+			}
+		}
+		
+		FRA_pure_syndicalism2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = generic_syndicalist_revolution
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_factory_max_efficiency_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.03
+				local_resources_factor = 0.03
+				fuel_gain_factor = 0.25
+				global_building_slots = 1
+				industry_repair_factor = 0.1
+				monthly_population = 0.2
+
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.05
+					soft_attack = 0.05
+					hard_attack = 0.05
+
+					instant = yes
+				}
+			}
+		
+		}
+		FRA_pure_syndicalism3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = generic_syndicalist_revolution
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_factory_max_efficiency_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.03
+				local_resources_factor = 0.03
+				fuel_gain_factor = 0.25
+				global_building_slots = 1
+				industry_repair_factor = 0.1
+				monthly_population = 0.2
+				production_factory_start_efficiency_factor = 0.03
+				production_factory_max_efficiency_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.03
+				production_speed_buildings_factor = 0.05
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.05
+					soft_attack = 0.05
+					hard_attack = 0.05
+					defense = 0.05
+					breakthrough = 0.05
+					hardness = 0.05
+
+					instant = yes
+				}
+			}
+		
+		}
+		FRA_pure_syndicalism4 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = generic_syndicalist_revolution
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_factory_max_efficiency_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.03
+				local_resources_factor = 0.03
+				fuel_gain_factor = 0.25
+				global_building_slots = 1
+				industry_repair_factor = 0.1
+				monthly_population = 0.2
+				production_factory_start_efficiency_factor = 0.03
+				production_factory_max_efficiency_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.03
+				production_speed_buildings_factor = 0.05
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+
+			}
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1
+					soft_attack = 0.1
+					hard_attack = 0.1
+					defense = 0.1
+					breakthrough = 0.1
+					hardness = 0.1
+					instant = yes
+				}
+			}
+		
+		}
+		###起始精神###
+		FRA_rural_religious_question = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_rural_religious_question"}
+			allowed = { always = no }
+			picture = FRA_rural_religious_question
+			modifier = {
+				political_power_cost = 0.15
+				stability_factor = -0.1
+			}
+		}
+		FRA_divided_defenders = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_divided_defenders"}
+			allowed = { always = no }
+			picture = FRA_divided_defenders
+			modifier = {
+				land_doctrine_cost_factor = 0.25
+				army_morale_factor = 0.1
+				army_org_factor = -0.2
+				planning_speed = -0.35				
+			}
+		}
+		FRA_les_grand_travaux = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_les_grand_travaux"}
+			allowed = { always = no }
+			picture = FRA_les_grand_travaux
+			modifier = {
+				industrial_capacity_factory = -0.1
+				production_factory_max_efficiency_factor = -0.1
+				consumer_goods_factor = 0.07
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+		FRA_tempered_revanchism = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_tempered_revanchism"}
+			allowed = { always = no }
+			picture = FRA_tempered_revanchism
+			modifier = {
+				war_support_factor = -0.2
+				mobilization_speed = -0.2
+				conscription_factor = -0.1
+				army_core_defence_factor = 0.12
+			}
+		}
+		
+		###第一次选举-工团派###
+		FRA_syndicalist_leadership_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicalist_leadership_idea"}
+			modifier = {
+				civilian_intel_factor = 0.1
+				war_support_factor = 0.03
+				decryption_power = 0.03
+				research_sharing_per_country_bonus = 0.05
+				boost_ideology_mission_factor = 0.15
+				boost_resistance_factor = 0.1
+				forced_surrender_limit = 0.03
+				weekly_manpower	= 45
+				mobilization_speed = 0.05
+				faction_trade_opinion_factor = 0.2
+				send_volunteers_tension	= -0.1
+			}
+			picture = FRA_phalanstere
+		}
+		FRA_syndicalist_leadership_faure_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicalist_leadership_faure_idea"}
+			modifier = {
+				civilian_intel_factor = 0.1
+				war_support_factor = 0.05
+				decryption_power = 0.03
+				boost_ideology_mission_factor = 0.2
+				boost_resistance_factor = 0.1
+				research_sharing_per_country_bonus = 0.05
+				forced_surrender_limit = 0.05
+				weekly_manpower	= 65
+				mobilization_speed = 0.05
+				faction_trade_opinion_factor = 0.2
+				send_volunteers_tension	= -0.2
+				send_volunteer_size	= 1
+				resistance_growth_on_our_occupied_states = 0.1
+			}
+			picture = FRA_phalanstere
+		}
+		FRA_syndicalist_leadership_monatte_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicalist_leadership_faure_idea"}
+			modifier = {
+				civilian_intel_factor = 0.15
+				war_support_factor = 0.05
+				decryption_power = 0.05
+				research_sharing_per_country_bonus = 0.08
+				boost_ideology_mission_factor = 0.2
+				boost_resistance_factor = 0.1
+				forced_surrender_limit = 0.05
+				weekly_manpower	= 55
+				mobilization_speed = 0.1
+				faction_trade_opinion_factor = 0.3
+				send_volunteers_tension	= -0.3
+				send_volunteer_size	= 2
+			}
+			picture = FRA_phalanstere
+		}
+		FRA_communal_economy_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_communal_economy_1_idea"}
+			modifier = {
+				consumer_goods_factor = 0.05
+				offensive_war_stability_factor = -0.2
+				max_command_power = -10
+				local_resources_factor = 0.03
+				industry_free_repair_factor	= 0.03
+			}
+			picture = worker_coops
+		}
+		FRA_communal_economy_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_communal_economy_2_idea"}
+			modifier = {
+				consumer_goods_factor = 0.02
+				offensive_war_stability_factor = -0.1
+				max_command_power = -5
+				local_resources_factor = 0.05
+				industry_free_repair_factor	= 0.05
+				global_building_slots = 1
+				production_lack_of_resource_penalty_factor = -0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+			picture = worker_coops
+		}
+		FRA_communal_economy_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_communal_economy_3_idea"}
+			modifier = {
+				local_resources_factor = 0.12
+				industry_free_repair_factor	= 0.1
+				global_building_slots = 1
+				production_lack_of_resource_penalty_factor = -0.15
+				production_factory_max_efficiency_factor = 0.1
+				conscription_factor	= 0.02
+			}
+			picture = worker_coops
+		}
+		FRA_communal_economy_4_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_communal_economy_4_idea"}
+			modifier = {
+				local_resources_factor = 0.15
+				consumer_goods_factor = -0.08
+				industry_free_repair_factor	= 0.1
+				global_building_slots = 2
+				production_lack_of_resource_penalty_factor = -0.2
+				production_factory_max_efficiency_factor = 0.12
+				conscription_factor	= 0.05
+				forced_surrender_limit = 0.03
+				monthly_population = 0.1
+				min_export = 0.1
+				stability_weekly = 0.01
+			}
+			picture = worker_coops
+		}
+		FRA_radical_support_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_radical_support_1_idea"}
+			modifier = {
+				stability_factor = -0.12
+				consumer_goods_factor = -0.03
+				recruitable_population_factor = 0.02
+				local_manpower = 0.01
+				party_popularity_stability_factor = 0.05
+				drift_defence_factor = 0.2
+				army_core_defence_factor = 0.02
+				encryption_factor = 0.03
+				army_org_factor = -0.1
+			}
+			picture = BBR_total_radicalism
+		}
+		FRA_radical_support_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_radical_support_2_idea"}
+			modifier = {
+				stability_factor = -0.08
+				consumer_goods_factor = -0.05
+				recruitable_population_factor = 0.05
+				local_manpower = 0.04
+				party_popularity_stability_factor = 0.15
+				drift_defence_factor = 0.25
+				encryption_factor = 0.05
+				army_core_defence_factor = 0.05
+				army_org_factor = -0.05
+			}
+			picture = BBR_total_radicalism
+		}
+		FRA_radical_support_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_radical_support_3_idea"}
+			modifier = {
+				stability_factor = -0.02
+				consumer_goods_factor = -0.05
+				recruitable_population_factor = 0.06
+				local_manpower = 0.05
+				party_popularity_stability_factor = 0.2
+				drift_defence_factor = 0.3
+				encryption_factor = 0.06
+				army_core_defence_factor = 0.05
+				army_org_factor = -0.02
+			}
+			picture = BBR_total_radicalism
+		}
+		FRA_peoples_columns_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_peoples_columns_idea"}
+			modifier = {
+				war_support_weekly = 0.01
+				supply_consumption_factor = -0.1
+				recruitable_population_factor = 0.02
+				non_core_manpower = 0.05
+				encryption_factor = 0.05
+				army_core_attack_factor	= 0.05
+				army_core_defence_factor = 0.05
+				org_loss_when_moving = -0.1
+				out_of_supply_factor = -0.1
+				minimum_training_level = -3
+				planning_speed = -0.1
+			}
+			picture = UoB_militia_idea
+		}
+		
+		###第一次选举-工会派###
+		FRA_union_economy_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_union_economy_1_idea"}
+			modifier = {
+				production_speed_buildings_factor = 0.03
+				production_factory_start_efficiency_factor = 0.03
+				production_factory_max_efficiency_factor = -0.05
+				line_change_production_efficiency_factor = 0.05
+				consumer_goods_factor = 0.05
+			}
+			picture = generic_syndicalist_medal
+		}
+		FRA_union_economy_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_union_economy_2_idea"}
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory	= 0.03
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = -0.02
+				line_change_production_efficiency_factor = 0.08
+				consumer_goods_factor = 0.04
+				decryption_factor = 0.03
+			}
+			picture = generic_syndicalist_medal
+		}
+		FRA_union_economy_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_union_economy_3_idea"}
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory	= 0.05
+				production_factory_start_efficiency_factor = 0.05
+				line_change_production_efficiency_factor = 0.08
+				local_supplies = 0.05
+				consumer_goods_factor = 0.02
+				decryption_factor = 0.03
+			}
+			picture = generic_syndicalist_medal
+		}
+		FRA_union_economy_4_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_union_economy_4_idea"}
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory	= 0.05
+				production_factory_start_efficiency_factor = 0.05
+				line_change_production_efficiency_factor = 0.1
+				local_supplies = 0.08
+				monthly_population = 0.02
+				consumer_goods_factor = -0.03
+			}
+			picture = generic_syndicalist_medal
+		}
+		FRA_labour_notes_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_labour_notes_idea"}
+			modifier = {
+				drift_defence_factor = -0.1
+				political_power_cost = -10
+				party_popularity_stability_factor = 0.05
+				conversion_cost_civ_to_mil_factor = -0.10
+				production_factory_efficiency_gain_factor = 0.03
+				production_factory_start_efficiency_factor = 0.05
+				industrial_capacity_factory	= 0.02
+				base_fuel_gain = 0.03
+				production_speed_buildings_factor = 0.05
+			}
+			picture = generic_loans
+		}
+		FRA_cost_value_vouchers_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_cost_value_vouchers_idea"}
+			modifier = {
+				conversion_cost_civ_to_mil_factor = 0.05
+				conversion_cost_mil_to_civ_factor = -0.05
+				production_lack_of_resource_penalty_factor = 0.03
+				production_factory_efficiency_gain_factor = 0.05
+				consumer_goods_factor = -0.05
+				research_speed_factor = 0.03
+				production_speed_industrial_complex_factor = 0.1
+				line_change_production_efficiency_factor = 0.15
+				production_cost_max_convoy = -1
+				max_fuel_building = 0.05
+				local_supplies = 0.05
+			}
+			picture = give_money
+		}
+		FRA_cgt_empowerment_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_cgt_empowerment_1_idea"}
+			modifier = {
+				political_power_gain = 0.01
+				recruitable_population = 0.02
+				war_stability_factor = 0.05
+				command_power_gain = 0.01
+				mobilization_speed = 0.03
+				encryption_factor = 0.03
+			}
+			picture = orthodox_syndicalism
+		}
+		FRA_cgt_empowerment_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_cgt_empowerment_2_idea"}
+			modifier = {
+				political_power_gain = 0.05
+				recruitable_population = 0.03
+				party_popularity_stability_factor = 0.1
+				war_stability_factor = 0.1
+				command_power_gain = 0.02
+				mobilization_speed = 0.05
+				encryption_factor = 0.05
+			}
+			picture = orthodox_syndicalism
+		}
+		FRA_cgt_empowerment_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_cgt_empowerment_3_idea"}
+					modifier = {
+				political_power_gain = 0.08
+				recruitable_population = 0.05
+				party_popularity_stability_factor = 0.2
+				war_stability_factor = 0.15
+				military_leader_cost_factor	= -0.1
+				command_power_gain = 0.05
+				mobilization_speed = 0.1
+				army_morale	= 0.1
+				encryption_factor = 0.05
+				global_building_slots = 1
+				stability_weekly = 0.01
+			}
+			picture = orthodox_syndicalism
+		}
+		FRA_union_education = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_union_education"}
+			modifier = {
+				research_speed_factor = 0.05
+				industrial_capacity_factory	= 0.02
+				industrial_capacity_dockyard = 0.02
+				production_factory_max_efficiency_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				industry_air_damage_factor = -0.1
+				refit_speed = -2
+				repair_speed_factor = 0.03
+				max_fuel_building = 0.03
+			}
+			picture = radical_education
+		}
+		FRA_liberatory_learning_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_union_education"}
+			modifier = {
+				research_speed_factor = 0.05
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				consumer_goods_factor = -0.1
+				line_change_production_efficiency_factor = 0.05
+				resistance_target = -0.1
+			}
+			picture = educate_rural_whites
+		}
+		###第一次选举-无政府###
+		FRA_coop_economy_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_coop_economy_1_idea"}
+			modifier = {
+				consumer_goods_factor = -0.02
+				conversion_cost_mil_to_civ_factor = -0.05
+				conversion_cost_civ_to_mil_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.03
+				production_factory_start_efficiency_factor = -0.03
+				production_factory_max_efficiency_factor = 0.03
+				line_change_production_efficiency_factor = -0.05
+				min_export = 0.05
+			}
+			picture = coop_clubs
+		}
+		FRA_coop_economy_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_coop_economy_2_idea"}
+			modifier = {
+				consumer_goods_factor = -0.04
+				stability_weekly = 0.01
+				conversion_cost_mil_to_civ_factor = -0.05
+				conversion_cost_civ_to_mil_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.03
+				production_factory_start_efficiency_factor = -0.01
+				production_factory_max_efficiency_factor = 0.05
+				line_change_production_efficiency_factor = -0.05
+				min_export = 0.05
+			}
+			picture = coop_clubs
+		}
+		FRA_coop_economy_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_coop_economy_3_idea"}
+			modifier = {
+				consumer_goods_factor = -0.06
+				stability_weekly = 0.02
+				local_supplies = 0.03
+				conversion_cost_mil_to_civ_factor = -0.1
+				conversion_cost_civ_to_mil_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.07
+				production_factory_start_efficiency_factor = 0.02
+				production_factory_max_efficiency_factor = 0.05
+				line_change_production_efficiency_factor = -0.05
+				min_export = 0.03
+			}
+			picture = coop_clubs
+		}
+		FRA_coop_economy_4_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_coop_economy_4_idea"}
+			modifier = {
+				consumer_goods_factor = -0.08
+				stability_weekly = 0.02
+				local_resources_factor = 0.05
+				research_speed_factor = 0.04
+				local_supplies = 0.05
+				conversion_cost_mil_to_civ_factor = -0.15
+				production_speed_industrial_complex_factor = 0.08
+				production_factory_efficiency_gain_factor = 0.07
+				production_factory_start_efficiency_factor = 0.02
+				production_factory_max_efficiency_factor = 0.1
+				min_export = 0.02
+			}
+			picture = coop_clubs
+		}
+		FRA_coop_economy_5_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_coop_economy_4_idea"}
+			modifier = {
+				consumer_goods_factor = -0.12
+				stability_weekly = 0.02
+				local_resources_factor = 0.08
+				research_speed_factor = 0.06
+				local_supplies = 0.08
+				conversion_cost_mil_to_civ_factor = -0.2
+				production_speed_industrial_complex_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.12
+				min_export = 0.02
+			}
+			picture = coop_clubs
+		}
+		FRA_producerism_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_producerism_1_idea"}
+			modifier = {
+				research_speed_factor = 0.03
+				encryption_factor = 0.03
+				industry_repair_factor = 0.03
+				max_fuel_building = 0.03
+				supply_consumption_factor = -0.03
+				unit_upkeep_attrition_factor = -0.03
+				production_lack_of_resource_penalty_factor = 0.05
+				special_forces_out_of_supply_factor = -0.05
+			}
+			picture = generic_syndicalist_worker
+		}
+		FRA_producerism_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_producerism_2_idea"}
+			modifier = {
+				research_speed_factor = 0.03
+				encryption_factor = 0.05
+				army_artillery_attack_factor = 0.02
+				industry_repair_factor = 0.03
+				supply_consumption_factor = -0.03
+				max_fuel_building = 0.03
+				air_accidents_factor = -0.05
+				industry_air_damage_factor = -0.03
+				army_bonus_air_superiority_factor = 0.03
+				production_lack_of_resource_penalty_factor = 0.03
+				special_forces_out_of_supply_factor = -0.05
+			}
+			picture = generic_syndicalist_worker
+		}
+		FRA_producerism_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_producerism_3_idea"}
+			modifier = {
+				research_speed_factor = 0.05
+				encryption_factor = 0.05
+				army_artillery_attack_factor = 0.02
+				industry_repair_factor = 0.05
+				supply_consumption_factor = -0.05
+				max_fuel_building = 0.05
+				air_accidents_factor = -0.05
+				industry_air_damage_factor = -0.05
+				army_bonus_air_superiority_factor = 0.05
+				special_forces_out_of_supply_factor = -0.08
+			}
+			picture = generic_syndicalist_worker
+		}
+		FRA_syndicate_of_production_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_production_idea"}
+			modifier = {
+				stability_weekly = 0.01
+				local_resources_factor = 0.05
+				supply_consumption_factor = -0.05
+				line_change_production_efficiency_factor = 0.1
+				production_speed_buildings_factor = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_max_efficiency_factor = 0.1
+				fuel_gain_factor = 0.1
+				local_resources	= 0.05
+				army_leader_start_logistics_level = 1
+			}
+			picture = Production-for-use
+		}
+		FRA_syndicate_of_consumption_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				drift_defence_factor = 0.1
+				consumer_goods_factor = -0.05
+				monthly_population = 0.05
+				production_speed_industrial_complex_factor = 0.05
+				conversion_cost_mil_to_civ_factor = -0.05
+				conversion_cost_civ_to_mil_factor = 0.05
+				local_manpower = 0.02
+			}
+			picture = department_of_production
+		}
+		FRA_reorganized_syndicates_idea_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				production_factory_start_efficiency_factor = 0.03
+				production_factory_max_efficiency_factor = 0.03
+				line_change_production_efficiency_factor = 0.03
+				industrial_capacity_factory = 0.02
+				production_resource_need_factor = -0.03
+				consumer_goods_expected_value = -0.03
+			
+			}
+			picture = centralised_syndicalism
+		}
+		FRA_reorganized_syndicates_idea_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				production_factory_start_efficiency_factor = 0.03
+				production_factory_max_efficiency_factor = 0.05
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.08
+				production_speed_arms_factory_factor = 0.12
+				production_speed_industrial_complex_factor = 0.12
+				global_building_slots_factor = 0.1
+				local_resources_factor = 0.03
+				production_resource_need_factor = -0.03
+				consumer_goods_expected_value = -0.05
+			
+			}
+			picture = centralised_syndicalism
+		}
+		FRA_reorganized_syndicates_idea_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				production_factory_start_efficiency_factor = 0.08
+				production_factory_max_efficiency_factor = 0.08
+				line_change_production_efficiency_factor = 0.08
+				industrial_capacity_factory = 0.08
+				production_speed_arms_factory_factor = 0.12
+				production_speed_industrial_complex_factor = 0.12
+				global_building_slots_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+				trade_opinion_factor = 0.5
+				local_resources_factor = 0.05
+				production_resource_need_factor = -0.08
+				consumer_goods_expected_value = -0.05
+			
+			}
+			picture = centralised_syndicalism
+		}
+		FRA_party_democracy_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				political_power_cost = -0.05
+				stability_factor = -0.15
+				war_support_factor = 0.05
+				party_popularity_stability_factor = 0.1
+				research_speed_factor = 0.02
+				consumer_goods_factor = -0.15
+				reassignment_duration_factor = -0.2
+
+			}
+			picture = syndicalist_democracy
+		}
+		FRA_party_democracy_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				political_power_cost = -0.05
+				stability_factor = -0.2
+				stability_weekly = 0.01
+				war_support_factor = 0.05
+				defensive_war_stability_factor = 0.1
+				offensive_war_stability_factor = 0.1
+				army_org_factor = 0.05
+				army_morale_factor = 0.05
+				party_popularity_stability_factor = 0.1
+				research_speed_factor = 0.02
+				consumer_goods_factor = -0.15
+				compliance_growth = 0.05
+				monthly_population = 0.1
+				conversion_cost_civ_to_mil_factor = -0.2
+				conversion_cost_mil_to_civ_factor = -0.2
+				reassignment_duration_factor = -0.2
+
+			}
+			picture = syndicalist_democracy
+		}
+		FRA_party_democracy_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				political_power_cost = -0.1
+				stability_factor = -0.2
+				stability_weekly = 0.01
+				war_support_factor = 0.1
+				defensive_war_stability_factor = 0.1
+				offensive_war_stability_factor = 0.1
+				army_org_factor = 0.05
+				army_morale_factor = 0.05
+				party_popularity_stability_factor = 0.1
+				research_speed_factor = 0.05
+				consumer_goods_factor = -0.15
+				compliance_growth = 0.05
+				monthly_population = 0.35
+				conversion_cost_civ_to_mil_factor = -0.2
+				conversion_cost_mil_to_civ_factor = -0.2
+				reassignment_duration_factor = -0.2
+				army_core_attack_factor = 0.03
+				army_core_defence_factor = 0.03
+				army_leader_start_level = 1 
+				resistance_target_on_our_occupied_states = 0.1
+			}
+			picture = syndicalist_democracy
+		}
+		FRA_party_democracy_4_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				political_power_gain = 0.1
+				political_power_cost = -0.1
+				stability_factor = -0.2
+				stability_weekly = 0.01
+				war_support_factor = 0.1
+				defensive_war_stability_factor = 0.1
+				offensive_war_stability_factor = 0.1
+				army_org_factor = 0.05
+				army_morale_factor = 0.05
+				party_popularity_stability_factor = 0.1
+				research_speed_factor = 0.05
+				consumer_goods_factor = -0.15
+				compliance_growth = 0.05
+				monthly_population = 0.35
+				conversion_cost_civ_to_mil_factor = -0.2
+				conversion_cost_mil_to_civ_factor = -0.2
+				reassignment_duration_factor = -0.2
+				army_core_attack_factor = 0.03
+				army_core_defence_factor = 0.03
+				army_leader_start_level = 1 
+				resistance_target_on_our_occupied_states = 0.1
+				max_command_power = 150
+				conscription_factor = 0.05
+				recon_factor = 0.05
+				production_speed_buildings_factor = 0.05
+
+			}
+			picture = syndicalist_democracy
+		}
+		FRA_workers_and_peasant_militia_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.05
+				dig_in_speed_factor = 0.08
+				max_dig_in_factor = 0.1
+				army_strength_factor = 0.08
+				equipment_capture_factor = 0.05
+
+			}
+			picture = industrial_army
+		}
+		FRA_workers_and_peasant_militia_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				army_infantry_attack_factor = 0.08
+				army_infantry_defence_factor = 0.08
+				dig_in_speed_factor = 0.08
+				max_dig_in_factor = 0.1
+				army_strength_factor = 0.08
+				equipment_capture_factor = 0.05
+				conscription = 0.015
+				org_loss_at_low_org_factor = -0.2
+				army_attack_speed_factor = 0.04
+				org_loss_when_moving = -0.1
+				army_bonus_air_superiority_factor = 0.05
+				cas_damage_reduction = 0.05
+				initiative_factor = 0.02
+
+			}
+			picture = industrial_army
+		}
+		FRA_workers_and_peasant_militia_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				army_infantry_attack_factor = 0.08
+				army_infantry_defence_factor = 0.08
+				dig_in_speed_factor = 0.08
+				max_dig_in_factor = 0.1
+				army_strength_factor = 0.08
+				equipment_capture_factor = 0.05
+				conscription = 0.015
+				org_loss_at_low_org_factor = -0.2
+				army_attack_speed_factor = 0.04
+				org_loss_when_moving = -0.1
+				army_bonus_air_superiority_factor = 0.05
+				cas_damage_reduction = 0.05
+				initiative_factor = 0.02
+				experience_gain_factor = 0.05
+				army_speed_factor = 0.06
+				mobilization_speed = 0.1
+				command_power_gain_mult = 0.15
+				max_command_power_mult = 0.15
+				experience_loss_factor = 0.1
+				experience_gain_factor = 0.1
+			}
+			picture = industrial_army
+		}
+		FRA_a_single_school = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_syndicate_of_consumption_idea"}
+			modifier = {
+				research_speed_factor = 0.1
+    			drift_defence_factor = 0.5
+				army_chief_cost_factor = -0.2
+				navy_chief_cost_factor = -0.2
+				air_chief_cost_factor = -0.2
+				mobilization_laws_cost_factor = -0.2
+				trade_laws_cost_factor  = -0.2
+				weekly_manpower = 50
+ 			   experience_gain_army_factor = 0.025
+   
+			}
+			picture = radical_education
+		}
+		
+		###Jacobins###
+		FRA_humanite_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_humanite_idea"}
+			modifier = {
+				totalist_drift = 0.01
+				drift_defence_factor = 0.1
+				army_core_defence_factor = 0.01
+				opinion_gain_monthly_same_ideology = 0.1
+				guarantee_cost = -5
+			}
+			picture = GRU_RED_NEWS
+		}
+		FRA_humanite_idea_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_humanite_idea_2"}
+			modifier = {
+				totalist_drift = 0.02
+				drift_defence_factor = 0.1
+				army_core_defence_factor = 0.03
+				opinion_gain_monthly_same_ideology = 0.2
+				guarantee_cost = -15
+			}
+			picture = GRU_RED_NEWS
+		}
+		FRA_jacobin_dominance_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_dominance_idea"}
+			modifier = {
+				max_command_power = 20
+				political_power_gain = 0.05
+				stability_weekly = -0.01
+				party_popularity_stability_factor = 0.1
+				command_power_gain = 0.01
+				mobilization_speed = 0.05
+				puppet_cost_factor = -0.1
+			}
+			picture = left_krestostrel
+		}
+		FRA_jacobin_red_dominance_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_red_dominance_1_idea"}
+			modifier = {
+				max_command_power = 20
+				political_power_gain = 0.07
+				stability_weekly = -0.01
+				party_popularity_stability_factor = 0.2
+				command_power_gain = 0.01
+				mobilization_speed = 0.1
+				puppet_cost_factor = -0.3
+				recruitable_population = 0.02
+			}
+			picture = SOV_dictator
+		}
+		FRA_jacobin_red_dominance_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_red_dominance_2_idea"}
+			modifier = {
+				max_command_power = 35
+				political_power_gain = 0.1
+				party_popularity_stability_factor = 0.4
+				command_power_gain = 0.02
+				mobilization_speed = 0.2
+				puppet_cost_factor = -0.3
+				opinion_gain_monthly_same_ideology = 0.01
+				recruitable_population = 0.02
+			}
+			picture = SOV_dictator
+		}
+		FRA_jacobin_red_dominance_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_red_dominance_3_idea"}
+			modifier = {
+				max_command_power = 50
+				political_power_gain = 0.15
+				party_popularity_stability_factor = 0.4
+				command_power_gain = 0.03
+				mobilization_speed = 0.2
+				puppet_cost_factor = -0.3
+				opinion_gain_monthly_same_ideology = 0.01
+				recruitable_population = 0.03
+				stability_weekly = 0.01
+			}
+			picture = SOV_dictator
+		}
+		FRA_jacobin_red_dominance_4_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_red_dominance_4_idea"}
+			modifier = {
+				max_command_power = 75
+				political_power_gain = 0.2
+				party_popularity_stability_factor = 0.5
+				command_power_gain = 0.04
+				mobilization_speed = 0.25
+				puppet_cost_factor = -0.3
+				opinion_gain_monthly_same_ideology = 0.01
+				recruitable_population = 0.04
+				stability_weekly = 0.02
+				production_speed_buildings_factor = 0.1
+			}
+			picture = SOV_dictator
+		}
+		FRA_jacobin_red_dominance_5_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_red_dominance_5_idea"}
+			modifier = {
+				max_command_power = 75
+				political_power_gain = 0.3
+				party_popularity_stability_factor = 0.6
+				command_power_gain = 0.05
+				mobilization_speed = 0.3
+				puppet_cost_factor = -0.3
+				opinion_gain_monthly_same_ideology = 0.01
+				recruitable_population = 0.05
+				stability_weekly = 0.04
+				production_speed_buildings_factor = 0.1
+			}
+			picture = SOV_dictator
+		}
+		FRA_jacobin_red_dominance_6_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_red_dominance_5_idea"}
+			modifier = {
+				max_command_power = 80
+				political_power_gain = 0.3
+				party_popularity_stability_factor = 0.6
+				command_power_gain = 0.06
+				mobilization_speed = 0.4
+				puppet_cost_factor = -0.5
+				opinion_gain_monthly_same_ideology = 0.02
+				recruitable_population = 0.08
+				stability_weekly = 0.04
+				production_speed_buildings_factor = 0.15
+			}
+			picture = SOV_dictator
+		}
+		FRA_communist_enlightenment_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_communist_enlightenment_idea"}
+			modifier = {
+				research_speed_factor = 0.05
+				encryption_factor = 0.05
+				industry_repair_factor = 0.05
+			}
+			picture = SOV_proletarian_religion_idea
+		}
+		FRA_red_centralization_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_red_centralization_1_idea"}
+			modifier = {
+				decryption_factor = 0.05
+				political_power_cost = -10
+				stability_weekly = 0.01
+				civilian_intel_factor = 0.1
+				boost_ideology_mission_factor = 0.1
+			}
+			picture = SOV_cultural
+		}
+		FRA_state_agriculture_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_state_agriculture_idea"}
+			modifier = {
+				monthly_population = 0.05
+				war_stability_factor = 0.05
+				local_resources = 0.08
+				production_lack_of_resource_penalty_factor = -0.05
+			}
+			picture = agricultural_collectivization
+		}
+		FRA_communal_front_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_communal_front_idea"}
+			modifier = {
+				state_production_speed_arms_factory_factor = 0.05
+				local_manpower = 0.05
+				local_resources = 0.08
+				production_lack_of_resource_penalty_factor = -0.05
+			}
+			picture = agricultural_revolution
+		}
+		FRA_pure_marxism_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_pure_marxism_idea"}
+			modifier = {
+				max_command_power = 20
+				political_power_gain = 0.05
+				stability_weekly = -0.01
+				party_popularity_stability_factor = 0.2
+			}
+			picture = GER_praise_marx
+		}
+		FRA_pure_marxism_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_pure_marxism_2_idea"}
+			modifier = {
+				max_command_power = 20
+				political_power_gain = 0.05
+				stability_weekly = 0.01
+				party_popularity_stability_factor = 0.2
+				command_power_gain = 0.1
+				command_power_gain_mult = 0.1
+				max_command_power_mult = 0.1
+				war_support_weekly = 0.01
+			}
+			picture = GER_praise_marx
+		}
+		FRA_socialist_new_man_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_pure_marxism_2_idea"}
+			modifier = {
+				weekly_manpower = 250
+				monthly_population = 0.3
+				experience_loss_factor = -0.1
+				army_leader_start_level = 1 
+				acclimatization_hot_climate_gain_factor = 0.2 
+				acclimatization_cold_climate_gain_factor = 0.2 
+
+			}
+			picture = NYC_new_man
+		}
+		FRA_national_jacobin_centralization_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_1_idea"}
+			modifier = {
+				political_power_cost = -0.1
+				compliance_growth = 0.1
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				conscription_factor = 0.1
+			}
+			picture = centralist_gdc
+		}
+		FRA_national_jacobin_centralization_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_1_idea"}
+			modifier = {
+				political_power_cost = -0.1
+				compliance_growth = 0.1
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				conscription_factor = 0.1
+				production_factory_max_efficiency_factor = 0.12
+				production_factory_efficiency_gain_factor = 0.12
+			}
+			picture = centralist_gdc
+		}
+		FRA_national_jacobin_centralization_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_1_idea"}
+			modifier = {
+				political_power_cost = -0.1
+				compliance_growth = 0.1
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				conscription_factor = 0.1
+				production_factory_max_efficiency_factor = 0.12
+				production_factory_efficiency_gain_factor = 0.12
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+
+			}
+			picture = centralist_gdc
+		}
+		FRA_red_legionnaries_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_1_idea"}
+			modifier = {
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				supply_consumption_factor = -0.1
+				no_supply_grace = 24
+				org_loss_when_moving = -0.1
+
+			}
+			picture = BBR_militia_support
+		}
+		FRA_jacobin_national_dominance_1_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_1_idea"}
+			modifier = {
+				max_command_power = 25
+				political_power_gain = 0.07
+				stability_weekly = -0.01
+				party_popularity_stability_factor = 0.2
+				command_power_gain = 0.01
+				mobilization_speed = 0.06
+				local_manpower = 0.03
+				puppet_cost_factor = -0.1
+			}
+			picture = NFA_national_revolution
+		}
+		FRA_jacobin_national_dominance_2_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_2_idea"}
+			modifier = {
+				max_command_power = 45
+				political_power_gain = 0.08
+				party_popularity_stability_factor = 0.2
+				command_power_gain = 0.03
+				mobilization_speed = 0.1
+				local_manpower = 0.04
+				line_change_production_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.05
+				puppet_cost_factor = -0.1
+			}
+			picture = NFA_national_revolution
+		}
+		FRA_jacobin_national_dominance_3_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_3_idea"}
+			modifier = {
+				max_command_power = 75
+				encryption_factor = 0.05
+				political_power_gain = 0.1
+				party_popularity_stability_factor = 0.2
+				command_power_gain = 0.1
+				mobilization_speed = 0.2
+				local_manpower = 0.05
+				line_change_production_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.05
+				puppet_cost_factor = -0.15
+			}
+			picture = NFA_national_revolution
+		}
+		FRA_jacobin_national_dominance_4_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_4_idea"}
+			modifier = {
+				max_command_power = 90
+				encryption_factor = 0.08
+				political_power_gain = 0.13
+				party_popularity_stability_factor = 0.3
+				command_power_gain = 0.12
+				mobilization_speed = 0.4
+				local_manpower = 0.1
+				line_change_production_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.08
+				puppet_cost_factor = -0.2
+			}
+			picture = NFA_national_revolution
+		}
+		FRA_jacobin_national_dominance_5_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_4_idea"}
+			modifier = {
+				max_command_power = 110
+				encryption_factor = 0.08
+				political_power_gain = 0.15
+				party_popularity_stability_factor = 0.3
+				command_power_gain = 0.15
+				mobilization_speed = 0.5
+				local_manpower = 0.12
+				line_change_production_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.08
+				puppet_cost_factor = -0.2
+			}
+			picture = NFA_national_revolution
+		}
+		FRA_jacobin_national_dominance_6_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_jacobin_national_dominance_4_idea"}
+			modifier = {
+				max_command_power = 120
+				encryption_factor = 0.1
+				political_power_gain = 0.15
+				party_popularity_stability_factor = 0.3
+				command_power_gain = 0.15
+				mobilization_speed = 0.6
+				local_manpower = 0.15
+				line_change_production_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				puppet_cost_factor = -0.3
+				war_support_weekly = 0.01
+			}
+			picture = NFA_national_revolution
+		}
+		FRA_forced_labor_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_forced_labor_idea"}
+			modifier = {
+				production_lack_of_resource_penalty_factor = -0.1
+				production_speed_buildings_factor = 0.05
+				local_resources	= 0.05
+				repair_speed_factor = 0.05
+				fuel_gain_from_states = 0.01
+				monthly_population = -0.05
+				research_speed_factor = -0.01
+				local_manpower = -0.01
+				resistance_damage_to_garrison = 0.1
+			}
+			picture = forced_labor_economy
+		}
+		FRA_red_purge_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_forced_labor_idea"}
+			modifier = {
+			monthly_population = -1.45
+			stability_factor = -0.1
+			research_speed_factor = -0.05
+			political_power_cost = 10
+			political_power_gain = 0.1
+			}
+			picture = great_famine
+		}
+		
+		### Army Ideas ###
+		FRA_revolutionary_militias_1 = { #From focus FRA_marshal_resignation
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_militias_1"}
+			allowed = { always = no }
+			name = FRA_revolutionary_militias
+			picture = HOL_unionized_military
+			modifier = {
+				army_org_factor = -0.05
+				planning_speed = -0.05	
+			}
+		}
+		FRA_revolutionary_militias_2 = { #From focus FRA_revolutionary_leadership
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_militias_2"}
+			allowed = { always = no }
+			name = FRA_revolutionary_militias
+			picture = HOL_unionized_military			
+			modifier = {
+				planning_speed = 0.02
+				experience_gain_army = 0.05
+			}
+		}
+		FRA_revolutionary_militias_3 = { #From focus FRA_decentralized_support_network
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_militias_3"}
+			allowed = { always = no }
+			name = FRA_revolutionary_militias
+			picture = HOL_unionized_military
+			modifier = {
+				army_org_factor = -0.05
+				planning_speed = -0.05	
+				experience_loss_factor = -0.15
+				supply_consumption_factor = -0.1
+				out_of_supply_factor = -0.1
+			}
+		}
+		FRA_revolutionary_militias_4 = { #From focus FRA_defenders_of_the_commune
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_militias_3"}
+			allowed = { always = no }
+			name = FRA_revolutionary_militias
+			picture = HOL_unionized_military
+			modifier = {
+				army_org_factor = -0.05
+				planning_speed = -0.05	
+				army_core_defence_factor = 0.1
+			}
+		}
+		FRA_revolutionary_militias_5 = { #From focus FRA_decentralized_support_network + FRA_revolutionary_leadership
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_militias_3"}
+			allowed = { always = no }
+			name = FRA_revolutionary_militias
+			picture = HOL_unionized_military
+			modifier = {
+				planning_speed = 0.02
+				experience_gain_army = 0.05
+				experience_loss_factor = -0.15
+				supply_consumption_factor = -0.1
+				out_of_supply_factor = -0.1
+			}
+		}
+		FRA_revolutionary_militias_6 = { #From focus FRA_decentralized_support_network + FRA_defenders_of_the_commune
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_militias_3"}
+			allowed = { always = no }
+			name = FRA_revolutionary_militias
+			picture = HOL_unionized_military
+			modifier = {
+				army_org_factor = -0.05
+				planning_speed = -0.05	
+				experience_loss_factor = -0.15
+				supply_consumption_factor = -0.1
+				out_of_supply_factor = -0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+		FRA_revolutionary_militias_7 = { #From focus FRA_revolutionary_leadership + FRA_defenders_of_the_commune
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_militias_3"}
+			allowed = { always = no }
+			name = FRA_revolutionary_militias
+			picture = HOL_unionized_military
+			modifier = {
+				planning_speed = 0.02
+				experience_gain_army = 0.05
+				army_core_defence_factor = 0.1
+			}
+		}
+		FRA_revolutionary_militias_8 = { #all
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_militias_3"}
+			allowed = { always = no }
+			name = FRA_revolutionary_militias
+			picture = HOL_unionized_military
+			modifier = {
+				planning_speed = 0.02
+				experience_gain_army = 0.05
+				experience_loss_factor = -0.15
+				supply_consumption_factor = -0.1
+				out_of_supply_factor = -0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+		FRA_makhno_military_plan_1 = { #From focus FRA_makhnos_military_plan
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_makhno_military_plan_1"}
+			allowed = { always = no }
+			name = FRA_makhno_military_plan
+			picture = union_military
+			modifier = {
+				army_morale_factor = 0.1
+				army_infantry_attack_factor = 0.01
+				army_infantry_defence_factor = 0.01
+			}
+		}
+		FRA_makhno_military_plan_2 = { #From focus FRA_peoples_call_to_arms
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_makhno_military_plan_1"}
+			allowed = { always = no }
+			name = FRA_makhno_military_plan
+			picture = union_military
+			modifier = {
+				army_morale_factor = 0.1
+				army_infantry_attack_factor = 0.01
+				army_infantry_defence_factor = 0.01
+				conscription_factor = 0.1
+			}
+		}
+		FRA_makhno_military_plan_3 = { #From focus FRA_revolutionary_guerrilla_tactics
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_makhno_military_plan_3"}
+			allowed = { always = no }
+			name = FRA_makhno_military_plan
+			picture = union_military
+			modifier = {
+				army_morale_factor = 0.1
+				army_infantry_attack_factor = 0.01
+				army_infantry_defence_factor = 0.01
+				conscription_factor = 0.1
+				equipment_capture_factor = 0.07
+				org_loss_when_moving = -0.05
+				pocket_penalty = -0.1
+			}
+		}
+		FRA_makhno_military_plan_4 = { #From focus FRA_revolutionary_ethos
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_makhno_military_plan_4"}
+			allowed = { always = no }
+			name = FRA_makhno_military_plan
+			picture = union_military
+			modifier = {
+				army_morale_factor = 0.15
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.05
+				conscription_factor = 0.1
+				war_support_factor = 0.15
+				initiative_factor = 0.04
+			}
+		}
+		FRA_makhno_military_plan_5 = { #From focus FRA_revolutionary_ethos + FRA_revolutionary_guerrilla_tactics
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_makhno_military_plan_5"}
+			allowed = { always = no }
+			name = FRA_makhno_military_plan
+			picture = union_military
+			modifier = {
+				army_morale_factor = 0.15
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.05
+				conscription_factor = 0.1
+				war_support_factor = 0.15
+				initiative_factor = 0.04
+				equipment_capture_factor = 0.07
+				org_loss_when_moving = -0.05
+				pocket_penalty = -0.1
+			}
+		}
+		FRA_mass_conscription_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_mass_conscription_idea"}
+			allowed = { always = no }
+			modifier = {
+				conscription = 0.03
+			}
+			picture = NFA_heavy_conscript
+		}
+
+		FRA_tanguy_military_plan_1 = { #From focus FRA_tanguys_military_plan
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_tanguy_military_plan_1"}
+			allowed = { always = no }
+			name = FRA_tanguy_military_plan
+			picture = republican_military
+			modifier = {
+				army_morale_factor = 0.05
+				army_strength_factor = 0.02				
+				army_artillery_attack_factor = 0.02
+				army_artillery_defence_factor = 0.02
+			}
+		}
+		FRA_tanguy_military_plan_2 = { #From focus FRA_reign_of_fire
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_tanguy_military_plan_2"}
+			allowed = { always = no }
+			name = FRA_tanguy_military_plan
+			picture = republican_military
+			modifier = {
+				army_morale_factor = 0.05
+				army_strength_factor = 0.02				
+				army_artillery_attack_factor = 0.02
+				army_artillery_defence_factor = 0.02				
+			}
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+			}
+		}
+		FRA_tanguy_military_plan_3 = { #From focus FRA_artillery_schools
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_tanguy_military_plan_3"}
+			allowed = { always = no }
+			name = FRA_tanguy_military_plan
+			picture = republican_military
+			modifier = {
+				army_morale_factor = 0.05
+				army_strength_factor = 0.02				
+				army_artillery_attack_factor = 0.05
+				army_artillery_defence_factor = 0.05
+				unit_artillery_brigade_design_cost_factor = -0.05
+				experience_gain_artillery_combat_factor = 0.15
+				terrain_penalty_reduction = 0.05				
+			}
+			research_bonus = {
+				artillery = 0.1
+			}
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+			}
+		}
+		FRA_tanguy_military_plan_4 = { #From focus FRA_heavy_artillery_corps
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_tanguy_military_plan_3"}
+			allowed = { always = no }
+			name = FRA_tanguy_military_plan
+			picture = republican_military
+			modifier = {
+				army_morale_factor = 0.05
+				army_strength_factor = 0.02				
+				army_artillery_attack_factor = 0.05
+				army_artillery_defence_factor = 0.05
+				experience_gain_artillery_combat_factor = 0.15
+				terrain_penalty_reduction = 0.05				
+				breakthrough_factor = 0.1
+			}
+			research_bonus = {
+				artillery = 0.1
+			}
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.1 
+					soft_attack = 0.05
+					hard_attack = 0.1
+					instant = yes					
+				}
+			}
+		}
+		FRA_empower_rifleman_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_empower_rifleman_idea"}
+			allowed = { always = no }
+			picture = UoB_militia_idea
+			modifier = {
+				modifier_army_sub_unit_elite_infantry_attack_factor = 0.05
+				modifier_army_sub_unit_elite_infantry_defence_factor = 0.05
+				modifier_army_sub_unit_elite_infantry_speed_factor = 0.05
+				modifier_army_sub_unit_elite_infantry_max_org_factor = 0.05
+			}
+		}
+		FRA_standardized_equipment_production = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_standardized_equipment_production"}
+			allowed = { always = no }
+			picture = HUN_secret_rearmament
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+			}
+		}
+		FRA_military_prod_coops = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_military_prod_coops"}
+			allowed = { always = no }
+			picture = HUN_secret_rearmament
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.15 
+					instant = yes
+				}
+			}
+			modifier = {
+				industrial_capacity_factory = 0.06
+				production_factory_max_efficiency_factor = 0.03
+			}
+		}
+		FRA_revolutionary_army_1 = { #From focus FRA_reinforce_the_arf_command
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_army_1"}
+			allowed = { always = no }
+			name = FRA_revolutionary_army
+			picture = advisors_france
+			modifier = {
+				army_morale_factor = -0.05
+				army_org_factor = -0.03
+				planning_speed = -0.03				
+			}
+		}
+		FRA_revolutionary_army_2 = { #From focus FRA_centralized_high_command
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_army_2"}
+			allowed = { always = no }
+			name = FRA_revolutionary_army
+			picture = advisors_france
+			modifier = {
+				army_morale_factor = -0.05
+				army_org_factor = 0.03
+				planning_speed = 0.07
+				max_planning = 0.1
+			}
+		}
+		FRA_revolutionary_army_3 = { #From focus FRA_peoples_logistic_corps
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_army_3"}
+			allowed = { always = no }
+			name = FRA_revolutionary_army
+			picture = advisors_france
+			modifier = {
+				army_morale_factor = -0.05
+				army_org_factor = 0.03
+				planning_speed = 0.07
+				max_planning = 0.1
+				supply_consumption_factor = -0.1
+				army_fuel_consumption_factor = -0.1
+			}
+		}
+		FRA_revolutionary_army_4 = { #From focus FRA_mission_type
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_army_4"}
+			allowed = { always = no }
+			name = FRA_revolutionary_army
+			picture = advisors_france
+			modifier = {
+				army_morale_factor = -0.05
+				army_org_factor = 0.03
+				planning_speed = 0.12
+				max_planning = 0.1
+				initiative_factor = 0.1
+			}
+		}
+		FRA_revolutionary_army_5 = { #From focus FRA_mission_type + FRA_peoples_logistic_corps
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_revolutionary_army_4"}
+			allowed = { always = no }
+			name = FRA_revolutionary_army
+			picture = advisors_france
+			modifier = {
+				army_morale_factor = -0.05
+				army_org_factor = 0.03
+				planning_speed = 0.12
+				max_planning = 0.1
+				initiative_factor = 0.1
+				supply_consumption_factor = -0.1
+				army_fuel_consumption_factor = -0.1
+			}
+		}
+		FRA_billotte_military_plan_1 = { #From focus FRA_billottes_reform_plan
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_1"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07				
+				breakthrough_factor = 0.05	
+			}
+		}
+		FRA_billotte_military_plan_2 = { #From focus FRA_principe_concentration
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_2"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07				
+				breakthrough_factor = 0.08
+				coordination_bonus = 0.05
+			}
+		}
+		FRA_billotte_military_plan_3 = { #From focus FRA_mechanized_infantry_corps
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_3"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07				
+				breakthrough_factor = 0.05
+				mechanized_attack_factor = 0.05
+				mechanized_defence_factor = 0.05
+			}
+		}
+		FRA_billotte_military_plan_4 = { #From focus FRA_mechanized_infantry_corps + FRA_principe_concentration
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_4"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07				
+				breakthrough_factor = 0.08
+				coordination_bonus = 0.05
+				mechanized_attack_factor = 0.05
+				mechanized_defence_factor = 0.05
+			}
+		}
+		FRA_billotte_military_plan_5 = { #From focus FRA_fast_army
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_5"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07		
+				army_speed_factor = 0.10				
+				breakthrough_factor = 0.08
+				coordination_bonus = 0.05
+				mechanized_attack_factor = 0.05
+				mechanized_defence_factor = 0.05
+			}
+		}
+		FRA_billotte_military_plan_6 = { #From focus FRA_tank_research
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_6"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07		
+				army_speed_factor = 0.10				
+				breakthrough_factor = 0.08
+				coordination_bonus = 0.05
+				mechanized_attack_factor = 0.05
+				mechanized_defence_factor = 0.05
+			}
+			research_bonus = {
+				armor = 0.1
+			}
+		}
+		FRA_billotte_military_plan_7 = { #From focus FRA_tank_research + FRA_fast_army
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_7"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07		
+				army_speed_factor = 0.10				
+				breakthrough_factor = 0.08
+				coordination_bonus = 0.05
+				mechanized_attack_factor = 0.05
+				mechanized_defence_factor = 0.05
+			}
+			research_bonus = {
+				armor = 0.1
+			}
+		}
+		FRA_billotte_military_plan_8 = { #From focus FRA_tank_assembly_line
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_8"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07		
+				army_speed_factor = 0.10				
+				breakthrough_factor = 0.08
+				coordination_bonus = 0.05
+				mechanized_attack_factor = 0.05
+				mechanized_defence_factor = 0.05
+			}
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.1
+					reliability = -0.05
+					soft_attack = -0.05
+					instant = yes
+				}
+			}
+		}
+		FRA_billotte_military_plan_9 = { #From focus FRA_tank_quality_line
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_9"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07		
+				army_speed_factor = 0.10				
+				breakthrough_factor = 0.08
+				coordination_bonus = 0.05
+				mechanized_attack_factor = 0.05
+				mechanized_defence_factor = 0.05
+			}
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = 0.1
+					reliability = 0.05
+					soft_attack = 0.05
+					instant = yes
+				}
+			}			
+		}
+		FRA_billotte_military_plan_10 = { #From focus FRA_red_storm
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_10"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07		
+				army_speed_factor = 0.10				
+				breakthrough_factor = 0.08
+				coordination_bonus = 0.05
+				mechanized_attack_factor = 0.05
+				mechanized_defence_factor = 0.05
+				army_armor_attack_factor = 0.08
+				army_armor_defence_factor = 0.08
+			}
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = 0.1
+					reliability = 0.05
+					soft_attack = 0.05
+					instant = yes
+				}
+			}			
+		}
+		FRA_billotte_military_plan_11 = { #From focus FRA_red_storm
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_billotte_military_plan_11"}
+			allowed = { always = no }
+			name = FRA_billotte_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_strength_factor = 0.07		
+				army_speed_factor = 0.10				
+				breakthrough_factor = 0.08
+				coordination_bonus = 0.05
+				mechanized_attack_factor = 0.05
+				mechanized_defence_factor = 0.05
+				army_armor_attack_factor = 0.08
+				army_armor_defence_factor = 0.08
+			}
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.1
+					reliability = -0.05
+					soft_attack = -0.05
+					instant = yes
+				}
+			}
+		}
+		FRA_gamelin_military_plan_1 = { #From focus FRA_gamelins_reform_plan
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_gamelin_military_plan_1"}
+			allowed = { always = no }
+			name = FRA_gamelin_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_defence_factor = 0.1			
+				dig_in_speed_factor = 0.2
+			}
+		}
+		FRA_gamelin_military_plan_2 = { #From focus FRA_military_academy
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_gamelin_military_plan_2"}
+			allowed = { always = no }
+			name = FRA_gamelin_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_defence_factor = 0.1			
+				dig_in_speed_factor = 0.2
+				max_planning = 0.05
+				planning_speed = 0.07
+				experience_gain_army = 0.07
+				terrain_penalty_reduction = 0.05
+			}
+		}
+		FRA_gamelin_military_plan_3 = { #From focus FRA_command_and_control_centers
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_gamelin_military_plan_3"}
+			allowed = { always = no }
+			name = FRA_gamelin_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_defence_factor = 0.1			
+				dig_in_speed_factor = 0.2
+				max_planning = 0.05
+				planning_speed = 0.07
+				experience_gain_army = 0.07
+				terrain_penalty_reduction = 0.05
+				coordination_bonus = 0.05
+				army_org_regain = 0.05
+			}
+		}
+		FRA_gamelin_military_plan_4 = { #From focus FRA_frontline_recon
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_gamelin_military_plan_4"}
+			allowed = { always = no }
+			name = FRA_gamelin_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_defence_factor = 0.1			
+				dig_in_speed_factor = 0.2
+				max_planning = 0.05
+				planning_speed = 0.07
+				experience_gain_army = 0.07
+				terrain_penalty_reduction = 0.05
+				recon_factor = 0.05
+				recon_factor_while_entrenched = 0.05
+			}
+		}
+		FRA_gamelin_military_plan_5 = { #From focus FRA_frontline_recon + FRA_command_and_control_centers
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_gamelin_military_plan_5"}
+			allowed = { always = no }
+			name = FRA_gamelin_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_defence_factor = 0.1			
+				dig_in_speed_factor = 0.2
+				max_planning = 0.05
+				planning_speed = 0.07
+				experience_gain_army = 0.07
+				terrain_penalty_reduction = 0.05
+				recon_factor = 0.05
+				recon_factor_while_entrenched = 0.05
+				coordination_bonus = 0.05
+				army_org_regain = 0.05
+			}
+		}
+		FRA_gamelin_military_plan_6 = { #From focus FRA_civil_military_cooperation
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_gamelin_military_plan_6"}
+			allowed = { always = no }
+			name = FRA_gamelin_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_defence_factor = 0.1			
+				dig_in_speed_factor = 0.2
+				max_planning = 0.05
+				planning_speed = 0.07
+				experience_gain_army = 0.07
+				terrain_penalty_reduction = 0.05
+				recon_factor = 0.05
+				recon_factor_while_entrenched = 0.05
+				coordination_bonus = 0.05
+				army_org_regain = 0.05
+				army_core_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+			}
+		}
+		FRA_gamelin_military_plan_7 = { #From FRA_civilian_defense_corps
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_gamelin_military_plan_5"}
+			allowed = { always = no }
+			name = FRA_gamelin_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_defence_factor = 0.1			
+				dig_in_speed_factor = 0.2
+				max_planning = 0.05
+				planning_speed = 0.07
+				experience_gain_army = 0.07
+				terrain_penalty_reduction = 0.05
+				recon_factor = 0.05
+				recon_factor_while_entrenched = 0.05
+				coordination_bonus = 0.05
+				army_org_regain = 0.05
+				army_core_defence_factor = 0.07
+				conscription_factor = 0.05
+			}
+		}
+		FRA_gamelin_military_plan_8 = { #From focus FRA_sentinels_of_vigil
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_gamelin_military_plan_8"}
+			allowed = { always = no }
+			name = FRA_gamelin_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_defence_factor = 0.1			
+				dig_in_speed_factor = 0.2
+				max_planning = 0.05
+				planning_speed = 0.07
+				experience_gain_army = 0.07
+				terrain_penalty_reduction = 0.05
+				recon_factor = 0.05
+				recon_factor_while_entrenched = 0.05
+				coordination_bonus = 0.05
+				army_org_regain = 0.05
+				army_core_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+				war_support_factor = 0.1
+				land_night_attack = 0.05
+			}
+		}
+		FRA_gamelin_military_plan_9 = { #From FRA_civilian_defense_corps
+			on_add = {log = "[GetDateText]: [Root.GetName]: add idea FRA_gamelin_military_plan_9"}
+			allowed = { always = no }
+			name = FRA_gamelin_military_plan
+			picture = generic_acquire_tanks
+			modifier = {
+				army_defence_factor = 0.1			
+				dig_in_speed_factor = 0.2
+				max_planning = 0.05
+				planning_speed = 0.07
+				experience_gain_army = 0.07
+				terrain_penalty_reduction = 0.05
+				recon_factor = 0.05
+				recon_factor_while_entrenched = 0.05
+				coordination_bonus = 0.05
+				army_org_regain = 0.05
+				army_core_defence_factor = 0.07
+				conscription_factor = 0.05
+				war_support_factor = 0.1
+				land_night_attack = 0.05
+			}
+		}
+		FRA_armament_production = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea FRA_armament_production"}
+			allowed = { always = no }
+			picture = HUN_secret_rearmament
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = -0.1 
+					instant = yes
+				}
+			}
+		}
+
+		FRA_sm_pol3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = NFL_technocratic_ministry
+			modifier = {
+				research_speed_factor = 0.25
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				global_building_slots_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				local_resources_factor = 0.25
+				production_speed_supply_center_factor = 0.2
+			}
+			
+		}
+		FRA_sm_pol2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = NFL_technocratic_ministry
+			modifier = {
+				research_speed_factor = 0.15
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				global_building_slots_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+
+			}
+			
+		}
+		FRA_sm_pol = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = NFL_technocratic_ministry
+			modifier = {
+				research_speed_factor = 0.15
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				consumer_goods_factor = -0.1
+				consumer_goods_expected_value = -0.1
+				
+			}
+			
+		}
+		FRA_ps_pol2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = GUA_appease_socialists 
+			modifier = {
+				mobilization_speed = 0.2
+				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+				global_building_slots = 2
+				production_speed_buildings_factor = 0.15
+				supply_consumption_factor = -0.1
+				no_supply_grace = 96
+				supply_node_range = 0.15
+				out_of_supply_factor = -0.2
+				org_loss_when_moving = -0.1
+			}
+			
+		}
+		FRA_ps_pol = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = GUA_appease_socialists 
+			modifier = {
+				mobilization_speed = 0.2
+				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
+				global_building_slots = 2
+				production_speed_buildings_factor = 0.15
+			}
+			
+		}
+		FRA_planisme_plans = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = NOR_planned_economy
+			modifier = {
+				global_building_slots_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+			}
+			
+		}
+		FRA_legacy_of_jules = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = TEX_blessed_are_peacebois
+			modifier = {
+				political_power_cost = -0.2
+				stability_weekly = 0.001
+				war_stability_factor = -0.2
+				war_support_factor = -0.1
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+
+			}
+			
+		}
+		FRA_cfdt_pol3 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = syndie_republic
+			modifier = {
+				line_change_production_efficiency_factor = 0.1
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_factory_start_efficiency_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				conscription_factor = 0.2
+				conscription = 0.02
+				army_org_factor = 0.1
+				army_morale_factor = 0.1
+				monthly_population = 0.5
+				industry_repair_factor = 0.5
+			}
+			
+		}
+		FRA_cfdt_pol2 = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = syndie_republic
+			modifier = {
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.15
+				industrial_capacity_dockyard = 0.15
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				conscription_factor = 0.2
+				conscription = 0.02
+
+			}
+			
+		}
+		FRA_cfdt_pol = {
+			on_add = {log = "[GetDateText]: [Root.GetName]: internationale_support"}
+			allowed = { always = yes }
+			picture = syndie_republic
+			modifier = {
+				line_change_production_efficiency_factor = 0.05
+				industrial_capacity_factory = 0.05
+				industrial_capacity_dockyard = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+
+			}
+			
+		}
+	}
+}

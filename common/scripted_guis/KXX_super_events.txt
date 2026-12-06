@@ -1,0 +1,1491 @@
+scripted_gui = {
+	KXX_Pax_Super_Event_Window = {
+		context_type = player_context
+		window_name = "KXX_Super_Event_Window"
+
+		visible = {
+			has_global_flag  = KXX_Super_Event_Visible
+		}
+		###kxx
+		triggers = {
+			GRU_Super_Event_Image_ger_civl_visible = {
+				has_global_flag = ger_civl
+			}
+		}
+
+		triggers = {
+			GRU_Super_Event_Image_greater_germanic_state_goebbels_visible = {
+				has_global_flag = greater_germanic_state_goebbels
+			}
+		}
+
+		triggers = {
+			GRU_Super_Event_Image_endsieg_goebbels_visible = {
+				has_global_flag = endsieg_goebbels
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_EUROPE_UNIFICATION_thirart_visible = {
+				has_global_flag = FLN_EUROPE_UNIFICATION_thirart
+			}
+		}
+
+		###KX
+		triggers = {
+			Super_Event_Image_Valoi_Dead_visible = {
+				has_global_flag = FRA_valoi_dead
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Anarchist_Frances_visible = {
+				has_global_flag = FRA_anarchist_takeover
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Caucasus_Chao_visible = {
+				has_global_flag = GEO_chaos_in_caucasus
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Romania_Restoration_visible = {
+				has_global_flag = BAN_took_homeland
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Collapse_Britains_visible = {
+				has_global_flag = ENG_secession_occurred
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Gastev_Technocracys_visible = {
+				has_global_flag = SOV_gastev_technocracy
+			}
+		}
+
+		###民族与革命
+		triggers = {
+			Super_Event_Image_ukraine_civilwar_visible = {
+				has_global_flag = WSU_ukraine_civilwar
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_west_ukraine_win_visible = {
+				has_global_flag = WSU_west_ukraine_win
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_west_ukraine_lost_visible = {
+				has_global_flag = WSU_west_ukraine_lost
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_sco_unit_germany_visible = {
+				has_global_flag = WGR_sco_unit_germany
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_syn_unit_germany_visible = {
+				has_global_flag = WGR_syn_unit_germany
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Pop_Po_War_visible = {
+				has_global_flag = DDR_the_pop_po_war
+			}
+		}
+		triggers = {
+			Super_Event_Image_Prussia_Collapsed_visible = {
+				has_global_flag = DDR_Prussia_Collapsed
+			}
+		}
+
+		###红龙
+		triggers = {
+			Super_Event_Image_SPEVNT_JAPAN_CW_visible = {
+				has_global_flag = JAPAN_CW_superev
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SPEVNT_JAPAN_CW_Socialist_win_visible = {
+				has_global_flag = JAPAN_CW_Socialist_win_superev
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SPEVNT_JAPAN_CW_Military_win_visible = {
+				has_global_flag = JAPAN_CW_military_win_superev
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SPEVNT_TIBET_UNITE_CHINA_ZHANG_GUOHUA_visible = {
+				has_global_flag = TIBET_UNITE_CHINA_ZHANG_GUOHUA
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SPEVNT_TIBET_UNITE_CHINA_YUEXE_visible = {
+				has_global_flag = TIBET_UNITE_CHINA_YUEXE
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SPEVNT_TIBET_UNITE_CHINA_JIGME_visible = {
+				has_global_flag = TIBET_UNITE_CHINA_JIGME
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_TAIWAN_XIONGZHENG_UNITE_CHINA_visible = {
+				has_global_flag = TAIWAN_XIONGZHENG_UNITE_CHINA
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SPEVNT_TAIWAN_TPP_UNITE_CHINA_visible = {
+				has_global_flag = TAIWAN_TPP_UNITE_CHINA
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_SPEVNT_TAIWAN_COMMIE_UNITE_CHINA_visible = {
+				has_global_flag = TAIWAN_COMMIE_UNITE_CHINA
+			}
+		}
+
+		###超事件扩展
+
+		triggers = {
+			Super_Event_Image_Imperial_Federation_visible = {
+				has_global_flag = CAN_IMPERAL_FEDERATION_FORMED_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Kibbo_ImpFed_visible = {
+				has_global_flag = CAN_KIBBO_IMPFED_FORMED_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Celtics_visible = {
+				has_global_flag = IRE_CELTICS_UNIFIED_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Hoxha_World_visible = {
+				has_global_flag = ALB_HOXHA_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Loeb_World_visible = {
+				has_global_flag = CSA_LOEB_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Pio_World_visible = {
+				has_global_flag = SIC_PIO_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Poland_World_visible = {
+				has_global_flag = POL_POLAND_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Sun_Ra_World_visible = {
+				has_global_flag = BBR_SUN_RA_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Technocracy_World_visible = {
+				has_global_flag = CSA_TECHNOCRACY_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Tomlinson_World_visible = {
+				has_global_flag = NYC_TOMLINSON_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Lovecraft_World_visible = {
+				has_global_flag = NEE_LOVECRAFT_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Leftcraft_World_visible = {
+				has_global_flag = NEE_LEFTCRAFT_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Roerich_World_visible = {
+				has_global_flag = TIB_ROERICH_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Willkie_World_visible = {
+				has_global_flag = USA_WILLKIE_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Coconut_World_visible = {
+				has_global_flag = VIN_COCONUT_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Hoa_Hao_World_visible = {
+				has_global_flag = VIN_HOA_HAO_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Cao_Dai_World_visible = {
+				has_global_flag = VIN_CAO_DAI_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Vasconcelos_World_visible = {
+				has_global_flag = MEX_VASCONCELOS_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Burnham_World_visible = {
+				has_global_flag = CSA_BURNHAM_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Posadas_World_visible = {
+				has_global_flag = FOP_POSADAS_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Fonte_World_visible = {
+				has_global_flag = FOP_FONTE_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Guenon_World_visible = {
+				has_global_flag = MOR_GUENON_WORLD_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Clem_World_visible = {
+				has_global_flag = ENG_CLEM_WORLD_FLAG
+			}
+		}
+
+		##American Unification##
+		triggers = {
+			Super_Event_Image_Normal_BBR_America_visible = {
+				has_global_flag = BBR_NORMAL_AMERICA_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Socialist_BBR_America_visible = {
+				has_global_flag = BBR_SOCIALIST_AMERICA_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_UNIA_visible = {
+				has_global_flag = BBR_UNIA_AMERICA_FLAG
+			}
+		}
+		
+		triggers = {
+			Super_Event_Image_NOI_visible = {
+				has_global_flag = BBR_NOI_AMERICA_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_ABB_visible = {
+				has_global_flag = BBR_ABB_AMERICA_FLAG
+			}
+		}
+		
+
+		triggers = {
+			Super_Event_Image_Israelites_America_visible = {
+				has_global_flag = BBR_JEWISH_AMERICA_FLAG
+			}
+		}
+
+		triggers = {
+			Super_Event_Image_Sun_Ra_America_visible = {
+				has_global_flag = BBR_SUN_RA_AMERICA_FLAG
+			}
+		}
+
+		##NYC
+		triggers = {
+			Super_Event_Image_Roosevelt_visible = {
+				has_global_flag = NYC_ROOSEVELT_AMERICA_FLAG
+			}
+		}
+		
+		triggers = { 
+			Super_Event_Image_Trump_visible = {
+				 has_global_flag = NYC_TRUMP_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Steinbeck_visible = { 
+				has_global_flag = NYC_STEINBECK_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Tammany_visible = { 
+				has_global_flag = NYC_TAMMANY_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_NYPD_visible = { 
+				has_global_flag = NYC_NYPD_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Italian_Mob_visible = { 
+				has_global_flag = NYC_ITALIAN_MOB_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Harlem_Mob_visible = { 
+				has_global_flag = NYC_HARLEM_MOB_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Harlem_Nationalist_visible = { 
+				has_global_flag = NYC_HARLEM_NATIONALIST_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Harlem_Syndies_visible = { 
+				has_global_flag = NYC_HARLEM_SYNDIES_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Sufi_Abdul_visible = { 
+				has_global_flag = NYC_SUFI_ABDUL_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Conshankin_visible = { 
+				has_global_flag = NYC_CONSHANKIN_AMERICA_FLAG
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Welles_visible = { 
+				has_global_flag = NYC_WELLES_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_LaGuardia_visible = { 
+				has_global_flag = NYC_LAGUARDIA_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_LaGuardia_Successors_visible = { 
+				has_global_flag = NYC_LAGUARDIA_SUCCESSORS_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Christians_visible = { 
+				has_global_flag = NYC_CHRISTIANS_AMERICA_FLAG    
+			}
+		}
+		#AUS
+		triggers = { 
+			Super_Event_Image_Huey_visible = { 
+				has_global_flag = AUS_HUEY_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Follette_visible = { 
+				has_global_flag = AUS_FOLLETTE_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Pelley_visible = { 
+				has_global_flag = AUS_PELLEY_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Marland_visible = { 
+				has_global_flag = AUS_MARLAND_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Pappy_visible = { 
+				has_global_flag = AUS_PAPPY_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Pendergast_visible = { 
+				has_global_flag = AUS_PENDERGAST_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Catholic_visible = { 
+				has_global_flag = AUS_CATHOLIC_AMERICA_FLAG    
+			}
+		}
+
+		##USA
+		triggers = { 
+			Super_Event_Image_MacArthur_visible = { 
+				has_global_flag = USA_MAC_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Navy_visible = { 
+				has_global_flag = USA_NAVY_AMERICA_FLAG    
+			}
+		}
+
+		##NEE
+		triggers = { 
+			Super_Event_Image_NEE_Military_visible = { 
+				has_global_flag = NEE_MILITARY_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Pershing_visible = { 
+				has_global_flag = NEE_PERSHING_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Lermond_visible = { 
+				has_global_flag = NEE_LERMOND_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Nordic_visible = { 
+				has_global_flag = NEE_NORDIC_AMERICA_FLAG    
+			}
+		}
+			
+		triggers = { 
+			Super_Event_Image_American_Monarchy_visible = { 
+				has_global_flag = NEE_AMERICAN_MONARCHY_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Quaker_visible = { 
+				has_global_flag = NEE_QUAKER_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Ancap_visible = { 
+				has_global_flag = NEE_ANCAP_AMERICA_FLAG     
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Prohib_visible = { 
+				has_global_flag = NEE_PROHIB_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_NEE_Democracy_visible = { 
+				has_global_flag = NEE_DEMOCRACY_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Irish_America_visible = { 
+				has_global_flag = NEE_IRISH_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Dominionists_visible = { 
+				has_global_flag = NEE_DOMINIONIST_AMERICA_FLAG    
+			}
+		}
+		##PSA
+		triggers = { 
+			Super_Event_Image_PSA_Military_visible = { 
+				has_global_flag = PSA_MILITARY_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_PSA_Democracy_visible = { 
+				has_global_flag = PSA_DEMOCRACY_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Spiritualists_visible = { 
+				has_global_flag = PSA_SPIRITUALIST_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Norton_visible = { 
+				has_global_flag = PSA_NORTON_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Progressives_visible = { 
+				has_global_flag = PSA_PROGRESSIVE_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Wallace_Shambhala_visible = { 
+				has_global_flag = PSA_SHAMBHALA_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Japanese_America_visible = { 
+				has_global_flag = PSA_JAPANESE_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Hughes_visible = { 
+				has_global_flag = PSA_HUGHES_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Hearst_visible = { 
+				has_global_flag = PSA_HEARST_AMERICA_FLAG    
+			}
+		}
+
+		##COR
+		triggers = { 
+			Super_Event_Image_Lindbergh_visible = { 
+				has_global_flag = COR_LINDBERGH_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Fordist_visible = { 
+				has_global_flag = COR_FORDIST_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Russell_Jr_visible = { 
+				has_global_flag = COR_RUSSELL_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Crump_visible = { 
+				has_global_flag = COR_CRUMP_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Murray_visible = { 
+				has_global_flag = COR_MURRAY_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_COR_Generic_visible = { 
+				has_global_flag = COR_GENERIC_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Klan_visible = { 
+				has_global_flag = COR_KLAN_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Patton_visible = { 
+				has_global_flag = COR_PATTON_AMERICA_FLAG    
+			}
+		}
+		
+		triggers = { 
+			Super_Event_Image_FortyEight_visible = { 
+				has_global_flag = COR_FORTY_EIGHT_AMERICA_FLAG    
+			}
+		}
+
+		triggers = { 
+			Super_Event_Image_Armstrong_visible = { 
+				has_global_flag = COR_ARMSTRONG_AMERICA_FLAG    
+			}
+		}
+
+		##Meme Mode/Funny##
+		triggers = { 
+			Super_Event_Image_Cao_Dai_World_Funny_visible = { 
+				has_global_flag = VIN_CAO_DAI_WORLD_FUNNY_FLAG
+			}
+		}
+		###	
+		properties = {
+			KXX_Super_Event_Image_Default = {
+				image = "[get_my_superevent_texture]"
+			}
+		}
+
+		effects = {
+			KXX_Super_Event_Close_click = {
+				clr_global_flag = KXX_Super_Event_Visible
+				###KXX
+				if = {
+					limit = {	
+						has_global_flag = ger_civl
+					}
+					clr_global_flag  = ger_civl
+				}
+				if = {
+					limit = {	
+						has_global_flag = greater_germanic_state_goebbels
+					}
+					clr_global_flag  = greater_germanic_state_goebbels
+				}
+				if = {
+					limit = {	
+						has_global_flag = endsieg_goebbels
+					}
+					clr_global_flag  = endsieg_goebbels
+				}
+				if = {
+					limit = {	
+						has_global_flag = FLN_EUROPE_UNIFICATION_thirart
+					}
+					clr_global_flag  = FLN_EUROPE_UNIFICATION_thirart
+				}
+
+				###KX
+				if = {
+					limit = {	
+						has_global_flag = FRA_valoi_dead
+					}
+					clr_global_flag  = FRA_valoi_dead
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = FRA_anarchist_takeover
+					}
+					clr_global_flag  = FRA_anarchist_takeover
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = GEO_chaos_in_caucasus
+					}
+					clr_global_flag  = GEO_chaos_in_caucasus
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = BAN_took_homeland
+					}
+					clr_global_flag  = BAN_took_homeland
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = ENG_secession_occurred
+					}
+					clr_global_flag  = ENG_secession_occurred
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = SOV_gastev_technocracy
+					}
+					clr_global_flag  = SOV_gastev_technocracy
+				}
+
+				###民族与革命
+				if = {
+					limit = {	
+						has_global_flag = WSU_west_ukraine_win
+					}
+					clr_global_flag  = WSU_west_ukraine_win
+				}
+				if = {
+					limit = {	
+						has_global_flag = WSU_west_ukraine_lost
+					}
+					clr_global_flag  = WSU_west_ukraine_lost
+				}
+				if = {
+					limit = {	
+						has_global_flag = WSU_ukraine_civilwar
+					}
+					clr_global_flag  = WSU_ukraine_civilwar
+				}
+				if = {
+					limit = {	
+						has_global_flag = CNT_cnt_fai_vitory
+					}
+					clr_global_flag  = CNT_cnt_fai_vitory
+				}
+				if = {
+					limit = {	
+						has_global_flag = WGR_sco_unit_germany
+					}
+					clr_global_flag  = WGR_sco_unit_germany
+				}
+				if = {
+					limit = {	
+						has_global_flag = WGR_syn_unit_germany
+					}
+					clr_global_flag  = WGR_syn_unit_germany
+				}
+				if = {
+					limit = {	
+						has_global_flag = DDR_the_pop_po_war
+					}
+					clr_global_flag  = DDR_the_pop_po_war
+				}
+				if = {
+					limit = {	
+						has_global_flag = DDR_Prussia_Collapsed
+					}
+					clr_global_flag  = DDR_Prussia_Collapsed
+				}
+
+				###红龙
+				if = {
+					limit = {	
+						has_global_flag = JAPAN_CW_superev
+					}
+					clr_global_flag  = JAPAN_CW_superev
+				}
+				if = {
+					limit = {	
+						has_global_flag = JAPAN_CW_Socialist_win_superev
+					}
+					clr_global_flag  = JAPAN_CW_Socialist_win_superev
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = JAPAN_CW_military_win_superev
+					}
+					clr_global_flag  = JAPAN_CW_military_win_superev
+				}
+				
+				if = {
+					limit = {	
+						has_global_flag = TIBET_UNITE_CHINA_ZHANG_GUOHUA
+					}
+					clr_global_flag  = TIBET_UNITE_CHINA_ZHANG_GUOHUA
+				}
+				
+				if = {
+					limit = {	
+						has_global_flag = TIBET_UNITE_CHINA_YUEXE
+					}
+					clr_global_flag  = TIBET_UNITE_CHINA_YUEXE
+				}
+				
+				if = {
+					limit = {	
+						has_global_flag = TIBET_UNITE_CHINA_JIGME
+					}
+					clr_global_flag  = TIBET_UNITE_CHINA_JIGME
+				}
+				
+				if = {
+					limit = {	
+						has_global_flag = TAIWAN_XIONGZHENG_UNITE_CHINA
+					}
+					clr_global_flag  = TAIWAN_XIONGZHENG_UNITE_CHINA
+				}
+				
+				if = {
+					limit = {	
+						has_global_flag = TAIWAN_TPP_UNITE_CHINA
+					}
+					clr_global_flag  = TAIWAN_TPP_UNITE_CHINA
+				}
+				
+				if = {
+					limit = {	
+						has_global_flag = TAIWAN_COMMIE_UNITE_CHINA
+					}
+					clr_global_flag  = TAIWAN_COMMIE_UNITE_CHINA
+				}
+
+
+				###超事件扩展
+
+				##Enhanced Super Events
+				if = {
+					limit = {	
+						has_global_flag = CAN_IMPERAL_FEDERATION_FORMED_FLAG
+					}
+					clr_global_flag  = CAN_IMPERAL_FEDERATION_FORMED_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = CAN_KIBBO_IMPFED_FORMED_FLAG
+					}
+					clr_global_flag  = CAN_KIBBO_IMPFED_FORMED_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = IRE_CELTICS_UNIFIED_FLAG
+					}
+					clr_global_flag  = IRE_CELTICS_UNIFIED_FLAG
+				}
+
+				##World Conquests
+				if = {
+					limit = {	
+						has_global_flag = ALB_HOXHA_WORLD_FLAG
+					}
+					clr_global_flag  = ALB_HOXHA_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = CSA_LOEB_WORLD_FLAG
+					}
+					clr_global_flag  = CSA_LOEB_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = SIC_PIO_WORLD_FLAG
+					}
+					clr_global_flag  = SIC_PIO_WORLD_FLAG
+				}
+				
+				if = {
+					limit = {	
+						has_global_flag = POL_POLAND_WORLD_FLAG
+					}
+					clr_global_flag  = POL_POLAND_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = BBR_SUN_RA_WORLD_FLAG
+					}
+					clr_global_flag  = BBR_SUN_RA_WORLD_FLAG
+				}
+				
+				if = {
+					limit = {	
+						has_global_flag = CSA_TECHNOCRACY_WORLD_FLAG
+					}
+					clr_global_flag  = CSA_TECHNOCRACY_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_TOMLINSON_WORLD_FLAG
+					}
+					clr_global_flag  = NYC_TOMLINSON_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NEE_LOVECRAFT_WORLD_FLAG
+					}
+					clr_global_flag  = NEE_LOVECRAFT_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NEE_LEFTCRAFT_WORLD_FLAG
+					}
+					clr_global_flag  = NEE_LEFTCRAFT_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = TIB_ROERICH_WORLD_FLAG
+					}
+					clr_global_flag  = TIB_ROERICH_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = USA_WILLKIE_WORLD_FLAG
+					}
+					clr_global_flag  = USA_WILLKIE_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = VIN_COCONUT_WORLD_FLAG
+					}
+					clr_global_flag  = VIN_COCONUT_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = VIN_HOA_HAO_WORLD_FLAG
+					}
+					clr_global_flag  = VIN_HOA_HAO_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = VIN_CAO_DAI_WORLD_FLAG
+					}
+					clr_global_flag  = VIN_CAO_DAI_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = MEX_VASCONCELOS_WORLD_FLAG
+					}
+					clr_global_flag  = MEX_VASCONCELOS_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = CSA_BURNHAM_WORLD_FLAG
+					}
+					clr_global_flag  = CSA_BURNHAM_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = FOP_POSADAS_WORLD_FLAG
+					}
+					clr_global_flag  = FOP_POSADAS_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = FOP_FONTE_WORLD_FLAG
+					}
+					clr_global_flag  = FOP_FONTE_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = MOR_GUENON_WORLD_FLAG
+					}
+					clr_global_flag  = MOR_GUENON_WORLD_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = ENG_CLEM_WORLD_FLAG
+					}
+					clr_global_flag  = ENG_CLEM_WORLD_FLAG
+				}
+
+				############
+				##American##
+				############
+				##BBR
+				if = {
+					limit = {	
+						has_global_flag = BBR_NORMAL_AMERICA_FLAG
+					}
+					clr_global_flag  = BBR_NORMAL_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = BBR_SOCIALIST_AMERICA_FLAG
+					}
+					clr_global_flag  = BBR_SOCIALIST_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = BBR_UNIA_AMERICA_FLAG
+					}
+					clr_global_flag  = BBR_UNIA_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = BBR_NOI_AMERICA_FLAG
+					}
+					clr_global_flag  = BBR_NOI_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = BBR_ABB_AMERICA_FLAG
+					}
+					clr_global_flag  = BBR_ABB_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = BBR_JEWISH_AMERICA_FLAG
+					}
+					clr_global_flag  = BBR_JEWISH_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = BBR_SUN_RA_AMERICA_FLAG
+					}
+					clr_global_flag  = BBR_SUN_RA_AMERICA_FLAG
+				}
+
+				##NYC 
+				if = {
+					limit = {	
+						has_global_flag = NYC_ROOSEVELT_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_ROOSEVELT_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_TRUMP_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_TRUMP_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_STEINBECK_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_STEINBECK_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_TAMMANY_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_TAMMANY_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_NYPD_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_NYPD_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_ITALIAN_MOB_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_ITALIAN_MOB_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_HARLEM_MOB_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_HARLEM_MOB_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_HARLEM_NATIONALIST_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_HARLEM_NATIONALIST_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_HARLEM_SYNDIES_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_HARLEM_SYNDIES_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_SUFI_ABDUL_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_SUFI_ABDUL_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_CONSHANKIN_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_CONSHANKIN_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_WELLES_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_WELLES_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_LAGUARDIA_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_LAGUARDIA_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_LAGUARDIA_SUCCESSORS_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_LAGUARDIA_SUCCESSORS_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {	
+						has_global_flag = NYC_CHRISTIANS_AMERICA_FLAG
+					}
+					clr_global_flag  = NYC_CHRISTIANS_AMERICA_FLAG
+				}
+				##AUS
+				if = {
+					limit = {	
+						has_global_flag = AUS_HUEY_AMERICA_FLAG
+					}
+					clr_global_flag  = AUS_HUEY_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = AUS_FOLLETTE_AMERICA_FLAG
+					}
+					clr_global_flag  = AUS_FOLLETTE_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = AUS_PELLEY_AMERICA_FLAG
+					}
+					clr_global_flag  = AUS_PELLEY_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = AUS_MARLAND_AMERICA_FLAG
+					}
+					clr_global_flag  = AUS_MARLAND_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = AUS_PAPPY_AMERICA_FLAG
+					}
+					clr_global_flag  = AUS_PAPPY_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = AUS_PENDERGAST_AMERICA_FLAG
+					}
+					clr_global_flag  = AUS_PENDERGAST_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = AUS_CATHOLIC_AMERICA_FLAG
+					}
+					clr_global_flag  = AUS_CATHOLIC_AMERICA_FLAG
+				}
+
+				##USA
+				if = {
+					limit = {
+						has_global_flag = USA_MAC_AMERICA_FLAG
+					}
+					clr_global_flag  = USA_MAC_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = USA_NAVY_AMERICA_FLAG
+					}
+					clr_global_flag  = USA_NAVY_AMERICA_FLAG
+				}
+
+				##NEE
+				if = {
+					limit = {
+						has_global_flag = NEE_MILITARY_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_MILITARY_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_PERSHING_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_PERSHING_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_LERMOND_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_LERMOND_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_NORDIC_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_NORDIC_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_AMERICAN_MONARCHY_FLAG
+					}
+					clr_global_flag  = NEE_AMERICAN_MONARCHY_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_QUAKER_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_QUAKER_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_ANCAP_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_ANCAP_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_PROHIB_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_PROHIB_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_DEMOCRACY_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_DEMOCRACY_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_IRISH_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_IRISH_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = NEE_DOMINIONIST_AMERICA_FLAG
+					}
+					clr_global_flag  = NEE_DOMINIONIST_AMERICA_FLAG
+				}
+				##PSA
+				if = {
+					limit = {
+						has_global_flag = PSA_MILITARY_AMERICA_FLAG
+					}
+					clr_global_flag  = PSA_MILITARY_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = PSA_DEMOCRACY_AMERICA_FLAG
+					}
+					clr_global_flag  = PSA_DEMOCRACY_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = PSA_SPIRITUALIST_AMERICA_FLAG
+					}
+					clr_global_flag  = PSA_SPIRITUALIST_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = PSA_NORTON_AMERICA_FLAG
+					}
+					clr_global_flag  = PSA_NORTON_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = PSA_PROGRESSIVE_AMERICA_FLAG
+					}
+					clr_global_flag  = PSA_PROGRESSIVE_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = PSA_SHAMBHALA_AMERICA_FLAG
+					}
+					clr_global_flag  = PSA_SHAMBHALA_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = PSA_JAPANESE_AMERICA_FLAG
+					}
+					clr_global_flag  = PSA_JAPANESE_AMERICA_FLAG
+				}
+
+				
+				if = {
+					limit = {
+						has_global_flag = PSA_HUGHES_AMERICA_FLAG
+					}
+					clr_global_flag  = PSA_HUGHES_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = PSA_HEARST_AMERICA_FLAG
+					}
+					clr_global_flag  = PSA_HEARST_AMERICA_FLAG
+				}
+
+				#COR
+				if = {
+					limit = {
+						has_global_flag = COR_LINDBERGH_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_LINDBERGH_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = COR_FORDIST_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_FORDIST_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = COR_RUSSELL_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_RUSSELL_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = COR_CRUMP_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_CRUMP_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = COR_MURRAY_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_MURRAY_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = COR_GENERIC_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_GENERIC_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = COR_KLAN_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_KLAN_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = COR_PATTON_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_PATTON_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = COR_FORTY_EIGHT_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_FORTY_EIGHT_AMERICA_FLAG
+				}
+
+				if = {
+					limit = {
+						has_global_flag = COR_ARMSTRONG_AMERICA_FLAG
+					}
+					clr_global_flag  = COR_ARMSTRONG_AMERICA_FLAG
+				}
+
+
+				##Meme Mode/Funny##
+				if = {
+					limit = {
+						has_global_flag = VIN_CAO_DAI_WORLD_FUNNY_FLAG
+					}
+					clr_global_flag  = VIN_CAO_DAI_WORLD_FUNNY_FLAG
+				}
+			}
+		}
+	}
+}

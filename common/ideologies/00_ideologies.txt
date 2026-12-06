@@ -1,0 +1,2214 @@
+#Dskod1 (Dylan) now claims this file in the name of the AI... may the AI empire forever expan
+#All ideologies have been clumped into 3 groups for the AI. No one will ever see these, so we are hijacking them for our own purposes. The three AI groups are Democracy, Facist, and Communist
+#there is a 4th ai group called neutral, but that works differently.
+
+#Note: Because of hard coded features, democracies now use the fascist AI and the ol fascists use the neutral AI
+#Note: AI changed back to all neutral ai. This is because the other AI doesn't want to be apart of things if the tension is so low (IE at game start)
+#Note: when adding new subideologies please also add the new ideology to the Ideology_scripted_localisation file
+
+ideologies = {
+
+	totalist = {
+		types = {
+			totalist_subtype = {} #极权主义（无子意识）
+			natsynd_subtype = {can_be_randomly_selected = no} #国家工团主义
+			sorelianism_subtype = {can_be_randomly_selected = no} #索雷尔主义
+			national_communism_subtype = {can_be_randomly_selected = no} #民族共产主义
+			technocratic_socialism_subtype = {can_be_randomly_selected = no} #技官社会主义
+			georgian_socialism_subtype = {can_be_randomly_selected = no} #格鲁吉亚社会主义
+			mladorossi_subtype = {can_be_randomly_selected = no} #社会主义君主制
+			autocratic_socialist_subtype = {can_be_randomly_selected = no} #威权社会主义
+			red_junta_subtype = {can_be_randomly_selected = no} #红色军政府
+			caponism_subtype = {can_be_randomly_selected = no} #黑手党社会主义
+			juche_subtype = {can_be_randomly_selected = no} #主体思想
+			molotovism_subtype = {can_be_randomly_selected = no} #莫洛托夫主义
+			obammunism_subtype = {can_be_randomly_selected = no} #奥巴马主义
+			national_marxist_subtype = {can_be_randomly_selected = no} #民族马克思主义
+			esoteric_leninism_subtype = {can_be_randomly_selected = no} #左翼洛里奇主义
+			tot_afrofuture_subtype = {can_be_randomly_selected = no color = { 199 4 138 } } #非裔未来主义
+			left_townerism_subtype = {can_be_randomly_selected = no} #左翼唐纳主义
+            popcom_subtype = {can_be_randomly_selected = no} #大众共产主义
+            tot_left_panafricanism_subtype = {can_be_randomly_selected = no} #左翼泛非主义
+            tot_authentice_subtype = {can_be_randomly_selected = no} #民族真实主义
+			english_socialism_subtype = { can_be_randomly_selected = no } #英社
+			authcom_subtype = {can_be_randomly_selected = no} #共产主义
+			
+			technocratic_leninism_subtype = { can_be_randomly_selected = no } #技官列宁主义
+			technocratic_sino_socialism_subtype = { can_be_randomly_selected = no } #技官中国社会主义
+			nationalist_tridemism_subtype = { can_be_randomly_selected = no } #民族三民主义
+			junshi_subtype = { can_be_randomly_selected = no } #张国焘思想
+			sino_syndicalism_subtype = { can_be_randomly_selected = no } #中国工团主义
+			accelerationalist_syndicalist_subtype = { can_be_randomly_selected = no } #加速工团主义
+			mao_zedong_thought_subtype = {can_be_randomly_selected = no} #毛泽东思想
+			ho_chi_minh_thought_subtype = {can_be_randomly_selected = no} #胡志明思想
+			lin_biaoism_subtype = {can_be_randomly_selected = no} #极左红卫兵主义
+			agrarian_totalism_subtype = {can_be_randomly_selected = no} #未知
+			
+			scienetific_socialism_subtype = { can_be_randomly_selected = no } #科学社会主义
+			chinese_leninism_subtype = { can_be_randomly_selected = no } #未知
+			jacobinism_subtype = {can_be_randomly_selected = no} #红色雅各宾主义
+			sino_leninism_subtype = {can_be_randomly_selected = no } #中国列宁主义
+			tot_anti_japaneseism_subtype = {can_be_randomly_selected = no } #反日主义
+			tot_sangkum_subtype = { can_be_randomly_selected = no }  #桑功主义
+			revolutionary_khmerism_subtype = { can_be_randomly_selected = no } #革命高棉主义
+			tot_nihon_socialism_subtype = { can_be_randomly_selected = no } #桥本欣五郎思想
+			tot_state_shintoism_subtype = { can_be_randomly_selected = no }  #国家神道
+			tot_national_socialism_subtype = { can_be_randomly_selected = no }  #民族社会主义
+			kyuchi_tokuda_thought_subtype = { can_be_randomly_selected = no }
+			kenji_miyamoto_thought_subtype = { can_be_randomly_selected = no }
+			red_samurai_dictatorship_subtype = { can_be_randomly_selected = no }  #日本军国主义
+			ikki_kita_thought_subtype = { can_be_randomly_selected = no }  #北一辉思想
+			okawa_shumei_thought_subtype = { can_be_randomly_selected = no }  #大川周明思想
+			tot_mayakovskyism_subtype = { can_be_randomly_selected = no }  #马雅可夫斯基主义
+			tot_boseism_subtype = { can_be_randomly_selected = no }  #未知
+			tot_showa_statism_subtype = { can_be_randomly_selected = no }  #昭和国家主义
+			tot_popular_patriotism_subtype = { can_be_randomly_selected = no }  #大众爱国主义
+			tot_social_humanism_subtype = { can_be_randomly_selected = no }  #人道社会主义
+			fukumotoism_subtype = { can_be_randomly_selected = no }  #福本主义
+			tot_nichiren_buddhism_subtype = { can_be_randomly_selected = no }  #社会日莲主义
+			tot_datong_shu_subtype = { can_be_randomly_selected = no }  #大同术
+			tot_ikedaism_subtype = { can_be_randomly_selected = no }  #池田主义
+			
+			hoxhaism_subtype = {can_be_randomly_selected = no} #霍查主义
+			ultra_hoxhaism_subtype = {can_be_randomly_selected = no} #超霍查主义
+			tot_paneuropeanism_subtype = {can_be_randomly_selected = no} #左翼泛欧主义
+			totalist_savinkovism_subtype = {can_be_randomly_selected = no} #革命萨文科夫主义
+			heat_miserism_subtype = {can_be_randomly_selected = no} #热力小鬼主义
+			commie_elfism_subtype = {can_be_randomly_selected = no} #马克思凯莉主义
+			fitzhughism_subtype = {can_be_randomly_selected = no} #菲茨休主义
+			social_futurism_subtype = {can_be_randomly_selected = no} #社会未来主义
+			militant_atheism_subtype = {can_be_randomly_selected = no} #战斗无神论
+			technocracy_subtype = {can_be_randomly_selected = no} #左翼技官主义
+			maximato_subtype = {can_be_randomly_selected = no} #最高领袖体制
+			tot_developing_leftism_subtype = {can_be_randomly_selected = no} #发展中社会主义
+			richytskyi_thought_subtype = {can_be_randomly_selected = no} #列奇茨基思想
+			anarcho_pastoralism_subtype = {can_be_randomly_selected = no} #军事无政府游牧主义
+			tot_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			tot_leftcraftism_subtype = {can_be_randomly_selected = no} #左翼洛夫克拉夫特主义
+			hardliner_bolshevism_subtype = {can_be_randomly_selected = no} #强硬布尔什维主义
+			red_ustase_subtype = {can_be_randomly_selected = no} #革命乌斯塔沙
+			tot_mexicayotlism_subtype = {can_be_randomly_selected = no} #墨西哥本质主义
+			tot_kadroism_subtype = {can_be_randomly_selected = no} #骨干主义
+			socialist_security_state_subtype = {can_be_randomly_selected = no} #社会主义安保国家
+			william_foster_thought_subtype = {can_be_randomly_selected = no} #威廉·福斯特思想
+			anarcho_bolshevism_subtype = {can_be_randomly_selected = no} #无政府布尔什维主义
+			pan_somalism_subtype = {can_be_randomly_selected = no} #泛索马里主义
+			lovestoneism_subtype = {can_be_randomly_selected = no} #洛夫斯通主义
+			volkisch_communitarianism_subtype = {can_be_randomly_selected = no} #人民社群主义
+			internationalism_subtype = {can_be_randomly_selected = no} #左翼国际主义
+			corn_communism_subtype = {can_be_randomly_selected = no} #玉米共产主义
+			tot_right_panafricanism_subtype = {can_be_randomly_selected = no} #右翼泛非主义
+			machiavellian_socialism_subtype = {can_be_randomly_selected = no} #马基雅维利社会主义
+			burnhamite_thought_subtype = {can_be_randomly_selected = no} #伯纳姆思想
+			tot_anarcho_communism_subtype = {can_be_randomly_selected = no} #无政府共产主义
+			comrades_coast_subtype = {can_be_randomly_selected = no} #江洋大盗
+			tot_illegalism_subtype = {can_be_randomly_selected = no} #罪犯无政府主义
+			tot_red_cossack_dictatorship_subtype = {can_be_randomly_selected = no} #赤色哥萨克专政
+			tot_islamic_socialism_subtype = {can_be_randomly_selected = no} #伊斯兰社会主义
+			socialist_feminism_subtype = {can_be_randomly_selected = no} #社会女权主义
+			neo_socialism_subtype = {can_be_randomly_selected = no} #新社会主义
+			tot_bahai_universalism_subtype = {can_be_randomly_selected = no} #巴哈伊普世主义
+			broad_communism_subtype = {can_be_randomly_selected = no} #广泛共产主义
+			tot_negritude_subtype = {can_be_randomly_selected = no} #黑人集体意识
+			tot_noirism_subtype = {can_be_randomly_selected = no} #黑人至上主义
+			mariateguismo_subtype = {can_be_randomly_selected = no} #马里亚特吉主义
+			bordigism_subtype = {can_be_randomly_selected = no} #博尔迪加主义
+			christian_communism_subtype = {can_be_randomly_selected = no} #基督教共产主义
+			tot_italian_left_futurism_subtype = {can_be_randomly_selected = no} #意大利左翼未来主义
+			tot_reformed_natsynd_subtype = {can_be_randomly_selected = no} #改良宪章极权主义
+			massimalismo_subtype = {can_be_randomly_selected = no} #最高纲领主义
+			tot_social_credit_subtype = {can_be_randomly_selected = no} #红色社会信用理论
+			tot_nkrumaism_subtype = {can_be_randomly_selected = no} #恩克鲁玛主义
+			tot_kleptocracy_subtype = {can_be_randomly_selected = no} #强盗政府
+			national_jacobinism_subtype = {can_be_randomly_selected = no} #民族雅各宾主义
+			tot_agrarian_socialism_subtype = {can_be_randomly_selected = no} #农业社会主义
+			tot_market_socialist_subtype = {can_be_randomly_selected = no} #市场社会主义
+			tot_bukharinist_subtype = {can_be_randomly_selected = no} #布哈林主义
+			tot_euro_panafricanism_subtype = {can_be_randomly_selected = no} #欧洲泛非主义
+			germanic_socialism_subtype = {can_be_randomly_selected = no}  #日耳曼社会主义
+			tot_left_nationalism_subtype = {can_be_randomly_selected = no} #左翼民族主义
+			british_maximism_subtype = {can_be_randomly_selected = no} #不列颠准则主义
+			left_boulangism_subtype = {can_be_randomly_selected = no} #左翼布朗热主义
+			zinovievism_subtype = {can_be_randomly_selected = no} #季诺维也夫主义
+			council_communism_subtype = {can_be_randomly_selected = no} #委员会共产主义
+			peasant_charterism_subtype = {can_be_randomly_selected = no color = { 39 97 47 } } #农民宪章主义
+			waisi_movement_subtype = {can_be_randomly_selected = no} #瓦伊西运动
+			evidentist_technocracy_subtype = {can_be_randomly_selected = no} #显证教技官主义
+			arab_ihya_subtype = {can_be_randomly_selected = no} #阿拉伯复兴运动
+			lindholmism_subtype = {can_be_randomly_selected = no} #林霍尔姆主义
+			tot_clientelism_subtype = {can_be_randomly_selected = no} #庇护主义
+			cargo_cult_subtype = {can_be_randomly_selected = no} #船货崇拜
+			tot_macianismo_subtype = {can_be_randomly_selected = no } #马西亚主义
+			tot_matswanism_subtype = {can_be_randomly_selected = no} #马茨瓦主义
+			maximist_ruralism_subtype = {can_be_randomly_selected = no} #准则乡村主义
+			militant_feminism_subtype = {can_be_randomly_selected = no} #激进女权主义
+			tot_kritarchy_subtype = {can_be_randomly_selected = no} #判官统治
+			vorticism_subtype = {can_be_randomly_selected = no} #漩涡主义
+			tot_ngara_modekngei_subtype = {can_be_randomly_selected = no} #摩德肯基教
+			surrealism_subtype = {can_be_randomly_selected = no} #超现实主义
+			haeusserbund_subtype = {can_be_randomly_selected = no} #霍伊塞尔联盟
+			tot_occultism_subtype = {can_be_randomly_selected = no} #赤色秘传主义
+			tot_egoism_subtype = {can_be_randomly_selected = no color = { 2 114 111 } } #利己主义
+			jangali_thought_subtype = {can_be_randomly_selected = no} #森林运动
+			crab_communalism_subtype = {can_be_randomly_selected = no} #螃蟹公社主义
+			bourguibism_subtype = {can_be_randomly_selected = no} #布尔吉巴主义
+
+
+
+			ingsoc_subtype = { can_be_randomly_selected = no }  #英社（欧罗巴之国）
+			tot_sansepolcrismo = { can_be_randomly_selected = no } #圣墓主义（欧罗巴之国）
+			tot_euro_mosleyism = { can_be_randomly_selected = no } #奥斯瓦尔德·莫斯利思想（欧罗巴之国）
+			tot_neosocialism_subtype = { can_be_randomly_selected = no } #新社会主义（欧罗巴之国）
+			tot_francism_subtype = { can_be_randomly_selected = no } #法兰西主义（欧罗巴之国）
+
+
+			gottwaldism_subtype = {can_be_randomly_selected = no} #哥特瓦尔德主义 （捷共扩展）
+			spanish_syndicalism = {can_be_randomly_selected = no} #西班牙工团主义（民族与革命）
+			ukrainian_social_nationalism_tot = {can_be_randomly_selected = no} #乌克兰社会民族主义（民族与革命）
+			popular_legionism = {can_be_randomly_selected = no} #大众军团主义（民族与革命）
+			revolutionary_chetnikism = {can_be_randomly_selected = no} #革命切特尼克主义（民族与革命）
+			syrian_social_nationalism = {can_be_randomly_selected = no color = { 39 0 0 } } #叙利亚社会民族主义（民族与革命）
+			national_collectivist_subtype = { can_be_randomly_selected = no } #民族集体主义 （法社重置2.0）
+			taleisinism_subtype = {can_be_randomly_selected = no} #塔莱辛主义（红黑黎明）
+			hervism_subtype = {can_be_randomly_selected = no} #爱尔威主义（kxx法公社5.0）
+			germanic_socialism_lensch_subtype = { can_be_randomly_selected = no } #日耳曼社会主义（rm扩展）
+			strasserism_subtype = { can_be_randomly_selected = no color = { 93 3 0 } } #施特拉塞主义（rm扩展）
+			burgundian_system_subtype = { can_be_randomly_selected = no color = { 93 3 0 } } #勃艮第体制（rm扩展)
+			tot_Wesselism_subtype = { can_be_randomly_selected = no }  #霍斯特威赛尔主义
+			tot_maurrasism_subtype = { can_be_randomly_selected = no }  #莫拉斯主义
+			dengism_subtype = { can_be_randomly_selected = no color = { 173 156 156 } }  #邓小平理论
+			linism_subtype = { can_be_randomly_selected = no }  #林彪思想
+			maoism_thirdworldism_subtype = { can_be_randomly_selected = no }  #第三世界毛泽东主义
+			buddhist_maoism_subtype = { can_be_randomly_selected = no }  #佛教毛泽东主义
+			farleft_maoism_subtype = { can_be_randomly_selected = no }  #极左毛泽东思想
+			maoism_feminism_subtype = { can_be_randomly_selected = no }  #妇女解放思想
+			red_guard_subtype = { can_be_randomly_selected = no }  #红卫兵
+			moderate_maoism_subtype = { can_be_randomly_selected = no }  #温和毛泽东思想
+			chongqing_model_subtype = { can_be_randomly_selected = no }  #重庆模式
+			xue_tong_lun_subtype = { can_be_randomly_selected = no }  #血统论
+			revolution_falangism = {can_be_randomly_selected = no} #革命长枪主义（民族与革命）
+			tot_eternal_revolution = {can_be_randomly_selected = no} #永恒革命（nr西乌克兰重置）
+			tot_united_front = {can_be_randomly_selected = no} #统一阵线
+			left_occultism_subtype = { can_be_randomly_selected = no }  #左翼密教
+			tot_pan_celticism_subtype = { can_be_randomly_selected = no color = { 0 128 0 } } #泛凯尔特主义
+			revisionist_sorelianism_subtype = {can_be_randomly_selected = no} #修正索雷尔主义
+			millitarist_sorelianism_subtype = {can_be_randomly_selected = no} #军政索雷尔主义
+			tot_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义（阿尔及利亚拓展）
+			tot_narodism_subtype = {can_be_randomly_selected = no} #民粹主义
+			red_national_radicalism_subtype = {can_be_randomly_selected = no}  #红色民族激进主义
+			christian_bolshevism_subtype = {can_be_randomly_selected = no} #家长制社会主义
+			tot_surrealism = {can_be_randomly_selected = no} #超现实主义 （西班牙）
+			monarcho_syndicalism_subtype = {can_be_randomly_selected = no} #君主工团主义
+			transhumanism_subtype = {can_be_randomly_selected = no} #超人类主义
+			tot_zionism = {can_be_randomly_selected = no} #劳工锡安主义
+			sorelian_bolshevism_subtype = { can_be_randomly_selected = no } #索雷尔先锋主义(KXX)
+			tot_national_mysticism_subtype = { can_be_randomly_selected = no } #民族神秘主义
+			ultranational_bolshevism_subtype = { can_be_randomly_selected = no } #民族布尔什维主义（德）
+			national_bolshevik_subtype = { can_be_randomly_selected = no }  #民族布尔什维主义（kxx）
+			neo_dirigisme_technocratique_subtype = { can_be_randomly_selected = no } #新统制主义
+			tot_surrealism_subtype = { can_be_randomly_selected = no } #超现实主义 （布勒东）
+			surrealist_eroticism_subtype = { can_be_randomly_selected = no color = { 91 9 76 } } #超现实神秘主义（巴塔耶）
+			tot_socialism_with_chinese_characteristics = {can_be_randomly_selected = no} #中国特色社会主义
+			left_militarism_subtype = { can_be_randomly_selected = no } #左翼军国主义
+			tot_marxist_humanism_subtype = { can_be_randomly_selected = no } #人道马克思主义
+			tot_regenerationism_subtype = { can_be_randomly_selected = no } #再生主义
+			social_confucianism_subtype = { can_be_randomly_selected = no } #儒家社会主义
+			tot_revolution_nationale_subtype = {can_be_randomly_selected = no} #民族革命
+			tot_left_conservatism_subtype = { can_be_randomly_selected = no } #左翼保守主义
+			bureaucratic_socialism_subtype = { can_be_randomly_selected = no } #官僚社会主义
+			tot_dystopian_subtype = { can_be_randomly_selected = no }  #反乌托邦
+			tot_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义
+			arab_legionism_subtype = {can_be_randomly_selected = no} #阿拉伯军团主义
+			left_leaning_legionarism_subtype = {can_be_randomly_selected = no} #左倾军团主义
+			esoteric_marxism_subtype = { can_be_randomly_selected = no color = { 91 9 9 } }  #深奥马克思主义	
+			right_totalism_subtype = { can_be_randomly_selected = no }  #亲右翼极权主义	
+			tot_arab_baathism_subtype = {can_be_randomly_selected = no} #阿拉伯复兴主义
+			tot_antoun_saadeh_thought_subtype = {can_be_randomly_selected = no} #革命·安东萨阿德思想
+			tot_sssp_subtype = { can_be_randomly_selected = no }  #科学特搜署
+			tot_controlled_democracy_subtype = { can_be_randomly_selected = no }  #指导式民主
+			tot_revolutionary_nationalism_subtype = {can_be_randomly_selected = no} #革命民族主义
+			National_Tridemism_subtype = {can_be_randomly_selected = no} #纬式国社理论
+			National_Corporatist_System_subtype = {can_be_randomly_selected = no} #团社体制
+			tot_colonial_government = {can_be_randomly_selected = no} #社会主义殖民政府
+			tot_theosophy_subtype = { can_be_randomly_selected = no } #神智学
+			tot_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			jacobin_futurism_subtype = { can_be_randomly_selected = no } #雅各宾未来主义
+			chizhevskyism_subtype = { can_be_randomly_selected = no } #日光崇拜
+			bogomilism_subtype = { can_be_randomly_selected = no } #博格米勒派
+			tot_new_village_movement_subtype = { can_be_randomly_selected = no } #新村运动
+			tot_ufology_subtype = { can_be_randomly_selected = no } #不明飞行物学
+			tot_scientific_colonialism_subtype = { can_be_randomly_selected = no } #科学殖民主义
+			red_oligarchy_subtype = { can_be_randomly_selected = no } #红色寡头
+			tot_zadrugism_subtype = { can_be_randomly_selected = no  } #札德鲁加主义
+			tot_paternal_socialism_subtype = { can_be_randomly_selected = no  } #家长制社会主义
+			tot_yellow_syndicalism_subtype = { can_be_randomly_selected = no  } #黄色工团主义
+			tot_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			#AD
+			anarcho_internationalism_subtype = {can_be_randomly_selected = no} #无政府国际主义
+			popular_legionarism_subtype = {can_be_randomly_selected = no} #大众军团主义
+			marxism_leninism_banderaism_subtype = {can_be_randomly_selected = no} #马列班主义
+			tot_romanian_nationalism_subtype = {can_be_randomly_selected = no} #罗马尼亚民族主义
+			tot_romanianism_subtype = {can_be_randomly_selected = no} #罗马尼亚主义
+			stsiborskyi_thought_subtype = {can_be_randomly_selected = no} #斯博齐斯基思想
+			tot_moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			tot_eternal_revolution_subtype = {can_be_randomly_selected = no} #永恒革命
+			latin_national_syndicalism_subtype = {can_be_randomly_selected = no} #拉丁国家工团主义
+			latin_falangism_subtype = {can_be_randomly_selected = no} #拉丁长枪主义
+			tot_chilean_national_socialist_subtype = {can_be_randomly_selected = no} #智利国家社会主义
+			western_marxism_subtype = {can_be_randomly_selected = no} #西方马克思主义
+			revolutionary_syndicalism_subtype = {can_be_randomly_selected = no} #革命工团主义
+			tot_revolutionary_peronism_subtype = {can_be_randomly_selected = no} #革命庇隆主义
+			tot_falangism_subtype = {can_be_randomly_selected = no} #长枪主义
+			constructivism_subtype = {can_be_randomly_selected = no} #构成主义
+			ultraismo_subtype = {can_be_randomly_selected = no} #超限主义
+			movimento_sociale_subtype = {can_be_randomly_selected = no} #社会运动
+			market_sorelianism_subtype = {can_be_randomly_selected = no} #市场索雷尔主义
+			eco_sorelianism_subtype = {can_be_randomly_selected = no} #生态索雷尔主义
+			italian_sorelianism_subtype = {can_be_randomly_selected = no} #意式索雷尔主义
+			positive_syndicalist_subtype = {can_be_randomly_selected = no} #实证工团主义
+			tot_sepulkrizmi_shqiptar_subtype = {can_be_randomly_selected = no} #阿尔巴尼亚圣墓主义
+			sansepolcrismo_subtype = {can_be_randomly_selected = no} #圣墓主义
+			
+
+			#印度重置
+			samyavada_subtype = { can_be_randomly_selected = no } #前进共产主义
+			hindu_maximism_subtype = { can_be_randomly_selected = no } #印度准则主义
+			tot_radical_humanism_subtype = { can_be_randomly_selected = no } #新人文主义
+			tot_khaksarism_subtype = { can_be_randomly_selected = no } #喀克萨主义
+			saffron_syndicalism_subtype = { can_be_randomly_selected = no } #藏红花工团主义
+			bagha_jatin_spirit_subtype = { can_be_randomly_selected = no } #巴加·贾廷精神
+			tot_self_respect_movement_subtype = { can_be_randomly_selected = no } #自尊运动
+			hindu_communism_subtype = { can_be_randomly_selected = no } #印度教共产主义
+			bapuwadi_subtype = { can_be_randomly_selected = no } #国父主义
+			martial_vedanta_subtype = { can_be_randomly_selected = no } #军事吠檀多
+			naxalism_subtype = { can_be_randomly_selected = no } #纳萨尔主义
+			hindu_volkism_subtype = { can_be_randomly_selected = no } #印度人民主义
+			sarkarism_subtype = { can_be_randomly_selected = no } #萨卡尔主义
+			islamic_charterism_subtype = { can_be_randomly_selected = no } #伊斯兰宪章主义
+			#日本重置
+			tot_kakushin_kanryo_subtype = { can_be_randomly_selected = no } #革新官僚
+			tot_shintaisei_subtype = {can_be_randomly_selected = no} #革命新体制
+			tot_nihonism_subtype = {can_be_randomly_selected = no} #科学日本主义
+			tot_kokubo_kokka_subtype = {can_be_randomly_selected = no} #国防国家
+			tot_tennosei_totalism_subtype = {can_be_randomly_selected = no} #天皇制准则主义
+			dainippon_communism_subtype = {can_be_randomly_selected = no} #旭日共产主义
+			kozahacom_subtype = {can_be_randomly_selected = no} #讲座派社会主义
+			tot_rounoucom_subtype = {can_be_randomly_selected = no} #劳农派社会主义
+			kokuken_socialism_subtype = {can_be_randomly_selected = no} #国权社会主义
+			tot_pan_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+			
+			#制作组彩蛋
+			Maximism_subtype = { can_be_randomly_selected = no }  #众生平等主义（制作组彩蛋）
+			Messiahism_subtype = { can_be_randomly_selected = no }  #弥赛亚情结（制作组彩蛋）
+			tot_jiayibingdingism = {can_be_randomly_selected = no color = { 39 0 0 } } #甲乙丙丁主义（微调彩蛋
+			leftkxxism_subtype = { can_be_randomly_selected = no }  #左翼KXX主义（制作组彩蛋）
+			marxism_leninism_banderaism_subtype = {can_be_randomly_selected = no} #马列班主义（制作组彩蛋）
+
+			#PVZ
+			tot_waibibabuism_subtype = { can_be_randomly_selected = no }  #歪比八卜主义（愚人节彩蛋）
+			Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+			#大乐队时代
+
+
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_TOTALIST_1"
+			"FACTION_NAME_TOTALIST_2"
+			"FACTION_NAME_TOTALIST_3"
+			"FACTION_NAME_TOTALIST_4"
+			"FACTION_NAME_TOTALIST_5"
+			"FACTION_NAME_TOTALIST_6"
+		}
+		color = { 127 0 0 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+		}
+		can_collaborate = yes
+		modifiers = {
+			send_volunteer_size = 2
+			army_org_factor = 0.05
+			army_morale_factor = 0.05
+			political_power_cost = 0.05
+			generate_wargoal_tension = 0.5
+			guarantee_tension = 0.5
+			civilian_intel_to_others = 10.0
+			army_intel_to_others = 7.5
+			navy_intel_to_others = 12.5
+			airforce_intel_to_others = 7.5
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+
+	syndicalist = {
+		types = {
+			syndicalist_subtype = {} #工团主义（无子意识）
+			anarcho_syndicalist_subtype = {can_be_randomly_selected = no} #无政府工团主义
+			feminist_syndicalist_subtype = {can_be_randomly_selected = no} #社会女权主义
+			syn_afrofuture_subtype = {can_be_randomly_selected = no color = { 199 4 138 } } #非裔未来主义
+			syn_left_panafricanism_subtype = {can_be_randomly_selected = no} #左翼泛非主义
+			syn_fascism_subtype = {can_be_randomly_selected = no} #法西斯主义
+			african_syndicalism_subtype = {can_be_randomly_selected = no} #非洲工团主义
+			liberalized_syndicalism_subtype = {can_be_randomly_selected = no} #自由工团主义
+			centralized_syndicalism_subtype = {can_be_randomly_selected = no} #集权工团主义
+			democratic_syndicalism_subtype = {can_be_randomly_selected = no} #民主工团主义
+			agrarian_syndicalism_subtype = {can_be_randomly_selected = no} #农业工团主义
+			de_leonism_subtype = {can_be_randomly_selected = no} #德·莱昂主义
+			syn_georgism_subtype = {can_be_randomly_selected = no} #左翼乔治主义
+			eco_syndicalism_subtype = {can_be_randomly_selected = no} #生态工团主义
+			syn_developing_leftism_subtype = {can_be_randomly_selected = no} #发展中社会主义
+			esperanto_syndicalism_subtype = {can_be_randomly_selected = no color = { 0 153 0 } } #世界语工团主义
+			syn_mexicayotlism_subtype = {can_be_randomly_selected = no} #墨西哥本质主义
+			syn_islamic_socialism_subtype = {can_be_randomly_selected = no} #伊斯兰社会主义
+			syn_buddhist_socialism_subtype = {can_be_randomly_selected = no} #佛教社会主义
+			syn_internationalism_subtype = {can_be_randomly_selected = no} #左翼国际主义
+            syn_esoteric_leninism_subtype = {can_be_randomly_selected = no} #左翼洛里奇主义
+			syn_cowboy_communalism_subtype = {can_be_randomly_selected = no} #牛仔社群主义
+			syn_comrades_coast_subtype = {can_be_randomly_selected = no} #江洋大盗
+			syn_kleptocracy_subtype = {can_be_randomly_selected = no} #强盗政府
+			syn_illegalism_subtype = {can_be_randomly_selected = no} #罪犯无政府主义
+			syn_caponism_subtype = {can_be_randomly_selected = no} #黑手党社会主义
+			syn_noirism_subtype = {can_be_randomly_selected = no} #黑人至上主义
+			syn_bahai_universalism_subtype = {can_be_randomly_selected = no} #巴哈伊普世主义
+			syn_negritude_subtype = {can_be_randomly_selected = no} #黑人集体意识
+			syn_mariateguismo_subtype = {can_be_randomly_selected = no} #马里亚特吉主义
+			syn_red_junta_subtype = {can_be_randomly_selected = no} #红色军政府
+			syn_natsynd_subtype = {can_be_randomly_selected = no} #国家工团主义
+			christian_syndicalism_subtype = {can_be_randomly_selected = no} #基督教工团主义
+			reformed_natsynd_subtype = {can_be_randomly_selected = no} #改良宪章极权主义
+			syn_nkrumaism_subtype = {can_be_randomly_selected = no} #恩克鲁玛主义
+			modernismo_nicaraguense_subtype = {can_be_randomly_selected = no} #尼加拉瓜现代主义
+			syn_radical_progressivism_subtype = {can_be_randomly_selected = no} #激进进步主义
+			syn_euro_panafricanism_subtype = {can_be_randomly_selected = no} #欧洲泛非主义
+			syn_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			syn_anarchism_subtype = {can_be_randomly_selected = no} #无政府主义
+			syn_left_nationalism_subtype = {can_be_randomly_selected = no} #左翼民族主义
+			syn_teetotalism_subtype = {can_be_randomly_selected = no} #禁酒主义
+			yellow_syndicalism_subtype = {can_be_randomly_selected = no color = { 240 225 48 } } #黄色工团主义
+			syn_kotahitanga_subtype = {can_be_randomly_selected = no} #团结运动
+			aboriginal_garveyism_subtype = {can_be_randomly_selected = no} #原住民加维主义
+			syn_gandhism_subtype = {can_be_randomly_selected = no} #甘地主义
+			syn_anarcho_communism_subtype = {can_be_randomly_selected = no} #无政府共产主义
+			libertarian_possibilism_subtype = {can_be_randomly_selected = no} #西式自由意志主义
+			anarcho_abertzalism_subtype = {can_be_randomly_selected = no} #无政府巴斯克民族主义
+			syn_sandinismo_subtype = {can_be_randomly_selected = no} #桑地诺主义
+			syn_utopian_technocracy_subtype = {can_be_randomly_selected = no} #乌托邦技官主义
+			syn_broad_communism_subtype = {can_be_randomly_selected = no} #广泛共产主义
+			syn_popcom_subtype = {can_be_randomly_selected = no} #大众共产主义
+			syn_council_communism_subtype = {can_be_randomly_selected = no} #委员会共产主义
+			syn_matswanism_subtype = {can_be_randomly_selected = no} #马茨瓦主义
+			syn_guild_socialism_subtype = {can_be_randomly_selected = no} #行会社会主义
+			anthropophagic_movement_subtype = {can_be_randomly_selected = no} #食人运动
+			syn_technocratic_socialism_subtype = {can_be_randomly_selected = no} #技官社会主义
+			syn_mutualism_subtype = {can_be_randomly_selected = no color = { 255 127 0 } } #互助主义
+			syn_individualist_anarchism_subtype = {can_be_randomly_selected = no color = { 153 216 234 } } #个人无政府主义
+			syn_clientelism_subtype = {can_be_randomly_selected = no} #庇护主义
+			syn_bukharinist_subtype = {can_be_randomly_selected = no} #布哈林主义
+			syn_italian_left_futurism_subtype = {can_be_randomly_selected = no} #意大利左翼未来主义
+			syn_hardliner_bolshevism_subtype = {can_be_randomly_selected = no} #强硬布尔什维主义
+			syn_revolutionary_bolivarianism_subtype = {can_be_randomly_selected = no} #革命玻利瓦尔主义
+			syn_police_state_subtype = {can_be_randomly_selected = no} #警察国家
+			syn_anarcha_feminism_subtype = {can_be_randomly_selected = no color = { 110 0 255 } } #无政府女权主义
+			reformed_sorelianism_subtype = {can_be_randomly_selected = no} #原教旨索雷尔主义
+			laskian_syndicalism_subtype  = {can_be_randomly_selected = no} #拉斯基工团主义
+			syn_spiritualism_subtype = {can_be_randomly_selected = no} #灵性论
+			syn_platformism_subtype = {can_be_randomly_selected = no} #纲领主义
+			synthesis_anarchism_subtype = {can_be_randomly_selected = no} #合成无政府主义
+			ngara_modekngei_subtype = {can_be_randomly_selected = no} #摩德肯基教
+			syn_liberal_socialism_subtype = {can_be_randomly_selected = no} #自由社会主义
+			syn_surrealism_subtype = {can_be_randomly_selected = no} #超现实主义
+			mystical_anarchism_subtype = {can_be_randomly_selected = no} #神秘无政府主义
+			macedonian_federalism_subtype = {can_be_randomly_selected = no} #马其顿联邦主义
+			syn_occultism_subtype = {can_be_randomly_selected = no} #赤色秘传主义
+			syn_pan_celticism_subtype = {can_be_randomly_selected = no} #泛凯尔特主义
+			syn_municipalism_subtype = {can_be_randomly_selected = no} #市政社会主义
+			syn_left_peronism_subtype = {can_be_randomly_selected = no} #左翼庇隆主义
+
+			syn_national_jacobinism_subtype = {can_be_randomly_selected = no} #民族雅各宾主义
+			syn_kaysone_thought_subtype = { can_be_randomly_selected = no } #凯山·丰威汉思想
+			syn_mayakovskyism_subtype = { can_be_randomly_selected = no } #马雅可夫斯基主义
+			syn_yamakawaism_subtype = { can_be_randomly_selected = no } #山川主义
+			polish_natsynd = {can_be_randomly_selected = no color = { 0 93 149 } } #蓝色工团主义
+			syn_colonial_government = {can_be_randomly_selected = no} #社会主义殖民政府
+	
+			despotism_vanguard_anarchism_subtype = {can_be_randomly_selected = no color = { 5 5 5 } } #先锋无政府主义（rm扩展）
+			syn_united_front = {can_be_randomly_selected = no} #统一阵线
+			syn_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义（阿尔及利亚拓展)
+			arab_socialism = {can_be_randomly_selected = no} #阿拉伯社会主义
+			syn_regenerationism = {can_be_randomly_selected = no} #再生主义
+			syn_volkisch_communitarianism_subtype = {can_be_randomly_selected = no} #人民社群主义
+			syn_national_mysticism_subtype = { can_be_randomly_selected = no } #民族神秘主义(云的补充)
+			syn_haganah_military_rule_subtype = {can_be_randomly_selected = no} #哈加纳军事统治
+			syn_left_conservatism_subtype = { can_be_randomly_selected = no } #左翼保守主义
+			syn_bureaucratic_socialism_subtype = { can_be_randomly_selected = no } #官僚社会主义
+			radsoc_mao_zedong_thought_subtype = { can_be_randomly_selected = no } #毛泽东思想
+			syn_left_occultism_subtype = { can_be_randomly_selected = no } #左翼密教
+			natdem_syndicalism_subtype = { can_be_randomly_selected = no } #民族民主工团主义
+			canaanist_subtype = {can_be_randomly_selected = no} #迦南主义
+			syn_sssp_subtype_subtype = { can_be_randomly_selected = no }  #科学特搜署
+			syn_esoteric_anarchism_subtype = { can_be_randomly_selected = no color = { 91 9 76 } }  #神秘无政府主义
+			syn_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			syn_social_futurism_subtype = { can_be_randomly_selected = no } #社会未来主义
+			syn_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			#AD
+			syn_moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			revolutionary_peronism_subtype = {can_be_randomly_selected = no} #革命庇隆主义
+			syn_falangism_subtype = {can_be_randomly_selected = no} #长枪主义
+			syn_ultraismo_subtype = {can_be_randomly_selected = no} #超限主义
+			trincerismo_subtype = {can_be_randomly_selected = no} #战壕社会主义
+			syn_manifesto_fascist_subtype = {can_be_randomly_selected = no} #宪章法西斯主义
+
+			#印度重置
+			chiro_bidroha_subtype = { can_be_randomly_selected = no } #永恒反叛
+			vedic_socialism_subtype = { can_be_randomly_selected = no } #吠陀社会主义
+			self_respect_movement_subtype = { can_be_randomly_selected = no } #自尊运动
+			syn_ambedkharism_subtype = { can_be_randomly_selected = no } #安贝德卡主义
+			syn_nehruism_subtype = { can_be_randomly_selected = no } #尼赫鲁主义
+			syn_theosophy_subtype = { can_be_randomly_selected = no } #神智学
+			sampoorna_kranti_subtype = { can_be_randomly_selected = no } #全面革命
+			#日本重置
+			syn_rounoucom_subtype = { can_be_randomly_selected = no } #劳农派社会主义
+			syn_pan_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+			#制作组彩蛋
+
+			#PVZ
+			synd_waibibabuism_subtype = { can_be_randomly_selected = no }  #歪比八卜主义（愚人节彩蛋）
+			synd_Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+			#大乐队时代
+
+
+			
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_SYNDICALIST_1"
+			"FACTION_NAME_SYNDICALIST_2"
+			"FACTION_NAME_SYNDICALIST_3"
+			"FACTION_NAME_SYNDICALIST_4"
+			"FACTION_NAME_SYNDICALIST_5"
+			"FACTION_NAME_SYNDICALIST_6"
+		}
+		color = { 255 0 0 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+		}
+		can_host_government_in_exile = yes
+		modifiers = {
+			production_speed_buildings_factor = 0.05
+			production_factory_max_efficiency_factor = 0.05
+			production_factory_efficiency_gain_factor = 0.05
+			generate_wargoal_tension = 0.5
+			guarantee_tension = 0.5
+			civilian_intel_to_others = 15.0
+			army_intel_to_others = 10.0
+			navy_intel_to_others = 10.0
+			airforce_intel_to_others = 10.0
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+
+	radical_socialist = {
+		types = {
+			radical_socialist_subtype = {} #激进社会主义（无子意识）
+			christian_socialism_subtype = {can_be_randomly_selected = no} #基督教社会主义
+			anarchism_subtype = {can_be_randomly_selected = no} #无政府主义
+			agrarian_socialism_subtype = {can_be_randomly_selected = no} #农业社会主义
+			monsoc_subtype = {can_be_randomly_selected = no} #君主社会主义
+			moderate_socialist_subtype = {can_be_randomly_selected = no} #温和社会主义
+			market_socialist_subtype = {can_be_randomly_selected = no} #市场社会主义
+			fascism_subtype = {can_be_randomly_selected = no} #法西斯主义
+			radical_progressivism_subtype = {can_be_randomly_selected = no} #激进进步主义
+			radsoc_left_panafricanism_subtype = {can_be_randomly_selected = no} #左翼泛非主义
+			radsoc_kimbanguism_subtype = {can_be_randomly_selected = no} #基班古主义
+			radsoc_austromarxism_subtype = {can_be_randomly_selected = no} #奥地利马克思主义
+			alcoholism_subtype = {can_be_randomly_selected = no} #哈谢克主义
+			radsoc_red_junta_subtype = {can_be_randomly_selected = no} #红色军政府
+			radsoc_anarcho_syndicalist_subtype = {can_be_randomly_selected = no} #无政府工团主义
+			illegalism_subtype = {can_be_randomly_selected = no} #罪犯无政府主义
+			moderate_obammunism_subtype = {can_be_randomly_selected = no} #温和奥巴马主义
+			radsoc_communism_subtype = {can_be_randomly_selected = no} #广泛共产主义
+			radsoc_national_communism_subtype = {can_be_randomly_selected = no} #民族共产主义
+			zhdanovism_subtype = {can_be_randomly_selected = no} #日丹诺夫主义
+			radsoc_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			left_eurasianism_subtype = {can_be_randomly_selected = no} #左翼欧亚主义
+			bellamyism_subtype = {can_be_randomly_selected = no} #贝拉米主义
+			eco_anarchism_subtype = {can_be_randomly_selected = no} #生态无政府主义
+			sandinismo_subtype = {can_be_randomly_selected = no} #桑地诺主义
+			left_nationalism_subtype = {can_be_randomly_selected = no} #左翼民族主义
+			apartheid_socialism_subtype = {can_be_randomly_selected = no} #隔离社会主义
+			radsoc_indigenous_communitarianism_subtype = {can_be_randomly_selected = no} #土著社群主义
+			developing_leftism_subtype = {can_be_randomly_selected = no} #发展中社会主义
+			mexicayotlism_subtype = {can_be_randomly_selected = no} #墨西哥本质主义
+			leftcraftism_subtype = {can_be_randomly_selected = no} #左翼洛夫克拉夫特主义
+			narodism_subtype = {can_be_randomly_selected = no} #民粹主义
+			utopian_technocracy_subtype = {can_be_randomly_selected = no} #乌托邦技官主义
+			quaker_socialism_subtype = {can_be_randomly_selected = no} #贵格会社会主义
+			radsoc_popular_patriotism_subtype = {can_be_randomly_selected = no} #大众爱国主义
+			islamic_socialism_subtype = {can_be_randomly_selected = no} #伊斯兰社会主义
+			buddhist_socialism_subtype = {can_be_randomly_selected = no} #佛教社会主义
+			radsoc_pan_somalism_subtype = {can_be_randomly_selected = no} #泛索马里主义
+			eco_socialism_subtype = {can_be_randomly_selected = no} #生态社会主义
+			frontier_socialism_subtype = {can_be_randomly_selected = no} #边疆社会主义
+			social_hiveism_subtype = {can_be_randomly_selected = no} #社会蜂巢主义
+            bukharinist_subtype = {can_be_randomly_selected = no} #布哈林主义
+			radsoc_hoahaoism_subtype = {can_be_randomly_selected = no} #和好教
+            radsoc_coconut_subtype = {can_be_randomly_selected = no} #椰子道
+            radsoc_internationalism_subtype = {can_be_randomly_selected = no} #左翼国际主义
+			radsoc_caodaism_subtype = {can_be_randomly_selected = no} #高台教
+            radsoc_esoteric_leninism_subtype = {can_be_randomly_selected = no} #左翼洛里奇主义
+            radsoc_machiavellian_socialism_subtype = {can_be_randomly_selected = no} #马基雅维利社会主义
+			cowboy_communalism_subtype = {can_be_randomly_selected = no} #牛仔社群主义
+			anarcho_communism_subtype = {can_be_randomly_selected = no} #无政府共产主义
+			radsoc_comrades_coast_subtype = {can_be_randomly_selected = no} #江洋大盗
+			radsoc_popcom_subtype = {can_be_randomly_selected = no} #大众共产主义
+			radsoc_kleptocracy_subtype = {can_be_randomly_selected = no} #强盗政府
+			radsoc_caponism_subtype = {can_be_randomly_selected = no} #黑手党社会主义
+			red_cossack_dictatorship_subtype = {can_be_randomly_selected = no} #赤色哥萨克专政
+			radsoc_socialist_feminism_subtype = {can_be_randomly_selected = no} #社会女权主义
+			radsoc_revisionist_marxism_subtype = {can_be_randomly_selected = no} #修正马克思主义
+			bahai_universalism_subtype = {can_be_randomly_selected = no} #巴哈伊普世主义
+			negritude_subtype = {can_be_randomly_selected = no} #黑人集体意识
+			radsoc_noirism_subtype = {can_be_randomly_selected = no} #黑人至上主义
+			radsoc_mariateguismo_subtype = {can_be_randomly_selected = no} #马里亚特吉主义
+			radsoc_liberal_socialism_subtype = {can_be_randomly_selected = no} #自由社会主义
+			christian_anarchism_subtype = {can_be_randomly_selected = no} #基督教无政府主义
+			radsoc_georgism_subtype = {can_be_randomly_selected = no} #左翼乔治主义
+			italian_left_futurism_subtype = {can_be_randomly_selected = no} #意大利左翼未来主义
+			radsoc_colonial_govt_subtype = {can_be_randomly_selected = no} #社会主义殖民政府
+			radsoc_de_leonism_subtype = {can_be_randomly_selected = no} #德·莱昂主义
+			radsoc_humanistic_capitalism_subtype = {can_be_randomly_selected = no} #人道资本主义
+			radsoc_social_credit_subtype = {can_be_randomly_selected = no} #红色社会信用理论
+			jermanism_subtype = {can_be_randomly_selected = no} #杰曼主义
+			nkrumaism_subtype = {can_be_randomly_selected = no} #恩克鲁玛主义
+			vardamanism_subtype = {can_be_randomly_selected = no} #瓦达曼主义
+			radsoc_paneuropeanism_subtype = {can_be_randomly_selected = no} #左翼泛欧主义
+			gandhism_subtype = {can_be_randomly_selected = no} #甘地主义
+			market_leninism_subtype = {can_be_randomly_selected = no} #市场列宁主义
+			soltangalievism_subtype = {can_be_randomly_selected = no} #索尔坦加利耶夫主义
+			euro_panafricanism_subtype = {can_be_randomly_selected = no} #欧洲泛非主义
+			revolutionary_bolivarianism_subtype = {can_be_randomly_selected = no} #革命玻利瓦尔主义
+			radsoc_clientelism_subtype = {can_be_randomly_selected = no} #庇护主义
+			radsoc_paternal_socialism_subtype = {can_be_randomly_selected = no} #家长制社会主义
+			left_carlism_subtype = {can_be_randomly_selected = no} #左翼卡洛斯主义
+			radsoc_yellow_syndicalism_subtype = {can_be_randomly_selected = no color = { 240 225 48 } } #黄色工团主义
+			radsoc_syndicalist_subtype = {can_be_randomly_selected = no} #工团主义
+			radsoc_jeffersonianism_subtype = {can_be_randomly_selected = no} #杰斐逊主义
+			radsoc_kritarchy_subtype = {can_be_randomly_selected = no} #判官统治
+			laborismo_esperantista_subtype = {can_be_randomly_selected = no} #世界语劳工运动
+			radsoc_council_communism_subtype = {can_be_randomly_selected = no} #委员会共产主义
+			matswanism_subtype = {can_be_randomly_selected = no} #马茨瓦主义
+			francoism_subtype = {can_be_randomly_selected = no} #佛朗哥主义
+			radsoc_guild_socialism_subtype = {can_be_randomly_selected = no} #行会社会主义
+			saavedrista_republicanism_subtype = {can_be_randomly_selected = no} #萨韦德拉共和主义
+			mutualism_subtype = {can_be_randomly_selected = no color = { 255 127 0 } } #互助主义
+			individualist_anarchism_subtype = {can_be_randomly_selected = no color = { 153 216 234 } } #个人无政府主义
+			radsoc_cargo_cult_subtype = {can_be_randomly_selected = no} #船货崇拜
+			radsoc_macianismo_subtype = {can_be_randomly_selected = no } #马西亚主义
+			malthusianism_subtype = {can_be_randomly_selected = no } #新马尔萨斯主义
+			anarcha_feminism_subtype = {can_be_randomly_selected = no color = { 110 0 255 } } #无政府女权主义
+			radsoc_christian_syndicalism_subtype = {can_be_randomly_selected = no} #基督教工团主义
+			platformism_subtype = {can_be_randomly_selected = no} #纲领主义
+			radsoc_synthesis_anarchism_subtype = {can_be_randomly_selected = no} #合成无政府主义
+			ujamaa_subtype = {can_be_randomly_selected = no} #乌贾马运动
+			radsoc_pan_celticism_subtype = {can_be_randomly_selected = no} #泛凯尔特主义
+			freiwirtschaft_subtype = {can_be_randomly_selected = no} #自由经济
+			rangga_theory_subtype = {can_be_randomly_selected = no} #朗家理论
+			radsoc_occultism_subtype = {can_be_randomly_selected = no} #赤色秘传主义
+			radsoc_municipalism_subtype = {can_be_randomly_selected = no} #市政社会主义	
+			egoism_subtype = {can_be_randomly_selected = no color = { 2 114 111 } } #利己主义			
+			radsoc_crab_communalism_subtype = {can_be_randomly_selected = no } #螃蟹公社主义
+			left_peronism_subtype = {can_be_randomly_selected = no} #左翼庇隆主义	
+			radsoc_pan_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+
+			radsoc_socialist_confucianism_subtype = {can_be_randomly_selected = no} #社会主义儒学
+			radsoc_pan_asianism_subtype = {can_be_randomly_selected = no}
+			radsoc_communism_subtype = {can_be_randomly_selected = no} #广泛共产主义
+			lu_xun_thought_subtype = {can_be_randomly_selected = no} #鲁迅思想
+			mao_zedong_thought_subtype = {can_be_randomly_selected = no} #毛泽东思想
+			anarcho_buddhism_subtype = { can_be_randomly_selected = no } #佛教无政府主义
+			burakiusm_subtype = { can_be_randomly_selected = no }
+			radsoc_national_socialism_subtype = { can_be_randomly_selected = no } #民族社会主义
+			radsoc_nichiren_buddhism_subtype = { can_be_randomly_selected = no } #社会日莲主义
+			radsoc_kaysone_thought_subtype = { can_be_randomly_selected = no} #凯山·丰威汉思想
+			radsoc_mayakovskyism_subtype = { can_be_randomly_selected = no } #马雅可夫斯基主义
+			radsoc_national_socialism_subtype = { can_be_randomly_selected = no } #民族社会主义
+			radsoc_boseism_subtype = { can_be_randomly_selected = no } #未知
+			radsoc_sanshiro_thought_subtype = { can_be_randomly_selected = no } #昭和无政府主义
+			radsoc_social_anarchism_subtype = { can_be_randomly_selected = no } #社会无政府主义
+			radsoc_cheondoism_subtype = { can_be_randomly_selected = no } #天道教
+			radsoc_yamakawaism_subtype = { can_be_randomly_selected = no } #山川主义
+			radsoc_datong_shu_subtype = { can_be_randomly_selected = no } #大同术
+			anarcho_tridemism_subtype = { can_be_randomly_selected = no } #无政府三民主义
+
+			radsoc_labor_zionism_subtype = {can_be_randomly_selected = no} #社会锡安主义
+			radsoc_nasserism = { can_be_randomly_selected = no } #纳赛尔主义（欧罗巴之国）
+			radsoc_bonapartism_subtype = { can_be_randomly_selected = no } #波拿巴主义（kxx法公社5.0）
+			radical_soc_pan_celticism_subtype = { can_be_randomly_selected = no } #泛凯尔特主义 （kxx法公社5.0）
+			radsoc_scythianism_subtype = { can_be_randomly_selected = no } #左翼斯基泰主义 （kxx法公社5.0）
+			radsoc_anarcho_federalism_subtype = { can_be_randomly_selected = no } #无政府联省主义
+			anarcho_maoism_subtype = { can_be_randomly_selected = no }  #无治毛泽东主义
+			mao_spontex_subtype = { can_be_randomly_selected = no }  #自由意志毛泽东主义
+			new_democrat_subtype = { can_be_randomly_selected = no } #新民主主义
+			radsoc_byronism_subtype = {can_be_randomly_selected = no} #拜伦主义
+			regenerationism = {can_be_randomly_selected = no color = { 230 230 230 } } #再生主义
+			national_programmatism = {can_be_randomly_selected = no} #民族纲领主义（nr西乌克兰重置）
+			military_anarchism = {can_be_randomly_selected = no} #军事无政府主义 (NR西班牙)
+			anarcho_market_socialism = {can_be_randomly_selected = no} #无政府市场社会主义 (NR西班牙)
+			radsoc_social_anarchism = {can_be_randomly_selected = no} #社会无政府主义 (NR西班牙)
+			radsoc_possibilism_subtype = { can_be_randomly_selected = no }  #可能主义
+			radsoc_saint_simonianism_subtype = { can_be_randomly_selected = no }  #圣西门主义
+			radsoc_united_front = { can_be_randomly_selected = no } #统一阵线
+			radsoc_cannibalism_subtype = {can_be_randomly_selected = no} #食人主义（刚果拓展）
+			algerian_socialism_subtype = {can_be_randomly_selected = no} #自管社会主义（阿尔及利亚拓展）
+			radsoc_left_occultism_subtype = {can_be_randomly_selected = no} #左翼密教
+			radsoc_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义（阿尔及利亚拓展）
+			radsoc_arab_socialism = {can_be_randomly_selected = no} #阿拉伯社会主义
+			otokonomusumeism_subtype = { can_be_randomly_selected = no }  #伪娘风徽（彩蛋）
+			radsoc_surrealism_subtype = { can_be_randomly_selected = no } #超现实主义（布勒东）
+			radsoc_zionism = {can_be_randomly_selected = no} #劳工锡安主义
+			radsoc_national_mysticism_subtype = { can_be_randomly_selected = no } #民族神秘主义(云的补充)
+			radsoc_neo_socialism_subtype = { can_be_randomly_selected = no } #新社会主义
+			polish_national_socialism_subtype = {can_be_randomly_selected = no} #波兰民族社会主义
+			croatian_socialism_subtype = {can_be_randomly_selected = no} #克罗地亚社会主义
+			marxist_humanism_subtype = { can_be_randomly_selected = no } #人道马克思主义
+			radsoc_hellenism_subtype = { can_be_randomly_selected = no } #希腊主义
+			radsoc_social_confucianism_subtype = { can_be_randomly_selected = no } #儒家社会主义
+			anarcho_individualism_subtype = { can_be_randomly_selected = no } #自我无政府主义
+			left_conservatism_subtype = { can_be_randomly_selected = no } #左翼保守主义
+			radsoc_bureaucratic_socialism_subtype = { can_be_randomly_selected = no } #官僚社会主义
+			radsoc_arab_baathism_subtype = {can_be_randomly_selected = no} #阿拉伯复兴主义
+			radsoc_boer_nationalism_subtype = {can_be_randomly_selected = no} #布尔民族主义
+			radsoc_sssp_subtype = { can_be_randomly_selected = no }  #科学特搜署
+			buddhist_anarchism_subtype = { can_be_randomly_selected = no }  #佛教无政府主义
+			esoteric_anarchism_subtype = { can_be_randomly_selected = no color = { 91 9 76 } }  #神秘无政府主义
+			radsoc_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			east_asian_peasantism_subtype = { can_be_randomly_selected = no } #归农农本思想
+			radsoc_new_village_movement_subtype = { can_be_randomly_selected = no } #新村运动
+			radsoc_scientific_colonialism_subtype = { can_be_randomly_selected = no } #科学殖民主义
+			radsoc_avant_garde_nationalism = { can_be_randomly_selected = no } #民族前卫主义
+			radsoc_decadent_politics_subtype = { can_be_randomly_selected = no } #颓废政治
+			radsoc_new_legalism_subtype = {can_be_randomly_selected = no} #新法家
+			luxembourgism_subtype = {can_be_randomly_selected = no} #卢森堡主义
+			radsoc_zadrugism_subtype = { can_be_randomly_selected = no  } #自由札德鲁加主义
+			radsoc_lapiang_malaya_subtype = { can_be_randomly_selected = no } #永恒教
+			radsoc_biopolitics_subtype = { can_be_randomly_selected = no } #生物政治
+			radsoc_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			radsoc_oomoto_subtype = {can_be_randomly_selected = no} #大本教
+			#AD
+			radsoc_moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			cossack_anarchism_subtype = {can_be_randomly_selected = no} #哥萨克无政府主义
+			platformism_subtype = {can_be_randomly_selected = no} #平台主义
+			military_anarchism_subtype = {can_be_randomly_selected = no} #军事无政府主义
+			radsoc_latin_falangism_subtype = {can_be_randomly_selected = no} #拉丁长枪主义
+			radsoc_chilean_national_socialist_subtype = {can_be_randomly_selected = no} #智利国家社会主义
+			radsoc_revolutionary_peronism_subtype = {can_be_randomly_selected = no} #革命庇隆主义
+			radsoc_revolutionary_reformism_subtype = {can_be_randomly_selected = no} #革命改良主义
+			radsoc_falangism_subtype = {can_be_randomly_selected = no} #长枪主义
+			psychic_futurism_subtype = {can_be_randomly_selected = no} #精神未来主义
+			manifesto_fascist_subtype = {can_be_randomly_selected = no} #宪章法西斯主义
+
+			#印度重置
+			revolution_of_psyche_subtype = { can_be_randomly_selected = no } #心灵革命
+			integral_yoga_subtype = { can_be_randomly_selected = no } #整体瑜伽
+			radsoc_vedic_socialism_subtype = { can_be_randomly_selected = no } #吠陀社会主义
+			radsoc_composite_nationalism_subtype = { can_be_randomly_selected = no } #复合民族主义
+			radsoc_brahma_kumaris_subtype = { can_be_randomly_selected = no } #梵天·库玛丽
+			radsoc_transcendental_meditation_subtype = { can_be_randomly_selected = no } #超觉静坐
+			radsoc_vahinis_subtype = { can_be_randomly_selected = no } #思想溪流
+			radsoc_self_respect_movement_subtype = { can_be_randomly_selected = no } #自尊运动
+			radsoc_sikhism_subtype = { can_be_randomly_selected = no } #锡克教
+			ambedkharism_subtype = { can_be_randomly_selected = no } #安贝德卡主义
+			radical_humanism_subtype = { can_be_randomly_selected = no } #新人文主义
+			nehruism_subtype = { can_be_randomly_selected = no } #尼赫鲁主义
+			prout_subtype = { can_be_randomly_selected = no } #渐进利用论
+			#日本重置
+			rounoucom_subtype = { can_be_randomly_selected = no } #劳农派社会主义
+			radsoc_kozahacom_subtype = { can_be_randomly_selected = no } #讲座派社会主义
+			#制作组彩蛋
+
+			#PVZ
+			radsoc_waibibabuism_subtype = { can_be_randomly_selected = no }  #歪比八卜主义（愚人节彩蛋）
+			radsoc_Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+
+			#大乐队时代
+			radsoc_iseri_nina_subtype = {can_be_randomly_selected = no} #仁菜理念（彩蛋）
+			radsoc_Togenashi_Togeari_subtype = {can_be_randomly_selected = no} #无刺有刺风潮（彩蛋）
+			radsoc_Kawaragi_Momoka_subtype = {can_be_randomly_selected = no} #桃香管理论（彩蛋）
+			radsoc_Ebisuza_Tomo_subtype = {can_be_randomly_selected = no} #海老塚智标准（彩蛋）
+			dazhuanshunism_subtype = { can_be_randomly_selected = no }  #大赚顺制度（彩蛋）
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_RADICAL_SOCIALIST_1"
+			"FACTION_NAME_RADICAL_SOCIALIST_2"
+			"FACTION_NAME_RADICAL_SOCIALIST_3"
+			"FACTION_NAME_RADICAL_SOCIALIST_4"
+			"FACTION_NAME_RADICAL_SOCIALIST_5"
+			"FACTION_NAME_RADICAL_SOCIALIST_6"
+		}
+		color = { 233 58 58 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+		}
+		can_host_government_in_exile = yes
+		modifiers = {
+			totalist_acceptance = 50
+			syndicalist_acceptance = 75
+			social_democrat_acceptance = 100
+			consumer_goods_factor = -0.05
+			monthly_population = 0.05
+			non_core_manpower = 0.05
+			generate_wargoal_tension = 0.5
+			guarantee_tension = 0.5
+			civilian_intel_to_others = 20.0
+			army_intel_to_others = 5.0
+			navy_intel_to_others = 20.0
+			airforce_intel_to_others = 5
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+
+	social_democrat = {
+		types = {
+			social_democrat_subtype = {} ##社会民主主义（无子意识）
+			syndie_social_democrat_subtype = {can_be_randomly_selected = no} #社会民主主义（亲工团）
+			marechal_democracy_subtype = {can_be_randomly_selected = no} #元帅民主
+			socdem_true_whigs_subtype = {can_be_randomly_selected = no} #民族辉格主义
+			socdem_warlordism_subtype = {can_be_randomly_selected = no} #社会主义军阀
+			socdem_democratic_socialism_subtype = {can_be_randomly_selected = no} #民主社会主义
+			socdem_longism_subtype = {can_be_randomly_selected = no} #朗主义
+			socdem_radical_progressivism_subtype = {can_be_randomly_selected = no} #激进进步主义
+			socdem_left_panafricanism_subtype = {can_be_randomly_selected = no} #左翼泛非主义
+			socdem_republican_panafricanism_subtype = {can_be_randomly_selected = no} #共和泛非主义
+			socdem_fascism_subtype = {can_be_randomly_selected = no} #法西斯主义
+			austromarxism_subtype = {can_be_randomly_selected = no} #奥地利马克思主义
+			democratic_hussitism_subtype = {can_be_randomly_selected = no} #民主胡斯主义
+			socdem_jadidism_subtype = {can_be_randomly_selected = no} #扎吉德主义
+			socdem_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			santaism_subtype = {can_be_randomly_selected = no} #圣诞老人主义
+			wholesome_grinchism_subtype = {can_be_randomly_selected = no} #新圣诞老人主义
+			georgism_subtype = {can_be_randomly_selected = no} #左翼乔治主义
+			socdem_dixiecrat_subtype = {can_be_randomly_selected = no} #民粹迪克西派
+			socdem_junta_subtype = {can_be_randomly_selected = no} #社民军政府
+			socdem_left_nationalism_subtype = {can_be_randomly_selected = no} #左翼民族主义
+			socdem_agrarianism_subtype = {can_be_randomly_selected = no} #农业主义
+			indigenous_communitarianism_subtype = {can_be_randomly_selected = no} #土著社群主义
+			socdem_developing_leftism_subtype = {can_be_randomly_selected = no} #发展中社会主义
+			socdem_christian_socialism_subtype = {can_be_randomly_selected = no} #基督教社会主义
+			figuerismo_subtype = {can_be_randomly_selected = no} #菲格雷斯主义
+			socdem_colonial_govt_subtype = {can_be_randomly_selected = no} #社会殖民政府
+			vlasovism_socdem_subtype = {can_be_randomly_selected = no}
+			socdem_narodism_subtype = {can_be_randomly_selected = no} #民粹主义
+			popular_patriotism_subtype = {can_be_randomly_selected = no} #大众爱国主义
+			socdem_bonapartism_subtype = { can_be_randomly_selected = no } #波拿巴主义
+			socdem_sandinismo_subtype = { can_be_randomly_selected = no } #自由桑地诺主义
+			socdem_mexicayotlism_subtype = {can_be_randomly_selected = no} #墨西哥本质主义
+			socdem_humanistic_capitalism_subtype = {can_be_randomly_selected = no} #人道资本主义
+			socdem_paternal_socialism_subtype = {can_be_randomly_selected = no} #家长制社会主义
+			socdem_utopian_technocracy_subtype = {can_be_randomly_selected = no} #乌托邦技官主义
+			socdem_reformed_belgicism_subtype = {can_be_randomly_selected = no} #改革比利时主义
+			teetotalism_subtype = {can_be_randomly_selected = no} #禁酒主义
+			socdem_islamic_socialism_subtype = {can_be_randomly_selected = no} #伊斯兰社会主义
+			socdem_buddhist_socialism_subtype = {can_be_randomly_selected = no} #佛教社会主义
+			socdem_pan_somalism_subtype = {can_be_randomly_selected = no} #泛索马里主义
+			socdem_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义
+			socdem_clientelism_subtype = {can_be_randomly_selected = no} #庇护主义
+			socdem_kleptocracy_subtype = {can_be_randomly_selected = no} #强盗政府
+			socdem_tribal_councilism_subtype = {can_be_randomly_selected = no} #部落共和议会主义
+			socdem_jeffersonianism_subtype = {can_be_randomly_selected = no} #杰斐逊主义
+			socdem_mercenary_democracy_subtype = {can_be_randomly_selected = no} #雇佣兵民主
+			socdem_mladorossi_subtype = {can_be_randomly_selected = no} # 社会主义君主制
+            socdem_coconut_subtype = {can_be_randomly_selected = no} #椰子道
+			socdem_internationalism_subtype = {can_be_randomly_selected = no} #左翼国际主义
+            socdem_esoteric_leninism_subtype = {can_be_randomly_selected = no} #左翼洛里奇主义
+            sardism_subtype = {can_be_randomly_selected = no} #撒丁主义
+			socdem_pharaonism_subtype = {can_be_randomly_selected = no} #法老主义
+			socdem_cowboy_communalism_subtype = {can_be_randomly_selected = no} #牛仔社群主义
+			socdem_illegalism_subtype = {can_be_randomly_selected = no} #罪犯无政府主义
+			socdem_crime_syndicate_subtype = {can_be_randomly_selected = no} #自由化犯罪国度
+			socdem_cossack_democracy_subtype = {can_be_randomly_selected = no} #哥萨克民主
+			socdem_progressive_conservatism_subtype = {can_be_randomly_selected = no} #进步保守主义
+			socdem_spiritualism_subtype = {can_be_randomly_selected = no} #灵性论
+			socdem_market_socialist_subtype = {can_be_randomly_selected = no} #市场社会主义
+			socdem_kimbanguism_subtype = {can_be_randomly_selected = no} #基班古主义
+			revisionist_marxism_subtype = {can_be_randomly_selected = no} #修正马克思主义
+			socdem_negritude_subtype = {can_be_randomly_selected = no} #黑人集体意识
+			scandinavism_subtype = {can_be_randomly_selected = no} #斯堪的纳维亚主义
+			liberal_socialism_subtype = {can_be_randomly_selected = no} #自由社会主义
+			concretismo_subtype = {can_be_randomly_selected = no} #具体主义
+			socdem_liberalized_syndicalism_subtype = {can_be_randomly_selected = no} #自由工团主义
+			socdem_jermanism_subtype = {can_be_randomly_selected = no} #杰曼主义
+			socdem_national_progressivism_subtype = {can_be_randomly_selected = no} #国家进步主义
+			socdem_bahai_universalism_subtype = {can_be_randomly_selected = no} #巴哈伊普世主义
+			socdem_gandhism_subtype = {can_be_randomly_selected = no} #甘地主义
+			socdem_burkhanism_subtype = {can_be_randomly_selected = no} #不儿罕教
+			socdem_euro_panafricanism_subtype = {can_be_randomly_selected = no} #欧洲泛非主义
+			socdem_socialist_feminism_subtype = {can_be_randomly_selected = no} #社会女权主义
+			authoritarian_social_democracy_subtype = {can_be_randomly_selected = no } #威权社会民主主义
+			lenschian_tendency_subtype = {can_be_randomly_selected = no } #连施派
+			langism_subtype = {can_be_randomly_selected = no } #兰主义
+			chinese_federalism_subtype = {can_be_randomly_selected = no } #联省制
+			socdem_normal_dixiecrat_subtype = {can_be_randomly_selected = no} #南方民主党思想
+			socdem_iberian_federalism_subtype = {can_be_randomly_selected = no} #整合联邦制
+			socdem_paneuropeanism_subtype = {can_be_randomly_selected = no} #广义泛欧主义
+			batllismo_subtype = {can_be_randomly_selected = no} #巴特列主义
+			socdem_venizelism_subtype = {can_be_randomly_selected = no} #韦尼泽洛斯主义
+			nordic_model_subtype = {can_be_randomly_selected = no} #北欧模式
+			socdem_christian_democracy_subtype = {can_be_randomly_selected = no} #基督教民主主义
+			guild_socialism_subtype = {can_be_randomly_selected = no} #行会社会主义
+			calderonismo_subtype = {can_be_randomly_selected = no} #卡尔德龙主义
+			spiritual_socialism_subtype = {can_be_randomly_selected = no} #精神社会主义
+			socdem_waisi_movement_subtype = {can_be_randomly_selected = no} #瓦伊西运动
+			janismo_subtype = {can_be_randomly_selected = no} #雅尼奥主义
+			socdem_apartheid_socialism_subtype = {can_be_randomly_selected = no} #隔离社会主义
+			socdem_individualist_anarchism_subtype = {can_be_randomly_selected = no color = { 153 216 234 } } #个人无政府主义
+			socdem_lerrouxismo_subtype = {can_be_randomly_selected = no } #勒鲁主义
+			macianismo_subtype = {can_be_randomly_selected = no } #马西亚主义
+			socdem_left_social_credit_subtype = {can_be_randomly_selected = no } #红色社会信用理论
+			socdem_eco_socialism_subtype = {can_be_randomly_selected = no } #生态社会主义
+			socdem_christian_anarchism_subtype = {can_be_randomly_selected = no} #基督教无政府主义
+			milazzismo_subtype = {can_be_randomly_selected = no} #米拉佐主义
+			socdem_progressive_democracy_subtype = {can_be_randomly_selected = no} #进步民主主义
+			socdem_oligarchy_subtype = {can_be_randomly_selected = no} #寡头主义
+			socdem_macedonian_federalism_subtype = {can_be_randomly_selected = no} #马其顿联邦主义
+			socdem_centrist_subtype = {can_be_randomly_selected = no} #中间路线
+			socdem_occultism_subtype = {can_be_randomly_selected = no} #赤色秘传主义
+			socdem_municipalism_subtype = {can_be_randomly_selected = no} #市政主义	
+			socdem_anthroposophy_subtype = {can_be_randomly_selected = no} #人智学
+
+			socdem_mao_zedong_thought_subtype = {can_be_randomly_selected = no} #温和农业主义
+			socdem_sangkum_subtype = { can_be_randomly_selected = no } #桑功主义
+			socdem_national_socialism_subtype = { can_be_randomly_selected = no } #民族社会主义
+			socdem_nichiren_buddhism_subtype = { can_be_randomly_selected = no } #社会日莲主义
+			socdem_mayakovskyism_subtype = { can_be_randomly_selected = no } #马雅可夫斯基主义
+			socdem_boseism_subtype = { can_be_randomly_selected = no }
+			nehru_thought_subtype = { can_be_randomly_selected = no }
+			socdem_cheondoism_subtype = { can_be_randomly_selected = no }  #天道教
+			socdem_datong_shu_subtype = { can_be_randomly_selected = no }  #大同术
+			socdem_labor_zionism_subtype = {can_be_randomly_selected = no} #社会锡安主义
+			socdem_possibilism_subtype = { can_be_randomly_selected = no }  #可能主义
+			socdem_united_front = { can_be_randomly_selected = no } #统一阵线
+			socdem_algerian_socialism_subtype = {can_be_randomly_selected = no} #自管社会主义（阿尔及利亚拓展）
+			individualist_anarchism = {can_be_randomly_selected = no} #个人无政府主义（nr西班牙）
+			socdem_zionism = {can_be_randomly_selected = no} #劳工锡安主义
+			socdem_national_mysticism_subtype = { can_be_randomly_selected = no } #民族神秘主义(云的补充)
+			socdem_revisionist_sorelianism_subtype = { can_be_randomly_selected = no } #修正索雷尔主义
+			social_gaullism_subtype = { can_be_randomly_selected = no } #社会戴高乐主义
+			socdem_left_occultism_subtype = { can_be_randomly_selected = no } #左翼神秘主义
+			paternalistic_reactionaryism_subtype = { can_be_randomly_selected = no } #家长式反动主义
+			socdem_haganah_military_rule_subtype = {can_be_randomly_selected = no} #哈加纳军事统治
+			socdem_hellenism_subtype = { can_be_randomly_selected = no } #希腊主义
+			socdem_social_confucianism_subtype = { can_be_randomly_selected = no } #儒家社会主义
+			socdem_canaanist_subtype = {can_be_randomly_selected = no} #迦南主义
+			arab_baathism_subtype = {can_be_randomly_selected = no} #阿拉伯复兴主义
+			socdem_left_conservatism_subtype = { can_be_randomly_selected = no } #左翼保守主义
+			socdem_vietnamese_republicanism_subtype = { can_be_randomly_selected = no } #越南共和主义
+			alawism_subtype = {can_be_randomly_selected = no} #阿拉维主义
+			socdem_islamic_philosophy_subtype = { can_be_randomly_selected = no } #伊斯兰哲学
+			socdem_burnhamite_thought_subtype = { can_be_randomly_selected = no } #温和伯纳姆思想
+			socdem_revolutionary_nationalism_subtype = {can_be_randomly_selected = no} #革命民族主义
+			socdem_anarcho_individualism_subtype = {can_be_randomly_selected = no} #个人无政府主义
+			socdem_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			socdem_east_asian_peasantism_subtype = { can_be_randomly_selected = no } #归农农本思想
+			socdem_new_village_movement_subtype = { can_be_randomly_selected = no } #新村运动
+			socdem_biopolitics_subtype = { can_be_randomly_selected = no } #生物政治
+			socdem_avant_garde_nationalism = { can_be_randomly_selected = no } #民族前卫主义
+			socdem_new_legalism_subtype = {can_be_randomly_selected = no} #新法家
+			socdem_zadrugism_subtype = { can_be_randomly_selected = no  } #自由札德鲁加主义
+			socdem_big_tent_subtype = { can_be_randomly_selected = no  } #大帐篷
+			quezonian_communism_subtype = { can_be_randomly_selected = no  } #奎松共产主义
+			socdem_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			#AD
+			socdem_romanianism_subtype = {can_be_randomly_selected = no} #罗马尼亚主义
+			socdem_moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			social_populism_subtype = {can_be_randomly_selected = no} #社会民粹主义
+			socdem_pan_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+			socdem_peronism_subtype = {can_be_randomly_selected = no} #庇隆主义
+			revolutionary_reformism_subtype = {can_be_randomly_selected = no} #革命改良主义
+			socdem_mazzinianesimo_subtype = {can_be_randomly_selected = no} #马志尼主义
+			socdem_falangism_subtype = {can_be_randomly_selected = no} #长枪主义
+			socdem_ultraismo_subtype = {can_be_randomly_selected = no} #超限主义
+			junsei_socialism_subtype = {can_be_randomly_selected = no} #纯正社会主义
+
+			#印度重置
+			socdem_composite_nationalism_subtype = { can_be_randomly_selected = no } #复合民族主义
+
+			#制作组彩蛋
+			Tolstoyism_subtype = { can_be_randomly_selected = no }  #托尔斯泰主义（制作组彩蛋）
+			socdem_hartmannism_subtype = { can_be_randomly_selected = no }  #哈特曼主义（制作组彩蛋）
+			socdem_paternal_koishism_subtype = { can_be_randomly_selected = no }  #恋式家长制（制作组彩蛋）
+
+			#PVZ
+			socdem_waibibabuism_subtype = { can_be_randomly_selected = no }  #歪比八卜主义（愚人节彩蛋）
+			socdem_Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+			#大乐队时代
+			social_Mygo_subtype = { can_be_randomly_selected = no } #高松灯思想（彩蛋）
+			socdem_kessoku_banndo_subtype = { can_be_randomly_selected = no } #纽带理想论（彩蛋）
+			socdem_Subaru_Awa_subtype = { can_be_randomly_selected = no } #安和昴方法（彩蛋）
+			
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_SOCIAL_DEMOCRAT_1"
+			"FACTION_NAME_SOCIAL_DEMOCRAT_2"
+			"FACTION_NAME_SOCIAL_DEMOCRAT_3"
+			"FACTION_NAME_SOCIAL_DEMOCRAT_4"
+			"FACTION_NAME_SOCIAL_DEMOCRAT_5"
+			"FACTION_NAME_SOCIAL_DEMOCRAT_6"
+		}
+		color = { 194 30 86 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+			can_create_collaboration_government = no
+		}
+		can_host_government_in_exile = yes
+		modifiers = {
+			stability_weekly = 0.01
+			social_democrat_drift = 0.05
+			research_speed_factor = 0.05
+			generate_wargoal_tension = 0.75
+			guarantee_tension = 0.75
+			civilian_intel_to_others = 20.0
+			army_intel_to_others = 5.0
+			navy_intel_to_others = 20.0
+			airforce_intel_to_others = 5
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+
+	social_liberal = {
+		types = {
+			social_liberal_subtype = {} #社会自由主义(无子意识)
+			centrist_subtype = {can_be_randomly_selected = no} #中间路线
+			soclib_agrarianism_subtype = {can_be_randomly_selected = no} #农业主义
+			soclib_true_whigs_subtype = {can_be_randomly_selected = no} #真辉格主义
+			soclib_warlordism_subtype = {can_be_randomly_selected = no} #自由主义军阀
+			soclib_longism_subtype = {can_be_randomly_selected = no} #朗主义
+			soclib_republican_panafricanism_subtype = {can_be_randomly_selected = no} #共和泛非主义
+			national_socialism_subtype = {can_be_randomly_selected = no} #民族社会主义
+			paneuropeanism_subtype = {can_be_randomly_selected = no} #凯勒奇泛欧主义
+			kerenskyism_subtype = { can_be_randomly_selected = no } #克伦斯基主义
+			national_liberalism_subtype = {can_be_randomly_selected = no} #民族自由主义
+			radical_liberalism_subtype = {can_be_randomly_selected = no} #激进自由主义
+			jadidism_subtype = {can_be_randomly_selected = no} #扎吉德主义
+			soclib_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			mccarthyism_subtype = {can_be_randomly_selected = no} #麦卡锡主义
+			soclib_indigenous_communitarianism_subtype = {can_be_randomly_selected = no} #土著社群主义
+			soclib_tribal_councilism_subtype = {can_be_randomly_selected = no} #部落共和社会主义
+			meritocratic_liberalism_subtype = {can_be_randomly_selected = no} #精英自由主义
+			soclib_colonial_govt_subtype = {can_be_randomly_selected = no} #自由殖民政府
+			soclib_narodism_subtype = {can_be_randomly_selected = no} #自由民粹主义
+			classical_liberalism_subtype = {can_be_randomly_selected = no} #自由古典主义
+			soclib_kimbanguism_subtype = {can_be_randomly_selected = no} #基班古主义
+			soclib_humanistic_capitalism_subtype = {can_be_randomly_selected = no} #人道资本主义
+			soclib_dixiecrat_subtype = {can_be_randomly_selected = no} #民粹迪克西派
+			soclib_pan_somalism_subtype = {can_be_randomly_selected = no} #泛索马里主义
+			soclib_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义
+			soclib_jacksonianism_subtype = {can_be_randomly_selected = no} #杰克逊主义
+			jeffersonianism_subtype = {can_be_randomly_selected = no} #杰斐逊主义
+			soclib_christian_democracy_subtype = {can_be_randomly_selected = no} #基督教民主主义
+			soclib_kotahitanga_subtype = {can_be_randomly_selected = no} #团结运动
+			soclib_progressive_democracy_subtype = {can_be_randomly_selected = no} #进步民主主义
+			soclib_sardism_subtype = {can_be_randomly_selected = no} #撒丁主义
+			pharaonism_subtype = {can_be_randomly_selected = no} #法老主义
+			regionalism_subtype = {can_be_randomly_selected = no} #后殖民时代地方主义
+			soclib_spiritualism_subtype = {can_be_randomly_selected = no} #灵性论
+			soclib_crime_syndicate_subtype = {can_be_randomly_selected = no} #自由化犯罪国度
+			soclib_cossack_democracy_subtype = {can_be_randomly_selected = no} #哥萨克民主
+			soclib_popular_patriotism_subtype = {can_be_randomly_selected = no} #大众爱国主义
+			soclib_authoritarian_liberalism_subtype = {can_be_randomly_selected = no} #威权自由主义
+			soclib_noirism_subtype = {can_be_randomly_selected = no} #黑人至上主义
+			soclib_scandinavism_subtype = {can_be_randomly_selected = no} #斯堪的那维亚主义
+			mazzinianesimo_subtype = {can_be_randomly_selected = no} #马志尼主义
+			soclib_liberal_socialism_subtype = {can_be_randomly_selected = no} #自由社会主义
+			soclib_radical_progressivism_subtype = {can_be_randomly_selected = no} #激进进步主义
+			soclib_teetotalism_subtype = {can_be_randomly_selected = no} #禁酒主义
+			national_progressivism_subtype = {can_be_randomly_selected = no} #国家进步主义
+			soclib_utopian_technocracy_subtype = {can_be_randomly_selected = no} #乌托邦技官主义
+			soclib_burkhanism_subtype = {can_be_randomly_selected = no} #不尔罕教
+			soclib_euro_panafricanism_subtype = {can_be_randomly_selected = no} #欧洲泛非主义
+			cultural_mannism_subtype = {can_be_randomly_selected = no} #文化曼氏主义
+			soclib_christian_socialism_subtype = {can_be_randomly_selected = no} #基督教社会主义
+			soclib_reformed_belgicism_subtype = {can_be_randomly_selected = no} #改革比利时主义
+			soclib_internationalism_subtype = {can_be_randomly_selected = no} #自由国际主义
+			kritarchy_subtype = {can_be_randomly_selected = no} #判官统治
+			jindyworobak_subtype = {can_be_randomly_selected = no} #并一运动
+			soclib_aboriginal_garveyism_subtype = {can_be_randomly_selected = no} #原住民加维主义
+			soclib_chinese_federalism_subtype = {can_be_randomly_selected = no } #联省制
+			managerial_technicracy_subtype = {can_be_randomly_selected = no } #管理技术论	
+			soclib_blasquismo_subtype = {can_be_randomly_selected = no} #布拉斯科主义
+			lerrouxismo_subtype = {can_be_randomly_selected = no} #勒鲁主义
+			soclib_sicilianism_subtype = {can_be_randomly_selected = no} #西西里主义
+			soclib_liberal_feminism_subtype = {can_be_randomly_selected = no} #自由女权主义
+			soclib_liberal_conservative_subtype = {can_be_randomly_selected = no} #自由保守主义
+			soclib_normal_dixiecrat_subtype = {can_be_randomly_selected = no} #迪克西派
+			socialist_federalism_subtype = {can_be_randomly_selected = no} #社会联邦主义
+			soclib_georgism_subtype = {can_be_randomly_selected = no} #左翼乔治主义
+			community_movement_subtype = {can_be_randomly_selected = no} #社群运动
+			laurentism_subtype = {can_be_randomly_selected = no} #洛朗主义
+			soclib_oligarchy_subtype = {can_be_randomly_selected = no} #寡头主义
+			venizelism_subtype = {can_be_randomly_selected = no} #韦尼泽洛斯主义
+			bernardismo_subtype = {can_be_randomly_selected = no} #贝纳德斯主义
+			mambu_theology_subtype = {can_be_randomly_selected = no} #曼布神学
+			soclib_social_credit_subtype = {can_be_randomly_selected = no} #社会信用理论
+			soclib_right_georgism_subtype = {can_be_randomly_selected = no} #右翼乔治主义
+			soclib_clientelism_subtype = {can_be_randomly_selected = no} #庇护主义
+			organic_liberalism_subtype = {can_be_randomly_selected = no} #有机自由主义
+			soclib_occultism_subtype = {can_be_randomly_selected = no} #秘传主义
+			soclib_gandhism_subtype = {can_be_randomly_selected = no} #甘地主义
+			municipalism_subtype = {can_be_randomly_selected = no} #市政主义
+
+
+			byronism_subtype = {can_be_randomly_selected = no} #拜伦主义
+			classical_progressivism = {can_be_randomly_selected = no color = { 135 206 250 }} #古典进步主义
+			soclib_cannibalism_subtype = {can_be_randomly_selected = no} #食人主义（刚果拓展）
+			soclib_national_mysticism_subtype = { can_be_randomly_selected = no } #民族神秘主义(云的补充)
+			hellenism_subtype = { can_be_randomly_selected = no } #希腊主义
+			soclib_canaanist_subtype = {can_be_randomly_selected = no} #迦南主义
+			druzeism_subtype = {can_be_randomly_selected = no} #德鲁兹主义
+			soclib_islamic_philosophy_subtype = { can_be_randomly_selected = no } #伊斯兰哲学
+			soclib_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			soclib_avant_garde_nationalism = { can_be_randomly_selected = no } #民族前卫主义
+			berberism_subtype = { can_be_randomly_selected = no }  #阿马齐格主义（阿尔及利亚拓展）
+			soclib_new_legalism_subtype = {can_be_randomly_selected = no} #新法家
+			soclib_zadrugism_subtype = { can_be_randomly_selected = no  } #自由札德鲁加主义
+			soclib_big_tent_subtype = { can_be_randomly_selected = no  } #大帐篷
+			soclib_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			#AD
+			soclib_moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			soclib_chilean_national_socialist_subtype = {can_be_randomly_selected = no} #智利国家社会主义
+			soclib_peronism_subtype = {can_be_randomly_selected = no} #庇隆主义
+			soclib_nacionalismo_subtype = {can_be_randomly_selected = no} #阿根廷民族主义
+			yrigoyenismo_subtype = {can_be_randomly_selected = no} #伊利戈延主义
+			soclib_falangism_subtype = {can_be_randomly_selected = no} #长枪主义
+			soclib_ultraismo_subtype = {can_be_randomly_selected = no} #超限主义
+
+			#印度重置
+			soclib_gandhism_subtype = {can_be_randomly_selected = no} #甘地主义
+			soclib_composite_nationalism_subtype = {can_be_randomly_selected = no} #复合民族主义
+			prabodhon_subtype = {can_be_randomly_selected = no} #启蒙主义
+			#日本重置
+			kajima_panasiaism_subtype = {can_be_randomly_selected = no} #鹿岛泛亚主义
+			little_japan_subtype = {can_be_randomly_selected = no} #小日本主义
+			soclib_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+
+			#制作组彩蛋
+
+			#PVZ
+			soclib_waibibabuism_subtype = { can_be_randomly_selected = no }  #歪比八卜主义（愚人节彩蛋）
+			soclib_Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+			#大乐队时代
+			Nijigasakism_subtype = {can_be_randomly_selected = no} #虹色思想（制作组彩蛋）
+			THE_IDOLMSTERism_subtype = {can_be_randomly_selected = no} #偶像管理论（制作组彩蛋）
+			Euphoniumism_subtype = {can_be_randomly_selected = no} #北宇治精神（制作组彩蛋）
+			Tea_Time_subtype = {can_be_randomly_selected = no} #茶会时间（制作组彩蛋）
+			miusi_subtype = {can_be_randomly_selected = no} #穗乃果崇拜（制作组彩蛋）
+
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_SOCIAL_LIBERAL_1"
+			"FACTION_NAME_SOCIAL_LIBERAL_2"
+			"FACTION_NAME_SOCIAL_LIBERAL_3"
+			"FACTION_NAME_SOCIAL_LIBERAL_4"
+			"FACTION_NAME_SOCIAL_LIBERAL_5"
+			"FACTION_NAME_SOCIAL_LIBERAL_6"
+		}
+		color = { 255 170 0 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+			can_create_collaboration_government = no
+		}
+		can_host_government_in_exile = yes
+		modifiers = {
+			research_speed_factor = 0.05
+			political_power_gain = 0.2
+			opinion_gain_monthly_factor = 0.1
+			generate_wargoal_tension = 0.75
+			guarantee_tension = 0.75
+			civilian_intel_to_others = 20.0
+			army_intel_to_others = 5.0
+			navy_intel_to_others = 20.0
+			airforce_intel_to_others = 5
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+
+	market_liberal = {
+		types = {
+			market_liberal_subtype = {}  #市场自由主义（无子意识）
+			free_market_capitalist_subtype = {can_be_randomly_selected = no} #自由市场资本主义
+			libertarian_subtype = {can_be_randomly_selected = no} #自由意志主义
+			ancap_subtype = {can_be_randomly_selected = no} #无政府资本主义
+			marlib_agrarianism_subtype = {can_be_randomly_selected = no} #农业主义
+			marlib_true_whigs_subtype = {can_be_randomly_selected = no} #真辉格主义
+			marlib_warlordism_subtype = {can_be_randomly_selected = no} #资本主义军阀
+			liberal_conservative_subtype = {can_be_randomly_selected = no} #自由保守主义
+			marlib_republican_panafricanism_subtype = {can_be_randomly_selected = no} #共和泛非主义
+			marlib_national_liberalism_subtype = {can_be_randomly_selected = no} #民族自由主义
+			marlib_jadidism_subtype = {can_be_randomly_selected = no} #扎吉德主义
+			marlib_crime_syndicate_subtype = {can_be_randomly_selected = no} #商业犯罪国度
+			pan_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+			tribal_councilism_subtype = {can_be_randomly_selected = no} #部落共和议会主义
+			marlib_colonial_govt_subtype = {can_be_randomly_selected = no} #商业殖民政府
+			humanistic_capitalism_subtype = {can_be_randomly_selected = no} #人道资本主义
+			progressive_democracy_subtype = {can_be_randomly_selected = no} #进步民主主义
+			marlib_classical_liberalism_subtype = {can_be_randomly_selected = no} #古典自由主义
+			marlib_centrist_subtype = {can_be_randomly_selected = no} #中间路线
+			marlib_reformed_belgicism_subtype = {can_be_randomly_selected = no} #改革比利时主义
+			marlib_pan_somalism_subtype = {can_be_randomly_selected = no} #泛索马里主义
+			marlib_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义
+			marlib_hamiltonianism_subtype = {can_be_randomly_selected = no} #汉密尔顿主义
+			mercenary_democracy_subtype = {can_be_randomly_selected = no}  #雇佣兵民主
+			marlib_kotahitanga_subtype = {can_be_randomly_selected = no} #团结运动
+			marlib_police_state_subtype = {can_be_randomly_selected = no} #警察国家
+			marlib_pharaonism_subtype = {can_be_randomly_selected = no} #法老主义
+			marlib_jeffersonianism_subtype = {can_be_randomly_selected = no} #杰斐逊主义
+            marlib_christian_democracy_subtype = {can_be_randomly_selected = no} #基督教民主主义
+            marlib_dixiecrat_subtype = {can_be_randomly_selected = no} #迪克西派
+            marlib_populist_dixiecrat_subtype = {can_be_randomly_selected = no} #民粹迪克西派
+			minarchism_subtype = {can_be_randomly_selected = no} #小政府主义
+            right_georgism_subtype = {can_be_randomly_selected = no} #右翼乔治主义
+            objectivism_subtype = {can_be_randomly_selected = no} #客观主义
+			marlib_toryism_subtype = {can_be_randomly_selected = no} #英式保守主义
+			marlib_authoritarian_liberalism_subtype = {can_be_randomly_selected = no} #威权自由主义
+			marlib_kemalism_subtype = {can_be_randomly_selected = no} #凯末尔主义
+			marlib_paneuropeanism_subtype = {can_be_randomly_selected = no} #泛欧主义
+			marlib_scandinavism_subtype = {can_be_randomly_selected = no} #斯堪的纳维亚主义
+			liberalism_spirit_subtype = {can_be_randomly_selected = no} #精神自由主义
+			marlib_qualunquismo_subtype = {can_be_randomly_selected = no} #冷漠主义
+			marlib_radical_liberalism_subtype = {can_be_randomly_selected = no} #激进自由主义
+			marlib_oligarchy_subtype = {can_be_randomly_selected = no} #寡头主义
+			weberian_liberalism_subtype = {can_be_randomly_selected = no} #韦氏自由主义
+			marlib_kritarchy_subtype = {can_be_randomly_selected = no} #判官统治
+			futuriblesisme_subtype = {can_be_randomly_selected = no} #限定未来主义
+			enlightened_conservatism_subtype = {can_be_randomly_selected = no} #开明保守主义
+			marlib_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			blasquismo_subtype = {can_be_randomly_selected = no} #布拉斯科主义
+			marlib_lerrouxismo_subtype = {can_be_randomly_selected = no} #勒鲁主义
+			marlib_kleptocracy_subtype = {can_be_randomly_selected = no} #窃国体制
+			marlib_internationalism_subtype = {can_be_randomly_selected = no} #自由国际主义
+			marlib_whiggism_subtype = {can_be_randomly_selected = no} #辉格主义
+			liberal_feminism_subtype = {can_be_randomly_selected = no} #自由女权主义
+			marlib_radical_progressivism_subtype = {can_be_randomly_selected = no} #激进进步主义
+			marlib_venizelism_subtype = {can_be_randomly_selected = no} #韦尼泽洛斯主义
+			marlib_clientelism_subtype = {can_be_randomly_selected = no} #庇护主义
+			marlib_flemish_nationalism_subtype = {can_be_randomly_selected = no} #佛莱芒民族主义
+			nupela_pasin_subtype = {can_be_randomly_selected = no} #新式运动
+			marlib_popular_patriotism_subtype = {can_be_randomly_selected = no} #大众爱国主义
+			marlib_organic_liberalism_subtype = {can_be_randomly_selected = no} #有机自由主义
+			aulic_liberalism_subtype = {can_be_randomly_selected = no} #宫廷自由主义
+			marlib_austropopulism_subtype = {can_be_randomly_selected = no} #自由化奥地利民粹主义
+			costismo_subtype = {can_be_randomly_selected = no} #科斯塔主义
+			marlib_theodemocracy_subtype = {can_be_randomly_selected = no} #神权民主
+
+			marlib_zionism = {can_be_randomly_selected = no} #自由锡安主义
+			marlib_national_mysticism_subtype = { can_be_randomly_selected = no } #民族神秘主义（云的补充）
+			marlib_yugoslavism_subtype = {can_be_randomly_selected = no} #南斯拉夫主义
+			marlib_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			marlib_big_tent_subtype = { can_be_randomly_selected = no  } #大帐篷
+			marlib_national_democracy_subtype = { can_be_randomly_selected = no  } #民族民主主义
+			marlib_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			#AD
+			marlib_moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			dissident_peronism_subtype = {can_be_randomly_selected = no} #异议庇隆主义
+			marlib_nacionalismo_subtype = {can_be_randomly_selected = no} #阿根廷民族主义
+			marlib_ultraismo_subtype = {can_be_randomly_selected = no} #超限主义
+
+			#印度重置
+			marlib_composite_nationalism_subtype = {can_be_randomly_selected = no } #复合民族主义
+			marlib_gandhism_subtype = {can_be_randomly_selected = no } #甘地主义
+
+			#制作组彩蛋
+			hayek_neoliberalism_subtype = {can_be_randomly_selected = no} #哈耶克新自由主义
+			marlib_chinese_federalism_subtype = {can_be_randomly_selected = no } #联省主义
+
+			#PVZ
+			waibibabuism_subtype = { can_be_randomly_selected = no color = { 51 160 24 } }  #歪比八卜主义（愚人节彩蛋）
+			marlib_Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+			#大乐队时代
+
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_MARKET_LIBERAL_1"
+			"FACTION_NAME_MARKET_LIBERAL_2"
+			"FACTION_NAME_MARKET_LIBERAL_3"
+			"FACTION_NAME_MARKET_LIBERAL_4"
+			"FACTION_NAME_MARKET_LIBERAL_5"
+			"FACTION_NAME_MARKET_LIBERAL_6"
+		}
+		color = { 255 216 0 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+			can_create_collaboration_government = no
+		}
+		can_host_government_in_exile = yes
+		modifiers = {
+			trade_opinion_factor = 0.15
+			min_export = 0.15
+			consumer_goods_factor = 0.05
+			local_resources_factor = 0.1
+			generate_wargoal_tension = 0.75
+			guarantee_tension = 0.75
+			civilian_intel_to_others = 20.0
+			army_intel_to_others = 5.0
+			navy_intel_to_others = 20.0
+			airforce_intel_to_others = 5
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+
+	social_conservative = {
+		types = {
+			social_conservative_subtype = {} #社会保守主义（无子意识）
+			moderate_authoritarianism_subtype = {can_be_randomly_selected = no} #温和威权主义
+			christian_democracy_subtype = {can_be_randomly_selected = no} #基督教民主主义
+			soccon_agrarianism_subtype = {can_be_randomly_selected = no} #农业主义
+			soccon_true_whigs_subtype = {can_be_randomly_selected = no} #真辉格主义
+			soccon_warlordism_subtype = {can_be_randomly_selected = no} #保守主义军阀
+			soccon_longism_subtype = {can_be_randomly_selected = no} #朗主义
+			soccon_republican_panafricanism_subtype = {can_be_randomly_selected = no} #共和泛非主义
+			soccon_kimbanguism_subtype = {can_be_randomly_selected = no} #基班古主义
+			conservative_populism_subtype = {can_be_randomly_selected = no} #保守民粹主义
+			soccon_jadidism_subtype = {can_be_randomly_selected = no} #扎吉德主义
+			dixiecrat_subtype = {can_be_randomly_selected = no} #迪克西派
+			national_conservative_subtype = {can_be_randomly_selected = no} #民族保守主义
+			paternal_socialism_subtype = {can_be_randomly_selected = no} #家长制社会主义
+			soccon_ukrainian_conservatism_subtype = { can_be_randomly_selected = no } #乌克兰保守主义
+			soccon_bonapartism_subtype = { can_be_randomly_selected = no } #波拿巴主义
+			soccon_tribal_chiefdom_subtype = { can_be_randomly_selected = no } #部落家长制
+			soccon_tribal_councilism_subtype = {can_be_randomly_selected = no} #部落共和议会主义
+			clientelism_subtype = {can_be_randomly_selected = no} #庇护主义
+			soccon_colonial_govt_subtype = {can_be_randomly_selected = no} #保守殖民政府
+			christian_technocracy_subtype = {can_be_randomly_selected = no} #基督教技官主义
+			soccon_oligarchy_subtype = {can_be_randomly_selected = no} #寡头主义
+			toryism_subtype = {can_be_randomly_selected = no} #英式保守主义
+			soccon_pan_somalism_subtype = {can_be_randomly_selected = no} #泛索马里主义
+			soccon_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义
+			whiggism_subtype = {can_be_randomly_selected = no} #辉格主义
+			soccon_mercenary_democracy_subtype = {can_be_randomly_selected = no}  #雇佣兵民主
+            soccon_neo_feudalism_subtype = {can_be_randomly_selected = no} #新封建主义
+            neo_confucianism_subtype = {can_be_randomly_selected = no} #新儒学
+			soccon_coconut_subtype = {can_be_randomly_selected = no} #椰子道
+			soccon_generic_national_democracy_subtype = {can_be_randomly_selected = no} #民族民主主义
+			soccon_regionalism_subtype = {can_be_randomly_selected = no}  #后殖民时代地方主义
+            optimal_system_subtype = {can_be_randomly_selected = no} #理想体制
+			soccon_hamiltonianism_subtype = {can_be_randomly_selected = no} #汉密尔顿主义
+            progressive_conservatism_subtype = {can_be_randomly_selected = no} #进步保守主义
+            soccon_cossack_democracy_subtype = {can_be_randomly_selected = no} #哥萨克民主
+			soccon_spiritualism_subtype = {can_be_randomly_selected = no} #灵性论
+			soccon_maurrassism_subtype = {can_be_randomly_selected = no} #莫拉斯主义(Action Francaise)
+			soccon_gaullism_subtype = {can_be_randomly_selected = no} #戴高乐主义
+			soccon_scandinavism_subtype = {can_be_randomly_selected = no} #斯堪的纳维亚主义
+			popularism_subtype = {can_be_randomly_selected = no} #人民主义
+			pelleyism_subtype = {can_be_randomly_selected = no} #佩利主义
+			soccon_occultism_subtype  = {can_be_randomly_selected = no} #秘传主义
+			soccon_theosophy_subtype = {can_be_randomly_selected = no} #神智学
+			qadhimism_subtype = {can_be_randomly_selected = no} #格底目主义
+			soccon_synarchism_subtype = {can_be_randomly_selected = no} #共治主义
+			soccon_euro_panafricanism_subtype = {can_be_randomly_selected = no} #欧洲泛非主义
+			costa_rican_nationalism_subtype = {can_be_randomly_selected = no} #哥斯达黎加民族主义
+			soccon_paneuropeanism_subtype = {can_be_randomly_selected = no} #广义泛欧主义
+			soccon_reformed_belgicism_subtype = {can_be_randomly_selected = no} #改革比利时主义
+			soccon_prussian_constitutionalism_subtype = {can_be_randomly_selected = no} #普鲁士宪政主义
+			soccon_negritude_subtype = {can_be_randomly_selected = no} #黑人集体意识
+			humanisme_integral_subtype = {can_be_randomly_selected = no} #整体人道主义
+			soccon_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			soccon_liberal_conservative_subtype = {can_be_randomly_selected = no} #自由保守主义
+			soccon_right_georgism_subtype = {can_be_randomly_selected = no} #右翼乔治主义
+			soccon_maurism_subtype = {can_be_randomly_selected = no} #毛拉主义
+			noucentisme_subtype = {can_be_randomly_selected = no} #新百年主义
+			iberian_federalism_subtype = {can_be_randomly_selected = no} #整体联邦主义
+			soccon_populist_dixiecrat_subtype = {can_be_randomly_selected = no} #民粹派南方民主党思想
+			soccon_popular_patriotism_subtype = {can_be_randomly_selected = no} #大众爱国主义
+			herrerismo_subtype = {can_be_randomly_selected = no} #埃雷拉主义
+			conservative_feminism_subtype = {can_be_randomly_selected = no} #保守女权主义
+			soccon_chosid_nyi_subtype = {can_be_randomly_selected = no} #政教双运
+			soccon_ulmanism_subtype = {can_be_randomly_selected = no} #乌尔马尼斯主义
+			castilhismo_subtype = {can_be_randomly_selected = no} #卡斯蒂略斯主义
+			soccon_progressive_democracy_subtype = {can_be_randomly_selected = no} #进步民主主义
+			sidonismo_subtype = {can_be_randomly_selected = no} #西多尼奥主义
+			soccon_nupela_pasin_subtype = {can_be_randomly_selected = no} #新式运动
+			soccon_kritarchy_subtype = {can_be_randomly_selected = no} #判官统治
+			soccon_imaginism_subtype = {can_be_randomly_selected = no} #幻想主义
+			soccon_hilozoismo_subtype = {can_be_randomly_selected = no } #物活主义
+			soccon_theocracy_subtype = {can_be_randomly_selected = no } #神权制
+			soccon_yugoslavism_subtype = {can_be_randomly_selected = no} #南斯拉夫主义
+			soccon_hearstian_democracy_subtype = {can_be_randomly_selected = no} #赫式民主
+			soccon_costismo_subtype = {can_be_randomly_selected = no} #科斯塔主义
+			soccon_theodemocracy_subtype = {can_be_randomly_selected = no} #神权民主
+			soccon_austropopulism_subtype = {can_be_randomly_selected = no} #奥地利民粹主义
+
+			soccon_datong_shu_subtype = { can_be_randomly_selected = no } #大同术
+			soccon_new_legalism_subtype = {can_be_randomly_selected = no} #新法家
+			soccon_berberism_subtype = { can_be_randomly_selected = no }  #阿马齐格主义（阿尔及利亚拓展）
+			soccon_lusotropicalism_subtype = {can_be_randomly_selected = no} #葡萄牙热带主义（刚果拓展）
+			soccon_kemalism_subtype = {can_be_randomly_selected = no} #凯末尔主义
+			soccon_zionism = {can_be_randomly_selected = no} #自由锡安主义
+			soccon_national_mysticism_subtype = { can_be_randomly_selected = no } #民族神秘主义(云的补充)
+			soccon_chinese_federalism_subtype = {can_be_randomly_selected = no } #联省主义
+			soccon_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			soccon_zadrugism_subtype = { can_be_randomly_selected = no  } #自由札德鲁加主义
+			soccon_big_tent_subtype = { can_be_randomly_selected = no  } #大帐篷
+			soccon_national_democracy_subtype = { can_be_randomly_selected = no  } #民族民主主义
+			soccon_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			american_conservatism_subtype = {can_be_randomly_selected = no} #美式保守主义
+			soccon_pioism_subtype = {can_be_randomly_selected = no} #毕奥神父思想
+			#AD
+			moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			soccon_latin_falangism_subtype= {can_be_randomly_selected = no} #拉丁长枪主义
+			soccon_dissident_peronism_subtype = {can_be_randomly_selected = no} #异议庇隆主义
+			soccon_nacionalismo_subtype = {can_be_randomly_selected = no} #阿根廷民族主义
+			#日本重置
+			soccon_security_state_subtype = {can_be_randomly_selected = no} #安保国家
+			soccon_controlled_democracy_subtype = {can_be_randomly_selected = no} #指导式民主
+			soccon_police_state_subtype = {can_be_randomly_selected = no} #警察国家
+			soccon_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+
+			#印度重置 
+			soccon_gandhism_subtype = {can_be_randomly_selected = no } #甘地主义
+			composite_nationalism_subtype = {can_be_randomly_selected = no } #复合民族主义
+			soccon_integral_humanism_subtype = {can_be_randomly_selected = no } #整体人文主义
+			soccon_hindu_revivalism_subtype = {can_be_randomly_selected = no } #印度教复兴主义
+
+			
+			#制作组彩蛋
+			Euphoriaism_subtype = {can_be_randomly_selected = no} #乐园体制
+
+			#PVZ
+			soccon_waibibabuism_subtype = { can_be_randomly_selected = no }  #歪比八卜主义（愚人节彩蛋）
+			soccon_Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+
+			#大乐队时代
+			soccon_diamond_dust_subtype = { can_be_randomly_selected = no } #钻尘时代
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_SOCIAL_CONSERVATIVE_1"
+			"FACTION_NAME_SOCIAL_CONSERVATIVE_2"
+			"FACTION_NAME_SOCIAL_CONSERVATIVE_3"
+			"FACTION_NAME_SOCIAL_CONSERVATIVE_4"
+			"FACTION_NAME_SOCIAL_CONSERVATIVE_5"
+			"FACTION_NAME_SOCIAL_CONSERVATIVE_6"
+		}
+		color = { 0 0 255 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+			can_create_collaboration_government = no
+		}
+		can_host_government_in_exile = yes
+		modifiers = {
+			min_export = -0.1
+			conscription = 0.02
+			monthly_population = 0.05
+			generate_wargoal_tension = 0.75
+			guarantee_tension = 0.75
+			civilian_intel_to_others = 20.0
+			army_intel_to_others = 5.0
+			navy_intel_to_others = 20.0
+			airforce_intel_to_others = 5
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+
+	authoritarian_democrat = {
+		types = {
+			authoritarian_democrat_subtype = {} #威权民主主义（无子意识）
+			autdem_christian_democracy_subtype = {can_be_randomly_selected = no} #威权基督教民主
+			longism_subtype = {can_be_randomly_selected = no} #朗主义
+			authdem_junta_subtype = {can_be_randomly_selected = no} #军政府
+			oligarchy_subtype = {can_be_randomly_selected = no} #寡头主义
+			prussian_constitutionalism_subtype = {can_be_randomly_selected = no} #普鲁士宪政主义
+			colonial_govt_subtype = {can_be_randomly_selected = no} #殖民政府
+			authdem_warlordism_subtype = {can_be_randomly_selected = no} #威权主义军阀
+			authdem_cossack_subtype = {can_be_randomly_selected = no} #哥萨克专制
+			eurasianism_subtype = {can_be_randomly_selected = no} #欧亚主义
+			authdem_republican_panafricanism_subtype = {can_be_randomly_selected = no} #共和泛非主义
+			authdem_right_panafricanism_subtype = {can_be_randomly_selected = no} #右翼泛非主义
+			authdem_kimbanguism_subtype = {can_be_randomly_selected = no} #基班古主义
+			police_state_subtype = {can_be_randomly_selected = no} #警察国家
+			national_democracy_subtype = {can_be_randomly_selected = no} #民族民主主义
+			czech_national_democracy_subtype = {can_be_randomly_selected = no} #民族民主主义（捷克）
+			authoritarian_liberalism_subtype = {can_be_randomly_selected = no} #威权自由主义
+			authdem_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			kemalism_subtype = {can_be_randomly_selected = no} #凯末尔主义
+			social_machine_subtype = {can_be_randomly_selected = no color = { 147 112 136 } } #社会机器
+			authdem_pan_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+			ukrainian_conservatism_subtype = { can_be_randomly_selected = no } #乌克兰保守主义
+			authdem_bonapartism_subtype = { can_be_randomly_selected = no } #波拿巴主义
+			authdem_boer_nationalism_subtype = {can_be_randomly_selected = no} #布尔民族主义
+			tribal_chiefdom_subtype = {can_be_randomly_selected = no} #部落家长制
+			vlasovism_subtype = {can_be_randomly_selected = no} #弗拉索夫主义
+			washingtonism_subtype = {can_be_randomly_selected = no} #华盛顿家长制
+			authdem_caudillo_populism_subtype = {can_be_randomly_selected = no} #考迪罗民粹主义
+			authdem_revolution_nationale_subtype = {can_be_randomly_selected = no} #民族革命
+			authdem_toryism_subtype = {can_be_randomly_selected = no} #英式保守主义
+			authdem_bolivarianism_subtype = {can_be_randomly_selected = no} #玻利瓦尔主义
+			authdem_agrarianism_subtype = {can_be_randomly_selected = no} #农业主义
+			authdem_pan_somalism_subtype = {can_be_randomly_selected = no} #泛索马里主义
+			islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义
+			hamiltonianism_subtype = {can_be_randomly_selected = no}  #汉密尔顿主义
+			authdem_jacksonianism_subtype = {can_be_randomly_selected = no} #杰克逊主义
+			authdem_austropopulism_subtype = {can_be_randomly_selected = no} #奥地利民粹主义
+			authdem_social_credit_subtype = {can_be_randomly_selected = no} #社会信用理论
+			authdem_pirate_republic_subtype = {can_be_randomly_selected = no} #海盗共和
+			authdem_diemism_subtype = {can_be_randomly_selected = no} #基督教人为主义
+            authdem_coconut_subtype = {can_be_randomly_selected = no} #椰子道
+			authdem_mercenary_democracy_subtype = {can_be_randomly_selected = no} #雇佣兵民主
+			authdem_national_conservative_subtype = {can_be_randomly_selected = no} #民族保守主义
+			authdem_roerichism_subtype = {can_be_randomly_selected = no} #洛里奇主义
+			generic_national_democracy_subtype = {can_be_randomly_selected = no} #民族民主主义
+			social_nationalism_subtype = {can_be_randomly_selected = no} #社会民族主义
+			authdem_monsoc_subtype = {can_be_randomly_selected = no} #君主社会主义
+			authdem_cossack_democracy_subtype = {can_be_randomly_selected = no} #哥萨克民主
+			authdem_spiritualism_subtype = {can_be_randomly_selected = no} #灵性论
+			security_state_subtype = {can_be_randomly_selected = no} #安保国家
+			authdem_gaullism_subtype = {can_be_randomly_selected = no} #戴高乐主义
+			authdem_theosophy_subtype = {can_be_randomly_selected = no} #神智学
+			authdem_scandinavism_subtype = {can_be_randomly_selected = no} #斯堪的纳维亚主义
+			qualunquismo_subtype = {can_be_randomly_selected = no} #冷漠主义
+			authdem_corporatocracy_subtype = {can_be_randomly_selected = no} #企业国家
+			authdem_rocquisme_subtype = {can_be_randomly_selected = no} #罗克主义
+			authdem_pelleyism_subtype = {can_be_randomly_selected = no} #佩利主义
+			hearstian_democracy_subtype = {can_be_randomly_selected = no} #赫氏民主
+			authdem_occultism_subtype  = {can_be_randomly_selected = no} #秘传主义
+			authdem_qadhimism_subtype  = {can_be_randomly_selected = no} #格底目主义
+			authdem_burkhanism_subtype = {can_be_randomly_selected = no} #不儿罕教
+			authdem_savinkovism_subtype = {can_be_randomly_selected = no} #萨文科夫主义
+			cariato_subtype = {can_be_randomly_selected = no} #卡里亚斯体制
+			authdem_kritarchy_subtype = {can_be_randomly_selected = no} #判官统治
+			authdem_poujadisme_subtype = {can_be_randomly_selected = no} #布热德主义
+			rejuvenated_prussianism_subtype = {can_be_randomly_selected = no} #新普鲁士主义
+			maurism_subtype = {can_be_randomly_selected = no} #毛拉主义
+			authdem_noucentisme_subtype = {can_be_randomly_selected = no} #新百年主义
+			authdem_solidarism_subtype = {can_be_randomly_selected = no} #协作主义
+			authdem_iberian_federalism_subtype = {can_be_randomly_selected = no} #整合联邦制
+			authdem_red_tinted_autocracy_subtype = {can_be_randomly_selected = no} #红色专制
+			peronism_subtype = {can_be_randomly_selected = no} #庇隆主义
+			authdem_conservative_feminism_subtype = {can_be_randomly_selected = no} #保守女权主义
+			authdem_chosid_nyi_subtype = {can_be_randomly_selected = no} #政教双运
+			ulmanism_subtype = {can_be_randomly_selected = no} #乌尔马尼斯主义
+			marhaenism_subtype = {can_be_randomly_selected = no} #马哈恩主义
+			authdem_maurrassism_subtype = {can_be_randomly_selected = no} #莫拉斯主义
+			authdem_christian_crusade_subtype = {can_be_randomly_selected = no} #基督教圣战思想
+			authdem_kleptocracy_subtype = {can_be_randomly_selected = no} #窃国体制
+			authdem_right_syndicalism_subtype = {can_be_randomly_selected = no} #右翼工团主义
+			estado_novo_subtype = {can_be_randomly_selected = no} #新国家体制
+			antarctic_expedition_subtype = {can_be_randomly_selected = no} #南极探险队
+			gustavianism_subtype = {can_be_randomly_selected = no} #古斯塔夫主义
+			authdem_flemish_nationalism_subtype = {can_be_randomly_selected = no} #佛莱芒民族主义
+			yali_gurek_theology_subtype  = {can_be_randomly_selected = no} #雅利-古雷克神学
+			authdem_dixiecrat_subtype = {can_be_randomly_selected = no} #南方民主党思想
+			authdem_populist_dixiecrat_subtype = {can_be_randomly_selected = no} #民粹派南方民主党思想
+			authdem_right_technocracy_subtype = {can_be_randomly_selected = no} #右翼技官主义
+			authdem_right_georgism_subtype = {can_be_randomly_selected = no} #右翼乔治主义
+			authdem_carlism_subtype = {can_be_randomly_selected = no} #卡洛斯主义
+			authdem_integrism_subtype = {can_be_randomly_selected = no} #西班牙整合主义
+			authdem_absolute_monarchy_subtype = {can_be_randomly_selected = no} #绝对君主制
+			authdem_merc_subtype = {can_be_randomly_selected = no} #无国界之军
+			authdem_hispanism_subtype = {can_be_randomly_selected = no} #西班牙至上主义
+			authdem_pan_celticism_subtype = {can_be_randomly_selected = no} #泛凯尔特主义
+			authdem_teetotalism_subtype = {can_be_randomly_selected = no} #禁酒主义
+			authdem_costismo_subtype = {can_be_randomly_selected = no} #科斯塔主义
+			authdem_neo_confucianism_subtype = {can_be_randomly_selected = no} #新儒学
+			authdem_humanistic_capitalism_subtype = {can_be_randomly_selected = no} #人道资本主义
+			authdem_libertarian_subtype = {can_be_randomly_selected = no} #自由意志主义
+			authdem_centrist_subtype = {can_be_randomly_selected = no} #中间路线
+			theodemocracy_subtype = {can_be_randomly_selected = no} #神权民主
+			
+			pragmatic_syndicalism_subtype = {can_be_randomly_selected = no } #务实工团主义
+			authdem_anarchism_subtype = {can_be_randomly_selected = no} #无政府个人主义
+			authdem_pan_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+			authdem_sangkum_subtype = { can_be_randomly_selected = no }  #桑功主义
+			authdem_showa_statism_subtype = { can_be_randomly_selected = no } #昭和国家主义
+			authdem_japanese_militarism_subtype = { can_be_randomly_selected = no } #日本军国主义
+			authdem_paternal_socialism_subtype = {can_be_randomly_selected = no} #家长制社会主义
+			authdem_new_legalism_subtype = {can_be_randomly_selected = no} #新法家
+			autdem_progressive_conservatism_subtype = {can_be_randomly_selected = no} #进步保守主义（西部军重置）
+			autdem_right_technocracy_subtype = {can_be_randomly_selected = no} #右翼技官主义
+			autdem_falangism = {can_be_randomly_selected = no} #长枪主义（民族与革命）
+			autdem_numitheism_subtype = { can_be_randomly_selected = no }  #努米底亚多神教（阿尔及利亚拓展）
+			autdem_lusotropicalism_subtype = {can_be_randomly_selected = no} #葡萄牙热带主义 （刚果拓展）
+			autdem_zionism = {can_be_randomly_selected = no} #修正锡安主义
+			authdem_national_mysticism_subtype = { can_be_randomly_selected = no } #民族神秘主义(云的补充)
+			authdem_datong_shu_thought_subtype = { can_be_randomly_selected = no } #大同术
+			haganah_military_rule_subtype = {can_be_randomly_selected = no} #哈加纳军事统治
+			authdem_legionarism_subtype = { can_be_randomly_selected = no } #军团主义
+			authdem_social_confucianism_subtype = { can_be_randomly_selected = no } #新儒学
+			controlled_democracy_subtype = { can_be_randomly_selected = no } #指导式民主
+			thaw_antoun_saadeh_thought_subtype = {can_be_randomly_selected = no} #解冻安东萨阿德思想
+			transitional_government_subtype = { can_be_randomly_selected = no } #过渡内阁
+			autdem_revolutionary_nationalism_subtype = {can_be_randomly_selected = no} #革命民族主义
+			autdem_yugoslavism_subtype = {can_be_randomly_selected = no} #南斯拉夫主义
+			neo_tridemism_subtype = { can_be_randomly_selected = no } #新三民主义
+			authdem_new_live_movement_subtype = { can_be_randomly_selected = no } #新生活运动
+			autdem_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			authdem_scientific_colonialism_subtype = { can_be_randomly_selected = no } #科学殖民主义
+			authdem_big_tent_subtype = { can_be_randomly_selected = no  } #大帐篷
+			authdem_national_front_subtype = { can_be_randomly_selected = no  } #国民阵线
+			autdem_american_conservatism_subtype = {can_be_randomly_selected = no} #美式保守主义
+			autdem_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			authdem_pioism_subtype = {can_be_randomly_selected = no} #毕奥神父思想
+			#AD
+			slovak_populism_subtype = {can_be_randomly_selected = no} #斯洛伐克人民主义
+			anarchy_subtype = {can_be_randomly_selected = no} #无政府状态
+			autdem_moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			autdem_latin_national_syndicalism_subtype = {can_be_randomly_selected = no} #拉丁国家工团主义
+			autdem_nacionalismo_subtype = {can_be_randomly_selected = no} #阿根廷民族主义
+			autdem_yrigoyenismo_subtype = {can_be_randomly_selected = no} #伊利戈延主义
+			autdem_falangism_subtype = {can_be_randomly_selected = no} #长枪主义
+			autdem_ultraismo_subtype = {can_be_randomly_selected = no} #超限主义
+			#印度重置
+			khaksarism_subtype = { can_be_randomly_selected = no } #喀克萨主义
+			authdem_hindutva_subtype = { can_be_randomly_selected = no } #印度教民族主义
+			integral_humanism_subtype = { can_be_randomly_selected = no } #整体人文主义
+			sikhism_subtype = { can_be_randomly_selected = no } #锡克教
+			#日本重置
+			autdem_shintaisei_subtype = { can_be_randomly_selected = no } #新体制
+			autdem_state_shintoism_subtype = { can_be_randomly_selected = no } #皇道论
+
+			#制作组彩蛋
+			Tao_Fuism_subtype = {can_be_randomly_selected = no} #七日来复（制作组彩蛋）
+			ikemenjoshism_subtype = {can_be_randomly_selected = no} #美青年女子至上（制作组彩蛋）
+			motoori_thought_subtype = {can_be_randomly_selected = no} #本居思想（制作组彩蛋）
+			doroism_subtype = {can_be_randomly_selected = no color = { 254 177 207 }  } #桃乐丝主义（制作组彩蛋）
+			autdem_hayekism_subtype = { can_be_randomly_selected = no }  #哈耶克新自由主义（制作组彩蛋）
+			
+			#PVZ
+			authdem_waibibabuism_subtype = { can_be_randomly_selected = no }  #歪比八卜主义（愚人节彩蛋）
+			authdem_Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+			#大乐队时代
+			bangdreamism_subtype = {can_be_randomly_selected = no} #户山香澄思想（制作组彩蛋）
+			Mygo_subtype = {can_be_randomly_selected = no} #高松灯思想（彩蛋）
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_AUTHORITARIAN_DEMOCRAT_1"
+			"FACTION_NAME_AUTHORITARIAN_DEMOCRAT_2"
+			"FACTION_NAME_AUTHORITARIAN_DEMOCRAT_3"
+			"FACTION_NAME_AUTHORITARIAN_DEMOCRAT_4"
+			"FACTION_NAME_AUTHORITARIAN_DEMOCRAT_5"
+			"FACTION_NAME_AUTHORITARIAN_DEMOCRAT_6"
+		}
+		color = { 110 110 110 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+		}
+		can_host_government_in_exile = yes
+		modifiers = {
+			political_power_factor = 0.02
+			local_building_slots_factor = 0.05
+			drift_defence_factor = 0.15
+			generate_wargoal_tension = 0.75
+			guarantee_tension = 0.75
+			civilian_intel_to_others = 15.0
+			army_intel_to_others = 10.0
+			navy_intel_to_others = 10.0
+			airforce_intel_to_others = 10.0
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+
+	paternal_autocrat = {
+		types = {
+			paternal_autocrat_subtype = {} #家长制独裁（无子意识）
+			junta_subtype = {can_be_randomly_selected = no} #军事独裁政权
+			theocracy_subtype = {can_be_randomly_selected = no} #神权制
+			absolute_monarchy_subtype = {can_be_randomly_selected = no} #绝对君主制
+			red_tinted_autocracy_subtype = {can_be_randomly_selected = no} #红色专制
+			corporatocracy_subtype = {can_be_randomly_selected = no} #企业国家
+			pataut_ancap_subtype = {can_be_randomly_selected = no} #无政府资本主义
+			jacksonianism_subtype = {can_be_randomly_selected = no} #杰克逊主义
+			autocratic_colonial_govt_subtype = {can_be_randomly_selected = no} #专制殖民政府
+			pataut_warlordism_subtype = {can_be_randomly_selected = no} #专制军阀
+			pataut_cossack_subtype = {can_be_randomly_selected = no} #哥萨克专制
+			neo_feudalism_subtype = {can_be_randomly_selected = no} #新封建主义
+			pataut_afrofuture_subtype = {can_be_randomly_selected = no color = { 199 4 138 } } #非裔未来主义
+			kleptocracy_subtype = {can_be_randomly_selected = no} #强盗政府
+			pataut_longism_subtype = {can_be_randomly_selected = no} #朗主义
+			pataut_right_panafricanism_subtype = {can_be_randomly_selected = no} #右翼泛非主义
+			pataut_kimbanguism_subtype = {can_be_randomly_selected = no} #基班古主义
+			crime_syndicate_subtype = {can_be_randomly_selected = no} #犯罪国度
+			pataut_christian_democracy_subtype = {can_be_randomly_selected = no} #威权基督教民主
+			hussitism_subtype = {can_be_randomly_selected = no} #胡斯主义
+			snow_miserism_subtype = {can_be_randomly_selected = no} #冰雪小鬼主义
+			grinchism_subtype = {can_be_randomly_selected = no} #格林奇主义
+			pataut_authoritarian_liberalism_subtype = {can_be_randomly_selected = no} #威权自由主义
+			pataut_pan_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+			pataut_ukrainian_conservatism_subtype = { can_be_randomly_selected = no } #乌克兰保守主义
+			pataut_bonapartism_subtype = { can_be_randomly_selected = no } #波拿巴主义
+			pataut_boer_nationalism_subtype = {can_be_randomly_selected = no} #布尔民族主义
+			caudillo_populism_subtype = {can_be_randomly_selected = no} #考迪罗民粹主义
+			pataut_tribal_chiefdom_subtype = {can_be_randomly_selected = no} #部落家长制
+			pataut_baltic_christianity_subtype = {can_be_randomly_selected = no} #条顿复兴主义
+			pataut_clientelism_subtype = {can_be_randomly_selected = no} #庇护主义
+			pataut_washingtonism_subtype = {can_be_randomly_selected = no} #华盛顿家长制
+			right_technocracy_subtype = {can_be_randomly_selected = no} #右翼技官主义
+			austropopulism_subtype = {can_be_randomly_selected = no} #奥地利民粹主义
+			revolution_nationale_subtype = {can_be_randomly_selected = no} #民族革命
+			neo_porfiriatoismo_subtype = {can_be_randomly_selected = no} #新波菲里奥主义
+			bolivarianism_subtype = {can_be_randomly_selected = no} #玻利瓦尔主义
+			pataut_belgicism_subtype = {can_be_randomly_selected = no} #比利时主义
+			flemish_nationalism_subtype = {can_be_randomly_selected = no} #佛莱芒民族主义
+			pataut_legionarism_subtype = {can_be_randomly_selected = no} #军团主义
+			pataut_pan_somalism_subtype = {can_be_randomly_selected = no} #泛索马里主义
+			pataut_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义
+			social_credit_subtype = {can_be_randomly_selected = no} #社会信用理论
+			pirate_republic_subtype = {can_be_randomly_selected = no} #海盗共和
+			diemism_subtype = {can_be_randomly_selected = no} #基督教人为主义
+			pataut_kotahitanga_subtype = {can_be_randomly_selected = no} #团结运动
+			pataut_coconut_subtype = {can_be_randomly_selected = no} #椰子道
+			pataut_national_conservative_subtype = {can_be_randomly_selected = no} #民族保守主义
+			roerichism_subtype = {can_be_randomly_selected = no} #洛里奇主义
+            pataut_hispanism_subtype = {can_be_randomly_selected = no} #西班牙至上主义
+			pataut_popular_patriotism_subtype = {can_be_randomly_selected = no} #大众爱国主义
+			carlism_subtype = {can_be_randomly_selected = no} #卡洛斯主义
+			pataut_minarchism_subtype = {can_be_randomly_selected = no} #小政府主义
+            pataut_right_georgism_subtype = {can_be_randomly_selected = no} #右翼乔治主义
+			pataut_caponism_subtype = {can_be_randomly_selected = no} #黑手党社会主义
+			pataut_right_syndicalism_subtype = {can_be_randomly_selected = no} #右翼工团主义
+			gaullism_subtype = {can_be_randomly_selected = no} #戴高乐主义
+			pataut_theosophy_subtype = {can_be_randomly_selected = no} #神智学
+			laurismo_subtype = {can_be_randomly_selected = no} #劳罗主义
+			neoborbonismo_subtype = {can_be_randomly_selected = no} #新波旁主义
+			pataut_oligarchy_subtype = {can_be_randomly_selected = no} #寡头主义
+			yugoslavism_subtype = {can_be_randomly_selected = no} #南斯拉夫主义
+			rocquisme_subtype = {can_be_randomly_selected = no} #罗克主义
+			scientific_monarchism_subtype = {can_be_randomly_selected = no} #科学君主制
+			pataut_pelleyism_subtype = {can_be_randomly_selected = no} #佩利主义
+			pataut_hearstian_democracy_subtype = {can_be_randomly_selected = no} #赫氏民主
+			pataut_occultism_subtype  = {can_be_randomly_selected = no} #秘传主义
+			pataut_volkism_subtype  = {can_be_randomly_selected = no} #人民主义
+			elective_monarchy_subtype  = {can_be_randomly_selected = no} #选举君主制
+			pataut_qadhimism_subtype  = {can_be_randomly_selected = no} #格底目主义
+			pataut_czech_national_democracy_subtype = {can_be_randomly_selected = no} #民族民主主义
+			pan_netherlandism_subtype = {can_be_randomly_selected = no} #泛尼德兰主义
+			pataut_savinkovism_subtype = {can_be_randomly_selected = no} #萨文科夫主义
+			spectral_state_subtype = {can_be_randomly_selected = no} #幽灵国家
+			pataut_kritarchy_subtype = {can_be_randomly_selected = no} #判官统治
+			poujadisme_subtype = {can_be_randomly_selected = no} #布热德主义
+			pataut_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			pataut_security_state_subtype = {can_be_randomly_selected = no} #安保国家
+			pataut_maurism_subtype = {can_be_randomly_selected = no} #毛拉主义
+			pataut_synarchism_subtype = {can_be_randomly_selected = no} #共治主义
+			integrism_subtype = {can_be_randomly_selected = no} #西班牙整合主义
+			pataut_maurrassism_subtype = {can_be_randomly_selected = no} #莫拉斯思想
+			pataut_toryism_subtype = {can_be_randomly_selected = no} #英式保守主义
+			pataut_agrarianism_subtype = {can_be_randomly_selected = no} #农业主义
+			pataut_iberian_federalism_subtype = {can_be_randomly_selected = no} #整合联邦制
+			pataut_solidarism_subtype = {can_be_randomly_selected = no} #协作主义
+			terrismo_subtype = {can_be_randomly_selected = no} #特拉主义
+			nuevo_ideal_nacional_subtype = {can_be_randomly_selected = no} #新国家理念
+			pataut_conservative_feminism_subtype = {can_be_randomly_selected = no} #保守女权主义
+			duplessism_subtype = {can_be_randomly_selected = no} #迪普莱西主义
+			chosid_nyi_subtype = {can_be_randomly_selected = no} #政教双运
+			metaxism_subtype = {can_be_randomly_selected = no} #梅塔克萨斯主义
+			yan_xishan_thought_subtype = {can_be_randomly_selected = no} #阎锡山思想
+			vapsism_subtype = {can_be_randomly_selected = no} #瓦普斯主义
+			universism_subtype = {can_be_randomly_selected = no} #普世教
+			getulismo_subtype = {can_be_randomly_selected = no} #热图利奥主义
+			christian_crusade_subtype = {can_be_randomly_selected = no} #基督教圣战思想
+			pataut_scandinavism_subtype = {can_be_randomly_selected = no} #斯堪的纳维亚主义
+			pataut_gustavianism_subtype = {can_be_randomly_selected = no} #古斯塔夫主义
+			pataut_police_state_subtype = {can_be_randomly_selected = no} #警察国家
+			socialismo_militar_subtype = {can_be_randomly_selected = no} #军事社会主义
+			pataut_trujillato_subtype = {can_be_randomly_selected = no} #特鲁希略主义
+			imaginism_subtype = {can_be_randomly_selected = no} #幻想主义
+			pataut_hilozoismo_subtype = {can_be_randomly_selected = no } #物活主义
+			pataut_paneuropeanism_subtype = {can_be_randomly_selected = no} #凯勒奇泛欧主义
+			pataut_popularism_subtype = {can_be_randomly_selected = no} #人民主义
+			pataut_macedonian_federalism_subtype = {can_be_randomly_selected = no} #马其顿联邦主义
+			aranaism_subtype = {can_be_randomly_selected = no} #阿拉纳主义		
+			pataut_costismo_subtype = {can_be_randomly_selected = no} #科斯塔主义	
+			pataut_neo_confucianism_subtype = {can_be_randomly_selected = no} #新儒学	
+			pataut_national_democracy_subtype = {can_be_randomly_selected = no} #民族民主主义
+			pataut_whiggism_subtype = {can_be_randomly_selected = no} #辉格主义	
+			pataut_anthroposophy_subtype = {can_be_randomly_selected = no} #人智学
+			pataut_theodemocracy_subtype = {can_be_randomly_selected = no} #神权民主
+			pataut_prussian_constitutionalism_subtype = {can_be_randomly_selected = no} #普鲁士宪政主义
+
+			
+			socialism_with_chinese_characteristics = {can_be_randomly_selected = no} #中国特色社会主义
+			pataut_popular_patriotism_subtype = { can_be_randomly_selected = no } #大众爱国主义
+			pataut_chiangism_subtype = { can_be_randomly_selected = no } #蒋介石思想
+			pataut_japanese_militarism_subtype = { can_be_randomly_selected = no } #日本军国主义
+			pataut_showa_statism_subtype = { can_be_randomly_selected = no } #昭和国家主义
+			pataut_ilminism_subtype = {can_be_randomly_selected = no} #一民主义
+			pataut_paternal_socialism_subtype = {can_be_randomly_selected = no} #家长制社会主义
+			pataut_new_legalism_subtype = {can_be_randomly_selected = no} #新法家
+			pataut_zoroastrianism_subtype = {can_be_randomly_selected = no} #琐罗亚斯德教(波斯扩展)
+			pataut_paniranism_subtype = {can_be_randomly_selected = no} #泛伊朗主义(波斯扩展)
+			pau_falangism = {can_be_randomly_selected = no} #长枪主义（民族与革命）
+			antoun_saadeh_thought_subtype = {can_be_randomly_selected = no} #安东·萨阿德思想
+			pataut_numitheism_subtype = { can_be_randomly_selected = no }  #努米底亚多神教（阿尔及利亚拓展）
+			pau_eternal_revolution = {can_be_randomly_selected = no} #永恒革命 （nr西乌克兰重置）
+			lusotropicalism_subtype = {can_be_randomly_selected = no} #葡萄牙热带主义（刚果拓展）
+			pataut_metaxism_subtype = {can_be_randomly_selected = no} #梅塔克萨斯主义
+			pataut_zionism = {can_be_randomly_selected = no} #修正锡安主义
+			pataut_national_mysticism_subtype = { can_be_randomly_selected = no } #民族神秘主义(云的补充)
+			pataut_haganah_military_rule_subtype = {can_be_randomly_selected = no} #哈加纳军事统治
+			pataut_ethnic_hellenism_subtype = { can_be_randomly_selected = no } #民族希腊主义
+			pataut_social_confucianism_subtype = { can_be_randomly_selected = no } #新儒学
+			pataut_arab_baathism_subtype = {can_be_randomly_selected = no} #阿拉伯复兴主义
+			provisional_government_subtype = { can_be_randomly_selected = no } #临时政府
+			pataut_controlled_democracy_subtype = { can_be_randomly_selected = no } #指导式民主
+			pataut_jihad_legionarism_subtype = { can_be_randomly_selected = no } #伊斯兰军团主义
+			generic_sssp_subtype = { can_be_randomly_selected = no } #科学特搜署
+			pataut_new_live_movement_subtype = { can_be_randomly_selected = no } #新生活运动
+			pataut_neo_citizenism_subtype  = { can_be_randomly_selected = no } #新民主义
+			theravada_buddhism_subtype = { can_be_randomly_selected = no } #上座部佛教
+			pataut_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			pataut_new_tridemism_subtype = { can_be_randomly_selected = no } #新三民主义
+			pataut_biopolitics_subtype = { can_be_randomly_selected = no } #生物政治
+			pataut_scientific_colonialism_subtype = { can_be_randomly_selected = no } #科学殖民主义
+			pataut_kakushin_kanryo_subtype = {can_be_randomly_selected = no} #革新官僚
+			pataut_national_front_subtype = { can_be_randomly_selected = no  } #国民阵线
+			pataut_national_democracy_subtype = { can_be_randomly_selected = no  } #民族民主主义
+			pataut_spiritualism_subtype = {can_be_randomly_selected = no} #灵性论
+			pataut_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			#AD
+			pataut_slovak_populism_subtype = {can_be_randomly_selected = no} #斯洛伐克人民主义
+			pataut_moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			pataut_eternal_revolution_subtype = {can_be_randomly_selected = no} #永恒革命
+			orthodox_peronism_subtype = {can_be_randomly_selected = no} #正统庇隆主义
+			pataut_nacionalismo_subtype = {can_be_randomly_selected = no} #阿根廷民族主义
+			falangism_subtype = {can_be_randomly_selected = no} #长枪主义
+			pataut_ultraismo_subtype = {can_be_randomly_selected = no} #超限主义
+
+			#印度重置
+			pataut_hindutva_subtype  = { can_be_randomly_selected = no } #印度教民族主义
+			#日本重置
+			kokubo_kokka_subtype = {can_be_randomly_selected = no} #国防国家
+			pataut_nihonism_subtype = {can_be_randomly_selected = no} #日本国粹主义
+			pataut_shintaisei_subtype = {can_be_randomly_selected = no} #新体制
+
+			#制作组彩蛋
+			hartmannism_subtype = { can_be_randomly_selected = no }  #哈特曼主义（制作组彩蛋）
+			paternal_koishism_subtype = { can_be_randomly_selected = no }  #恋式家长制（制作组彩蛋）
+			capooism_subtype = { can_be_randomly_selected = no }  #迦波主义（制作组彩蛋）
+
+			#PVZ
+			pataut_waibibabuism_subtype = { can_be_randomly_selected = no }  #歪比八卜主义（愚人节彩蛋）
+			pataut_Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+			#大乐队时代
+			Ave_Mujica_subtype = {can_be_randomly_selected = no} #颂乐人偶体制（彩蛋）
+			tomorinism_subtype = {can_be_randomly_selected = no} #高松灯思想（彩蛋）
+			Mashiroism_subtype = { can_be_randomly_selected = no }  #仓田真白理论（彩蛋）
+			LSD_Mashiroism_subtype = { can_be_randomly_selected = no }  #倉畾寘苩荲論（彩蛋）
+			pataut_rupa_subtype = {can_be_randomly_selected = no} #卢帕体制
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_PATERNAL_AUTOCRAT_1"
+			"FACTION_NAME_PATERNAL_AUTOCRAT_2"
+			"FACTION_NAME_PATERNAL_AUTOCRAT_3"
+			"FACTION_NAME_PATERNAL_AUTOCRAT_4"
+			"FACTION_NAME_PATERNAL_AUTOCRAT_5"
+			"FACTION_NAME_PATERNAL_AUTOCRAT_6"
+		}
+		color = { 45 45 45 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+		}
+		can_collaborate = yes
+		modifiers = {
+			training_time_army_factor = -0.05
+			war_support_weekly = 0.01
+			research_speed_factor = -0.02
+			generate_wargoal_tension = 0.5
+			guarantee_tension = 0.5
+			civilian_intel_to_others = 15.0
+			army_intel_to_others = 10.0
+			navy_intel_to_others = 10.0
+			airforce_intel_to_others = 10.0
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+
+	national_populist = {
+		types = {
+			national_populist_subtype = {} #国家民粹主义（无子意识）
+			integralism_subtype = {can_be_randomly_selected = no} #整合主义
+			fundementalism_subtype = {can_be_randomly_selected = no} #原教旨主义
+			militarism_subtype = {can_be_randomly_selected = no} #军人政治
+			savinkovism_subtype = {can_be_randomly_selected = no} #萨文科夫主义
+			solidarism_subtype = {can_be_randomly_selected = no} #协作主义
+			scythianism_subtype = {can_be_randomly_selected = no color = { 65 117 13 } } #斯基泰主义
+			legionarism_subtype = {can_be_randomly_selected = no} #军团主义
+			lovecraftianism_subtype = {can_be_randomly_selected = no color = { 91 9 76 } } #洛夫克拉夫特主义
+			natpop_true_whigs_subtype = {can_be_randomly_selected = no} #共济会辉格主义
+			occultism_subtype = {can_be_randomly_selected = no} #秘传主义
+			natpop_corporatocracy_subtype = {can_be_randomly_selected = no} #企业国家
+			pioism_subtype = {can_be_randomly_selected = no} #毕奥神父思想
+			natpop_warlordism_subtype = {can_be_randomly_selected = no} #民族主义军阀
+			authentice_subtype = {can_be_randomly_selected = no} #民族真实主义
+			merc_subtype = {can_be_randomly_selected = no} #无国界之军
+			natpop_afrofuture_subtype = {can_be_randomly_selected = no color = { 199 4 138 } } #非裔未来主义
+			klan_nationalism_subtype = {can_be_randomly_selected = no color = { 199 199 199 } } #三K党民族主义
+			goering_loyalism_subtype = {can_be_randomly_selected = no} #戈林派民族主义
+			townerism_subtype = {can_be_randomly_selected = no} #左翼唐纳主义
+			right_syndicalism_subtype = {can_be_randomly_selected = no} #右翼工团主义
+			national_basedism_subtype = {can_be_randomly_selected = no} #民族Based主义
+			natpop_right_panafricanism_subtype = {can_be_randomly_selected = no} #右翼泛非主义
+			natpop_kimbanguism_subtype = {can_be_randomly_selected = no} #基班古主义
+			ariosophy_subtype = {can_be_randomly_selected = no} #雅利安秘学
+			volkism_subtype = {can_be_randomly_selected = no} #人民主义
+			natpop_paneuropeanism_subtype = {can_be_randomly_selected = no} #右翼泛欧主义
+			national_radicalism_subtype = {can_be_randomly_selected = no} #民族激进主义
+			mathengeism_subtype = {can_be_randomly_selected = no} #马森格主义
+			toy_santaism_subtype = {can_be_randomly_selected = no} #锡兵圣诞老人主义
+			national_restorationism_subtype = {can_be_randomly_selected = no} #民族复国主义
+			natpop_bonapartism_subtype = { can_be_randomly_selected = no } #波拿巴主义
+			natpop_boer_nationalism_subtype = {can_be_randomly_selected = no} #布尔民族主义
+			natpop_tribal_chiefdom_subtype = {can_be_randomly_selected = no} #部落家长制
+			baltic_christianity_subtype = {can_be_randomly_selected = no} #条顿复兴主义
+			ukrainian_nationalism_subtype = {can_be_randomly_selected = no} #乌克兰民族主义
+			crnogoroslavlje_subtype = {can_be_randomly_selected = no} #黑山主义 
+			maurrassism_subtype = {can_be_randomly_selected = no} #莫拉斯主义
+			kadroism_subtype = {can_be_randomly_selected = no} #骨干主义
+			belgicism_subtype = {can_be_randomly_selected = no} #比利时主义
+			autentico_subtype = {can_be_randomly_selected = no} #真正运动
+			natpop_bolivarianism_subtype = {can_be_randomly_selected = no} #玻利瓦尔主义
+			tseghakronism_subtype = {can_be_randomly_selected = no} #采哈克龙主义
+			rexism_subtype = {can_be_randomly_selected = no} #君权主义
+			natpop_flemish_nationalism_subtype = {can_be_randomly_selected = no} #佛莱芒民族主义
+			natpop_popular_patriotism_subtype = {can_be_randomly_selected = no} #大众爱国主义
+			reformed_belgicism_subtype = {can_be_randomly_selected = no} #改革比利时主义
+			natpop_pan_somalism_subtype = {can_be_randomly_selected = no} #泛索马里主义
+			vasconcelosismo_subtype = {can_be_randomly_selected = no} #巴斯孔塞略斯主义
+			natpop_volkisch_communitarianism_subtype = {can_be_randomly_selected = no} #人民社群主义
+            wandervogel_subtype = {can_be_randomly_selected = no} #漂鸟运动
+			natpop_pan_asianism_subtype = {can_be_randomly_selected = no} #泛亚主义
+			caodaism_subtype = {can_be_randomly_selected = no} #高台教
+			coconut_subtype = {can_be_randomly_selected = no} #椰子道
+			hoahaoism_subtype = {can_be_randomly_selected = no} #和好教
+			hispanism_subtype = {can_be_randomly_selected = no} #西班牙至上主义
+            natpop_roerichism_subtype = {can_be_randomly_selected = no} #洛里奇主义
+			anarcho_totalitarianism_subtype = {can_be_randomly_selected = no} #无政府极权主义
+			natpop_neo_feudalism_subtype = {can_be_randomly_selected = no} #新封建主义
+			natpop_carlism_subtype = {can_be_randomly_selected = no} #卡洛斯主义
+			british_israelism_subtype = {can_be_randomly_selected = no} #英式以色列主义
+            nordicism_subtype = {can_be_randomly_selected = no color = { 110 157 182 } } #北欧主义
+            leopardism_subtype = {can_be_randomly_selected = no} #猎豹主义
+            national_maximalism_subtype = {can_be_randomly_selected = no} #民族最高纲领主义
+			natpop_islamism_subtype = {can_be_randomly_selected = no} #伊斯兰主义
+			black_hebrew_israelism_subtype = {can_be_randomly_selected = no} #黑人希伯来以色列主义
+            islamic_black_nationalism_subtype = {can_be_randomly_selected = no} #伊斯兰黑人民族主义
+			moorish_science_temple_subtype = {can_be_randomly_selected = no} #摩尔科学圣殿思想
+			nation_of_islam_subtype = {can_be_randomly_selected = no} #伊斯兰民族组织思想
+            scientology_subtype = {can_be_randomly_selected = no} #科学教
+			spiritualism_subtype = {can_be_randomly_selected = no} #灵性论
+			monopolized_anarchism_subtype = {can_be_randomly_selected = no} #垄断无政府主义
+			natpop_pirate_republic_subtype = {can_be_randomly_selected = no} #海盗共和
+			natpop_indigenous_communitarianism_subtype = {can_be_randomly_selected = no} #土著社群主义
+			noirism_subtype = {can_be_randomly_selected = no} #黑人至上主义
+			ethereal_noirism_subtype = {can_be_randomly_selected = no color = { 56 22 86 } } #超凡黑人至上主义
+			theosophy_subtype = {can_be_randomly_selected = no} #神智学
+			natpop_kleptocracy_subtype = {can_be_randomly_selected = no} #强盗政府
+			natpop_revolution_nationale_subtype = {can_be_randomly_selected = no} #民族革命
+			sicilianism_subtype = {can_be_randomly_selected = no} #西西里主义
+			natpop_yugoslavism_subtype = {can_be_randomly_selected = no} #南斯拉夫主义
+			italian_right_futurism_subtype = {can_be_randomly_selected = no} #意大利右翼未来主义
+			italian_legionarism_subtype = {can_be_randomly_selected = no} #意式军团主义
+			natpop_social_credit_subtype = {can_be_randomly_selected = no} #社会信用理论
+			natpop_colonial_govt_subtype = {can_be_randomly_selected = no} #沙文主义殖民政府
+			national_security_state_subtype = {can_be_randomly_selected = no} #民族安保国家
+			dionysian_yoga_subtype = {can_be_randomly_selected = no} #狄俄尼索斯瑜伽
+			synarchism_subtype = {can_be_randomly_selected = no} #共治主义
+			burkhanism_subtype = {can_be_randomly_selected = no} #不儿罕教
+			natpop_pan_netherlandism_subtype = {can_be_randomly_selected = no} #泛尼德兰主义
+			god_knowers_subtype = {can_be_randomly_selected = no} #神知论
+			neokonservatismus_subtype = {can_be_randomly_selected = no} #新保守主义
+			natpop_agrarianism_subtype = {can_be_randomly_selected = no} #农业主义
+			panchayat_system_subtype = {can_be_randomly_selected = no} #潘查亚特体制
+			natpop_militant_atheism_subtype = {can_be_randomly_selected = no} #激进无神论
+			natpop_kritarchy_subtype = {can_be_randomly_selected = no} #判官统治
+			neo_maurrassism_subtype = {can_be_randomly_selected = no} #新莫拉斯主义
+			lepenisme_subtype = {can_be_randomly_selected = no} #勒庞主义
+			natpop_poujadisme_subtype = {can_be_randomly_selected = no} #布热德主义
+			natpop_humanisme_integral_subtype = {can_be_randomly_selected = no} #整体人道主义
+			natpop_tridemism_subtype = {can_be_randomly_selected = no} #三民主义
+			natpop_integrism_subtype = {can_be_randomly_selected = no} #西班牙整合主义
+			liberating_nationalism_subtype = {can_be_randomly_selected = no} #维布兰特主义
+			natpop_conservative_feminism_subtype = {can_be_randomly_selected = no} #保守女权主义
+			nacionalismo_subtype = {can_be_randomly_selected = no} #阿根廷民族主义
+			natpop_chosid_nyi_subtype = {can_be_randomly_selected = no} #政教双运
+			natpop_national_conservative_subtype = {can_be_randomly_selected = no} #民族保守主义
+			natpop_tribal_councilism_subtype = {can_be_randomly_selected = no} #部落共和议会主义
+			shintaisei_subtype = {can_be_randomly_selected = no} #新体制
+			consistent_way_subtype = {can_be_randomly_selected = no} #一贯道
+			taarausk_subtype = {can_be_randomly_selected = no} #塔拉教
+			neo_rexurdimento_subtype = {can_be_randomly_selected = no} #新复兴运动
+			natpop_universism_subtype = {can_be_randomly_selected = no} #普世教
+			pan_iranism_subtype = {can_be_randomly_selected = no} #泛伊朗主义
+			phalangism_subtype = {can_be_randomly_selected = no} #长枪党主义
+			syrian_social_nationalism_subtype = {can_be_randomly_selected = no} #叙利亚社会民族主义
+			cultured_magic_subtype = {can_be_randomly_selected = no} #文教魔法
+			evolian_thought_subtype = {can_be_randomly_selected = no} #埃佛拉思想
+			kryvianism_subtype = {can_be_randomly_selected = no} #克里维亚主义
+			natpop_oligarchy_subtype = {can_be_randomly_selected = no} #寡头主义
+			muertismo_subtype = {can_be_randomly_selected = no} #死亡圣神教
+			hindutva_subtype = {can_be_randomly_selected = no} #印度教民族主义
+			korpelaism_subtype = {can_be_randomly_selected = no} #科尔佩拉运动
+			natpop_scandinavism_subtype = {can_be_randomly_selected = no} #斯堪的纳维亚主义
+			socialist_falange_subtype = {can_be_randomly_selected = no} #长枪党社会主义
+			natpop_vapsism_subtype = {can_be_randomly_selected = no} #瓦普斯主义
+			trujillato_subtype = {can_be_randomly_selected = no} #特鲁希略主义
+			nacismo_subtype = {can_be_randomly_selected = no} #纳西主义
+			lapuanliike_subtype = {can_be_randomly_selected = no} #拉普阿运动
+			natpop_regionalism_subtype = {can_be_randomly_selected = no} #后殖民时代地方主义
+			great_way_subtype = {can_be_randomly_selected = no} #大道
+			riksvitalism_subtype = {can_be_randomly_selected = no} #民族活力论
+			tagarab_theology_subtype = {can_be_randomly_selected = no} #塔加拉布神学
+			natpop_macianismo_subtype = {can_be_randomly_selected = no } #马西亚主义
+			misteryism_subtype = {can_be_randomly_selected = no } #秘信会主义
+			hilozoismo_subtype = {can_be_randomly_selected = no } #物活主义
+			natpop_right_technocracy_subtype = {can_be_randomly_selected = no} #右翼技官主义
+			natpop_austropopulism_subtype = {can_be_randomly_selected = no} #奥地利民粹主义
+			credo_legionario_subtype = {can_be_randomly_selected = no} #军团信条
+			manhem_nordicism_subtype = {can_be_randomly_selected = no} #曼赫姆北欧主义
+			natpop_pelleyism_subtype = {can_be_randomly_selected = no} #佩利主义
+			pan_turkism_subtype = {can_be_randomly_selected = no} #泛突厥主义
+			balli_kombetar_subtype = {can_be_randomly_selected = no} #国民阵线
+			natpop_surrealism_subtype = {can_be_randomly_selected = no} #偏执批判法超现实主义
+			pan_celticism_subtype = {can_be_randomly_selected = no} #泛凯尔特主义
+			ariokatholizismus_subtype = {can_be_randomly_selected = no} #雅利安天主教
+			natpop_washingtonism_subtype = {can_be_randomly_selected = no} #华盛顿家长制
+			natpop_jacksonianism_subtype = {can_be_randomly_selected = no} #杰克逊主义
+			natpop_jeffersonianism_subtype = {can_be_randomly_selected = no} #杰斐逊主义
+			possedism_subtype = {can_be_randomly_selected = no} #占有主义
+			kristlichen_lehre_subtype = {can_be_randomly_selected = no} #基督教义
+			ustahsa_subtype = {can_be_randomly_selected = no} #乌斯塔沙 
+			german_faith_movement_subtype = {can_be_randomly_selected = no} #德意志信仰			
+			natpop_neo_confucianism_subtype = {can_be_randomly_selected = no} #新儒学
+			natpop_rocquisme_subtype = {can_be_randomly_selected = no} #罗克主义	
+			anthroposophy_subtype = {can_be_randomly_selected = no} #人智学
+			natpop_theodemocracy_subtype = {can_be_randomly_selected = no} #神权民主
+			natpop_toryism_subtype = {can_be_randomly_selected = no} #托利主义
+			ilminism_subtype = {can_be_randomly_selected = no} #一民主义
+			natpop_cossack_subtype = {can_be_randomly_selected = no} #哥萨克专制
+
+
+			natpop_juche_subtype = {can_be_randomly_selected = no} #主体思想
+			natpop_survival_nationalism = {can_be_randomly_selected = no } #生存民族主义
+			natpop_neo_khmerism_subtype = { can_be_randomly_selected = no } #新高棉主义
+			natpop_japanese_militarism_subtype = { can_be_randomly_selected = no } #日本军国主义
+			natpop_showa_statism_subtype = { can_be_randomly_selected = no } #昭和国家主义
+			natpop_nichiren_buddhism_subtype = { can_be_randomly_selected = no } #日莲民族主义
+			mitsuruism_subtype = { can_be_randomly_selected = no }
+			natpop_state_shintoism_subtype = { can_be_randomly_selected = no } #国家神道
+			natpop_nihon_socialism_subtype = { can_be_randomly_selected = no } #桥本欣五郎思想
+			natpop_cheondoism_subtype = { can_be_randomly_selected = no } #天道教
+			natpop_ilminism_subtype = { can_be_randomly_selected = no } #一民主义
+			natpop_paternal_socialism_subtype = { can_be_randomly_selected = no } #家长制社会主义
+			natpop_turanism_subtype = { can_be_randomly_selected = no } #泛图兰主义
+			natpop_datong_shu_subtype = { can_be_randomly_selected = no } #大同术
+			natpop_kemalism_subtype = {can_be_randomly_selected = no} #凯末尔主义
+			natpop_new_legalism_subtype = {can_be_randomly_selected = no} #新法家
+
+			
+			natpop_based_subtype = {can_be_randomly_selected = no} #国家社会主义
+			national_bonapartism_subtype = {can_be_randomly_selected = no}  #民族波拿巴主义
+			blessings_subtype = {can_be_randomly_selected = no}   #五十星祝福（A.A.P.A）
+			falangism = {can_be_randomly_selected = no} #长枪主义（民族与革命）
+			ukrainian_social_nationalism = {can_be_randomly_selected = no color = { 145 45 45 } } #乌克兰社会民族主义（民族与革命）
+			ustase_subtype = {can_be_randomly_selected = no} #乌斯塔莎（民族与革命）
+			right_taleisinism_subtype = {can_be_randomly_selected = no} #塔莱辛主义（红黑黎明）
+			national_socialism_spartanism_subtype = { can_be_randomly_selected = no color = { 5 5 5 } } #斯巴达主义（rm扩展）
+			finnogypt_theory_subtype = { can_be_randomly_selected = no color = { 248 248 248 } } #芬诺吉普学
+			atenism_subtype = { can_be_randomly_selected = no color = { 248 248 248 } } #阿吞崇拜
+			natpop_futurism_subtype = { can_be_randomly_selected = no color = { 248 248 248 } } #未来主义（赤潮）
+			natpop_zadrugism_subtype = { can_be_randomly_selected = no  } #札德鲁加主义
+			Wesselism_subtype = { can_be_randomly_selected = no }  #霍斯特威赛尔主义
+			natpop_sorelism_subtype = { can_be_randomly_selected = no }  #索雷尔主义
+			fredaism_subtype = { can_be_randomly_selected = no color = { 97 21 19 } }  #弗雷达主义
+			natpop_maoism_subtype = { can_be_randomly_selected = no }  #极右毛泽东主义
+			national_maoism_subtype = { can_be_randomly_selected = no }  #民族毛泽东主义
+			orphism_subtype = { can_be_randomly_selected = no }  #俄耳甫斯教（未来可能的希腊内容）
+			mantetsu_system_subtype = { can_be_randomly_selected = no }  #满铁体制（未来可能的满洲内容）
+			numitheism_subtype = { can_be_randomly_selected = no }  #努米底亚多神教（阿尔及利亚拓展）
+			iset_worship_subtype = { can_be_randomly_selected = no color = { 248 248 248 } }  #伊西斯崇拜（阿尔及利亚拓展）
+			nihonyudaya_shugi_subtype = { can_be_randomly_selected = no }  #日犹主义
+			natpop_goebbels_subtype = { can_be_randomly_selected = no }  #民族马克思主义
+			natpop_lusotropicalism_subtype = {can_be_randomly_selected = no} #葡萄牙热带主义（刚果拓展）
+			cannibalism_proto_subtype = {can_be_randomly_selected = no color = { 93 27 29 } } #同类相食（刚果拓展）
+			mercourism_subtype = { can_be_randomly_selected = no color = { 11 46 29 } } #梅尔库里斯主义
+			ultranationalism_proto_subtype = { can_be_randomly_selected = no } #极端民族主义
+			imperialcult_subtype = { can_be_randomly_selected = no color = { 9 11 57 } } #帝国宗教
+			eugenicsism_subtype = { can_be_randomly_selected = no } #优生学
+			Vril_ariosophy_subtype = {can_be_randomly_selected = no color = { 199 4 138 } } #雅利安秘学（维利会）
+			Ahnenerbe_ariosophy_subtype = {can_be_randomly_selected = no color = { 5 5 5 } } #雅利安秘学（祖先遗产协会）
+			Thule_Society_ariosophy_subtype = {can_be_randomly_selected = no color = { 9 11 57 } } #雅利安秘学（修黎社）
+			natpop_zionism = {can_be_randomly_selected = no} #修正锡安主义
+			envers_cult_of_personality = {can_be_randomly_selected = no} #恩维尔个人崇拜
+			red_turanianism = {can_be_randomly_selected = no} #红人图兰主义
+			technocratic_pan_turkism = {can_be_randomly_selected = no} #技官泛突厥主义
+			pan_turkism = {can_be_randomly_selected = no} #泛突厥主义
+			Final_Theory_subtype = {can_be_randomly_selected = no color = { 5 5 5 } } #终末论
+			national_mysticism_subtype = { can_be_randomly_selected = no color = { 91 9 76 } } #民族神秘主义(云的补充)
+			right_jacobinism_subtype = { can_be_randomly_selected = no }  #右翼雅各宾主义（FRG）
+			right_neo_socialism_subtype = { can_be_randomly_selected = no }  #新社会主义（FRG）
+			Francism_subtype = { can_be_randomly_selected = no }  #法兰西主义（FRG）
+			natpop_anti_japaneseism_subtype = {can_be_randomly_selected = no } #反日主义
+			ustase_crusader_ideology_subtype = {can_be_randomly_selected = no} #乌斯塔莎十字军意识形态
+			ustase_fiumeism_subtype = {can_be_randomly_selected = no} #乌斯塔莎阜姆主义
+			ustase_legionarism_subtype = {can_be_randomly_selected = no} #乌斯塔莎军团主义
+			envers_cult_of_personality = {can_be_randomly_selected = no} #恩维尔个人崇拜
+			occult_ethnic_hellenism_subtype = { can_be_randomly_selected = no color = { 91 9 76 } } #民族希腊主义（密教）
+			ethnic_hellenism_subtype = { can_be_randomly_selected = no } #民族希腊主义
+			faisceau_subtype = { can_be_randomly_selected = no }  #费索主义
+			natpop_social_confucianism_subtype = { can_be_randomly_selected = no } #新儒学
+			natpop_dystopian_subtype = { can_be_randomly_selected = no }  #反乌托邦
+			islamic_legionism_subtype = {can_be_randomly_selected = no} #伊斯兰军团主义
+			social_national_populism_subtype = { can_be_randomly_selected = no }  #亲左翼国家民粹主义
+			natpop_esoteric_marxism_subtype = { can_be_randomly_selected = no color = { 91 9 76 } }  #深奥马克思主义
+			natpop_canaanist_subtype = {can_be_randomly_selected = no} #迦南主义
+			natpop_viet_natsoc_subtype = {can_be_randomly_selected = no} #越南国社主义
+			revision_antoun_saadeh_thought_subtype = {can_be_randomly_selected = no} #修正安东萨阿德主义
+			natpop_controlled_democracy_subtype = { can_be_randomly_selected = no }  #指导式民主
+			jihad_legionarism_subtype = { can_be_randomly_selected = no }  #伊斯兰军团主义
+			zhanguoce_pai_subtype = { can_be_randomly_selected = no }  #战国策派
+			revolutionary_nationalism_subtype = {can_be_randomly_selected = no} #革命民族主义
+			natpop_chiangism_subtype = { can_be_randomly_selected = no }#蒋介石思想
+			natpop_new_live_movement_subtype = { can_be_randomly_selected = no }#新生活运动
+			natpop_esoteric_anarchism_subtype = { can_be_randomly_selected = no color = { 91 9 76 } }  #神秘无政府主义
+			naga_adore_subtype = { can_be_randomly_selected = no color = { 91 9 76 } }  #娜迦崇拜
+			phi_fa_adore_subtype = { can_be_randomly_selected = no color = { 91 9 76 } }  #天灵崇拜
+			natpop_chinese_nationalism_subtype = { can_be_randomly_selected = no } #大中华主义
+			antisemitisme_subtype = { can_be_randomly_selected = no } #反犹主义
+			natpop_ufology_subtype = { can_be_randomly_selected = no } #不明飞行物学
+			paranormalism_subtype = { can_be_randomly_selected = no color = { 91 9 76 } } #超自然现象信仰
+			natpop_biopolitics_subtype = { can_be_randomly_selected = no } #生物政治
+			natpop_tiande_subtype = {can_be_randomly_selected = no} #天德教
+			natpop_scientific_colonialism_subtype = { can_be_randomly_selected = no } #科学殖民主义
+			decadent_politics_subtype = { can_be_randomly_selected = no } #颓废政治
+			natpop_national_front_subtype = { can_be_randomly_selected = no  } #国民阵线
+			natpop_national_democracy_subtype = { can_be_randomly_selected = no  } #民族民主主义
+			natpop_utopian_technocracy_subtype = { can_be_randomly_selected = no  } #乌托邦技官主义
+			natpop_sansepolcrismo = { can_be_randomly_selected = no  } #圣墓主义
+			moncadoism_subtype = { can_be_randomly_selected = no } #人类道德观念
+			lapiang_malaya_subtype = { can_be_randomly_selected = no } #永恒教
+			natpop_syncretism_subtype = {can_be_randomly_selected = no} #综摄主义
+			#AD
+			natpop_slovak_populism_subtype = {can_be_randomly_selected = no} #斯洛伐克人民主义
+			worker_legionarism_subtype = {can_be_randomly_selected = no color = { 65 117 13 } } #工人军团主义
+			eternal_return_subtype = {can_be_randomly_selected = no color = { 91 9 76 } } #永恒轮回
+			trairism_subtype = {can_be_randomly_selected = no color = { 91 9 76 } } #生存主义
+			romanian_nationalism_subtype = {can_be_randomly_selected = no} #罗马尼亚民族主义
+			romanianism_subtype = {can_be_randomly_selected = no} #罗马尼亚主义
+			aristocrat_legionarism_subtype = {can_be_randomly_selected = no} #贵族军团主义
+			natpop_moral_discipline_system_subtype = {can_be_randomly_selected = no} #道德规训体制
+			natpop_latin_falangism_subtype = {can_be_randomly_selected = no} #拉丁长枪主义
+			natpop_chilean_national_socialist_subtype = {can_be_randomly_selected = no} #智利国家社会主义
+			hungarism_subtype = {can_be_randomly_selected = no} #匈牙利主义
+			natpop_orthodox_peronism_subtype = {can_be_randomly_selected = no} #正统庇隆主义
+			natpop_mazzinianesimo_subtype = {can_be_randomly_selected = no} #马志尼主义
+			natpop_falangism_subtype = {can_be_randomly_selected = no} #长枪主义
+			natpop_ultraismo_subtype = {can_be_randomly_selected = no} #超限主义
+			sepulkrizmi_shqiptar_subtype = {can_be_randomly_selected = no} #阿尔巴尼亚圣墓主义
+			ultranationalism_Arcanist_Revivalism_subtype = { can_be_randomly_selected = no } #神秘学复兴主义 （风雨欲来）
+
+			#印度重置
+			hindu_revivalism_subtype = { can_be_randomly_selected = no } #印度教复兴主义
+			aghori_yoga_subtype = { can_be_randomly_selected = no } #阿格里瑜伽
+			hindu_rashtra_subtype = { can_be_randomly_selected = no } #印度教国家
+			brahma_kumaris_subtype = { can_be_randomly_selected = no } #梵天·库玛丽
+			transcendental_meditation_subtype = { can_be_randomly_selected = no } #超觉静坐
+			thugee_cult_subtype = { can_be_randomly_selected = no } #图基教
+			natpop_sikhism_subtype = { can_be_randomly_selected = no } #锡克教
+			indigenous_ariosophy_subtype = { can_be_randomly_selected = no } #本土雅利安秘学
+			vahinis_subtype = { can_be_randomly_selected = no } #思想溪流
+			#日本重置
+			natpop_kokubo_kokka_subtype = {can_be_randomly_selected = no} #国防国家
+			nihonism_subtype = {can_be_randomly_selected = no} #日本国粹主义	
+			oomoto_subtype = {can_be_randomly_selected = no} #大本教
+			seicho_no_ie_subtype = {can_be_randomly_selected = no} #生长之家
+			cowm_subtype = {can_be_randomly_selected = no} #世界救世教
+			tennosei_totalism_subtype = {can_be_randomly_selected = no} #天皇制准则主义
+			happy_science_subtype = {can_be_randomly_selected = no} #幸福科学
+			fascination_with_death_subtype = {can_be_randomly_selected = no} #死亡崇拜
+			kakushin_kanryo_subtype = {can_be_randomly_selected = no} #革新官僚
+			natpop_absolute_monarchy_subtype = {can_be_randomly_selected = no} #绝对君主制
+			kodo_keizairon_subtype = {can_be_randomly_selected = no} #天皇所有论
+
+			#制作组彩蛋
+			genshitism_subtype = { can_be_randomly_selected = no color = { 248 248 248 } }  #原神启动（制作组彩蛋）
+			rightkxxism_subtype = { can_be_randomly_selected = no }  #右翼KXX主义（制作组彩蛋）
+
+			#PVZ
+			natpop_waibibabuism_subtype = { can_be_randomly_selected = no }  #歪比八卜主义（愚人节彩蛋）
+			natpop_Zombies_subtype = { can_be_randomly_selected = no }  #PVZ尸群群体意识（愚人节彩蛋）
+			#大乐队时代
+			natpop_Ave_Mujica_subtype = { can_be_randomly_selected = no }  #颂乐人偶体制（彩蛋）
+			player_subtype = { can_be_randomly_selected = no }  #命运之歌剧（彩蛋）
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_NATIONAL_POPULIST_1"
+			"FACTION_NAME_NATIONAL_POPULIST_2"
+			"FACTION_NAME_NATIONAL_POPULIST_3"
+			"FACTION_NAME_NATIONAL_POPULIST_4"
+			"FACTION_NAME_NATIONAL_POPULIST_5"
+			"FACTION_NAME_NATIONAL_POPULIST_6"
+		}
+		color = { 142 57 0 }
+		rules = {
+			can_force_government = no
+			can_puppet = no
+			can_join_factions = no
+			can_create_factions = no
+			can_send_volunteers = yes
+		}
+		can_collaborate = yes
+		modifiers = {
+			command_power_gain_mult = 0.01
+			max_command_power_mult = 0.01
+			experience_loss_factor = -0.05
+			mobilization_speed = 0.05
+			generate_wargoal_tension = 0.5
+			guarantee_tension = 0.5
+			civilian_intel_to_others = 10.0
+			army_intel_to_others = 7.5
+			navy_intel_to_others = 12.5
+			airforce_intel_to_others = 7.5
+		}
+		ai_neutral = yes
+		can_be_boosted = no
+	}
+}

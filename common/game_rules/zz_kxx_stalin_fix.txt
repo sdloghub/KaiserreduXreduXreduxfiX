@@ -1,0 +1,40 @@
+KAV_ai_route = {
+	name = "KAV_AI_ROUTE"
+	group = "RULE_GROUP_KAISERREICH_RULES_CAUCASUS"
+	option = {
+		name = DEFAULT
+		text = "RULE_OPTION_KAV_AI_ROUTE_RANDOM"
+		desc = "RULE_OPTION_KAV_AI_ROUTE_RANDOM_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = KAV_KHLEBNIKOV
+		text = "RULE_OPTION_KAV_KHLEBNIKOV"
+		desc = "RULE_OPTION_KAV_KHLEBNIKOV_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = KAV_MAYAKOVSKY
+		text = "RULE_OPTION_KAV_MAYAKOVSKY"
+		desc = "RULE_OPTION_KAV_MAYAKOVSKY_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = KAV_MIRSKY
+		text = "RULE_OPTION_KAV_MIRSKY"
+		desc = "RULE_OPTION_KAV_MIRSKY_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = KAV_SEVERYANIN
+		text = "RULE_OPTION_KAV_SEVERYANIN"
+		desc = "RULE_OPTION_KAV_SEVERYANIN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = KAV_STALIN
+		text = "RULE_OPTION_KAV_STALIN"
+		desc = "RULE_OPTION_KAV_STALIN_DESC"
+		allow_achievements = yes
+	}
+}
