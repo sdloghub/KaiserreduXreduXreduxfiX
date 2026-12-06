@@ -1,0 +1,32 @@
+
+spriteTypes = {
+
+################################################################################################################################################################################################
+### DKB Misters German and probably vlasov too
+################################################################################################################################################################################################
+
+	spriteType = {
+		name = "GFX_idea_FLN_Jean_Francois_Thiriart_hog_tot"
+		texturefile = "gfx/interface/ministers/FLN/FLN_Jean_Francois_Thiriart.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FLN_Jean_Baptiste_Biaggi_for_tot"
+		texturefile = "gfx/interface/ministers/FLN/FLN_Jean_Baptiste_Biaggi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FLN_Emile_Lecerf_eco_tot"
+		texturefile = "gfx/interface/ministers/FLN/FLN_Emile_Lecerf.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FLN_Maurice_Bardeche_sec_tot"
+		texturefile = "gfx/interface/ministers/FLN/FLN_Maurice_Bardeche.dds"
+	}
+	
+	
+	
+}	
+
+	

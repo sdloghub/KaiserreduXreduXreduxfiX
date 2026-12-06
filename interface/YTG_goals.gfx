@@ -1,0 +1,318 @@
+spriteTypes = {
+  SpriteType = {
+  name  =  "GFX_YTF_epstein_guide"
+  texturefile  =  "gfx/interface/goals/YTF_epstein_guide.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_add_partner"
+  texturefile  =  "gfx/interface/goals/YTG_add_partner.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_aid_countryman"
+  texturefile  =  "gfx/interface/goals/YTG_aid_countryman.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_almost_landscape"
+  texturefile  =  "gfx/interface/goals/YTG_almost_landscape.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_alone_inworld"
+  texturefile  =  "gfx/interface/goals/YTG_alone_inworld.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_at_foreign_land"
+  texturefile  =  "gfx/interface/goals/YTG_at_foreign_land.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_broke_can"
+  texturefile  =  "gfx/interface/goals/YTG_broke_can.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_buildup_transition_zone"
+  texturefile  =  "gfx/interface/goals/YTG_buildup_transition_zone.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_callup_chinese"
+  texturefile  =  "gfx/interface/goals/YTG_callup_chinese.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_contact_comjap"
+  texturefile  =  "gfx/interface/goals/YTG_contact_comjap.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_contact_usaanduk"
+  texturefile  =  "gfx/interface/goals/YTG_contact_usaanduk.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_democracy_best"
+  texturefile  =  "gfx/interface/goals/YTG_democracy_best.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_divide_field"
+  texturefile  =  "gfx/interface/goals/YTG_divide_field.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_east_jew_conference"
+  texturefile  =  "gfx/interface/goals/YTG_east_jew_conference.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_expand_bank"
+  texturefile  =  "gfx/interface/goals/YTG_expand_bank.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_fawn_national_organization"
+  texturefile  =  "gfx/interface/goals/YTG_fawn_national_organization.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_friend_from_shanghai"
+  texturefile  =  "gfx/interface/goals/YTG_friend_from_shanghai.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_full_of_ambition"
+  texturefile  =  "gfx/interface/goals/YTG_full_of_ambition.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_gather_organization"
+  texturefile  =  "gfx/interface/goals/YTG_gather_organization.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_german_experience"
+  texturefile  =  "gfx/interface/goals/YTG_german_experience.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_getgold_bygun"
+  texturefile  =  "gfx/interface/goals/YTG_getgold_bygun.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_guaranteed_survive_range"
+  texturefile  =  "gfx/interface/goals/YTG_guaranteed_survive_range.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_hand_of_harbin"
+  texturefile  =  "gfx/interface/goals/YTG_hand_of_harbin.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_hanmanyou_united"
+  texturefile  =  "gfx/interface/goals/YTG_hanmanyou_united.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_hanyou_cooperate"
+  texturefile  =  "gfx/interface/goals/YTG_hanyou_cooperate.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_hunsberger_guide"
+  texturefile  =  "gfx/interface/goals/YTG_hunsberger_guide.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_industry_working"
+  texturefile  =  "gfx/interface/goals/YTG_industry_working.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_invest_democratic"
+  texturefile  =  "gfx/interface/goals/YTG_invest_democratic.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_invest_organization"
+  texturefile  =  "gfx/interface/goals/YTG_invest_organization.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_ironman"
+  texturefile  =  "gfx/interface/goals/YTG_ironman.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_jew_east_north_university"
+  texturefile  =  "gfx/interface/goals/YTG_jew_east_north_university.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_jew_from_germany"
+  texturefile  =  "gfx/interface/goals/YTG_jew_from_germany.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_jew_hospital"
+  texturefile  =  "gfx/interface/goals/YTG_jew_hospital.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_just_effective"
+  texturefile  =  "gfx/interface/goals/YTG_just_effective.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_kaufman_guide"
+  texturefile  =  "gfx/interface/goals/YTG_kaufman_guide.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_knowledge_important"
+  texturefile  =  "gfx/interface/goals/YTG_knowledge_important.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_leopold_guide"
+  texturefile  =  "gfx/interface/goals/YTG_leopold_guide.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_lightmoon_overlake"
+  texturefile  =  "gfx/interface/goals/YTG_lightmoon_overlake.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_loan_without_deadline"
+  texturefile  =  "gfx/interface/goals/YTG_loan_without_deadline.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_make_chance_by_cooperating"
+  texturefile  =  "gfx/interface/goals/YTG_make_chance_by_cooperating.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_manager_ofsky"
+  texturefile  =  "gfx/interface/goals/YTG_manager_ofsky.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_many_brothers"
+  texturefile  =  "gfx/interface/goals/YTG_many_brothers.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_mean"
+  texturefile  =  "gfx/interface/goals/YTG_mean.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_most_effective"
+  texturefile  =  "gfx/interface/goals/YTG_most_effective.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_mudanriver_protective_screen"
+  texturefile  =  "gfx/interface/goals/YTG_mudanriver_protective_screen.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_my_land"
+  texturefile  =  "gfx/interface/goals/YTG_my_land.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_my_warlord_friend"
+  texturefile  =  "gfx/interface/goals/YTG_my_warlord_friend.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_national_core"
+  texturefile  =  "gfx/interface/goals/YTG_national_core.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_new_promised_land"
+  texturefile  =  "gfx/interface/goals/YTG_new_promised_land.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_not_fear_march"
+  texturefile  =  "gfx/interface/goals/YTG_not_fear_march.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_patriotic_education"
+  texturefile  =  "gfx/interface/goals/YTG_patriotic_education.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_poisoning_japanese"
+  texturefile  =  "gfx/interface/goals/YTG_poisoning_japanese.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_powerful_worker"
+  texturefile  =  "gfx/interface/goals/YTG_powerful_worker.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_power_ofdebt_collection"
+  texturefile  =  "gfx/interface/goals/YTG_power_ofdebt_collection.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_precise_protect_system"
+  texturefile  =  "gfx/interface/goals/YTG_precise_protect_system.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_protectionism"
+  texturefile  =  "gfx/interface/goals/YTG_protectionism.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_protect_charter"
+  texturefile  =  "gfx/interface/goals/YTG_protect_charter.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_protect_oneself_wisely"
+  texturefile  =  "gfx/interface/goals/YTG_protect_oneself_wisely.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_protect_security"
+  texturefile  =  "gfx/interface/goals/YTG_protect_security.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_raise_fund"
+  texturefile  =  "gfx/interface/goals/YTG_raise_fund.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_realest"
+  texturefile  =  "gfx/interface/goals/YTG_realest.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_redsea_at_land"
+  texturefile  =  "gfx/interface/goals/YTG_redsea_at_land.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_repay_chinese"
+  texturefile  =  "gfx/interface/goals/YTG_repay_chinese.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_research_industry"
+  texturefile  =  "gfx/interface/goals/YTG_research_industry.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_sell_weapon"
+  texturefile  =  "gfx/interface/goals/YTG_sell_weapon.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_setup_exploration_bureau"
+  texturefile  =  "gfx/interface/goals/YTG_setup_exploration_bureau.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_setup_shipcompany"
+  texturefile  =  "gfx/interface/goals/YTG_setup_shipcompany.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_share_effective"
+  texturefile  =  "gfx/interface/goals/YTG_share_effective.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_soskin_guide"
+  texturefile  =  "gfx/interface/goals/YTG_soskin_guide.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_takein_mercenary_army"
+  texturefile  =  "gfx/interface/goals/YTG_takein_mercenary_army.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_threepm"
+  texturefile  =  "gfx/interface/goals/YTG_threepm.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_tianjin_aid"
+  texturefile  =  "gfx/interface/goals/YTG_tianjin_aid.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_tunnel_warfare"
+  texturefile  =  "gfx/interface/goals/YTG_tunnel_warfare.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_unite_jew"
+  texturefile  =  "gfx/interface/goals/YTG_unite_jew.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_useful_web"
+  texturefile  =  "gfx/interface/goals/YTG_useful_web.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_widest"
+  texturefile  =  "gfx/interface/goals/YTG_widest.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_workandpull_together"
+  texturefile  =  "gfx/interface/goals/YTG_workandpull_together.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_working_is_honor"
+  texturefile  =  "gfx/interface/goals/YTG_working_is_honor.dds"
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_work_hard"
+  texturefile  =  "gfx/interface/goals/YTG_work_hard.dds"
+  }
+}

@@ -1,0 +1,66 @@
+spriteTypes = {	
+	spriteType = {
+		name = "GFX_idea_GRU_Soldatenkonig_Legacy_idea"
+		texturefile = "gfx/interface/ideas/GRU/GRU_Soldatenkonig_Legacy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Inlandsabteilung"
+		texturefile = "gfx/interface/ideas/GRU/GRU_Inlandsabteilung.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_VKC"
+		texturefile = "gfx/interface/ideas/GRU/GRU_VKC.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Bismarckian_Social_Policy"
+		texturefile = "gfx/interface/ideas/GRU/GRU_Bismarckian_Social_Policy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_trait_RR_OFFICER"
+		texturefile = "gfx/interface/traits/rr_officer.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_RR_OFFICER_LENSCH"
+		texturefile = "gfx/interface/traits/rr_officer_l.dds"
+	}
+
+	spriteType = {
+		name = "GFX_trait_aimless_bolshevik"
+		texturefile = "gfx/interface/traits/aimless_bolshevik.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_trait_red_guard_leaders"
+		texturefile = "gfx/interface/traits/red_guard_leaders.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_trait_cosmopolitan_war_tourist"
+		texturefile = "gfx/interface/traits/aimless_bolshevik.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_trait_radsoc_rev_leaders"
+		texturefile = "gfx/interface/traits/radsoc_rev.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_trait_Nazbol_rev_leaders"
+		texturefile = "gfx/interface/traits/Nazbol_rev_leaders.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_germsoc_rev_leaders"
+		texturefile = "gfx/interface/traits/germsoc_rev_leaders.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_volkssturm_leader"
+		texturefile = "gfx/interface/traits/SA_sturmfuhrer.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_ns_eagle"
+		texturefile = "gfx/interface/decisions/ns_eagle2.dds"
+		legacy_lazy_load = no
+	}
+}

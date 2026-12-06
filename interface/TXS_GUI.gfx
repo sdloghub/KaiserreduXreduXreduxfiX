@@ -1,0 +1,33 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "TEXCOSICON"
+		texturefile = "gfx/interface/TXSGUI/TEXCOSICON.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "DUPONTICON"
+		texturefile = "gfx/interface/TXSGUI/DUPONTICON.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "FORDICON"
+		texturefile = "gfx/interface/TXSGUI/FORDICON.dds"
+		transparencecheck = yes
+	}
+	
+	spriteType = {
+		name = "USSICON"
+		texturefile = "gfx/interface/TXSGUI/USSICON.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "BOEINGICON"
+		texturefile = "gfx/interface/TXSGUI/BOEINGICON.dds"
+		transparencecheck = yes
+	}
+	
+}

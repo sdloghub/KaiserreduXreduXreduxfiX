@@ -1,0 +1,52 @@
+spriteTypes = {	
+
+	SpriteType = {
+	name = "GFX_germany_ss_move"
+	texturefile = "gfx/interface/decision/the_FE_JONS_move.dds"			
+	}
+	SpriteType = {
+	name = "GFX_trial_de_rivera"
+	texturefile = "gfx/interface/decision/trial_de_rivera.dds"			
+	}
+	SpriteType = {
+	name = "GFX_CNT_FE"
+	texturefile = "gfx/interface/decision/CNT_FE.dds"			
+	}
+	SpriteType = {
+	name = "GFX_the_FE_JONS_Meeting"
+	texturefile = "gfx/interface/decision/the_FE_JONS_Meeting.dds"			
+	}
+	SpriteType = {
+	name = "GFX_the_fe_jons_union"
+	texturefile = "gfx/interface/decision/the_fe_jons_union.dds"			
+	}
+	SpriteType = {
+	name = "GFX_trial_ledesma"
+	texturefile = "gfx/interface/decision/trial_ledesma.dds"			
+	}
+	SpriteType = {
+	name = "GFX_HDP"
+	texturefile = "gfx/interface/decision/HDP.dds"			
+	}
+	SpriteType = {
+	name = "GFX_NSDP"
+	texturefile = "gfx/interface/decision/NSDP.dds"			
+	}
+	SpriteType = {
+	name = "GFX_HSCP"
+	texturefile = "gfx/interface/decision/HSCP.dds"			
+	}
+	SpriteType = {
+	name = "GFX_HSP"
+	texturefile = "gfx/interface/decision/HSP.dds"			
+	}
+	SpriteType = {
+	name = "GFX_free_hessian"
+	texturefile = "gfx/interface/decision/free_hessian.dds"			
+	}
+	SpriteType = {
+	name = "GFX_the_rhine_civilwar"
+	texturefile = "gfx/interface/decision/the_rhine_civilwarpng.dds"			
+	}
+
+}

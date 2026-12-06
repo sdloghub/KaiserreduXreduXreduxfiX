@@ -1,0 +1,388 @@
+spriteTypes = {	
+	
+	SpriteType = {
+	name = "GFX_idea_SUE_Paul_Emilvon_Lettow_Vorbeck_sec_pau"
+	texturefile = "gfx/interface/ministers/PAL/SUE_Paul_Emilvon_Lettow_Vorbeck.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_SUE_Heinrich_August_Meissner_hog_ade"
+	texturefile = "gfx/interface/ministers/PAL/SUE_Heinrich_August_Meissner.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_SUE_Max_von_Oppenheim_eco_sco"
+	texturefile = "gfx/interface/ministers/PAL/SUE_Max_von_Oppenheim.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_SUE_Oswald_Spengler_for_ade"
+	texturefile = "gfx/interface/ministers/PAL/SUE_Oswald_Spengler.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_SUE_Fedor_von_Bock_hog_pau"
+	texturefile = "gfx/interface/ministers/PAL/SUE_Fedor_von_Bock.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_SUE_Fedor_von_Bock_sec_pau"
+	texturefile = "gfx/interface/ministers/PAL/SUE_Fedor_von_Bock.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_PAL_Husayn_al_Khalidi_hog_sde"
+	texturefile = "gfx/interface/ministers/PAL/PAL_Husayn_al_Khalidi.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_PAL_Hassan_Sidqi_al_Dajani_hog_sli"
+	texturefile = "gfx/interface/ministers/PAL/PAL_Hassan_Sidqi_al_Dajani.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_PAL_Raghib_al_Nashashibi_hog_mil"
+	texturefile = "gfx/interface/ministers/PAL/PAL_Raghib_al_Nashashibi.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_PAL_Ahmet_Ferit_Tek_hog_sco"
+	texturefile = "gfx/interface/ministers/PAL/PAL_Ahmet_Ferit_Tek.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_PAL_Huseyin_Rauf_Orbay_hog_sco"
+	texturefile = "gfx/interface/ministers/PAL/PAL_Huseyin_Rauf_Orbay.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Avraham_Stern_hog_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Avraham_Stern.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Nathan_Yellin_Mor_hog_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Nathan_Yellin_Mor.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Abba_Ahimeir_hog_npo"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Abba_Ahimeir.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Nathan_Yellin_Mor_eco_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Nathan_Yellin_Mor.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Ya_akov_Meridor_for_npo"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Ya_akov_Meridor.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Eliyahu_Giladi_sec_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Eliyahu_Giladi.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Dov_Gruner_sec_npo"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Dov_Gruner.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Aryeh_Ben_Eliezer_for_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Aryeh_Ben_Eliezer.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Israel_Eldad_eco_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Israel_Eldad.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Mordechai_Olmert_eco_npo"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Mordechai_Olmert.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Central_Peoples_Committee_hog_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Central_Peoples_Committee.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Shmuel_Mikunis_hog_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Shmuel_Mikunis.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Jakub_Berman_hog_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Jakub_Berman.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Moshe_Sneh_hog_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Moshe_Sneh.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Leopold_Trepper_hog_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Leopold_Trepper.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Tony_Cliff_hog_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Tony_Cliff.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Arthur_Koestler_hog_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Arthur_Koestler.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Esther_Vilenska_eco_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Esther_Vilenska.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Meir_Vilner_for_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Meir_Vilner.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Adolf_Berman_sec_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Adolf_Berman.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Central_Committee_of_the_Labour_Party_hog_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Central_Committee_of_the_Labour_Party.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Meir_Ya_ari_hog_syn"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Meir_Ya_ari.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Moshe_Erem_for_syn"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Moshe_Erem.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Menachem_Bader_eco_syn"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Menachem_Bader.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yisrael_Bar_Yehuda_sec_syn"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yisrael_Bar_Yehuda.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Ya_akov_Hazan_hog_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Ya_akov_Hazan.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Mordechai_Bentov_eco_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Mordechai_Bentov.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yisrael_Galili_for_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yisrael_Galili.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yitzhak_Ben_Aharon_sec_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yitzhak_Ben_Aharon.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yizahk_Tabenkin_hog_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yizahk_Tabenkin.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Hannah_Lamdan_eco_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Hannah_Lamdan.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Eliezer_Peri_for_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Eliezer_Peri.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Berl_Repetur_sec_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Berl_Repetur.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Central_Committee_of_the_United_Labour_Party_hog_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Central_Committee_of_the_United_Labour_Party.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yosef_Sprinzak_hog_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yosef_Sprinzak.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yisrael_Barzilai_for_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yisrael_Barzilai.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yitzhak_Yitzhaky_eco_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yitzhak_Yitzhaky.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Haim_Yehuda_sec_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Haim_Yehuda.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Levi_Eshkol_hog_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Levi_Eshkol.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Moshe_Sharett_for_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Moshe_Sharett.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Pinhas_Lavon_eco_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Pinhas_Lavon.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yigal_Allon_sec_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yigal_Allon.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Golda_Meir_hog_sli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Golda_Meir.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Shimon_Kanovitch_for_sli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Shimon_Kanovitch.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Rachel_Cohen_Kagan_eco_sli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Rachel_Cohen_Kagan.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yitzhak_Hans_Klinghoffer_sec_sli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yitzhak_Hans_Klinghoffer.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Judah_Leon_Magnes_hog_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Judah_Leon_Magnes.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Natan_Peled_for_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Natan_Peled.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Shlomo_Rosen_eco_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Shlomo_Rosen.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Reuven_Arazi_sec_sde"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Reuven_Arazi.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Hans_Muller_hog_tot"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Hans_Muller.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Morris_Abraham_Cohen_hog_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Morris_Abraham_Cohen.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Central_Committee_of_the_Kuomintang_hog_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Central_Committee_of_the_Kuomintang.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Abraham_Kaufman_for_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Abraham_Kaufman.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Joseph_Roth_eco_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Joseph_Roth.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Laura_Margolis_sec_rso"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Laura_Margolis.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Pinchas_Rosen_hog_sli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Pinchas_Rosen.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Moshe_Kol_for_sli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Moshe_Kol.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Idov_Cohen_eco_sli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Idov_Cohen.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yizhar_Harari_sec_sli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yizhar_Harari.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Peretz_Bernstein_hog_mli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Peretz_Bernstein.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yosef_Sapir_for_mli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yosef_Sapir.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yosef_Serlin_eco_mli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yosef_Serlin.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Elimelekh_Shimon_Rimalt_sec_mli"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Elimelekh_Shimon_Rimalt.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Haim_Moshe_Shapira_hog_sco"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Haim_Moshe_Shapira.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Moshe_Unna_for_sco"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Moshe_Unna.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Shlomo_Joseph_Burg_eco_sco"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Shlomo_Joseph_Burg.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Eliyahu_Moshe_Ganhovsky_sec_sco"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Eliyahu_Moshe_Ganhovsky.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Zeev_Jabotinsky_hog_ade"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Zeev_Jabotinsky.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Aharon_Yaakov_Greenberg_for_ade"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Aharon_Yaakov_Greenberg.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Zorach_Warhaftig_eco_ade"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Zorach_Warhaftig.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Moshe_Kelmer_sec_ade"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Moshe_Kelmer.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Moshe_Dayan_hog_ade"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Moshe_Dayan.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yaakov_Dori_for_ade"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yaakov_Dori.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yigael_Yadin_eco_ade"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yigael_Yadin.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Haim_Laskov_sec_ade"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Haim_Laskov.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yitzhak_Shamir_hog_pau"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yitzhak_Shamir.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Benzion_Netanyahu_hog_pau"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Benzion_Netanyahu.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Menachem_Begin_hog_npo"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Menachem_Begin.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Frija_Zoaretz_for_pau"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Frija_Zoaretz.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Michael_Hasani_eco_pau"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Michael_Hasani.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Yitzhak_Rafael_sec_pau"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Yitzhak_Rafael.dds"
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Aryeh_Ben_Eliezer_national_for_npo"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Aryeh_Ben_Eliezer_national.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Eri_Jabotinsky_eco_npo"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Eri_Jabotinsky.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_ISR_Hillel_Kook_sec_npo"
+	texturefile = "gfx/interface/ministers/ISR/ISR_Hillel_Kook.dds"			
+	}
+
+}

@@ -1,0 +1,99 @@
+SpriteTypes = {
+##Soccred##
+SpriteType = {
+	name = "GFX_goal_ENG_Ally_Russell"
+	texturefile = "gfx/interface/goals/Soccred/Ally_Russell.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Appoint_Russell"
+	texturefile = "gfx/interface/goals/Soccred/Appoint_Russell.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Begin_Reforms"
+	texturefile = "gfx/interface/goals/Soccred/Begin_Reforms.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Russell_Plans"
+	texturefile = "gfx/interface/goals/Soccred/Russell_Plans.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Mosley_Plans"
+	texturefile = "gfx/interface/goals/Soccred/Mosley_Plans.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Undermine_Opposition"
+	texturefile = "gfx/interface/goals/Soccred/Undermine_Opposition.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_War_Soccred"
+	texturefile = "gfx/interface/goals/Soccred/War_Soccred_Img.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Civillian_Soccred"
+	texturefile = "gfx/interface/goals/Soccred/Civillian_Soccred_Img.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Finalise_Reform"
+	texturefile = "gfx/interface/goals/Soccred/Finalise_Reform.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Issue_Dividens"
+	texturefile = "gfx/interface/goals/Soccred/Issue_Dividens.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Curtail_Russell"
+	texturefile = "gfx/interface/goals/Soccred/Curtail_Russell.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Contact_Bill"
+	texturefile = "gfx/interface/goals/Soccred/Contact_Bill.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Soccred_Boom"
+	texturefile = "gfx/interface/goals/Soccred/Soccred_Boom.dds"
+}
+##russell
+SpriteType = {
+	name = "GFX_goal_ENG_Undermine_Chairman"
+	texturefile = "gfx/interface/goals/Soccred/Undermine_Chairman.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Puppet_Mosley"
+	texturefile = "gfx/interface/goals/Soccred/Puppet_Mosley.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Take_Power"
+	texturefile = "gfx/interface/goals/Soccred/Take_Power.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Finish_Mosley"
+	texturefile = "gfx/interface/goals/Soccred/Finish_Mosley.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Civilian_Soccred"
+	texturefile = "gfx/interface/goals/Soccred/Civillian_Soccred.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Ministry_Information"
+	texturefile = "gfx/interface/goals/Soccred/Ministry_Information.dds"
+}
+##mosley
+SpriteType = {
+	name = "GFX_goal_ENG_Reinforce_Chairman"
+	texturefile = "gfx/interface/goals/Soccred/Reinforce_Chairman.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Finish_Hastings"
+	texturefile = "gfx/interface/goals/Soccred/Finish_Hastings.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Total_War_Soccred"
+	texturefile = "gfx/interface/goals/Soccred/Total_War_Soccred.dds"
+}
+SpriteType = {
+	name = "GFX_goal_ENG_Fusion_Soccred"
+	texturefile = "gfx/interface/goals/Soccred/Fusion_Soccred.dds"
+}
+
+}
+

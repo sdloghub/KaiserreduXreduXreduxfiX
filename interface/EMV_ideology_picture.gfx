@@ -1,0 +1,58 @@
+spriteTypes = {
+	#Ideology Bling
+	#NatSoc
+	
+	#EMV
+	
+	spriteType = {
+		name = "GFX_ideology_libertarian_possibilism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/libertarian_possibilism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_carlism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/left_carlism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_blasquismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/blasquismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_lerrouxismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/lerrouxismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_noucentisme_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/noucentisme.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_iberian_federalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/iberian_federalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_maurism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/maurism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_liberating_nationalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/liberating_nationalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_integrism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/integrism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_anarcho_abertzalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/emv/anarcho_abertzalism.dds"
+		legacy_lazy_load = no
+	}
+
+}

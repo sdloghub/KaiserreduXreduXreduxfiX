@@ -1,0 +1,127 @@
+spriteTypes = {
+	spriteType = {
+		name = "Victory_of_the_Left_CC"
+		texturefile = "gfx/interface/goals/KXX_CHI/Victory_of_the_Left_CC.dds"
+	}
+	spriteType = {
+		name = "Build_Upon_National_Marxism"
+		texturefile = "gfx/interface/goals/KXX_CHI/Build_Upon_National_Marxism.dds"
+	}
+	spriteType = {
+		name = "Follow_Gobbels_Economic_Ideas"
+		texturefile = "gfx/interface/goals/KXX_CHI/Follow_Gobbels_Economic_Ideas.dds"
+	}
+	spriteType = {
+		name = "Found_RTV"
+		texturefile = "gfx/interface/goals/KXX_CHI/Found_RTV.dds"
+	}
+	spriteType = {
+		name = "Chinese_Corporatism"
+		texturefile = "gfx/interface/goals/KXX_CHI/Chinese_Corporatism.dds"
+	}
+	spriteType = {
+		name = "Mobilise_the_National_Work_Force"
+		texturefile = "gfx/interface/goals/KXX_CHI/Mobilise_the_National_Work_Force.dds"
+	}
+	spriteType = {
+		name = "Expand_the_Tridenism_League"
+		texturefile = "gfx/interface/goals/KXX_CHI/Expand_the_Tridenism_League.dds"
+	}
+	spriteType = {
+		name = "Socialize_NBIS"
+		texturefile = "gfx/interface/goals/KXX_CHI/Socialize_NBIS.dds"
+	}
+	spriteType = {
+		name = "Organic_Economic_Growth"
+		texturefile = "gfx/interface/goals/KXX_CHI/Organic_Economic_Growth.dds"
+	}
+	spriteType = {
+		name = "Execute_the_Landlords"
+		texturefile = "gfx/interface/goals/KXX_CHI/Execute_the_Landlords.dds"
+	}
+	spriteType = {
+		name = "Utilize_Han_Supremacy"
+		texturefile = "gfx/interface/goals/KXX_CHI/Utilize_Han_Supremacy.dds"
+	}
+	spriteType = {
+		name = "Purge_the_KMT"
+		texturefile = "gfx/interface/goals/KXX_CHI/Purge_the_KMT.dds"
+	}
+	spriteType = {
+		name = "National_Communes"
+		texturefile = "gfx/interface/goals/KXX_CHI/National_Communes.dds"
+	}
+	spriteType = {
+		name = "Collectivisation"
+		texturefile = "gfx/interface/goals/KXX_CHI/Collectivisation.dds"
+	}
+	spriteType = {
+		name = "The_Chinese_Autobahn"
+		texturefile = "gfx/interface/goals/KXX_CHI/The_Chinese_Autobahn.dds"
+	}
+	spriteType = {
+		name = "All_Hail_the_Black_Marshal"
+		texturefile = "gfx/interface/goals/KXX_CHI/All_Hail_the_Black_Marshal.dds"
+	}
+	spriteType = {
+		name = "Form_the_ACTU"
+		texturefile = "gfx/interface/goals/KXX_CHI/Form_the_ACTU.dds"
+	}
+	spriteType = {
+		name = "Developing_the_Motherland"
+		texturefile = "gfx/interface/goals/KXX_CHI/Developing_the_Motherland.dds"
+	}
+	spriteType = {
+		name = "Exterminate_the_Japanese_Devils"
+		texturefile = "gfx/interface/goals/KXX_CHI/Exterminate_the_Japanese_Devils.dds"
+	}
+	spriteType = {
+		name = "Abolish_Religion"
+		texturefile = "gfx/interface/goals/KXX_CHI/Abolish_Religion.dds"
+	}
+	spriteType = {
+		name = "Abolish_the_Minzu_Faction"
+		texturefile = "gfx/interface/goals/KXX_CHI/Abolish_the_Minzu_Faction.dds"
+	}
+	spriteType = {
+		name = "Expand_Chinese_Education"
+		texturefile = "gfx/interface/goals/KXX_CHI/Expand_Chinese_Education.dds"
+	}
+	spriteType = {
+		name = "The_Red_Sun_Over_A_Black_Sky"
+		texturefile = "gfx/interface/goals/KXX_CHI/The_Red_Sun_Over_A_Black_Sky.dds"
+	}
+
+	spriteType = {
+		name = "Expanding_Greater_Zhongguo"
+		texturefile = "gfx/interface/goals/KXX_CHI/Expanding_Greater_Zhongguo.dds"
+	}
+	spriteType = {
+		name = "Unite_the_East"
+		texturefile = "gfx/interface/goals/KXX_CHI/Unite_the_East.dds"
+	}
+	spriteType = {
+		name = "Central_Asian_Liberation"
+		texturefile = "gfx/interface/goals/KXX_CHI/Central_Asian_Liberation.dds"
+	}
+	spriteType = {
+		name = "The_Tigers_Down_South"
+		texturefile = "gfx/interface/goals/KXX_CHI/The_Tigers_Down_South.dds"
+	}
+	spriteType = {
+		name = "Isolating_India"
+		texturefile = "gfx/interface/goals/KXX_CHI/Isolating_India.dds"
+	}
+	spriteType = {
+		name = "Western_Expansion"
+		texturefile = "gfx/interface/goals/KXX_CHI/Western_Expansion.dds"
+	}
+	spriteType = {
+		name = "Eastern_Imperialism_Under_the_Red_Banner"
+		texturefile = "gfx/interface/goals/KXX_CHI/Eastern_Imperialism_Under_the_Red_Banner.dds"
+	}
+	spriteType = {
+		name = "Zhongguo_for_Years"
+		texturefile = "gfx/interface/goals/KXX_CHI/Zhongguo_for_Years.dds"
+	}
+}

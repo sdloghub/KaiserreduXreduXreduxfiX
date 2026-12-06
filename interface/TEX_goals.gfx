@@ -1,0 +1,851 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_TEX_huey_win"
+		texturefile = "gfx/interface/goals/TEX/TEX_huey_win.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_AFP_future"
+		texturefile = "gfx/interface/goals/TEX/TEX_AFP_future.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_long_follower"
+		texturefile = "gfx/interface/goals/TEX/TEX_long_follower.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_work_with_right"
+		texturefile = "gfx/interface/goals/TEX/TEX_work_with_right.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Devers_lead_army"
+		texturefile = "gfx/interface/goals/TEX/TXS_five_point.png"
+	}
+	SpriteType = {
+		name = "GFX_TEX_work_with_left"
+		texturefile = "gfx/interface/goals/TEX/TEX_work_with_left.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_wealth_share"
+		texturefile = "gfx/interface/goals/TEX/TEX_wealth_share.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Reward_for_loyalty"
+		texturefile = "gfx/interface/goals/TEX/TEX_Reward_for_loyalty.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_determine_wealth_ceiling"
+		texturefile = "gfx/interface/goals/TEX/TEX_determine_wealth_ceiling.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_promote_coughlin"
+		texturefile = "gfx/interface/goals/TEX/TEX_promote_coughlin.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_long_political_machine"
+		texturefile = "gfx/interface/goals/TEX/TEX_long_political_machine.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Speaker_and_doer"
+		texturefile = "gfx/interface/goals/TEX/TEX_Speaker_and_doer.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_american_progress"
+		texturefile = "gfx/interface/goals/TEX/TEX_american_progress.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_loyalty_long_family"
+		texturefile = "gfx/interface/goals/TEX/TEX_loyalty_long_family.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Supervise_election"
+		texturefile = "gfx/interface/goals/TEX/TEX_Supervise_election.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_position_of_minutemen"
+		texturefile = "gfx/interface/goals/TEX/TEX_position_of_minutemen.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_religion_relation"
+		texturefile = "gfx/interface/goals/TEX/TEX_religion_relation.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_status_of_opposition"
+		texturefile = "gfx/interface/goals/TEX/TEX_status_of_opposition.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_owner_of_government"
+		texturefile = "gfx/interface/goals/TEX/TEX_owner_of_government.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Sliver_Shirts_support"
+		texturefile = "gfx/interface/goals/TEX/TEX_Sliver_Shirts_support.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Adjust_racial_law"
+		texturefile = "gfx/interface/goals/TEX/TEX_Adjust_racial_law.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_true_American_spirit"
+		texturefile = "gfx/interface/goals/TEX/TEX_true_American_spirit.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_public_education"
+		texturefile = "gfx/interface/goals/TEX/TEX_public_education.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Maintain_populist_platform"
+		texturefile = "gfx/interface/goals/TEX/TEX_Maintain_populist_platform.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_People_council"
+		texturefile = "gfx/interface/goals/TEX/TEX_People_council.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_senator_of_Louisiana"
+		texturefile = "gfx/interface/goals/TEX/TEX_senator_of_Louisiana.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_A_devout_person"
+		texturefile = "gfx/interface/goals/TEX/TEX_A_devout_person.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_bring_new_blood_to_Minutemen"
+		texturefile = "gfx/interface/goals/TEX/TEX_bring_new_blood_to_Minutemen.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_stable_south"
+		texturefile = "gfx/interface/goals/TEX/TEX_stable_south.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Absorb_Federalism"
+		texturefile = "gfx/interface/goals/TEX/TEX_Absorb_Federalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_A_fighter"
+		texturefile = "gfx/interface/goals/TEX/TEX_A_fighter.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Progressive_principle"
+		texturefile = "gfx/interface/goals/TEX/TEX_Progressive_principle.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Cooperative_economy"
+		texturefile = "gfx/interface/goals/TEX/TEX_Cooperative_economy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Labor_economy"
+		texturefile = "gfx/interface/goals/TEX/TEX_Labor_economy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Keynesian_economy"
+		texturefile = "gfx/interface/goals/TEX/TEX_Keynesian_economy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Agricultural_subsidy"
+		texturefile = "gfx/interface/goals/TEX/TEX_Agricultural_subsidy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Dismemberment_of_oligarchs"
+		texturefile = "gfx/interface/goals/TEX/TEX_Dismemberment_of_oligarchs.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Public_services"
+		texturefile = "gfx/interface/goals/TEX/TEX_Public_services.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_cooperative"
+		texturefile = "gfx/interface/goals/TEX/TEX_cooperative.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_New_Bank"
+		texturefile = "gfx/interface/goals/TEX/TEX_New_Bank.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Townsend_Plan"
+		texturefile = "gfx/interface/goals/TEX/TEX_Townsend_Plan.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_no_poor"
+		texturefile = "gfx/interface/goals/TEX/TEX_no_poor.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Perfect_Democracy"
+		texturefile = "gfx/interface/goals/TEX/TEX_Perfect_Democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_emperor_president"
+		texturefile = "gfx/interface/goals/TEX/TEX_emperor_president.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_pelley_win"
+		texturefile = "gfx/interface/goals/TEX/TEX_pelley_win.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Willard_Kemp_be_chosen"
+		texturefile = "gfx/interface/goals/TEX/TEX_Willard_Kemp_be_chosen.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Defend_democratic_tradition"
+		texturefile = "gfx/interface/goals/TEX/TEX_Defend_democratic_tradition.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_guardian_under_red_tide"
+		texturefile = "gfx/interface/goals/TEX/TEX_guardian_under_red_tide.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Smiths_Crusade"
+		texturefile = "gfx/interface/goals/TEX/TEX_Smiths_Crusade.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Political_re_education"
+		texturefile = "gfx/interface/goals/TEX/TEX_Political_re_education.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Write_new_federal_constitution"
+		texturefile = "gfx/interface/goals/TEX/TEX_Write_new_federal_constitution.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Christian_Federation"
+		texturefile = "gfx/interface/goals/TEX/TEX_Christian_Federation.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Stand_under_the_same_flag"
+		texturefile = "gfx/interface/goals/TEX/TEX_Stand_under_the_same_flag.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Silver_people_arm_yourselves"
+		texturefile = "gfx/interface/goals/TEX/TEX_Silver_people_arm_yourselves.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_all_pervasive_investigation_bureau"
+		texturefile = "gfx/interface/goals/TEX/TEX_all_pervasive_investigation_bureau.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_National_Annual_Dividend"
+		texturefile = "gfx/interface/goals/TEX/TEX_National_Annual_Dividend.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Swallow_up_One_minute_people"
+		texturefile = "gfx/interface/goals/TEX/TEX_Swallow_up_One_minute_people.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Cooperative_hands_in_support_of_farmers"
+		texturefile = "gfx/interface/goals/TEX/TEX_Cooperative_hands_in_support_of_farmers.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Education_for_American_citizens"
+		texturefile = "gfx/interface/goals/TEX/TEX_Education_for_American_citizens.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Implement_employment_registration"
+		texturefile = "gfx/interface/goals/TEX/TEX_Implement_employment_registration.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_unique_theosophy_of_spiritual_realm"
+		texturefile = "gfx/interface/goals/TEX/TEX_unique_theosophy_of_spiritual_realm.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Find_new_residences_for_non_citizens"
+		texturefile = "gfx/interface/goals/TEX/TEX_Find_new_residences_for_non_citizens.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Galahad_Scholarship"
+		texturefile = "gfx/interface/goals/TEX/TEX_Galahad_Scholarship.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Referendum"
+		texturefile = "gfx/interface/goals/TEX/TEX_Referendum.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Silver_houses_all_over_country"
+		texturefile = "gfx/interface/goals/TEX/TEX_Silver_houses_all_over_country.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_it_do_happens_here"
+		texturefile = "gfx/interface/goals/TEX/TEX_it_do_happens_here.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_United_States_look_brand_new"
+		texturefile = "gfx/interface/goals/TEX/TEX_United_States_look_brand_new.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_lafollette_win"
+		texturefile = "gfx/interface/goals/TEX/TEX_lafollette_win.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Sound_clarion_call_of_progress"
+		texturefile = "gfx/interface/goals/TEX/TEX_Sound_clarion_call_of_progress.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Serve_public"
+		texturefile = "gfx/interface/goals/TEX/TEX_Serve_public.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Wisconsin_Idea"
+		texturefile = "gfx/interface/goals/TEX/TEX_Wisconsin_Idea.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Strengthen_authority_of_Congress"
+		texturefile = "gfx/interface/goals/TEX/TEX_Strengthen_authority_of_Congress.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Superior_proportional_representation_system"
+		texturefile = "gfx/interface/goals/TEX/TEX_Superior_proportional_representation_system.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_governed_by_the_people"
+		texturefile = "gfx/interface/goals/TEX/TEX_governed_by_the_people.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Plumb_Plan"
+		texturefile = "gfx/interface/goals/TEX/TEX_Plumb_Plan.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_National_Engineering_Act"
+		texturefile = "gfx/interface/goals/TEX/TEX_National_Engineering_Act.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Sewer_Socialism"
+		texturefile = "gfx/interface/goals/TEX/TEX_Sewer_Socialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_enjoyed_by_the_people"
+		texturefile = "gfx/interface/goals/TEX/TEX_enjoyed_by_the_people.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_All_those_who_work_should_not_be_hungry"
+		texturefile = "gfx/interface/goals/TEX/TEX_All_those_who_work_should_not_be_hungry.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Public_land_stateowned_farm"
+		texturefile = "gfx/interface/goals/TEX/TEX_Public_land_stateowned_farm.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_new_cash"
+		texturefile = "gfx/interface/goals/TEX/TEX_new_cash.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_owned_by_the_people"
+		texturefile = "gfx/interface/goals/TEX/TEX_owned_by_the_people.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_trust_of_the_founding_father"
+		texturefile = "gfx/interface/goals/TEX/TEX_trust_of_the_founding_father.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Legacy_of_Fighting_bob"
+		texturefile = "gfx/interface/goals/TEX/TEX_Legacy_of_Fighting_bob.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_dem_win"
+		texturefile = "gfx/interface/goals/TEX/TEX_dem_win.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_odaniel_win"
+		texturefile = "gfx/interface/goals/TEX/TEX_odaniel_win.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_cut_tax"
+		texturefile = "gfx/interface/goals/TEX/TEX_cut_tax.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Five_point"
+		texturefile = "gfx/interface/goals/TEX/TEX_Five_point.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Merge_with_remnants_of_Dem"
+		texturefile = "gfx/interface/goals/TEX/TEX_Merge_with_remnants_of_Dem.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Reduce_all_expenditures"
+		texturefile = "gfx/interface/goals/TEX/TEX_Reduce_all_expenditures.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_poor_law"
+		texturefile = "gfx/interface/goals/TEX/TEX_poor_law.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_his_flour_business"
+		texturefile = "gfx/interface/goals/TEX/TEX_his_flour_business.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Texas_spirit_never_fails"
+		texturefile = "gfx/interface/goals/TEX/TEX_Texas_spirit_never_fails.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Negotiate_with_enterprises"
+		texturefile = "gfx/interface/goals/TEX/TEX_Negotiate_with_enterprises.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_industrial_build"
+		texturefile = "gfx/interface/goals/TEX/TEX_industrial_build.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Presidential_Radio"
+		texturefile = "gfx/interface/goals/TEX/TEX_Presidential_Radio.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_oil_giants_will_also_bow"
+		texturefile = "gfx/interface/goals/TEX/TEX_oil_giants_will_also_bow.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_fuck_red"
+		texturefile = "gfx/interface/goals/TEX/TEX_fuck_red.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_beautiful_usa"
+		texturefile = "gfx/interface/goals/TEX/TEX_beautiful_usa.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_True_Christian_values"
+		texturefile = "gfx/interface/goals/TEX/TEX_True_Christian_values.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Have_support_in_old_age"
+		texturefile = "gfx/interface/goals/TEX/TEX_Have_support_in_old_age.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_TEX_go_go_go_minutemen"
+		texturefile = "gfx/interface/goals/TEX/TEX_go_go_go_minutemen.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_forts_night"
+		texturefile = "gfx/interface/goals/TEX/TEX_forts_night.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_make_minutemen_armed"
+		texturefile = "gfx/interface/goals/TEX/TEX_make_minutemen_armed.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_propaganda"
+		texturefile = "gfx/interface/goals/TEX/TEX_propaganda.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Devers_lead_army"
+		texturefile = "gfx/interface/goals/TEX/TEX_Devers_lead_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Lightning_Joe_lead_army"
+		texturefile = "gfx/interface/goals/TEX/TEX_Lightning_Joe_lead_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Terrible_Terry_lead_army"
+		texturefile = "gfx/interface/goals/TEX/TEX_Terrible_Terry_lead_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_smith_lead_army"
+		texturefile = "gfx/interface/goals/TEX/TEX_smith_lead_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Galloping_on_the_plain"
+		texturefile = "gfx/interface/goals/TEX/TEX_Galloping_on_the_plain.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Kampfgruppe"
+		texturefile = "gfx/interface/goals/TEX/TEX_Kampfgruppe.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_speed_infantry"
+		texturefile = "gfx/interface/goals/TEX/TEX_speed_infantry.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_modern_Hussite_Fort"
+		texturefile = "gfx/interface/goals/TEX/TEX_modern_Hussite_Fort.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_unstoppable_sharp_knife"
+		texturefile = "gfx/interface/goals/TEX/TEX_unstoppable_sharp_knife.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_remember_sherman"
+		texturefile = "gfx/interface/goals/TEX/TEX_remember_sherman.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_size_first"
+		texturefile = "gfx/interface/goals/TEX/TEX_size_first.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_crazy_attack"
+		texturefile = "gfx/interface/goals/TEX/TEX_crazy_attack.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_cross_fire_wall"
+		texturefile = "gfx/interface/goals/TEX/TEX_cross_fire_wall.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_thunder"
+		texturefile = "gfx/interface/goals/TEX/TEX_thunder.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_texas_devil"
+		texturefile = "gfx/interface/goals/TEX/TEX_texas_devil.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_promote_Ridgway"
+		texturefile = "gfx/interface/goals/TEX/TEX_promote_Ridgway.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_promote_simpson"
+		texturefile = "gfx/interface/goals/TEX/TEX_promote_simpson.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Grant_legacy"
+		texturefile = "gfx/interface/goals/TEX/TEX_Grant_legacy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_brave_man"
+		texturefile = "gfx/interface/goals/TEX/TEX_brave_man.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Christian_Nationalist_Crusade"
+		texturefile = "gfx/interface/goals/TEX/TEX_Christian_Nationalist_Crusade.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_let_silver_legion"
+		texturefile = "gfx/interface/goals/TEX/TEX_let_silver_legion.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_faith_army"
+		texturefile = "gfx/interface/goals/TEX/TEX_faith_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Bellicosity_is_virtue"
+		texturefile = "gfx/interface/goals/TEX/TEX_Bellicosity_is_virtue.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Fire_and_Sulfur"
+		texturefile = "gfx/interface/goals/TEX/TEX_Fire_and_Sulfur.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_all_for_front"
+		texturefile = "gfx/interface/goals/TEX/TEX_all_for_front.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_middle_industry"
+		texturefile = "gfx/interface/goals/TEX/TEX_middle_industry.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_responsibilities_or_die"
+		texturefile = "gfx/interface/goals/TEX/TEX_responsibilities_or_die.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_not_to_be_valus"
+		texturefile = "gfx/interface/goals/TEX/TEX_not_to_be_valus.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_new_Continental_Army"
+		texturefile = "gfx/interface/goals/TEX/TEX_new_Continental_Army.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_west_point"
+		texturefile = "gfx/interface/goals/TEX/TEX_west_point.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Eagle_Fly"
+		texturefile = "gfx/interface/goals/TEX/TEX_Eagle_Fly.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_huey_died"
+		texturefile = "gfx/interface/goals/TEX/TEX_huey_died.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_find_out_outside"
+		texturefile = "gfx/interface/goals/TEX/TEX_find_out_outside.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_find_out_in_our_party"
+		texturefile = "gfx/interface/goals/TEX/TEX_find_out_in_our_party.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_smith_power_up"
+		texturefile = "gfx/interface/goals/TEX/TEX_smith_power_up.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_coughlin_power_up"
+		texturefile = "gfx/interface/goals/TEX/TEX_coughlin_power_up.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_earl_power_up"
+		texturefile = "gfx/interface/goals/TEX/TEX_earl_power_up.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_bingham_power_up"
+		texturefile = "gfx/interface/goals/TEX/TEX_bingham_power_up.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_meeting"
+		texturefile = "gfx/interface/goals/TEX/TEX_meeting.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_true_successor"
+		texturefile = "gfx/interface/goals/TEX/TEX_true_successor.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_coughlin_father"
+		texturefile = "gfx/interface/goals/TEX/TEX_coughlin_father.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_with_Carroll"
+		texturefile = "gfx/interface/goals/TEX/TEX_with_Carroll.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Social_Justice"
+		texturefile = "gfx/interface/goals/TEX/TEX_Social_Justice.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_with_armstrong"
+		texturefile = "gfx/interface/goals/TEX/TEX_with_armstrong.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_true_guadalupism"
+		texturefile = "gfx/interface/goals/TEX/TEX_true_guadalupism.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Christ_Holy_Land_Israel"
+		texturefile = "gfx/interface/goals/TEX/TEX_Christ_Holy_Land_Israel.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_sermons_radio"
+		texturefile = "gfx/interface/goals/TEX/TEX_sermons_radio.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_kill_financer"
+		texturefile = "gfx/interface/goals/TEX/TEX_kill_financer.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_kill_jew"
+		texturefile = "gfx/interface/goals/TEX/TEX_kill_jew.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_No_more_financial_slavery"
+		texturefile = "gfx/interface/goals/TEX/TEX_No_more_financial_slavery.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_No_more_poor"
+		texturefile = "gfx/interface/goals/TEX/TEX_No_more_poor.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_No_more_corruption"
+		texturefile = "gfx/interface/goals/TEX/TEX_No_more_corruption.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_justice_is_supreme"
+		texturefile = "gfx/interface/goals/TEX/TEX_justice_is_supreme.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_dynasty_survive"
+		texturefile = "gfx/interface/goals/TEX/TEX_dynasty_survive.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_people_friend"
+		texturefile = "gfx/interface/goals/TEX/TEX_people_friend.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_obey_or_be_kicked"
+		texturefile = "gfx/interface/goals/TEX/TEX_obey_or_be_kicked.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_louisiana_way"
+		texturefile = "gfx/interface/goals/TEX/TEX_louisiana_way.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Good_governance_government"
+		texturefile = "gfx/interface/goals/TEX/TEX_Good_governance_government.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_no_more_racial_violence"
+		texturefile = "gfx/interface/goals/TEX/TEX_no_more_racial_violence.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Fees_and_retail_taxes"
+		texturefile = "gfx/interface/goals/TEX/TEX_Fees_and_retail_taxes.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Field_over_company"
+		texturefile = "gfx/interface/goals/TEX/TEX_Field_over_company.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_no_hunger"
+		texturefile = "gfx/interface/goals/TEX/TEX_no_hunger.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Worship_Huey_and_trust_Earl"
+		texturefile = "gfx/interface/goals/TEX/TEX_Worship_Huey_and_trust_Earl.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_his_legacy"
+		texturefile = "gfx/interface/goals/TEX/TEX_his_legacy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Uncle_Earls_touching_speech"
+		texturefile = "gfx/interface/goals/TEX/TEX_Uncle_Earls_touching_speech.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_no_patient"
+		texturefile = "gfx/interface/goals/TEX/TEX_no_patient.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_clever_country"
+		texturefile = "gfx/interface/goals/TEX/TEX_clever_country.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_earl_of_louisiana"
+		texturefile = "gfx/interface/goals/TEX/TEX_earl_of_louisiana.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Political_strongman"
+		texturefile = "gfx/interface/goals/TEX/TEX_Political_strongman.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Mass_democracy"
+		texturefile = "gfx/interface/goals/TEX/TEX_Mass_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Rock_em_Sock_em"
+		texturefile = "gfx/interface/goals/TEX/TEX_Rock_em_Sock_em.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_PPP"
+		texturefile = "gfx/interface/goals/TEX/TEX_PPP.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_make_american_future"
+		texturefile = "gfx/interface/goals/TEX/TEX_make_american_future.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_longist_legacy"
+		texturefile = "gfx/interface/goals/TEX/TEX_longist_legacy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_smith_win"
+		texturefile = "gfx/interface/goals/TEX/TEX_smith_win.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Kill_Traitors"
+		texturefile = "gfx/interface/goals/TEX/TEX_Kill_Traitors.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Kill_evils"
+		texturefile = "gfx/interface/goals/TEX/TEX_Kill_evils.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_nation_awaken"
+		texturefile = "gfx/interface/goals/TEX/TEX_nation_awaken.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_true_fanatical_believer"
+		texturefile = "gfx/interface/goals/TEX/TEX_true_fanatical_believer.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_destruction_of_the_Antichrist"
+		texturefile = "gfx/interface/goals/TEX/TEX_destruction_of_the_Antichrist.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Burn_up_modern_Sodom"
+		texturefile = "gfx/interface/goals/TEX/TEX_Burn_up_modern_Sodom.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_New_American_Morality"
+		texturefile = "gfx/interface/goals/TEX/TEX_New_American_Morality.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_the_cross_and_the_flag"
+		texturefile = "gfx/interface/goals/TEX/TEX_the_cross_and_the_flag.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_smith_soilders"
+		texturefile = "gfx/interface/goals/TEX/TEX_smith_soilders.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Crusader_of_the_New_Continent"
+		texturefile = "gfx/interface/goals/TEX/TEX_Crusader_of_the_New_Continent.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_radical_society"
+		texturefile = "gfx/interface/goals/TEX/TEX_radical_society.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_The_middle_class_movement"
+		texturefile = "gfx/interface/goals/TEX/TEX_The_middle_class_movement.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_New_National_Insurance"
+		texturefile = "gfx/interface/goals/TEX/TEX_New_National_Insurance.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Hopeless_capitalism"
+		texturefile = "gfx/interface/goals/TEX/TEX_Hopeless_capitalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Rehabilitate_Leftist_Radicals"
+		texturefile = "gfx/interface/goals/TEX/TEX_Rehabilitate_Leftist_Radicals.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_common_sence"
+		texturefile = "gfx/interface/goals/TEX/TEX_common_sence.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_bellamists"
+		texturefile = "gfx/interface/goals/TEX/TEX_bellamists.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_accept_deer_legacy"
+		texturefile = "gfx/interface/goals/TEX/TEX_accept_deer_legacy.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_west_Federalist"
+		texturefile = "gfx/interface/goals/TEX/TEX_west_Federalist.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Compile_non_capitalist_laws"
+		texturefile = "gfx/interface/goals/TEX/TEX_Compile_non_capitalist_laws.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_our_Technocrat"
+		texturefile = "gfx/interface/goals/TEX/TEX_our_Technocrat.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_produce_for_use_not_profits"
+		texturefile = "gfx/interface/goals/TEX/TEX_produce_for_use_not_profits.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_dreamer_of_prospect_hill"
+		texturefile = "gfx/interface/goals/TEX_dreamer_of_prospect_hill.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_new_path"
+		texturefile = "gfx/interface/goals/TEX/TEX_new_path.dds"
+	}	
+	SpriteType = {
+		name = "GFX_TEX_New_american_family"
+		texturefile = "gfx/interface/goals/TEX/TEX_New_american_family.dds"
+	}	
+	SpriteType = {
+		name = "GFX_TEX_free_media"
+		texturefile = "gfx/interface/goals/TEX/TEX_free_media.dds"
+	}	
+	SpriteType = {
+		name = "GFX_TEX_fair_labour"
+		texturefile = "gfx/interface/goals/TEX/TEX_fair_labour.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_law_repair"
+		texturefile = "gfx/interface/goals/TEX/TEX_law_repair.dds"
+	}
+	SpriteType = {
+		name = "GFX_TEX_Power_lies_with_the_people"
+		texturefile = "gfx/interface/goals/TEX/TEX_Power_lies_with_the_people.dds"
+	}	
+	SpriteType = {
+		name = "GFX_TEX_protect_soilder"
+		texturefile = "gfx/interface/goals/TEX/TEX_protect_soilder.dds"
+	}	
+	SpriteType = {
+		name = "GFX_TEX_support_company"
+		texturefile = "gfx/interface/goals/TEX/TEX_support_company.dds"
+	}	
+	SpriteType = {
+		name = "GFX_TEX_Glorious_Republic"
+		texturefile = "gfx/interface/goals/TEX/TEX_Glorious_Republic.dds"
+	}	
+}

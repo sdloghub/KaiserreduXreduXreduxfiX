@@ -1,0 +1,376 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_portrait_QIE_li_dazhao_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_li_dazhao.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_james_yen_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_james_yen.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_li_huang_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_li_huang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_huang_boqiao_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_huang_boqiao.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_pujie_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_aisin_gioro_pujie.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_pujie_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_aisin_gioro_pujie.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wellington_koo_civilian_large"
+		texturefile = "gfx/leaders/QIE/QIE_wellington_koo.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wellington_koo_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wellington_koo.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_hu_shih_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_Hu_Shih.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_hu_shih_civilian_large"
+		texturefile = "gfx/leaders/QIE/QIE_hu_shih.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_yan_huiqing_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_yan_huiqing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_yan_huiqing_civilian_large"
+		texturefile = "gfx/leaders/QIE/QIE_yan_huiqing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wu_peifu_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wu_peifu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wu_peifu_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_wu_peifu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_puyi_civilian_large"
+		texturefile = "gfx/leaders/QIE/QIE_aisin_gioro_puyi_civilian.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_puyi_civilian_large_uniform"
+		texturefile = "gfx/leaders/QIE/QIE_aisin_gioro_puyi_uniform.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_pugong_civilian_large"
+		texturefile = "gfx/leaders/QIE/QIE_aisin_gioro_pugong.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wen_tsungyao_civilian_large"
+		texturefile = "gfx/leaders/QIE/QIE_wen_tsungyao.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_cao_kun_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_cao_kun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_bai_jianwu_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_bai_jianwu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_chonghui_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wang_chonghui.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_zhang_yanqing_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_zhang_yanqing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_gao_lingwei_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_gao_lingwei.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_peng_shouxin_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_peng_shouxin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_yujia_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wang_yujia.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_zeng_qi_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_zeng_qi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_kemin_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wang_kemin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_xiong_bingqi_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_xiong_bingqi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_lei_haizong_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_lei_haizong.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_liang_shuming_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_liang_shuming.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_tang_zhongming_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_tang_zhongming.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_zaizhen_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_aisin_gioro_zaizhen.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_xiankui_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_aisin_gioro_xiankui.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_baokang_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_baokang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_zheng_xiaoxu_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_zheng_xiaoxu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_xie_jieshi_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_xie_jieshi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_guo_zeyun_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_guo_zeyun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_kang_tongbi_civilian_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_kang_tongbi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_jiang_baili_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_jiang_baili.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_jiang_baili_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_jiang_baili.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_huaiqing_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wang_huaiqing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_huaiqing_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_wang_huaiqing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_zaitao_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_aisin_gioro_zaitao.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_zaitao_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_aisin_gioro_zaitao.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_cai_chengxun_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_cai_chengxun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_cai_chengxun_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_cai_chengxun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_liu_menggeng_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_liu_menggeng.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_liu_menggeng_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_liu_menggeng.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_tang_zaili_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_tang_zaili.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_tang_zaili_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_tang_zaili.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_chengbin_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wang_chengbin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_chengbin_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_wang_chengbin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_gobulo_runqi_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_gobulo_runqi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_gobulo_runqi_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_gobulo_runqi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_zhang_qihuang_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_zhang_qihuang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_zhang_qihuang_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_zhang_qihuang.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_lu_xiangting_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_lu_xiangting.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_lu_xiangting_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_lu_xiangting.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_xiao_yaonan_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_xiao_yaonan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_xiao_yaonan_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_xiao_yaonan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_li_bingzhi_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_li_bingzhi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_li_bingzhi_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_li_bingzhi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_xiqia_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_aisin_gioro_xiqia.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_xiqia_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_aisin_gioro_xiqia.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_yu_xuezhong_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_yu_xuezhong.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_yu_xuezhong_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_yu_xuezhong.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_liu_zhenhua_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_liu_zhenhua.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_liu_zhenhua_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_liu_zhenhua.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_xing_shilian_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_xing_shilian.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_xing_shilian_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_xing_shilian.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_jixing_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_aisin_gioro_jixing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_jixing_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_aisin_gioro_jixing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_lingyun_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wang_lingyun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_lingyun_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_wang_lingyun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_du_xijun_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_du_xijun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_du_xijun_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_du_xijun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_guo_jijiao_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_guo_jijiao.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_guo_jijiao_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_guo_jijiao.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wei_yisan_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wei_yisan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wei_yisan_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_wei_yisan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_zhang_yinwu_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_zhang_yinwu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_zhang_yinwu_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_zhang_yinwu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_aisin_gioro_zaixun_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_aisin_gioro_zaixun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wu_yulin_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wu_yulin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wu_yulin_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_wu_yulin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_sa_zhenbing_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_sa_zhenbing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_sa_zhenbing_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_sa_zhenbing.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_du_xigui_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_du_xigui.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_du_xigui_army_large"
+		texturefile = "gfx/leaders/QIE/QIE_du_xigui.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_wang_guanyi_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_wang_guanyi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_ren_yunge_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_ren_yunge.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_shi_bangfan_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_shi_bangfan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_QIE_liu_muqun_army_small"
+		texturefile = "gfx/interface/advisors/QIE/QIE_liu_muqun.dds"
+	}
+	
+}

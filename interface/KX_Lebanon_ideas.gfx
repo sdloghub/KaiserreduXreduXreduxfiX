@@ -1,0 +1,139 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_idea_LEB_idea_a_land_hard_to_govern"
+		texturefile = "gfx/interface/ideas/LEB_idea_a_land_hard_to_govern.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_the_rule_of_the_Socialist_National_Party"
+		texturefile = "gfx/interface/ideas/LEB_the_rule_of_the_Socialist_National_Party.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_religious_clashes"
+		texturefile = "gfx/interface/ideas/LEB_religious_clashes.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_gate_between_two_worlds"
+		texturefile = "gfx/interface/ideas/LEB_gate_between_two_worlds.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_an_new_era_for_vilayet"
+		texturefile = "gfx/interface/ideas/LEB_an_new_era_for_vilayet.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_religious_riots"
+		texturefile = "gfx/interface/ideas/LEB_religious_riots.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_religious_clashes_mitigated"
+		texturefile = "gfx/interface/ideas/LEB_religious_clashes_mitigated.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_religious_clashes_mitigated"
+		texturefile = "gfx/interface/ideas/LEB_religious_clashes_mitigated.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_religious_clashes_calmed"
+		texturefile = "gfx/interface/ideas/LEB_religious_clashes_calmed.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_shia_appeased"
+		texturefile = "gfx/interface/ideas/LEB_shia_appeased.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_maronite_appeased"
+		texturefile = "gfx/interface/ideas/LEB_maronite_appeased.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_hajj_port"
+		texturefile = "gfx/interface/ideas/LEB_hajj_port.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_new_jerusalem"
+		texturefile = "gfx/interface/ideas/LEB_new_jerusalem.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_black_monday"
+		texturefile = "gfx/interface/ideas/leb_black_monday.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEB_food_assistance"
+		texturefile = "gfx/interface/ideas/LEB_food_assistance.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_oversea_investment"
+		texturefile = "gfx/interface/ideas/LEB_oversea_investment.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_tourism"
+		texturefile = "gfx/interface/ideas/LEB_tourism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Gambling"
+		texturefile = "gfx/interface/ideas/LEB_Gambling.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_bank_reform"
+		texturefile = "gfx/interface/ideas/LEB_bank_reform.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_oil_stealing"
+		texturefile = "gfx/interface/ideas/LEB_oil_stealing.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_White_Cedar"
+		texturefile = "gfx/interface/ideas/LEB_White_Cedar.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Syrian_air_power"
+		texturefile = "gfx/interface/ideas/SYR_Syrian_air_power.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_whirlwind_eagle"
+		texturefile = "gfx/interface/ideas/SYR_whirlwind_eagle.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_the_enemy_of_Jacob"
+		texturefile = "gfx/interface/ideas/SYR_the_enemy_of_Jacob.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_ensure_leadership_authority"
+		texturefile = "gfx/interface/ideas/SYR_ensure_leadership_authority.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_surveillance_democracy"
+		texturefile = "gfx/interface/ideas/SYR_surveillance_democracy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_overhead_ssnp"
+		texturefile = "gfx/interface/ideas/SYR_overhead_ssnp.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_the_dream_of_greater_syria"
+		texturefile = "gfx/interface/ideas/SYR_the_dream_of_greater_syria.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_national_patriotism"
+		texturefile = "gfx/interface/ideas/SYR_national_patriotism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_four_major_precepts"
+		texturefile = "gfx/interface/ideas/SYR_four_major_precepts.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_symbol_of_the_party"
+		texturefile = "gfx/interface/ideas/SYR_symbol_of_the_party.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_the_party_of_struggle"
+		texturefile = "gfx/interface/ideas/SYR_the_party_of_struggle.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_the_party_of_innovation"
+		texturefile = "gfx/interface/ideas/SYR_the_party_of_innovation.dds"
+	}
+
+}
+
+

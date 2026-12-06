@@ -1,0 +1,83 @@
+spriteTypes = {
+	spriteType = {
+		name = "txt_icon_KMT_leaderparty"
+		texturefile = "gfx/texticons/txt_icon_KMT_leaderparty.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_no_leader"
+		texturefile = "gfx/texticons/txt_icon_KMT_no_leader.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Chen_Duxiu"
+		texturefile = "gfx/texticons/txt_icon_KMT_Chen_Duxiu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Dai_li"
+		texturefile = "gfx/texticons/txt_icon_KMT_Dai_li.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_Zhang_Guotao"
+		texturefile = "gfx/texticons/txt_icon_Zhang_Guotao.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_chiang_Kai_shek"
+		texturefile = "gfx/texticons/txt_icon_KMT_chiang_Kai_shek.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Li_Zongren"
+		texturefile = "gfx/texticons/txt_icon_KMT_Li_Zongren.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Lin_Sen"
+		texturefile = "gfx/texticons/txt_icon_KMT_Lin_Sen.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Mao_zedong"
+		texturefile = "gfx/texticons/txt_icon_KMT_Mao_zedong.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Song_Qingling"
+		texturefile = "gfx/texticons/txt_icon_KMT_Song_Qingling.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Wang_Jingwei"
+		texturefile = "gfx/texticons/txt_icon_KMT_Wang_Jingwei.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Zhou_Enlai"
+		texturefile = "gfx/texticons/txt_icon_KMT_Zhou_Enlai.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Zhu_Peide"
+		texturefile = "gfx/texticons/txt_icon_KMT_Zhu_Peide.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "txt_icon_KMT_Hu_zongnan"
+		texturefile = "gfx/texticons/txt_icon_KMT_Hu_zongnan.dds"
+		legacy_lazy_load = no
+	}
+	progressbartype = {
+		name = "GFX_CHI_radicalism_progress_red"
+		textureFile1 = "gfx/texticons/left.dds"
+		textureFile2 = "gfx/texticons/empty.dds"
+		size = {
+			x = 359
+			y = 34
+		}
+		effectFile = "gfx/FX/progress.lua"
+		horizontal = yes
+	}
+}

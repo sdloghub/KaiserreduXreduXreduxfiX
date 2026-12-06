@@ -1,0 +1,223 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_JER_state_assemble"
+		texturefile = "gfx/interface/goals/JER_state_assemble.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_JER_blessing_despair"
+		texturefile = "gfx/interface/goals/JER_blessing_despair.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_Epsteinreich"
+		texturefile = "gfx/interface/goals/Epsteinreich.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_JER_prussens"
+		texturefile = "gfx/interface/goals/JER_prussens.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_JER_kaiser_george" 
+		texturefile = "gfx/interface/goals/JER_kaiser_george.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_JOIN_REICHPAKT_JER"   
+		texturefile = "gfx/interface/goals/JOIN_REICHPAKT_JER.dds"
+	}
+	SpriteType = { 
+		name = "GFX_goal_JER_invite_gar"   
+		texturefile = "gfx/interface/goals/JER_invite_gar.dds"
+	}  
+	SpriteType = {  
+		name = "GFX_goal_JER_mirou_battery"   
+		texturefile = "gfx/interface/goals/JER_mirou_battery.dds" 
+	}
+	SpriteType = {  
+		name = "GFX_goal_JER_chatau"     
+		texturefile = "gfx/interface/goals/JER_chatau.dds"
+	}
+	SpriteType = {  
+		name = "GFX_goal_JER_defance_ter"    
+		texturefile = "gfx/interface/goals/JER_defance_ter.dds"
+	}
+	SpriteType = {    
+		name = "GFX_goal_JER_freikorpse"    
+		texturefile = "gfx/interface/goals/JER_freikorpse.dds" 
+	}
+	SpriteType = {    
+		name = "GFX_goal_JER_officer_eng"    
+		texturefile = "gfx/interface/goals/JER_officer_eng.dds"
+	} 
+	SpriteType = {    
+		name = "GFX_goal_JER_volksturme"      
+		texturefile = "gfx/interface/goals/JER_volksturme.dds"
+	}
+	SpriteType = {     
+		name = "GFX_goal_JER_chatau_defenses"    
+		texturefile = "gfx/interface/goals/JER_chatau_defenses.dds"
+	}
+	SpriteType = {     
+		name = "GFX_goal_jer_always_alert"     
+		texturefile = "gfx/interface/goals/jer_always_alert.dds"
+	}
+	SpriteType = {     
+		name = "GFX_goal_jer_not_a_simulacree"     
+		texturefile = "gfx/interface/goals/jer_not_a_simulacree.dds"
+	}
+	SpriteType = {     
+		name = "GFX_goal_JER_roar_again"     
+		texturefile = "gfx/interface/goals/JER_roar_again.dds"
+	}
+	SpriteType = {      
+		name = "GFX_goal_JER_EXTREME_TRAIN"     
+		texturefile = "gfx/interface/goals/JER_EXTREME_TRAIN.dds"
+	}
+	SpriteType = {     
+		name = "GFX_goal_jer_ger_helpe"     
+		texturefile = "gfx/interface/goals/jer_ger_helpe.dds"
+	}
+	SpriteType = {       
+		name = "GFX_goal_JER_always_ready"       
+		texturefile = "gfx/interface/goals/JER_always_ready.dds"
+	} 
+	SpriteType = {       
+		name = "GFX_goal_jer_attack_vene"       
+		texturefile = "gfx/interface/goals/jer_attack_vene.dds"
+	}
+	SpriteType = {       
+		name = "GFX_goal_JER_shady_business"       
+		texturefile = "gfx/interface/goals/JER_shady_business.dds"
+	}
+	SpriteType = {       
+		name = "GFX_goal_jer_money_wash"         
+		texturefile = "gfx/interface/goals/jer_money_wash.dds"
+	} 
+	SpriteType = {        
+		name = "GFX_goal_jer_huile_greate"        
+		texturefile = "gfx/interface/goals/jer_huile_greate.dds" 
+	}	
+	SpriteType = {        
+		name = "GFX_goal_JER_fort_line"        
+		texturefile = "gfx/interface/goals/JER_fort_line.dds"
+	}
+	SpriteType = {        
+		name = "GFX_goal_JER_brit"       
+		texturefile = "gfx/interface/goals/JER_brit.dds"
+	}
+	SpriteType = {        
+		name = "GFX_goal_JER_enjoy_isolation"       
+		texturefile = "gfx/interface/goals/JER_enjoy_isolation.dds"
+	}
+	SpriteType = {        
+		name = "GFX_goal_JER_neut"       
+		texturefile = "gfx/interface/goals/JER_neut.dds" 
+	}
+	SpriteType = {        
+		name = "GFX_goal_JER_sade"       
+		texturefile = "gfx/interface/goals/JER_sade.dds"   
+	}	
+	SpriteType = {        
+		name = "GFX_goal_JER_rouge_chatau"       
+		texturefile = "gfx/interface/goals/JER_rouge_chatau.dds"  
+	}
+	SpriteType = {         
+		name = "GFX_goal_JER_kidnap_ring"       
+		texturefile = "gfx/interface/goals/JER_kidnap_ring.dds" 
+	}	 
+	SpriteType = {         
+		name = "GFX_goal_JER_docks"       
+		texturefile = "gfx/interface/goals/JER_docks.dds" 
+	}
+	SpriteType = {         
+		name = "GFX_goal_JER_freik"       
+		texturefile = "gfx/interface/goals/JER_freik.dds" 
+	}
+	SpriteType = {         
+		name = "GFX_goal_JER_freikorps_voran_die_"        
+		texturefile = "gfx/interface/goals/JER_freikorps_voran_die_.dds" 
+	}
+	SpriteType = {         
+		name = "GFX_goal_JER_mercenary"        
+		texturefile = "gfx/interface/goals/JER_mercenary.dds" 
+	}
+	SpriteType = {         
+		name = "GFX_goal_JER_CURAZAO"        
+		texturefile = "gfx/interface/goals/JER_CURAZAO.dds" 
+	}  
+	SpriteType = {         
+		name = "GFX_goal_JER_indu_contact"        
+		texturefile = "gfx/interface/goals/JER_indu_contact.dds"  
+	}
+	SpriteType = {         
+		name = "GFX_goal_JER_arm_deal"        
+		texturefile = "gfx/interface/goals/JER_arm_deal.dds" 
+	} 
+	SpriteType = {         
+		name = "GFX_goal_JER_industrial_frens"        
+		texturefile = "gfx/interface/goals/JER_industrial_frens.dds"  
+	}
+	SpriteType = {         
+		name = "GFX_goal_jer_frens_gifte"         
+		texturefile = "gfx/interface/goals/jer_frens_gifte.dds"   
+	}
+	SpriteType = {         
+		name = "GFX_goal_JER_shady"        
+		texturefile = "gfx/interface/goals/JER_shady.dds"  
+	}
+	SpriteType = {         
+		name = "GFX_goal_JER_no_questions"        
+		texturefile = "gfx/interface/goals/JER_no_questions.dds"  
+	} 
+	SpriteType = {         
+		name = "GFX_goal_JER_monay"         
+		texturefile = "gfx/interface/goals/JER_monay.dds"  
+	}
+	SpriteType = {         
+		name = "GFX_goal_JER_we_are_channelers"         
+		texturefile = "gfx/interface/goals/JER_we_are_channelers.dds"   
+	} 
+	SpriteType = {          
+		name = "GFX_goal_JER_destroi_paris"         
+		texturefile = "gfx/interface/goals/JER_destroi_paris.dds"  
+	}   
+	SpriteType = {          
+		name = "GFX_goal_JER_me_and_the_boys"         
+		texturefile = "gfx/interface/goals/JER_me_and_the_boys.dds"   
+	}
+	SpriteType = {           
+		name = "GFX_goal_JER_bourgogne"         
+		texturefile = "gfx/interface/goals/JER_bourgogne.dds"  
+	}
+	SpriteType = {          
+		name = "GFX_goal_JER_palace"         
+		texturefile = "gfx/interface/goals/JER_palace.dds"  
+	}
+	SpriteType = {          
+		name = "GFX_goal_JER_attack_frenc"         
+		texturefile = "gfx/interface/goals/JER_attack_frenc.dds"  
+	}
+	SpriteType = {          
+		name = "GFX_goal_JER_phoenix_lion"         
+		texturefile = "gfx/interface/goals/JER_phoenix_lion.dds"  
+	}
+	SpriteType = {          
+		name = "GFX_goal_JER_lion_roar"         
+		texturefile = "gfx/interface/goals/JER_lion_roar.dds"  
+	}
+	SpriteType = {          
+		name = "GFX_goal_JER_st_john"         
+		texturefile = "gfx/interface/goals/JER_st_john.dds"  
+	}
+	SpriteType = {          
+		name = "GFX_goal_JER_telegrame"         
+		texturefile = "gfx/interface/goals/JER_telegrame.dds"  
+	}
+	SpriteType = {          
+		name = "GFX_goal_JER_WESTKOMMANDO"         
+		texturefile = "gfx/interface/goals/JER_WESTKOMMANDO.dds"  
+	}
+	SpriteType = {          
+		name = "GFX_goal_BAY_FRANKISH_DREAM"         
+		texturefile = "gfx/interface/goals/BAY_FRANKISH_DREAM.png"  
+	}
+
+}

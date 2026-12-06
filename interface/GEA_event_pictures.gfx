@@ -1,0 +1,83 @@
+spriteTypes = {
+
+	spriteType  = {
+		name = "GFX_GEA_Josias_banquet"
+		texturefile = "gfx/event_pictures/GFX_GEA_Josias_banquet.dds"
+	}	
+	spriteType  = {
+		name = "GFX_GEA_The_German_General_Staff"
+		texturefile = "gfx/event_pictures/GFX_GEA_The_German_General_Staff.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_army"
+		texturefile = "gfx/event_pictures/GFX_GEA_army.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_army1"
+		texturefile = "gfx/event_pictures/GFX_GEA_army1.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_guangzhou_obey"
+		texturefile = "gfx/event_pictures/GFX_GEA_guangzhou_obey.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_Hague"
+		texturefile = "gfx/event_pictures/GFX_GEA_Hague.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_Portuguese_Macau"
+		texturefile = "gfx/event_pictures/GFX_GEA_Portuguese_Macau.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_training_panzer"
+		texturefile = "gfx/event_pictures/GFX_GEA_training_panzer.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_yunnan_mine"
+		texturefile = "gfx/event_pictures/GFX_GEA_yunnan_mine.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_eight_provience"
+		texturefile = "gfx/event_pictures/GFX_GEA_eight_provience.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_farmer"
+		texturefile = "gfx/event_pictures/GFX_GEA_farmer.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_schorner"
+		texturefile = "gfx/event_pictures/GFX_GEA_schorner.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_jail"
+		texturefile = "gfx/event_pictures/GFX_GEA_jail.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_great_depression"
+		texturefile = "gfx/event_pictures/GFX_GEA_great_depression.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_meet_kaiser"
+		texturefile = "gfx/event_pictures/GFX_GEA_meet_kaiser.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_ferdinand_schorner_1"
+		texturefile = "gfx/event_pictures/GFX_GEA_ferdinand_schorner_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_army1"
+		texturefile = "gfx/event_pictures/GFX_GEA_army1.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_assassination"
+		texturefile = "gfx/event_pictures/GFX_GEA_assassination.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_Arrest_operation"
+		texturefile = "gfx/event_pictures/GFX_GEA_Arrest_operation.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_loser"
+		texturefile = "gfx/event_pictures/GFX_GEA_loser.dds"
+	}
+}

@@ -1,0 +1,654 @@
+spriteTypes = { 
+	Spritetype = {
+		name = "GFX_focus_YUG_metal"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_metal.dds"
+	}
+	Spritetype = {
+		name = "GFX_focus_YUG_everyone"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_everyone.dds"
+	}
+    Spritetype = {
+		name = "GFX_focus_YUG_ride"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_ride.dds"
+	}
+	Spritetype = {
+		name = "GFX_comradetesla"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_tesla_dvor.dds"
+	}
+	Spritetype = {
+		name = "GFX_YUG_patriots_in_control"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_patriots_in_control.dds"
+	}
+ Spritetype = {
+ name = "GFX_YUG_monument_to_last_forever"
+ texturefile = "gfx/interface/goals/KXX_YUG/YUG_monument_to_last_forever.dds"
+ }##Icon For: 1738671
+ SpriteType = { 
+ name = "GFX_purgetheinternationalavantgarde" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_purgetheinternationalavantgarde.dds" 
+ }##Icon For: 1738671
+ SpriteType = { 
+ name = "GFX_nacionalnaavantgarda" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_nacionalnaavantgarda.dds" 
+ }##Icon For: 1738672
+ SpriteType = { 
+ name = "GFX_vedicsystem" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_vedicsystem.dds" 
+ }##Icon For: 1738673
+ SpriteType = { 
+ name = "GFX_freeeaglesofthefatherland" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_freeeaglesofthefatherland.dds" 
+ }##Icon For: 1738676
+ SpriteType = { 
+ name = "GFX_nationalmysticism" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_nationalmysticism.dds" 
+ }##Icon For: 1738678
+ SpriteType = { 
+ name = "GFX_mythofbarbarians" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_mythofbarbarians.dds" 
+ }##Icon For: 1738684
+ SpriteType = { 
+ name = "GFX_slavicsyndicalism" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_slavicsyndicalism.dds" 
+ }##Icon For: 1738685
+ SpriteType = { 
+ name = "GFX_socialandnationalorder" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_socialandnationalorder.dds" 
+ }##Icon For: 1738687
+ SpriteType = { 
+ name = "GFX_balkanhyperborea" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_balkanhyperborea.dds" 
+ }##Icon For: 1738688
+ Spritetype = {
+ name = "GFX_YUG_order_and_harmony"
+ texturefile = "gfx/interface/goals/KXX_YUG/YUG_order_and_harmony.dds"
+ }##Icon For: 1738685
+ Spritetype = {
+ name = "GFX_YUG_unity_or_death"
+ texturefile = "gfx/interface/goals/KXX_YUG/YUG_unity_or_death.dds"
+ }##Icon For: 1738688
+ SpriteType = { 
+ name = "GFX_yugoslavtechnate" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_yugoslavtechnate.dds" 
+ }##Icon For: 1738689
+ SpriteType = { 
+ name = "GFX_modernizetheslavs" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_modernizetheslavs.dds" 
+ }##Icon For: 1738690
+ SpriteType = { 
+ name = "GFX_integratethesocialists" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_integratethesocialists.dds" 
+ }##Icon For: 1738691
+ SpriteType = { 
+ name = "GFX_yugoslavsocialism" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_yugoslavsocialism.dds" 
+ }##Icon For: 1738692
+ SpriteType = { 
+ name = "GFX_experimentalindustry" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_experimentalindustry.dds" 
+ }##Icon For: 1738693
+ SpriteType = { 
+ name = "GFX_scienceknowsnomorality" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_scienceknowsnomorality.dds" 
+ }##Icon For: 1738695
+ SpriteType = { 
+ name = "GFX_modernauthoritarianism" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_modernauthoritarianism.dds" 
+ }##Icon For: 1738696
+ SpriteType = { 
+ name = "GFX_modernperun" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_modernperun.dds" 
+ }##Icon For: 1738697
+ SpriteType = { 
+ name = "GFX_technoslavia" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_technoslavia.dds" 
+ }##Icon For: 1738698
+ SpriteType = { 
+ name = "GFX_rememberthefallenheroes" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_rememberthefallenheroes.dds" 
+ }##Icon For: 1738699
+ SpriteType = { 
+ name = "GFX_deathtotheworld" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_deathtotheworld.dds" 
+ }##Icon For: 1738700
+ SpriteType = { 
+ name = "GFX_resurrectionofslavdom" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_resurrectionofslavdom.dds" 
+ }##Icon For: 1738701
+ SpriteType = { 
+ name = "GFX_holyregency" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_holyregency.dds" 
+ }##Icon For: 1738702
+ SpriteType = { 
+ name = "GFX_returntozadruga" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_returntozadruga.dds" 
+ }##Icon For: 1738703
+ SpriteType = { 
+ name = "GFX_councilofsaints" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_councilofsaints.dds" 
+ }##Icon For: 1738704
+ SpriteType = { 
+ name = "GFX_christiancapitalism" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_christiancapitalism.dds" 
+ }##Icon For: 1738705
+ SpriteType = { 
+ name = "GFX_godandslavs" 
+ texturefile = "gfx/interface/goals/KXX_YUG/GFX_godandslavs.dds" 
+ }
+
+	SpriteType = { 
+		name = "GFX_goal_YUG_allbelgradenationalcongress" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_allbelgradenationalcongress.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_heyslavs" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_heyslavs.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_warisslavicculture" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_warisslavicculture.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_integratemilitantyouth" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_integratemilitantyouth.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_eaglesinthesky" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_eaglesinthesky.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_karlovacosjekline" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_karlovacosjekline.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_modernwarfare" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_modernwarfare.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_mechanization" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_mechanization.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_developtanks" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_developtanks.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_newguns" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_newguns.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_undergroundproduction" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_undergroundproduction.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_whatistobedone" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_whatistobedone.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_corporatemodel" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_corporatemodel.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_returntothesoil" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_returntothesoil.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_urbanreform" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_urbanreform.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_protectprivatecapital" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_protectprivatecapital.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_directittowardsnationalinterest" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_directittowardsnationalinterest.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_classunityandnationalbrotherhood" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_classunityandnationalbrotherhood.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_socialistmodel" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_socialistmodel.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_draftthefiveyearplans" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_draftthefiveyearplans.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_urbanrevolution" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_urbanrevolution.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_promoteora" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_promoteora.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_cultoflabour" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_cultoflabour.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_unityandbrotherhood" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_unityandbrotherhood.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_thefutureofyugoslavia" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_thefutureofyugoslavia.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_revolutionarypanslavism" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_revolutionarypanslavism.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_approachfrance" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_approachfrance.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_ourrightstoadriatic" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_ourrightstoadriatic.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_joinleaguesolar" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_joinleaguesolar.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_balkandominance" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_balkandominance.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_bulgarianquestion" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_bulgarianquestion.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_approachpoland" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_approachpoland.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_slavicbrotherhood" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_slavicbrotherhood.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_joinintermarium" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_joinintermarium.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_betweenthreeseas" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_betweenthreeseas.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_divinemission" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_divinemission.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_peacewithaustria" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_peacewithaustria.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_banishthemuslims" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_banishthemuslims.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_secureadriatic" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_secureadriatic.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_liberateslavs" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_liberateslavs.dds" 
+	}
+	SpriteType = { 
+		name = "GFX_goal_YUG_avengecarigrad" 
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_avengecarigrad.dds" 
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_allbelgradenationalcongress"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_allbelgradenationalcongress.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_heyslavs"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_heyslavs.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_warisslavicculture"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_warisslavicculture.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_integratemilitantyouth"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_integratemilitantyouth.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_eaglesinthesky"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_eaglesinthesky.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_karlovacosjekline"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_karlovacosjekline.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_modernwarfare"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_modernwarfare.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_mechanization"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_mechanization.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_developtanks"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_developtanks.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_newguns"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_newguns.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_undergroundproduction"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_undergroundproduction.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_whatistobedone"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_whatistobedone.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_corporatemodel"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_corporatemodel.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_returntothesoil"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_returntothesoil.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_urbanreform"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_urbanreform.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_protectprivatecapital"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_protectprivatecapital.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_directittowardsnationalinterest"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_directittowardsnationalinterest.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_classunityandnationalbrotherhood"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_classunityandnationalbrotherhood.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_socialistmodel"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_socialistmodel.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_draftthefiveyearplans"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_draftthefiveyearplans.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_urbanrevolution"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_urbanrevolution.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_promoteora"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_promoteora.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_cultoflabour"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_cultoflabour.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_unityandbrotherhood"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_unityandbrotherhood.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_thefutureofyugoslavia"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_thefutureofyugoslavia.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_revolutionarypanslavism"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_revolutionarypanslavism.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_approachfrance"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_approachfrance.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_ourrightstoadriatic"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_ourrightstoadriatic.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_joinleaguesolar"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_joinleaguesolar.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_balkandominance"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_balkandominance.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_bulgarianquestion"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_bulgarianquestion.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_approachpoland"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_approachpoland.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_slavicbrotherhood"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_slavicbrotherhood.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_joinintermarium"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_joinintermarium.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_betweenthreeseas"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_betweenthreeseas.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_divinemission"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_divinemission.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_peacewithaustria"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_peacewithaustria.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_banishthemuslims"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_banishthemuslims.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_secureadriatic"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_secureadriatic.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_liberateslavs"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_liberateslavs.dds"
+	}
+	Spritetype = {
+		name = "GFX_goal_YUG_avengecarigrad"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_avengecarigrad.dds"
+	}
+	Spritetype = {
+		name = "GFX_YUG_to_rape_europe"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_to_rape_europe.png"
+	}
+	Spritetype = {
+		name = "GFX_YUG_eclipse_over_zagreb"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_eclipse_over_zagreb.png"
+	}
+	Spritetype = {
+		name = "GFX_YUG_avant_garde_spirit_mind"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_avant_garde_spirit_mind.png"
+	}
+	Spritetype = {
+		name = "GFX_YUG_legacy_bogomils"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_legacy_bogomils.png"
+	}
+	Spritetype = {
+		name = "GFX_YUG_forward_to_sumatra"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_forward_to_sumatra.png"
+	}
+	Spritetype = {
+		name = "GFX_YUG_free_eagles_of_balkans"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_free_eagles_of_balkans.png"
+	}
+	Spritetype = {
+		name = "GFX_YUG_reconstruct_social_structure"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_reconstruct_social_structure.png"
+	}
+	Spritetype = {
+		name = "GFX_YUG_hang_lords"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_hang_lords.png"
+	}
+	Spritetype = {
+		name = "GFX_YUG_barbarian_mythos"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_barbarian_mythos.png"
+	}
+	Spritetype = {
+		name = "GFX_YUG_barbarogenija_rises"
+		texturefile = "gfx/interface/goals/KXX_YUG/YUG_barbarogenija_rises.png"
+	}
+
+
+	
+	spriteType = {
+		name = "GFX_idea_YUG_hell_italians"
+		texturefile = "gfx/interface/ideas/YUG/To_hell_with_Italians.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_velocities"
+		texturefile = "gfx/interface/ideas/YUG/YUG_velocities.dds"
+	}
+
+	#ZBOR
+	spriteType = {
+		name = "GFX_idea_YUG_state_ascetism"
+		texturefile = "gfx/interface/ideas/YUG/YUG_state_ascetism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_cult_of_saints"
+		texturefile = "gfx/interface/ideas/YUG/YUG_cult_of_saints.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_all_for_god"
+		texturefile = "gfx/interface/ideas/YUG/YUG_all_for_god.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_nothing_outside_of_god"
+		texturefile = "gfx/interface/ideas/YUG/YUG_nothing_outside_of_god.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_and_nothing_against_him"
+		texturefile = "gfx/interface/ideas/YUG/YUG_and_nothing_against_him.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_christian_capitalism"
+		texturefile = "gfx/interface/ideas/YUG/YUG_christian_capitalism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_unity_through_faith"
+		texturefile = "gfx/interface/ideas/YUG/YUG_unity_through_faith.dds"
+	}
+
+	#Technoslavia
+	spriteType = {
+		name = "GFX_idea_YUG_dvor_n_tesla"
+		texturefile = "gfx/interface/ideas/YUG/YUG_dvor_n_tesla.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_rapid_progress"
+		texturefile = "gfx/interface/ideas/YUG/YUG_rapid_progress.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_ruthless_progress"
+		texturefile = "gfx/interface/ideas/YUG/YUG_ruthless_progress.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_experimental_industry"
+		texturefile = "gfx/interface/ideas/YUG/YUG_experimental_industry.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_scientific_authority"
+		texturefile = "gfx/interface/ideas/YUG/YUG_scientific_authority.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_god_of_electricity"
+		texturefile = "gfx/interface/ideas/YUG/YUG_god_of_electricity.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_techno_slavia"
+		texturefile = "gfx/interface/ideas/YUG/YUG_techno_slavia.dds"
+	}
+
+	#Patriots
+	spriteType = {
+		name = "GFX_idea_YUG_illyrian_identity"
+		texturefile = "gfx/interface/ideas/YUG/YUG_illyrian_identity.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_barbarian_mythos"
+		texturefile = "gfx/interface/ideas/YUG/YUG_barbarian_mythos.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_yugoslav_syndicalism"
+		texturefile = "gfx/interface/ideas/YUG/YUG_yugoslav_syndicalism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_vedic_faith"
+		texturefile = "gfx/interface/ideas/YUG/YUG_vedic_faith.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_hyperborea"
+		texturefile = "gfx/interface/ideas/YUG/YUG_hyperborea.dds"
+	}
+
+	#Zenits
+	spriteType = {
+		name = "GFX_idea_YUG_mystical_sciences"
+		texturefile = "gfx/interface/ideas/YUG/YUG_mystical_sciences.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_legacy_bogomils"
+		texturefile = "gfx/interface/ideas/YUG/YUG_legacy_bogomils.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_barbarian_might"
+		texturefile = "gfx/interface/ideas/YUG/YUG_barbarian_might.dds"
+	}
+
+	#Army
+	spriteType = {
+		name = "GFX_idea_YUG_underground_production_idea"
+		texturefile = "gfx/interface/ideas/YUG/YUG_underground_production_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_militant_youth"
+		texturefile = "gfx/interface/ideas/YUG/YUG_militant_youth.dds"
+	}
+
+	#Economy
+	spriteType = {
+		name = "GFX_idea_YUG_corporate_economy"
+		texturefile = "gfx/interface/ideas/YUG/YUG_corporate_economy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_corporate_economy1"
+		texturefile = "gfx/interface/ideas/YUG/YUG_corporate_economy1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_corporate_economy2"
+		texturefile = "gfx/interface/ideas/YUG/YUG_corporate_economy2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_socialist_economy"
+		texturefile = "gfx/interface/ideas/YUG/YUG_socialist_economy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_socialist_economy1"
+		texturefile = "gfx/interface/ideas/YUG/YUG_socialist_economy1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_YUG_socialist_economy2"
+		texturefile = "gfx/interface/ideas/YUG/YUG_socialist_economy2.dds"
+	}
+	SpriteType = { 
+		name = "GFX_progressivepanslavism2" 
+		texturefile = "gfx/interface/goals/KXX_YUG/GFX_progressivepanslavism2.dds" 
+	}
+}

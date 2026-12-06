@@ -1,0 +1,127 @@
+spriteTypes = {	
+	#国家精神
+	spriteType = {
+		name = "GFX_idea_WCC_new_pompey"
+		texturefile = "gfx/interface/ideas/wcc/WCC_new_pompey.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_national_military_order"
+		texturefile = "gfx/interface/ideas/wcc/WCC_national_military_order.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_military_spirit"
+		texturefile = "gfx/interface/ideas/wcc/WCC_military_spirit.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_political_machine"
+		texturefile = "gfx/interface/ideas/wcc/WCC_political_machine.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_National_Security_Council"
+		texturefile = "gfx/interface/ideas/wcc/WCC_National_Security_Council.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_Defend_fire_of_freedom"
+		texturefile = "gfx/interface/ideas/wcc/WCC_Defend_fire_of_freedom.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_american_dream"
+		texturefile = "gfx/interface/ideas/wcc/WCC_american_dream.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_new_law"
+		texturefile = "gfx/interface/ideas/wcc/WCC_new_law.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_society_fair_and_moral"
+		texturefile = "gfx/interface/ideas/wcc/WCC_society_fair_and_moral.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_Global_intervention"
+		texturefile = "gfx/interface/ideas/wcc/WCC_Global_intervention.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_patriotism"
+		texturefile = "gfx/interface/ideas/wcc/WCC_patriotism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_mac"
+		texturefile = "gfx/interface/ideas/wcc/WCC_mac.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_Strongman_politics"
+		texturefile = "gfx/interface/ideas/wcc/WCC_Strongman_politics.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_McCarthyism"
+		texturefile = "gfx/interface/ideas/wcc/WCC_McCarthyism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_american_military_political_system"
+		texturefile = "gfx/interface/ideas/wcc/WCC_american_military_political_system.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_silence_critics"
+		texturefile = "gfx/interface/ideas/wcc/WCC_silence_critics.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_Intelligence_bureau"
+		texturefile = "gfx/interface/ideas/wcc/WCC_Intelligence_bureau.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_mobile_truck"
+		texturefile = "gfx/interface/ideas/wcc/WCC_mobile_truck.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_better_roads"
+		texturefile = "gfx/interface/ideas/wcc/WCC_better_roads.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_coffee_chocolate_icecream"
+		texturefile = "gfx/interface/ideas/wcc/WCC_coffee_chocolate_icecream.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_RBET"
+		texturefile = "gfx/interface/ideas/wcc/WCC_RBET.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_invincible_army"
+		texturefile = "gfx/interface/ideas/wcc/WCC_invincible_army.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_watchmen"
+		texturefile = "gfx/interface/ideas/wcc/WCC_watchmen.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_first_stage"
+		texturefile = "gfx/interface/ideas/wcc/WCC_first_stage.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_John_Foster_Dulles_for_ade"
+		texturefile = "gfx/interface/ministers/WCC/WCC_John_Foster_Dulles.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_George_M_Humphrey_eco_ade"
+		texturefile = "gfx/interface/ministers/WCC/WCC_George_M_Humphrey_eco_ade.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_WCC_Douglas_James_McKay_sec_ade"
+		texturefile = "gfx/interface/ministers/WCC/WCC_Douglas_James_McKay_sec_ade.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_USA_burton_wheeler_veep_ade"
+		texturefile = "gfx/interface/ministers/USA/USA_burton_wheeler_veep_ade.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_USA_Wesley_A_Swift_for_npo"
+		texturefile = "gfx/interface/ministers/USA/USA_Wesley_A_Swift_for_npo.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_USA_William_Potter_Gale_sec_npo"
+		texturefile = "gfx/interface/ministers/USA/USA_William_Potter_Gale_sec_npo.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_USA_Eldon_Edwards_hog_npo"
+		texturefile = "gfx/interface/ministers/USA/USA_Eldon_Edwards_hog_npo.dds"
+	}
+}

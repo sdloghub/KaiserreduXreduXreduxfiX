@@ -1,0 +1,37 @@
+spriteTypes = {	
+	spriteType = {
+		name = "GFX_idea_FLN_national_liberation"
+		texturefile = "gfx/interface/ideas/FLN/FLN_national_liberation.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FLN_european_brigade"
+		texturefile = "gfx/interface/ideas/FLN/FLN_european_brigade.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FLN_neojacobin"
+		texturefile = "gfx/interface/ideas/FLN/FLN_neojacobin.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FLN_paneu"
+		texturefile = "gfx/interface/ideas/FLN/FLN_paneu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FLN_PCN"
+		texturefile = "gfx/interface/ideas/FLN/FLN_PCN.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FLN_political_soldier"
+		texturefile = "gfx/interface/ideas/FLN/FLN_political_soldier.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FLN_purge_army"
+		texturefile = "gfx/interface/ideas/FLN/FLN_purge_army.dds"
+	}
+	
+}

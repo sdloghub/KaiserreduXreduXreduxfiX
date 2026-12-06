@@ -1,0 +1,405 @@
+spriteTypes = {
+#Kenia
+	SpriteType = {
+		name = "GFX_aconventionalwar"
+		texturefile = "gfx/interface/goals/aconventionalwar.dds"
+	}
+	SpriteType = {
+		name = "GFX_africanisetheadministration"
+		texturefile = "gfx/interface/goals/africanisetheadministration.dds"
+	}
+	SpriteType = {
+		name = "GFX_agrarianrevolution"
+		texturefile = "gfx/interface/goals/agrarianrevolution.dds"
+	}
+	SpriteType = {
+		name = "GFX_agronomicsdrive"
+		texturefile = "gfx/interface/goals/agronomicsdrive.dds"
+	}
+	SpriteType = {
+		name = "GFX_anewmodelarmy"
+		texturefile = "gfx/interface/goals/anewmodelarmy.dds"
+	}
+	SpriteType = {
+		name = "GFX_antidiseasecampaigns"
+		texturefile = "gfx/interface/goals/antidiseasecampaigns.dds"
+	}
+	SpriteType = {
+		name = "GFX_antimaumaumeasures"
+		texturefile = "gfx/interface/goals/antimaumaumeasures.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_antishiftaexpeditions"
+		texturefile = "gfx/interface/goals/antishiftaexpeditions.dds"
+	}
+	SpriteType = {
+		name = "GFX_apacifiedfrontier"
+		texturefile = "gfx/interface/goals/apacifiedfrontier.dds"
+	}
+	SpriteType = {
+		name = "GFX_aunitedfront"
+		texturefile = "gfx/interface/goals/aunitedfront.dds"
+	}
+	SpriteType = {
+		name = "GFX_breakuphappyvalley"
+		texturefile = "gfx/interface/goals/breakuphappyvalley.dds"
+	}
+	SpriteType = {
+		name = "GFX_calmtribaltensions"
+		texturefile = "gfx/interface/goals/calmtribaltensions.dds"
+	}
+	SpriteType = {
+		name = "GFX_cholmondeley"
+		texturefile = "gfx/interface/goals/cholmondeley.dds"
+	}
+	SpriteType = {
+		name = "GFX_collectivisation"
+		texturefile = "gfx/interface/goals/collectivisation.dds"
+	}
+	SpriteType = {
+		name = "GFX_colonialreformdrive"
+		texturefile = "gfx/interface/goals/colonialreformdrive.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_colonialtriumph"
+		texturefile = "gfx/interface/goals/colonialtriumph.dds"
+	}
+	SpriteType = {
+		name = "GFX_congresselections"
+		texturefile = "gfx/interface/goals/congresselections.dds"
+	}
+	SpriteType = {
+		name = "GFX_continuedesecularisation"
+		texturefile = "gfx/interface/goals/continuedesecularisation.dds"
+	}
+	SpriteType = {
+		name = "GFX_cropsforminerals"
+		texturefile = "gfx/interface/goals/cropsforminerals.dds"
+	}
+	SpriteType = {
+		name = "GFX_crownlandpolicy"
+		texturefile = "gfx/interface/goals/crownlandpolicy.dds"
+	}
+	SpriteType = {
+		name = "GFX_debatepressrestrictions"
+		texturefile = "gfx/interface/goals/debatepressrestrictions.dds"
+	}
+	SpriteType = {
+		name = "GFX_developmombasadocks"
+		texturefile = "gfx/interface/goals/developmombasadocks.dds"
+	}
+	SpriteType = {
+		name = "GFX_diversifyexports"
+		texturefile = "gfx/interface/goals/diversifyexports.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_dualadministration"
+		texturefile = "gfx/interface/goals/dualadministration.dds"
+	}
+	SpriteType = {
+		name = "GFX_dukawallahloans"
+		texturefile = "gfx/interface/goals/dukawallahloans.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_encouragecoastaltourism"
+		texturefile = "gfx/interface/goals/encouragecoastaltourism.dds"
+	}
+	SpriteType = {
+		name = "GFX_encourageimmigration"
+		texturefile = "gfx/interface/goals/encourageimmigration.dds"
+	}
+	SpriteType = {
+		name = "GFX_endkilindinicorruption"
+		texturefile = "gfx/interface/goals/endkilindinicorruption.dds"
+	}
+	SpriteType = {
+		name = "GFX_enforcetheblockade"
+		texturefile = "gfx/interface/goals/enforcetheblockade.dds"
+	}
+	SpriteType = {
+		name = "GFX_enshrinedualpolicy"
+		texturefile = "gfx/interface/goals/enshrinedualpolicy.dds"
+	}
+	SpriteType = {
+		name = "GFX_expandkaisersafricanrifles"
+		texturefile = "gfx/interface/goals/expandkaisersafricanrifles.dds"
+	}
+	SpriteType = {
+		name = "GFX_expandlegislativecouncil"
+		texturefile = "gfx/interface/goals/expandlegislativecouncil.dds"
+	}
+	SpriteType = {
+		name = "GFX_extendvoirailway"
+		texturefile = "gfx/interface/goals/extendvoirailway.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_finishtheinsurgency"
+		texturefile = "gfx/interface/goals/finishtheinsurgency.dds"
+	}
+	SpriteType = {
+		name = "GFX_forcethepoint"
+		texturefile = "gfx/interface/goals/forcethepoint.dds"
+	}
+	SpriteType = {
+		name = "GFX_foreignerrestrictions"
+		texturefile = "gfx/interface/goals/foreignerrestrictions.dds"
+	}
+	SpriteType = {
+		name = "GFX_gaincooliesupport"
+		texturefile = "gfx/interface/goals/gaincooliesupport.dds"
+	}
+	SpriteType = {
+		name = "GFX_gambleitall"
+		texturefile = "gfx/interface/goals/gambleitall.dds"
+	}
+	SpriteType = {
+		name = "GFX_healthcareprogramme"
+		texturefile = "gfx/interface/goals/healthcareprogramme.dds"
+	}
+	SpriteType = {
+		name = "GFX_highlandsantiperpetuityact"
+		texturefile = "gfx/interface/goals/highlandsantiperpetuityact.dds"
+	}
+	SpriteType = {
+		name = "GFX_integratethemaasai"
+		texturefile = "gfx/interface/goals/integratethemaasai.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_integratethestrip"
+		texturefile = "gfx/interface/goals/integratethestrip.dds"
+	}
+	SpriteType = {
+		name = "GFX_investinmagadisoda"
+		texturefile = "gfx/interface/goals/investinmagadisoda.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_investinungaltd"
+		texturefile = "gfx/interface/goals/investinungaltd.dds"
+	}
+	SpriteType = {
+		name = "GFX_investmentopportunities"
+		texturefile = "gfx/interface/goals/investmentopportunities.dds"
+	}
+	SpriteType = {
+		name = "GFX_jubalandplebiscite"
+		texturefile = "gfx/interface/goals/jubalandplebiscite.dds"
+	}
+	SpriteType = {
+		name = "GFX_kamausmks"
+		texturefile = "gfx/interface/goals/kamausmks.dds"
+	}
+	SpriteType = {
+		name = "GFX_kipandepolicy"
+		texturefile = "gfx/interface/goals/kipandepolicy.dds"
+	}
+	SpriteType = {
+		name = "GFX_labourreserves"
+		texturefile = "gfx/interface/goals/labourreserves.dds"
+	}
+	SpriteType = {
+		name = "GFX_leakey"
+		texturefile = "gfx/interface/goals/leakey.dds"
+	}
+	SpriteType = {
+		name = "GFX_legalreorganisation"
+		texturefile = "gfx/interface/goals/legalreorganisation.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_localofficertraining"
+		texturefile = "gfx/interface/goals/localofficertraining.dds"
+	}
+	SpriteType = {
+		name = "GFX_looktoourselves"
+		texturefile = "gfx/interface/goals/looktoourselves.dds"
+	}
+	SpriteType = {
+		name = "GFX_lowlandroadgrants"
+		texturefile = "gfx/interface/goals/lowlandroadgrants.dds"
+	}
+	SpriteType = {
+		name = "GFX_minoritystatusact"
+		texturefile = "gfx/interface/goals/minoritystatusact.dds"
+	}
+	SpriteType = {
+		name = "GFX_nairobiinstitute"
+		texturefile = "gfx/interface/goals/nairobiinstitute.dds"
+	}
+	SpriteType = {
+		name = "GFX_nationalisation"
+		texturefile = "gfx/interface/goals/nationalisation.dds"
+	}
+	SpriteType = {
+		name = "GFX_newbureaucratictalent"
+		texturefile = "gfx/interface/goals/newbureaucratictalent.dds"
+	}
+	SpriteType = {
+		name = "GFX_northernexercises"
+		texturefile = "gfx/interface/goals/northernexercises.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_offerterms"
+		texturefile = "gfx/interface/goals/offerterms.dds"
+	}
+	SpriteType = {
+		name = "GFX_overhaultaxes"
+		texturefile = "gfx/interface/goals/overhaultaxes.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_positionoftheboers"
+		texturefile = "gfx/interface/goals/positionoftheboers.dds"
+	}
+	SpriteType = {
+		name = "GFX_privatiseplantations"
+		texturefile = "gfx/interface/goals/privatiseplantations.dds"
+	}
+	SpriteType = {
+		name = "GFX_protectoratereforms"
+		texturefile = "gfx/interface/goals/protectoratereforms.dds"
+	}
+	SpriteType = {
+		name = "GFX_railwaydevelopment"
+		texturefile = "gfx/interface/goals/railwaydevelopment.dds"
+	}
+	SpriteType = {
+		name = "GFX_reassessdistrictcouncils"
+		texturefile = "gfx/interface/goals/reassessdistrictcouncils.dds"
+	}
+	SpriteType = {
+		name = "GFX_reformnairobiholdings"
+		texturefile = "gfx/interface/goals/reformnairobiholdings.dds"
+	}
+	SpriteType = {
+		name = "GFX_reformthenativetrustfund"
+		texturefile = "gfx/interface/goals/reformthenativetrustfund.dds"
+	}
+	SpriteType = {
+		name = "GFX_regularisethekathi"
+		texturefile = "gfx/interface/goals/regularisethekathi.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_regulariseugandanborder"
+		texturefile = "gfx/interface/goals/regulariseugandanborder.dds"
+	}
+	SpriteType = {
+		name = "GFX_requestautonomy"
+		texturefile = "gfx/interface/goals/requestautonomy.dds"
+	}
+	SpriteType = {
+		name = "GFX_requestemergencyassistance"
+		texturefile = "gfx/interface/goals/requestemergencyassistance.dds"
+	}
+	SpriteType = {
+		name = "GFX_requestfurthershipments"
+		texturefile = "gfx/interface/goals/requestfurthershipments.dds"
+	}
+	SpriteType = {
+		name = "GFX_requestpatrolboats"
+		texturefile = "gfx/interface/goals/requestpatrolboats.dds"
+	}
+	SpriteType = {
+		name = "GFX_rightsforlabourers"
+		texturefile = "gfx/interface/goals/rightsforlabourers.dds"
+	}
+	SpriteType = {
+		name = "GFX_saveourfish"
+		texturefile = "gfx/interface/goals/saveourfish.dds"
+	}
+	SpriteType = {
+		name = "GFX_sectorsweep"
+		texturefile = "gfx/interface/goals/sectorsweep.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_seekkruppinvestment"
+		texturefile = "gfx/interface/goals/seekkruppinvestment.tga"
+	}	
+	SpriteType = {
+		name = "GFX_seekmittelafrikanbacking"
+		texturefile = "gfx/interface/goals/seekmittelafrikanbacking.dds"
+	}
+	SpriteType = {
+		name = "GFX_settlercreditbrokers"
+		texturefile = "gfx/interface/goals/settlercreditbrokers.dds"
+	}
+	SpriteType = {
+		name = "GFX_settlewiththesettlers"
+		texturefile = "gfx/interface/goals/settlewiththesettlers.dds"
+	}
+	SpriteType = {
+		name = "GFX_singhsspk"
+		texturefile = "gfx/interface/goals/singhsspk.dds"
+	}
+	SpriteType = {
+		name = "GFX_somalinegotiations"
+		texturefile = "gfx/interface/goals/somalinegotiations.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_starvethedogsout"
+		texturefile = "gfx/interface/goals/starvethedogsout.dds"
+	}
+	SpriteType = {
+		name = "GFX_statusofthesquatters"
+		texturefile = "gfx/interface/goals/statusofthesquatters.dds"
+	}
+	SpriteType = {
+		name = "GFX_stemthebleed"
+		texturefile = "gfx/interface/goals/stemthebleed.dds"
+	}
+	SpriteType = {
+		name = "GFX_stimulatedomesticdemand"
+		texturefile = "gfx/interface/goals/stimulatedomesticdemand.dds"
+	}
+	SpriteType = {
+		name = "GFX_talkswiththuku"
+		texturefile = "gfx/interface/goals/talkswiththuku.dds"
+	}
+	SpriteType = {
+		name = "GFX_thejewelofostafrika"
+		texturefile = "gfx/interface/goals/thejewelofostafrika.dds"
+	}
+	SpriteType = {
+		name = "GFX_theswahiliquestion"
+		texturefile = "gfx/interface/goals/theswahiliquestion.dds"
+	}
+	SpriteType = {
+		name = "GFX_thetsetsemenace"
+		texturefile = "gfx/interface/goals/thetsetsemenace.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_thewituquestion"
+		texturefile = "gfx/interface/goals/thewituquestion.dds"
+	}		
+	SpriteType = {
+		name = "GFX_thukusnrp"
+		texturefile = "gfx/interface/goals/thukusnrp.dds"
+	}
+	SpriteType = {
+		name = "GFX_tribalreforms"
+		texturefile = "gfx/interface/goals/tribalreforms.dds"
+	}
+	SpriteType = {
+		name = "GFX_unionofcouncils"
+		texturefile = "gfx/interface/goals/unionofcouncils.dds"
+	}
+	SpriteType = {
+		name = "GFX_workerreforms"
+		texturefile = "gfx/interface/goals/workerreforms.dds"
+	}
+	SpriteType = {
+		name = "GFX_ourinternationalobligations"
+		texturefile = "gfx/interface/goals/ourinternationalobligations.dds"
+	}			
+}

@@ -1,0 +1,150 @@
+SpriteTypes = {	
+	SpriteType = {
+		name = "GFX_MAG_best_friend"
+		texturefile = "gfx/interface/goals/MAG_best_friend.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Preserve_our_rule"
+		texturefile = "gfx/interface/goals/MAG_Preserve_our_rule.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_night_and_fog"
+		texturefile = "gfx/interface/goals/MAG_night_and_fog.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Heydrich_kingdom"
+		texturefile = "gfx/interface/goals/MAG_Heydrich_kingdom.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_four_years_plan"
+		texturefile = "gfx/interface/goals/MAG_four_years_plan.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Raiding_ocean"
+		texturefile = "gfx/interface/goals/MAG_Raiding_ocean.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_The_Butcher_of_Madagascar"
+		texturefile = "gfx/interface/goals/MAG_The_Butcher_of_Madagascar.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Goerings_Evil_Genius"
+		texturefile = "gfx/interface/goals/MAG_Goerings_Evil_Genius.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Sailor_home"
+		texturefile = "gfx/interface/goals/MAG_Sailor_home.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Reichssicherheitshauptamt"
+		texturefile = "gfx/interface/goals/MAG_Reichssicherheitshauptamt.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Fleet_entry"
+		texturefile = "gfx/interface/goals/MAG_Fleet_entry.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_New_sailor_class"
+		texturefile = "gfx/interface/goals/MAG_New_sailor_class.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_SD"
+		texturefile = "gfx/interface/goals/MAG_SD.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Concealed_supervision"
+		texturefile = "gfx/interface/goals/MAG_Concealed_supervision.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Rapid_Germanization"
+		texturefile = "gfx/interface/goals/MAG_Rapid_Germanization.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Einsatzgruppen"
+		texturefile = "gfx/interface/goals/MAG_Einsatzgruppen.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_fuck_france"
+		texturefile = "gfx/interface/goals/MAG_fuck_france.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_glamorous_tourism_industry"
+		texturefile = "gfx/interface/goals/MAG_glamorous_tourism_industry.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Suppress_resistance"
+		texturefile = "gfx/interface/goals/MAG_Suppress_resistance.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_The_Beast"
+		texturefile = "gfx/interface/goals/MAG_The_Beast.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_the_man_with_the_iron_heart"
+		texturefile = "gfx/interface/goals/MAG_the_man_with_the_iron_heart.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Apparent_paradise"
+		texturefile = "gfx/interface/goals/MAG_Apparent_paradise.dds"
+	}	
+	SpriteType = {
+		name = "GFX_MAG_flag_is_high"
+		texturefile = "gfx/interface/goals/MAG_flag_is_high.dds"
+	}	
+	SpriteType = {
+		name = "GFX_MAG_flow_of_money_and_blood"
+		texturefile = "gfx/interface/goals/MAG_flow_of_money_and_blood.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Solid_industrial_bones"
+		texturefile = "gfx/interface/goals/MAG_Solid_industrial_bones.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Raiding_ocean"
+		texturefile = "gfx/interface/goals/MAG_Raiding_ocean.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Goering_Book_of_Riches"
+		texturefile = "gfx/interface/goals/MAG_Goering_Book_of_Riches.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Collect_money_of_buying_life"
+		texturefile = "gfx/interface/goals/MAG_Collect_money_of_buying_life.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_trade_with_gea"
+		texturefile = "gfx/interface/goals/MAG_trade_with_gea.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_self_reliance"
+		texturefile = "gfx/interface/goals/MAG_self_reliance.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Arbeit_macht_frei"
+		texturefile = "gfx/interface/goals/MAG_Arbeit_macht_frei.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_More_workers"
+		texturefile = "gfx/interface/goals/MAG_More_workers.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_They_wont_survive"
+		texturefile = "gfx/interface/goals/MAG_They_wont_survive.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Brand_new_heavy_machinery"
+		texturefile = "gfx/interface/goals/MAG_Brand_new_heavy_machinery.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_Razing_forest"
+		texturefile = "gfx/interface/goals/MAG_Razing_forest.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_New_shipyard"
+		texturefile = "gfx/interface/goals/MAG_New_shipyard.dds"
+	}
+	SpriteType = {
+		name = "GFX_MAG_distant_penal_colony"
+		texturefile = "gfx/interface/goals/MAG_distant_penal_colony.dds"
+	}
+}

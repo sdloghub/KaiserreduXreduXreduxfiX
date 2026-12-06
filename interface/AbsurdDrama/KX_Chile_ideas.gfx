@@ -1,0 +1,92 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_People_Front_in_name_only"
+		texturefile = "gfx/interface/ideas/People_Front_in_name_only.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_The_real_peoples_Front"
+		texturefile = "gfx/interface/ideas/The_real_peoples_Front.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_right_suspicious"
+		texturefile = "gfx/interface/ideas/right_suspicious.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_left_suspicious"
+		texturefile = "gfx/interface/ideas/left_suspicious.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_A_comittee_for_race"
+		texturefile = "gfx/interface/ideas/A_comittee_for_race.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_grape_economy_tie"
+		texturefile = "gfx/interface/ideas/grape_economy_tie.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Plantation_economy"
+		texturefile = "gfx/interface/ideas/Plantation_economy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHL_corfo_lnc"
+		texturefile = "gfx/interface/ideas/CHL_corfo_lnc.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHL_state_college_idea"
+		texturefile = "gfx/interface/ideas/CHL_state_college_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Crisis_related_fiscal_austerity"
+		texturefile = "gfx/interface/ideas/Crisis_related_fiscal_austerity.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Crisis_related_fiscal_austerity_over"
+		texturefile = "gfx/interface/ideas/Crisis_related_fiscal_austerity_over.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Constitutional_chaos"
+		texturefile = "gfx/interface/ideas/Constitutional_chaos.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Constitutional_chaos_over"
+		texturefile = "gfx/interface/ideas/Constitutional_chaos_over.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Unthinking_and_direct_relief_measures_over"
+		texturefile = "gfx/interface/ideas/Unthinking_and_direct_relief_measures_over.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Unthinking_and_direct_relief_measures"
+		texturefile = "gfx/interface/ideas/Unthinking_and_direct_relief_measures.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Economy_under_the_threat_of_inflation"
+		texturefile = "gfx/interface/ideas/Economy_under_the_threat_of_inflation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHL_age_of_radical_with_republic"
+		texturefile = "gfx/interface/ideas/CHL_age_of_radical_with_republic.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Strike_wave"
+		texturefile = "gfx/interface/ideas/Strike_wave.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHL_continue_alexandrism_idea"
+		texturefile = "gfx/interface/ideas/CHL_continue_alexandrism_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHL_cristno_democratia_idea_right"
+		texturefile = "gfx/interface/ideas/CHL_cristno_democratia_idea_right.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHL_we_need_ross_idea"
+		texturefile = "gfx/interface/ideas/CHL_we_need_ross_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHL_traditionistas_idea_left"
+		texturefile = "gfx/interface/ideas/CHL_traditionistas_idea_left.dds"
+	}
+}
+
+

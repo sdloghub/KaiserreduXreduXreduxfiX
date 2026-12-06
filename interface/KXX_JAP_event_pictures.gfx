@@ -1,0 +1,80 @@
+spriteTypes = {	
+
+	SpriteType = {
+		name = "GFX_event_JAP_seiyukai_all_leader"
+		texturefile = "gfx/event_pictures/JAP/JAP_seiyukai_all_leader.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_event_jap_shinseiryujinkai"
+		texturefile = "gfx/event_pictures/JAP/jap_shinseiryujinkai.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_event_JAP_koiso_kuniaki_event"
+		texturefile = "gfx/event_pictures/JAP/JAP_koiso_kuniaki_event.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_event_jap_daihonei_army"
+		texturefile = "gfx/event_pictures/JAP/jap_daihonei_army.dds"
+	}	
+
+	SpriteType = {
+		name = "GFX_event_jap_kinzokugen_event"
+		texturefile = "gfx/event_pictures/JAP/jap_kinzokugen_event.dds"
+	}	
+
+	SpriteType = {
+		name = "GFX_event_JAP_Tokugawa_Yoshinobu"
+		texturefile = "gfx/event_pictures/JAP/JAP_Tokugawa_Yoshinobu.dds"
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_event_SCB_report_event_1"
+		texturefile = "gfx/event_pictures/JAP/SCB_report_event_1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_event_SCB_report_event_2"
+		texturefile = "gfx/event_pictures/JAP/SCB_report_event_2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_event_SCB_report_event_3"
+		texturefile = "gfx/event_pictures/JAP/SCB_report_event_3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_event_SCB_report_event_4"
+		texturefile = "gfx/event_pictures/JAP/SCB_report_event_4.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_event_SCB_report_event_5"
+		texturefile = "gfx/event_pictures/JAP/SCB_report_event_5.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_event_SCB_report_event_6"
+		texturefile = "gfx/event_pictures/JAP/SCB_report_event_6.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_event_SCB_report_event_7"
+		texturefile = "gfx/event_pictures/JAP/SCB_report_event_7.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_event_SCB_report_event_8"
+		texturefile = "gfx/event_pictures/JAP/SCB_report_event_8.dds"
+	}	
+
+	SpriteType = {
+		name = "GFX_event_SCB_report_event_9"
+		texturefile = "gfx/event_pictures/JAP/SCB_report_event_9.dds"
+	}		
+
+
+}

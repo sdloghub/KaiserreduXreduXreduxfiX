@@ -1,0 +1,484 @@
+spriteTypes = {
+	
+	### SubIdeologies ###
+	spriteType = {
+		name = "GFX_KXX_china_map_backgrund"
+		texturefile = "gfx/interface/gui/KXX_china_map_backgrund_gui.dds"
+	}
+	spriteType = { 
+		name = "GFX_KXX_china_map_gui"
+		texturefile = "gfx/interface/gui/KXX_china_map_gui.dds"
+	}
+	spriteType = { 
+		name = "GFX_KXX_CHI_botton"
+		texturefile = "gfx/interface/gui/KXX_CHI_botton.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_Aomen"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_Aomen.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_597"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_597.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_618"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_618.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_799"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_799.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1049"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1049.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1072"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1072.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_Chaoxun"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_Chaoxun.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_598"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_598.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_619"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_619.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_800"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_800.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1050"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1050.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1075"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1075.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_Guang_zhouwan"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_Guang_zhouwan.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_599"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_599.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_620"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_620.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_802"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_802.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1051"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1051.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1083"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1083.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_Guangzhou"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_Guangzhou.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_600"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_600.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_621"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_621.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_803"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_803.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1052"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1052.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1084"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1084.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_hainan"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_hainan.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_601"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_601.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_622"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_622.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_816"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_816.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1053"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1053.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1085"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1085.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_Shantou"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_Shantou.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_602"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_602.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_650"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_650.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_858"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_858.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1054"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1054.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1086"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1086.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_283"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_283.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_603"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_603.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_661"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_661.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_883"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_883.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1055"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1055.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_Xianggang"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_Xianggang.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_287"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_287.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_605"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_605.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_693"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_693.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_884"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_884.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1056"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1056.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_yuehai"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_yuehai.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_322"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_322.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_606"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_606.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_714"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_714.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_885"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_885.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1058"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1058.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_325"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_325.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_607"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_607.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_715"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_715.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_886"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_886.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1059"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1059.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_328"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_328.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_608"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_608.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_716"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_716.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_897"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_897.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1060"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1060.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_329"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_329.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_609"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_609.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_717"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_717.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_996"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_996.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1061"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1061.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_330"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_330.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_610"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_610.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_743"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_743.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1013"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1013.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1062"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1062.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_348"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_348.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_611"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_611.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_744"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_744.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1014"
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1014.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1063"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1063.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_353"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_353.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_612"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_612.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_745"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_745.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1015"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1015.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1064"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1064.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_524"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_524.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_613"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_613.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_746"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_746.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1044"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1044.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1065"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1065.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_526"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_526.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_614"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_614.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_747"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_747.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1045"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1045.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1066"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1066.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_594"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_594.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_615"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_615.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_748"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_748.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1046"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1046.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1067"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1067.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_595"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_595.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_616"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_616.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_774"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_774.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1047"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1047.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1068"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1068.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_596"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_596.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_617"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_617.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_788"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_788.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1048"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1048.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_1069"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_1069.dds"
+	}
+	spriteType = {
+		name = "GFX_KXX_CHI_botton_STATE_604"
+
+		texturefile = "gfx/interface/gui/CHI_GUI/botton_STATE_604.dds"
+	}
+}

@@ -1,0 +1,51 @@
+spriteTypes = {
+	
+	#########################
+	##### Faction Logos #####
+	#########################
+	spriteType = {
+		name = "GFX_faction_Alliance_celtique"
+		texturefile = "gfx/interface/faction_logos/faction_Alliance_celtique.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_Alliance_celtique_miniature"
+		texturefile = "gfx/interface/faction_logos/faction_Alliance_celtique_miniature.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_Amsterdam_Treaty"
+		texturefile = "gfx/interface/faction_logos/faction_Amsterdam_Treaty.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_Amsterdam_Treaty_miniature"
+		texturefile = "gfx/interface/faction_logos/faction_Amsterdam_Treaty_miniature.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_anti_Le_Corbusier"
+		texturefile = "gfx/interface/faction_logos/faction_anti_Le_Corbusier.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_anti_Le_Corbusier_miniature"
+		texturefile = "gfx/interface/faction_logos/faction_anti_Le_Corbusier_miniature.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_JEW_international"
+		texturefile = "gfx/interface/faction_logos/faction_JEW_international.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_JEW_international_miniature"
+		texturefile = "gfx/interface/faction_logos/faction_JEW_international_miniature.dds"
+	}
+	spriteType = {
+		name = "GFX_faction_Spain"
+		texturefile = "gfx/interface/faction_logos/faction_Spain.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_Spain_miniature"
+		texturefile = "gfx/interface/faction_logos/faction_Spain_miniature.dds"
+	}
+}

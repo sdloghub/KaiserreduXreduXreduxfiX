@@ -1,0 +1,37 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_news_fin_pyramids"
+		texturefile = "gfx/event_pictures/news_fin_pyramids.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_fin_jesus"
+		texturefile = "gfx/event_pictures/event_fin_jesus.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_fin_body_with_head"
+		texturefile = "gfx/event_pictures/event_fin_body_with_head.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_fin_hyperborea"
+		texturefile = "gfx/event_pictures/event_fin_hyperborea.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_fin_soldiers"
+		texturefile = "gfx/event_pictures/event_fin_soldiers.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_fin_city"
+		texturefile = "gfx/event_pictures/event_fin_city.dds"
+	}
+	
+	
+	
+	
+	
+}

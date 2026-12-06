@@ -1,0 +1,81 @@
+spriteTypes = {
+
+	# Fix missing Qing Monarchy Game Rule flag (eliminates 1,771 errors)
+	spriteType = {
+		name = "GFX_KR_game_rule_flag_QIE_monarchy"
+		texturefile = "gfx/flags/small/QIE.tga"
+		legacy_lazy_load = yes
+	}
+
+	# Fallbacks for deleted XINET goals to eliminate texture init errors
+	SpriteType = {
+		name = "GFX_XINET_ARRIVAL"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_ARRIVAL_shine"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_COVID"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_COVID_shine"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_HUNTER"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_HUNTER_shine"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_NO_WINNIEH"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_NO_WINNIEH_shine"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_TANK"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_TANK_shine"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_JUDGEMENT_DAY"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_JUDGEMENT_DAY_shine"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_TERMINATOR"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+	SpriteType = {
+		name = "GFX_XINET_TERMINATOR_shine"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+		legacy_lazy_load = yes
+	}
+}

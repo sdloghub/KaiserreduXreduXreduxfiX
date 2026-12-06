@@ -1,0 +1,498 @@
+spriteTypes = {
+	# 尼亚加拉大劫案新闻占位图，后续直接替换同名 PNG
+	spriteType = {
+		name = "GFX_GEA_news_1"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_1.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_news_2"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_2.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_news_3"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_3.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_news_4"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_4.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_news_5"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_5.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_news_6"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_6.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_news_7"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_7.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_news_8"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_8.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_news_9"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_9.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_news_10"
+		texturefile = "gfx/event_pictures/GFX_GEA_news_10.png"
+	}
+	spriteType  = {
+		name = "GFX_GEA_1"
+		texturefile = "gfx/event_pictures/GFX_GEA_1.dds"
+	}	
+	spriteType  = {
+		name = "GFX_GEA_2"
+		texturefile = "gfx/event_pictures/GFX_GEA_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_3"
+		texturefile = "gfx/event_pictures/GFX_GEA_3.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_4"
+		texturefile = "gfx/event_pictures/GFX_GEA_4.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_5"
+		texturefile = "gfx/event_pictures/GFX_GEA_5.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_6"
+		texturefile = "gfx/event_pictures/GFX_GEA_6.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_7"
+		texturefile = "gfx/event_pictures/GFX_GEA_7.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_8"
+		texturefile = "gfx/event_pictures/GFX_GEA_8.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_9"
+		texturefile = "gfx/event_pictures/GFX_GEA_9.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_10"
+		texturefile = "gfx/event_pictures/GFX_GEA_10.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_11"
+		texturefile = "gfx/event_pictures/GFX_GEA_11.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_12"
+		texturefile = "gfx/event_pictures/GFX_GEA_12.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_13"
+		texturefile = "gfx/event_pictures/GFX_GEA_13.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_14"
+		texturefile = "gfx/event_pictures/GFX_GEA_14.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_15"
+		texturefile = "gfx/event_pictures/GFX_GEA_15.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_16"
+		texturefile = "gfx/event_pictures/GFX_GEA_16.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_17"
+		texturefile = "gfx/event_pictures/GFX_GEA_17.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_18"
+		texturefile = "gfx/event_pictures/GFX_GEA_18.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_19"
+		texturefile = "gfx/event_pictures/GFX_GEA_19.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_20"
+		texturefile = "gfx/event_pictures/GFX_GEA_20.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_21"
+		texturefile = "gfx/event_pictures/GFX_GEA_21.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_22"
+		texturefile = "gfx/event_pictures/GFX_GEA_22.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_23"
+		texturefile = "gfx/event_pictures/GFX_GEA_23.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_24"
+		texturefile = "gfx/event_pictures/GFX_GEA_24.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_25"
+		texturefile = "gfx/event_pictures/GFX_GEA_25.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_26"
+		texturefile = "gfx/event_pictures/GFX_GEA_26.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_27"
+		texturefile = "gfx/event_pictures/GFX_GEA_27.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_28"
+		texturefile = "gfx/event_pictures/GFX_GEA_28.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_29"
+		texturefile = "gfx/event_pictures/GFX_GEA_29.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_30"
+		texturefile = "gfx/event_pictures/GFX_GEA_30.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_31"
+		texturefile = "gfx/event_pictures/GFX_GEA_31.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_32"
+		texturefile = "gfx/event_pictures/GFX_GEA_32.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_33"
+		texturefile = "gfx/event_pictures/GFX_GEA_33.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_34"
+		texturefile = "gfx/event_pictures/GFX_GEA_34.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_35"
+		texturefile = "gfx/event_pictures/GFX_GEA_35.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_36"
+		texturefile = "gfx/event_pictures/GFX_GEA_36.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_37"
+		texturefile = "gfx/event_pictures/GFX_GEA_37.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_38"
+		texturefile = "gfx/event_pictures/GFX_GEA_38.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_39"
+		texturefile = "gfx/event_pictures/GFX_GEA_39.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_40"
+		texturefile = "gfx/event_pictures/GFX_GEA_40.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_41"
+		texturefile = "gfx/event_pictures/GFX_GEA_41.dds"
+	}
+	
+	spriteType  = {
+		name = "GFX_GEA_42"
+		texturefile = "gfx/event_pictures/GFX_GEA_42.dds"
+	}
+	
+	spriteType  = {
+		name = "GFX_GEA_43"
+		texturefile = "gfx/event_pictures/GFX_GEA_43.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_44"
+		texturefile = "gfx/event_pictures/GFX_GEA_44.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_45"
+		texturefile = "gfx/event_pictures/GFX_GEA_45.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_46"
+		texturefile = "gfx/event_pictures/GFX_GEA_46.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_47"
+		texturefile = "gfx/event_pictures/GFX_GEA_47.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_48"
+		texturefile = "gfx/event_pictures/GFX_GEA_48.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_49"
+		texturefile = "gfx/event_pictures/GFX_GEA_49.dds"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_50"
+		texturefile = "gfx/event_pictures/GFX_GEA_50.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_51"
+		texturefile = "gfx/event_pictures/GFX_GEA_51.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_52"
+		texturefile = "gfx/event_pictures/GFX_GEA_52.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_53"
+		texturefile = "gfx/event_pictures/GFX_GEA_53.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_54"
+		texturefile = "gfx/event_pictures/GFX_GEA_54.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_55"
+		texturefile = "gfx/event_pictures/GFX_GEA_55.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_56"
+		texturefile = "gfx/event_pictures/GFX_GEA_56.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_57"
+		texturefile = "gfx/event_pictures/GFX_GEA_57.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_58"
+		texturefile = "gfx/event_pictures/GFX_GEA_58.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_59"
+		texturefile = "gfx/event_pictures/GFX_GEA_59.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_60"
+		texturefile = "gfx/event_pictures/GFX_GEA_60.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_61"
+		texturefile = "gfx/event_pictures/GFX_GEA_61.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_62"
+		texturefile = "gfx/event_pictures/GFX_GEA_62.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_63"
+		texturefile = "gfx/event_pictures/GFX_GEA_63.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_64"
+		texturefile = "gfx/event_pictures/GFX_GEA_64.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_65"
+		texturefile = "gfx/event_pictures/GFX_GEA_65.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_66"
+		texturefile = "gfx/event_pictures/GFX_GEA_66.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_67"
+		texturefile = "gfx/event_pictures/GFX_GEA_67.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_68"
+		texturefile = "gfx/event_pictures/GFX_GEA_68.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_69"
+		texturefile = "gfx/event_pictures/GFX_GEA_69.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_70"
+		texturefile = "gfx/event_pictures/GFX_GEA_70.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_71"
+		texturefile = "gfx/event_pictures/GFX_GEA_71.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_72"
+		texturefile = "gfx/event_pictures/GFX_GEA_72.dds"
+	}
+	spriteType = {
+		name = "GFX_GEA_73"
+		texturefile = "gfx/event_pictures/GFX_GEA_73.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_74"
+		texturefile = "gfx/event_pictures/GFX_GEA_74.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_75"
+		texturefile = "gfx/event_pictures/GFX_GEA_75.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_76"
+		texturefile = "gfx/event_pictures/GFX_GEA_76.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_77"
+		texturefile = "gfx/event_pictures/GFX_GEA_77.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_78"
+		texturefile = "gfx/event_pictures/GFX_GEA_78.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_79"
+		texturefile = "gfx/event_pictures/GFX_GEA_79.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_80"
+		texturefile = "gfx/event_pictures/GFX_GEA_80.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_81"
+		texturefile = "gfx/event_pictures/GFX_GEA_81.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_82"
+		texturefile = "gfx/event_pictures/GFX_GEA_82.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_83"
+		texturefile = "gfx/event_pictures/GFX_GEA_83.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_84"
+		texturefile = "gfx/event_pictures/GFX_GEA_84.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_85"
+		texturefile = "gfx/event_pictures/GFX_GEA_85.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_86"
+		texturefile = "gfx/event_pictures/GFX_GEA_86.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_87"
+		texturefile = "gfx/event_pictures/GFX_GEA_87.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_88"
+		texturefile = "gfx/event_pictures/GFX_GEA_88.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_89"
+		texturefile = "gfx/event_pictures/GFX_GEA_89.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_90"
+		texturefile = "gfx/event_pictures/GFX_GEA_90.png"
+	}
+
+	spriteType  = {
+		name = "GFX_GEA_Josias_banquet"
+		texturefile = "gfx/event_pictures/GFX_GEA_Josias_banquet.dds"
+	}	
+	spriteType  = {
+		name = "GFX_GEA_The_German_General_Staff"
+		texturefile = "gfx/event_pictures/GFX_GEA_The_German_General_Staff.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_army"
+		texturefile = "gfx/event_pictures/GFX_GEA_army.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_army1"
+		texturefile = "gfx/event_pictures/GFX_GEA_army1.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_guangzhou_obey"
+		texturefile = "gfx/event_pictures/GFX_GEA_guangzhou_obey.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_Hague"
+		texturefile = "gfx/event_pictures/GFX_GEA_Hague.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_Portuguese_Macau"
+		texturefile = "gfx/event_pictures/GFX_GEA_Portuguese_Macau.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_training_panzer"
+		texturefile = "gfx/event_pictures/GFX_GEA_training_panzer.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_yunnan_mine"
+		texturefile = "gfx/event_pictures/GFX_GEA_yunnan_mine.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_eight_provience"
+		texturefile = "gfx/event_pictures/GFX_GEA_eight_provience.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_farmer"
+		texturefile = "gfx/event_pictures/GFX_GEA_farmer.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_schorner"
+		texturefile = "gfx/event_pictures/GFX_GEA_schorner.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_jail"
+		texturefile = "gfx/event_pictures/GFX_GEA_jail.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_great_depression"
+		texturefile = "gfx/event_pictures/GFX_GEA_great_depression.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_meet_kaiser"
+		texturefile = "gfx/event_pictures/GFX_GEA_meet_kaiser.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_ferdinand_schorner_1"
+		texturefile = "gfx/event_pictures/GFX_GEA_ferdinand_schorner_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_army1"
+		texturefile = "gfx/event_pictures/GFX_GEA_army1.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_assassination"
+		texturefile = "gfx/event_pictures/GFX_GEA_assassination.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_Arrest_operation"
+		texturefile = "gfx/event_pictures/GFX_GEA_Arrest_operation.dds"
+	}
+	spriteType  = {
+		name = "GFX_GEA_loser"
+		texturefile = "gfx/event_pictures/GFX_GEA_loser.dds"
+	}
+}

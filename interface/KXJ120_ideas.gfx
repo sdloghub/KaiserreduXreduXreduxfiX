@@ -1,0 +1,177 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_JER_neutrality"
+		texturefile = "gfx/interface/ideas/JER/JER_neutrality.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_mercenaries_problem"
+		texturefile = "gfx/interface/ideas/JER/JER_mercenaries_problem.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_black_mond"
+		texturefile = "gfx/interface/ideas/JER/JER_black_monday.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_psn"
+		texturefile = "gfx/interface/ideas/JER/JER_psn.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_syndies_problem"
+		texturefile = "gfx/interface/ideas/JER/JER_syndies_problem.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_fiscal_paradise"
+		texturefile = "gfx/interface/ideas/JER/JER_fiscal_paradise.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_famine_jer_icon"
+		texturefile = "gfx/interface/ts_ideas/famine_kxx_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_coloniale_goubernment"  
+		texturefile = "gfx/interface/ideas/JER/JER_coloniale_goubernment.dds"
+	}  
+	
+	spriteType = {
+		name = "GFX_idea_JER_great_famine_cologniale"
+		texturefile = "gfx/interface/ideas/JER/JER_great_famine_cologniale.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_JER_officer_training_ger"
+		texturefile = "gfx/interface/ideas/JER/JER_officer_training_ger.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JER_Frei_Cors"
+		texturefile = "gfx/interface/ideas/JER/JER_Frei_Cors.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JER_ger_garrison"
+		texturefile = "gfx/interface/ideas/JER/JER_ger_garrison.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_no_synder"
+		texturefile = "gfx/interface/ideas/JER/JER_no_synder.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_soldier_drills"
+		texturefile = "gfx/interface/ideas/JER/JER_soldier_drills.dds"   
+	}
+	
+	spriteType = { 
+		name = "GFX_idea_JER_clean_money"
+		texturefile = "gfx/interface/ideas/JER/JER_clean_money.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JER_snaptcher"
+		texturefile = "gfx/interface/ideas/JER/JER_snaptcher.dds"
+	}
+	spriteType = { 
+		name = "GFX_idea_JER_marquis_liveone" 
+		texturefile = "gfx/interface/ideas/JER/JER_marquis_liveone.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_hotline"
+		texturefile = "gfx/interface/ideas/JER/JER_hotline.dds" 
+	} 
+	spriteType = {
+		name = "GFX_idea_JER_always_Air"
+		texturefile = "gfx/interface/ideas/JER/JER_always_Air.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JER_normande"
+		texturefile = "gfx/interface/ideas/JER/JER_normande.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JER_our_natione_front"
+		texturefile = "gfx/interface/ideas/JER/JER_our_natione_front.dds" 
+	}
+	spriteType = {
+		name = "GFX_idea_JER_against_syndies" 
+		texturefile = "gfx/interface/ideas/JER/JER_against_syndies.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_british_staff"
+		texturefile = "gfx/interface/ideas/JER/JER_british_staff.dds"
+	} 
+	spriteType = { 
+		name = "GFX_idea_JER_trenche" 
+		texturefile = "gfx/interface/ideas/JER/JER_trenche.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_no_go_zone" 
+		texturefile = "gfx/interface/ideas/JER/JER_no_go_zone.dds"
+	}
+	spriteType = { 
+		name = "GFX_idea_JER_mirus" 
+		texturefile = "gfx/interface/ideas/JER/JER_mirus.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_no_quest" 
+		texturefile = "gfx/interface/ideas/JER/JER_no_quest.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JER_ancien" 
+		texturefile = "gfx/interface/ideas/JER/JER_ancien.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_WESTERKOMMANDO" 
+		texturefile = "gfx/interface/ideas/JER/JER_WESTERKOMMANDO.dds"
+	}
+	
+	
+	
+	
+	#MINISTERS
+	spriteType = {
+		name = "GFX_idea_JER_oscar_de_dirlevanger"
+		texturefile = "gfx/interface/ministers/JER_oscar_de_dirlevanger.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_Victor_Carey"
+		texturefile = "gfx/interface/ministers/JER_Victor_Carey.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_George_Child_Villiers"
+		texturefile = "gfx/interface/ministers/JER_George_Child_Villiers.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JER_Alexander_Moncrieff_Coutanche"
+		texturefile = "gfx/interface/ministers/JER_Alexander_Moncrieff_Coutanche.dds"
+	}
+
+
+
+
+
+
+
+
+   #DECISIONS
+   
+   
+   	spriteType = {
+		name = "GFX_decision_bakuretsu"
+		texturefile = "gfx/interface/decisions/decision_bakuretsu.dds"
+	}   	
+	spriteType = {
+		name = "GFX_decision_military_ammo_jer" 
+		texturefile = "gfx/interface/decisions/military_ammo_jer.png"
+	}	
+	spriteType = {
+		name = "GFX_decision_freikorps" 
+		texturefile = "gfx/interface/decisions/decision_freikorps.dds" 
+	}	
+	
+	
+	#AUTONOMY
+	spriteType = {
+		name = "GFX_kxj120_colonial_government_icon" 
+		texturefile = "gfx/interface/autonomy/kxj120_colonial_government.dds" 
+	}
+}

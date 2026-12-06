@@ -1,0 +1,1867 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_CHL_peoples_socialist_vanguard"
+		texturefile = "gfx/interface/goals/CHL_peoples_socialist_vanguard.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_radical_agrian_falange"
+		texturefile = "gfx/interface/goals/CHL_radical_agrian_falange.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_rise_partido_nacional"
+		texturefile = "gfx/interface/goals/CHL_rise_partido_nacional.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_visitor_from_other_side"
+		texturefile = "gfx/interface/goals/CHL_visitor_from_other_side.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_denounce_imperialism"
+		texturefile = "gfx/interface/goals/CHL_denounce_imperialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_from_farright_to_libtards"
+		texturefile = "gfx/interface/goals/CHL_from_farright_to_libtards.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_liberal_torch_in_hands_of_el_jefe"
+		texturefile = "gfx/interface/goals/CHL_liberal_torch_in_hands_of_el_jefe.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_mercy_of_our_caudilo"
+		texturefile = "gfx/interface/goals/CHL_mercy_of_our_caudilo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_from_falange_to_democracy"
+		texturefile = "gfx/interface/goals/CHL_from_falange_to_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_normal_day_in_san_diago"
+		texturefile = "gfx/interface/goals/CHL_normal_day_in_san_diago.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_soup_stations"
+		texturefile = "gfx/interface/goals/CHL_soup_stations.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_arrest_Benitez"
+		texturefile = "gfx/interface/goals/CHL_arrest_Benitez.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_restore_political_police"
+		texturefile = "gfx/interface/goals/CHL_restore_political_police.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_disband_department_of_defence"
+		texturefile = "gfx/interface/goals/CHL_disband_department_of_defence.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_crackdown_on_union"
+		texturefile = "gfx/interface/goals/CHL_crackdown_on_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_coceat_support"
+		texturefile = "gfx/interface/goals/CHL_coceat_support.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_50_act"
+		texturefile = "gfx/interface/goals/CHL_50_act.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_choose_davila"
+		texturefile = "gfx/interface/goals/CHL_choose_davila.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_establish_popular_front"
+		texturefile = "gfx/interface/goals/CHL_establish_popular_front.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_compromise_with_democrats"
+		texturefile = "gfx/interface/goals/CHL_compromise_with_democrats.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_expel_san_diago_garrison"
+		texturefile = "gfx/interface/goals/CHL_expel_san_diago_garrison.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_seek_internationale_support"
+		texturefile = "gfx/interface/goals/CHL_seek_internationale_support.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_land_reform_act"
+		texturefile = "gfx/interface/goals/CHL_land_reform_act.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_sway_unions"
+		texturefile = "gfx/interface/goals/CHL_sway_unions.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_ensure_army"
+		texturefile = "gfx/interface/goals/CHL_ensure_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_choose_grove"
+		texturefile = "gfx/interface/goals/CHL_choose_grove.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_the_day_of_judgement"
+		texturefile = "gfx/interface/goals/CHL_the_day_of_judgement.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_benovolent_dictatorship"
+		texturefile = "gfx/interface/goals/CHL_benovolent_dictatorship.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_revitalize_nationalism"
+		texturefile = "gfx/interface/goals/CHL_revitalize_nationalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_feed_people"
+		texturefile = "gfx/interface/goals/CHL_feed_people.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_promote_nationalists"
+		texturefile = "gfx/interface/goals/CHL_promote_nationalists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_cooperate_with_capital"
+		texturefile = "gfx/interface/goals/CHL_cooperate_with_capital.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_ministry_of_labor"
+		texturefile = "gfx/interface/goals/CHL_ministry_of_labor.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_destory_liberal_personalism"
+		texturefile = "gfx/interface/goals/CHL_destory_liberal_personalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_price_control_committe"
+		texturefile = "gfx/interface/goals/CHL_price_control_committe.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_crash_syndie"
+		texturefile = "gfx/interface/goals/CHL_crash_syndie.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_from_prison_to_senate"
+		texturefile = "gfx/interface/goals/CHL_from_prison_to_senate.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_human_face"
+		texturefile = "gfx/interface/goals/CHL_human_face.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_social_justice"
+		texturefile = "gfx/interface/goals/CHL_social_justice.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_promote_Benitez"
+		texturefile = "gfx/interface/goals/CHL_promote_Benitez.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_soldify_popular_front"
+		texturefile = "gfx/interface/goals/CHL_soldify_popular_front.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_begin_land_reform"
+		texturefile = "gfx/interface/goals/CHL_begin_land_reform.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_ensure_army_loyalty"
+		texturefile = "gfx/interface/goals/CHL_ensure_army_loyalty.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_promise_democracy"
+		texturefile = "gfx/interface/goals/CHL_promise_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_purge_nationalists"
+		texturefile = "gfx/interface/goals/CHL_purge_nationalists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_davila_victory"
+		texturefile = "gfx/interface/goals/CHL_davila_victory.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_grove_victory"
+		texturefile = "gfx/interface/goals/CHL_grove_victory.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_we_lose"
+		texturefile = "gfx/interface/goals/CHL_we_lose.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_we_won"
+		texturefile = "gfx/interface/goals/CHL_we_won.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_our_last_chance"
+		texturefile = "gfx/interface/goals/CHL_our_last_chance.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_scrap_supply"
+		texturefile = "gfx/interface/goals/CHL_scrap_supply.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_emergency_military_construction"
+		texturefile = "gfx/interface/goals/CHL_emergency_military_construction.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_civ_to_miv"
+		texturefile = "gfx/interface/goals/CHL_civ_to_miv.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_ally_paraguy"
+		texturefile = "gfx/interface/goals/CHL_ally_paraguy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_go_all_out"
+		texturefile = "gfx/interface/goals/CHL_go_all_out.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_aside_peru"
+		texturefile = "gfx/interface/goals/CHL_aside_peru.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_france_support"
+		texturefile = "gfx/interface/goals/CHL_france_support.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_arm_the_people"
+		texturefile = "gfx/interface/goals/CHL_arm_the_people.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_rally_millitia"
+		texturefile = "gfx/interface/goals/CHL_rally_millitia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_mass_moblization"
+		texturefile = "gfx/interface/goals/CHL_mass_moblization.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_south_cone_war"
+		texturefile = "gfx/interface/goals/CHL_south_cone_war.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Iron_Fist_and_Freedom"
+		texturefile = "gfx/interface/goals/CHL_Iron_Fist_and_Freedom.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Cultivate_and_Rest"
+		texturefile = "gfx/interface/goals/CHL_Cultivate_and_Rest.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Natural_Leader"
+		texturefile = "gfx/interface/goals/CHL_Natural_Leader.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_United_Anti_Socialist_Front"
+		texturefile = "gfx/interface/goals/CHL_United_Anti_Socialist_Front.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Integration_of_Right_Wing_Political_Parties"
+		texturefile = "gfx/interface/goals/CHL_Integration_of_Right_Wing_Political_Parties.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Christian_Social_Justice"
+		texturefile = "gfx/interface/goals/CHL_Christian_Social_Justice.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Yellow_Union_Employers_Friend"
+		texturefile = "gfx/interface/goals/CHL_Yellow_Union_Employers_Friend.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Functional_Democracy"
+		texturefile = "gfx/interface/goals/CHL_Functional_Democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Labor_Agricultural_Youth"
+		texturefile = "gfx/interface/goals/CHL_Labor_Agricultural_Youth.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Legacy_of_Housing_Front"
+		texturefile = "gfx/interface/goals/CHL_Legacy_of_Housing_Front.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Between_Progress_and_Conservatism"
+		texturefile = "gfx/interface/goals/CHL_Between_Progress_and_Conservatism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_New_Authoritarian_State"
+		texturefile = "gfx/interface/goals/CHL_New_Authoritarian_State.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Encouragement_of_Entrepreneurial_Spirit"
+		texturefile = "gfx/interface/goals/CHL_Encouragement_of_Entrepreneurial_Spirit.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Experience_of_Truck_Drivers_Union"
+		texturefile = "gfx/interface/goals/CHL_Experience_of_Truck_Drivers_Union.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Revelation_of_Free_Work_Groups"
+		texturefile = "gfx/interface/goals/CHL_Revelation_of_Free_Work_Groups.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Condemnation_of_Individual_Socialist_Degeneration"
+		texturefile = "gfx/interface/goals/CHL_Condemnation_of_Individual_Socialist_Degeneration.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Calpara_Spring"
+		texturefile = "gfx/interface/goals/CHL_Calpara_Spring.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Splitting_Socialist_Party"
+		texturefile = "gfx/interface/goals/CHL_Splitting_Socialist_Party.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Broad_Political_Party_Alliance"
+		texturefile = "gfx/interface/goals/CHL_Broad_Political_Party_Alliance.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Promotion_of_Economic_Liberalization"
+		texturefile = "gfx/interface/goals/CHL_Promotion_of_Economic_Liberalization.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Non_Red_Progress"
+		texturefile = "gfx/interface/goals/CHL_Non_Red_Progress.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_National_Revival_Party"
+		texturefile = "gfx/interface/goals/CHL_National_Revival_Party.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Liberal_Democratic_Center"
+		texturefile = "gfx/interface/goals/CHL_Liberal_Democratic_Center.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Agricultural_Workers_Party"
+		texturefile = "gfx/interface/goals/CHL_Agricultural_Workers_Party.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Feminism_New_Connotations"
+		texturefile = "gfx/interface/goals/CHL_Feminism_New_Connotations.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Privatized_Enterprises"
+		texturefile = "gfx/interface/goals/CHL_Privatized_Enterprises.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Guild_Substitution_for_Work_Groups"
+		texturefile = "gfx/interface/goals/CHL_Guild_Substitution_for_Work_Groups.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Agricultural_Protectionism"
+		texturefile = "gfx/interface/goals/CHL_Agricultural_Protectionism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Velvet_Glove"
+		texturefile = "gfx/interface/goals/CHL_Velvet_Glove.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Conservative_New_Era"
+		texturefile = "gfx/interface/goals/CHL_Conservative_New_Era.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Recabaren_and_the_Trade_Unions"
+		texturefile = "gfx/interface/goals/CHL_Recabaren_and_the_Trade_Unions.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Gallo_and_the_Hardliners"
+		texturefile = "gfx/interface/goals/CHL_Gallo_and_the_Hardliners.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_La_Barca_and_Internationalism"
+		texturefile = "gfx/interface/goals/CHL_La_Barca_and_Internationalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Covarrubias_and_the_Orthodox"
+		texturefile = "gfx/interface/goals/CHL_Covarrubias_and_the_Orthodox.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Neruda_and_Art_and_Literature"
+		texturefile = "gfx/interface/goals/CHL_Neruda_and_Art_and_Literature.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Roca_and_Surrealism"
+		texturefile = "gfx/interface/goals/CHL_Roca_and_Surrealism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Between_the_Syndicalists_and_the_Communists"
+		texturefile = "gfx/interface/goals/CHL_Between_the_Syndicalists_and_the_Communists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Embrace_the_Technocrats"
+		texturefile = "gfx/interface/goals/CHL_Embrace_the_Technocrats.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_When_Lenin_Met_Jesus"
+		texturefile = "gfx/interface/goals/CHL_When_Lenin_Met_Jesus.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Aid_our_brothers"
+		texturefile = "gfx/interface/goals/CHL_Aid_our_brothers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Attract_Nordic_racial_immigrants"
+		texturefile = "gfx/interface/goals/CHL_Attract_Nordic_racial_immigrants.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_AngloSaxon_wisdom"
+		texturefile = "gfx/interface/goals/CHL_AngloSaxon_wisdom.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Aryan_Knights"
+		texturefile = "gfx/interface/goals/CHL_Aryan_Knights.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Return_to_traditional_order"
+		texturefile = "gfx/interface/goals/CHL_Return_to_traditional_order.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Nordic_whites_are_supreme"
+		texturefile = "gfx/interface/goals/CHL_Nordic_whites_are_supreme.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Continental_nationalism"
+		texturefile = "gfx/interface/goals/CHL_Continental_nationalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Eliminate_pseudo_nationalists"
+		texturefile = "gfx/interface/goals/CHL_Eliminate_pseudo_nationalists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Destroy_the_Star_of_David"
+		texturefile = "gfx/interface/goals/CHL_Destroy_the_Star_of_David.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Individual_conservative_aristocratic_legionism"
+		texturefile = "gfx/interface/goals/CHL_Individual_conservative_aristocratic_legionism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Expand_the_Imperial_United_Alliance"
+		texturefile = "gfx/interface/goals/CHL_Expand_the_Imperial_United_Alliance.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Allies_of_constitutional_countries"
+		texturefile = "gfx/interface/goals/CHL_Allies_of_constitutional_countries.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_British_dominions"
+		texturefile = "gfx/interface/goals/CHL_British_dominions.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Take_back_the_country"
+		texturefile = "gfx/interface/goals/CHL_Take_back_the_country.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Glory_is_loyalty"
+		texturefile = "gfx/interface/goals/CHL_Glory_is_loyalty.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Tame_the_Southern_Cone"
+		texturefile = "gfx/interface/goals/CHL_Tame_the_Southern_Cone.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Cultural_enlightenment"
+		texturefile = "gfx/interface/goals/CHL_Cultural_enlightenment.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Vanguard_of_antisyndicalism"
+		texturefile = "gfx/interface/goals/CHL_Vanguard_of_antisyndicalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Dignified_colonies"
+		texturefile = "gfx/interface/goals/CHL_Dignified_colonies.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Colonial_corporatism"
+		texturefile = "gfx/interface/goals/CHL_Colonial_corporatism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Racial_welfare"
+		texturefile = "gfx/interface/goals/CHL_Racial_welfare.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Ensure_church_loyalty"
+		texturefile = "gfx/interface/goals/CHL_Ensure_church_loyalty.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Never_repeat_the_same_mistake"
+		texturefile = "gfx/interface/goals/CHL_Never_repeat_the_same_mistake.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Integrate_local_ethnic_groups"
+		texturefile = "gfx/interface/goals/CHL_Integrate_local_ethnic_groups.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Silence_the_locals"
+		texturefile = "gfx/interface/goals/CHL_Silence_the_locals.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Issue_martial_law"
+		texturefile = "gfx/interface/goals/CHL_Issue_martial_law.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Introduce_suzerain_investment"
+		texturefile = "gfx/interface/goals/CHL_Introduce_suzerain_investment.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Consolidate_our_rule"
+		texturefile = "gfx/interface/goals/CHL_Consolidate_our_rule.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Submit_to_foreign_rule"
+		texturefile = "gfx/interface/goals/CHL_Submit_to_foreign_rule.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Soul_of_Germania"
+		texturefile = "gfx/interface/goals/CHL_Soul_of_Germania.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Castrate_the_degenerate"
+		texturefile = "gfx/interface/goals/CHL_Castrate_the_degenerate.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_South_American_Prussia"
+		texturefile = "gfx/interface/goals/CHL_South_American_Prussia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Pastoral_idyll"
+		texturefile = "gfx/interface/goals/CHL_Pastoral_idyll.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Chilean_General_Staff"
+		texturefile = "gfx/interface/goals/CHL_Chilean_General_Staff.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Labor_brings_freedom"
+		texturefile = "gfx/interface/goals/CHL_Labor_brings_freedom.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Revere_the_thoughts_of_Lebensphilosophie"
+		texturefile = "gfx/interface/goals/CHL_Revere_the_thoughts_of_Lebensphilosophie.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Establish_agricultural_college"
+		texturefile = "gfx/interface/goals/CHL_Establish_agricultural_college.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Rely_on_military_rule"
+		texturefile = "gfx/interface/goals/CHL_Rely_on_military_rule.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Austrian_rule"
+		texturefile = "gfx/interface/goals/CHL_Austrian_rule.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_German_colonies"
+		texturefile = "gfx/interface/goals/CHL_German_colonies.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_right_to_revo"
+		texturefile = "gfx/interface/goals/CHL_right_to_revo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_end_degenerate"
+		texturefile = "gfx/interface/goals/CHL_end_degenerate.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_legacy_of_quad"
+		texturefile = "gfx/interface/goals/CHL_legacy_of_quad.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_one_party_dictatorship"
+		texturefile = "gfx/interface/goals/CHL_one_party_dictatorship.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_iberian_american_fusion"
+		texturefile = "gfx/interface/goals/CHL_iberian_american_fusion.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_get_rid_of_intergalism"
+		texturefile = "gfx/interface/goals/CHL_get_rid_of_intergalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_social_catholic_union"
+		texturefile = "gfx/interface/goals/CHL_social_catholic_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_against_capital_decadence"
+		texturefile = "gfx/interface/goals/CHL_against_capital_decadence.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_intergrate_remains_of_soccon"
+		texturefile = "gfx/interface/goals/CHL_intergrate_remains_of_soccon.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_new_type_of_revolution"
+		texturefile = "gfx/interface/goals/CHL_new_type_of_revolution.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_voice_of_saint_thomas"
+		texturefile = "gfx/interface/goals/CHL_voice_of_saint_thomas.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_god_patria"
+		texturefile = "gfx/interface/goals/CHL_god_patria.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_implement_church_rule"
+		texturefile = "gfx/interface/goals/CHL_implement_church_rule.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_natsynd_mode"
+		texturefile = "gfx/interface/goals/CHL_natsynd_mode.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_liberate_union_from_reds"
+		texturefile = "gfx/interface/goals/CHL_liberate_union_from_reds.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_wrongs_of_liberal_democracy"
+		texturefile = "gfx/interface/goals/CHL_wrongs_of_liberal_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_invite_intelicuals"
+		texturefile = "gfx/interface/goals/CHL_invite_intelicuals.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_people_labor_movement"
+		texturefile = "gfx/interface/goals/CHL_people_labor_movement.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_return_to_tradition"
+		texturefile = "gfx/interface/goals/CHL_return_to_tradition.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_liberate_spain"
+		texturefile = "gfx/interface/goals/CHL_liberate_spain.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_into_hispansphere"
+		texturefile = "gfx/interface/goals/CHL_into_hispansphere.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_oppose_progressvism"
+		texturefile = "gfx/interface/goals/CHL_oppose_progressvism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_patria_libertad"
+		texturefile = "gfx/interface/goals/CHL_patria_libertad.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_reponsibility_of_army"
+		texturefile = "gfx/interface/goals/CHL_reponsibility_of_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_black_flag"
+		texturefile = "gfx/interface/goals/CHL_black_flag.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_unified_nationalists"
+		texturefile = "gfx/interface/goals/CHL_unified_nationalists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_demarxize_syndicalism"
+		texturefile = "gfx/interface/goals/CHL_demarxize_syndicalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_sorel_ledesma_redondo"
+		texturefile = "gfx/interface/goals/CHL_sorel_ledesma_redondo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_general_union_secretary"
+		texturefile = "gfx/interface/goals/CHL_general_union_secretary.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_influence_of_maritanism"
+		texturefile = "gfx/interface/goals/CHL_influence_of_maritanism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_national_falange_rise"
+		texturefile = "gfx/interface/goals/CHL_national_falange_rise.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_rise_of_carlism"
+		texturefile = "gfx/interface/goals/CHL_rise_of_carlism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_revolutionary_syndicalist_movement"
+		texturefile = "gfx/interface/goals/CHL_revolutionary_syndicalist_movement.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_spanish_influence"
+		texturefile = "gfx/interface/goals/CHL_spanish_influence.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Chilean_National_Revolution"
+		texturefile = "gfx/interface/goals/CHL_Chilean_National_Revolution.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Refuse_to_Fight_as_Neither_Horse_Nor_Worker"
+		texturefile = "gfx/interface/goals/CHL_Refuse_to_Fight_as_Neither_Horse_Nor_Worker.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Destroy_Monopoly_Capitalism"
+		texturefile = "gfx/interface/goals/CHL_Destroy_Monopoly_Capitalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Worship_of_Labor"
+		texturefile = "gfx/interface/goals/CHL_Worship_of_Labor.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Economic_Protectionism"
+		texturefile = "gfx/interface/goals/CHL_Economic_Protectionism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_For_the_motherland"
+		texturefile = "gfx/interface/goals/CHL_For_the_motherland.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Production_Promotion_empresa"
+		texturefile = "gfx/interface/goals/CHL_Production_Promotion_empresa.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Arm_the_Youth"
+		texturefile = "gfx/interface/goals/CHL_Arm_the_Youth.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Order_and_Discipline"
+		texturefile = "gfx/interface/goals/CHL_Order_and_Discipline.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Establish_Stormtroopers"
+		texturefile = "gfx/interface/goals/CHL_Establish_Stormtroopers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Uphold_national_populism"
+		texturefile = "gfx/interface/goals/CHL_Uphold_national_populism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Shift_towards_totalitarianism"
+		texturefile = "gfx/interface/goals/CHL_Shift_towards_totalitarianism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_National_Order_Front"
+		texturefile = "gfx/interface/goals/CHL_National_Order_Front.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_National_Action_Unbreakable"
+		texturefile = "gfx/interface/goals/CHL_National_Action_Unbreakable.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_National_Socialist_Movement"
+		texturefile = "gfx/interface/goals/CHL_National_Socialist_Movement.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Imprison_Davila"
+		texturefile = "gfx/interface/goals/CHL_Imprison_Davila.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Cocaite_Emergency_Conference"
+		texturefile = "gfx/interface/goals/CHL_Cocaite_Emergency_Conference.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Eliminate_socialism"
+		texturefile = "gfx/interface/goals/CHL_Eliminate_socialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_End_the_Kaliyuga"
+		texturefile = "gfx/interface/goals/CHL_End_the_Kaliyuga.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Rebuild_the_City_of_Caesar"
+		texturefile = "gfx/interface/goals/CHL_Rebuild_the_City_of_Caesar.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Search_for_Extraterrestrial_Ancestors"
+		texturefile = "gfx/interface/goals/CHL_Search_for_Extraterrestrial_Ancestors.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Castrate_Hybrids_and_Aryan_Eugenics"
+		texturefile = "gfx/interface/goals/CHL_Castrate_Hybrids_and_Aryan_Eugenics.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_New_Brahmin_Class"
+		texturefile = "gfx/interface/goals/CHL_New_Brahmin_Class.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Gothic_Spanish_Supremacism"
+		texturefile = "gfx/interface/goals/CHL_Gothic_Spanish_Supremacism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Practice_ritual_magic"
+		texturefile = "gfx/interface/goals/CHL_Practice_ritual_magic.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Embrace_racism"
+		texturefile = "gfx/interface/goals/CHL_Embrace_racism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Aristocratic_rule"
+		texturefile = "gfx/interface/goals/CHL_Aristocratic_rule.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Embrace_esotericism"
+		texturefile = "gfx/interface/goals/CHL_Embrace_esotericism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Santiago_s_Sacred_Land"
+		texturefile = "gfx/interface/goals/CHL_Santiago_s_Sacred_Land.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Reverse_Western_Decline"
+		texturefile = "gfx/interface/goals/CHL_Reverse_Western_Decline.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Conservative_Revolution"
+		texturefile = "gfx/interface/goals/CHL_Conservative_Revolution.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_South_American_Germany"
+		texturefile = "gfx/interface/goals/CHL_South_American_Germany.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Military_Rule"
+		texturefile = "gfx/interface/goals/CHL_Military_Rule.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Extreme_Nationalist_Propaganda"
+		texturefile = "gfx/interface/goals/CHL_Extreme_Nationalist_Propaganda.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Resolve_the_Eternal_Crisis"
+		texturefile = "gfx/interface/goals/CHL_Resolve_the_Eternal_Crisis.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Interventionist_Economy"
+		texturefile = "gfx/interface/goals/CHL_Interventionist_Economy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Attract_German_Immigrants"
+		texturefile = "gfx/interface/goals/CHL_Attract_German_Immigrants.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Prussian_Spirit"
+		texturefile = "gfx/interface/goals/CHL_Prussian_Spirit.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Technical_Committee"
+		texturefile = "gfx/interface/goals/CHL_Technical_Committee.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Eradicate_the_Jewish_Threat"
+		texturefile = "gfx/interface/goals/CHL_Eradicate_the_Jewish_Threat.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Support_eugenics"
+		texturefile = "gfx/interface/goals/CHL_Support_eugenics.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Chilean_Labor_Front"
+		texturefile = "gfx/interface/goals/CHL_Chilean_Labor_Front.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Centralized_State"
+		texturefile = "gfx/interface/goals/CHL_Centralized_State.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Invite_German_Military_Advisors"
+		texturefile = "gfx/interface/goals/CHL_Invite_German_Military_Advisors.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Strengthen_national_identity"
+		texturefile = "gfx/interface/goals/CHL_Strengthen_national_identity.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Keller_Seizes_Power"
+		texturefile = "gfx/interface/goals/CHL_Keller_Seizes_Power.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Valladarama_Continues_at_the_Helm"
+		texturefile = "gfx/interface/goals/CHL_Valladarama_Continues_at_the_Helm.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Finally_a_big_trade_union_is_built"
+		texturefile = "gfx/interface/goals/CHL_Finally_a_big_trade_union_is_built.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Commune_system"
+		texturefile = "gfx/interface/goals/CHL_Commune_system.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Radical_Youth_Congress"
+		texturefile = "gfx/interface/goals/CHL_Radical_Youth_Congress.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_The_legacy_of_the_Valparaiso_strike"
+		texturefile = "gfx/interface/goals/CHL_The_legacy_of_the_Valparaiso_strike.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Direct_trade_union_democracy"
+		texturefile = "gfx/interface/goals/CHL_Direct_trade_union_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Attack_the_church"
+		texturefile = "gfx/interface/goals/CHL_Attack_the_church.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Nietzsche_D_Annunzio_Dleon"
+		texturefile = "gfx/interface/goals/CHL_Nietzsche_D_Annunzio_Dleon.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Industrial_unionism"
+		texturefile = "gfx/interface/goals/CHL_Industrial_unionism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Lyrical_rebellion"
+		texturefile = "gfx/interface/goals/CHL_Lyrical_rebellion.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Help_our_American_brothers"
+		texturefile = "gfx/interface/goals/CHL_Help_our_American_brothers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_The_triumph_of_democratic_socialism"
+		texturefile = "gfx/interface/goals/CHL_The_triumph_of_democratic_socialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Love_for_the_weak_and_justice"
+		texturefile = "gfx/interface/goals/CHL_Love_for_the_weak_and_justice.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_People_cannot_be_without_land"
+		texturefile = "gfx/interface/goals/CHL_People_cannot_be_without_land.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Land_cannot_be_without_people"
+		texturefile = "gfx/interface/goals/CHL_Land_cannot_be_without_people.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Implement_the_Lagarrigue_Plan"
+		texturefile = "gfx/interface/goals/CHL_Implement_the_Lagarrigue_Plan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Peoples_Militia"
+		texturefile = "gfx/interface/goals/CHL_Peoples_Militia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Remember_the_Treaty_of_Leticia"
+		texturefile = "gfx/interface/goals/CHL_Remember_the_Treaty_of_Leticia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_The_army_the_revolutions_guard"
+		texturefile = "gfx/interface/goals/CHL_The_army_the_revolutions_guard.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Learn_from_the_British_model"
+		texturefile = "gfx/interface/goals/CHL_Learn_from_the_British_model.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_propose_land_reform"
+		texturefile = "gfx/interface/goals/CHL_propose_land_reform.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Blessed_are_the_kind_hearted"
+		texturefile = "gfx/interface/goals/CHL_Blessed_are_the_kind_hearted.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Pacifist_appeal"
+		texturefile = "gfx/interface/goals/CHL_Pacifist_appeal.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Unite_workers"
+		texturefile = "gfx/interface/goals/CHL_Unite_workers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_De_politicization"
+		texturefile = "gfx/interface/goals/CHL_De_politicization.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Sickle_hammer_cross"
+		texturefile = "gfx/interface/goals/CHL_Sickle_hammer_cross.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Form_trade_union_militia"
+		texturefile = "gfx/interface/goals/CHL_Form_trade_union_militia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Worker_Jesus"
+		texturefile = "gfx/interface/goals/CHL_Worker_Jesus.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Preach_the_Gospel"
+		texturefile = "gfx/interface/goals/CHL_Preach_the_Gospel.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Defend_human_rights"
+		texturefile = "gfx/interface/goals/CHL_Defend_human_rights.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_The_social_responsibility_of_the_church"
+		texturefile = "gfx/interface/goals/CHL_The_social_responsibility_of_the_church.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_IWW_Chile_Branch"
+		texturefile = "gfx/interface/goals/CHL_IWW_Chile_Branch.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_The_New_Public_Movement_Shall_Not_Fall"
+		texturefile = "gfx/interface/goals/CHL_The_New_Public_Movement_Shall_Not_Fall.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Central_Union_of_Chilean_Workers"
+		texturefile = "gfx/interface/goals/CHL_Central_Union_of_Chilean_Workers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Hold_elections"
+		texturefile = "gfx/interface/goals/CHL_Hold_elections.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_The_legacy_of_the_machete_incident"
+		texturefile = "gfx/interface/goals/CHL_The_legacy_of_the_machete_incident.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Eliminate_the_democratic_faction"
+		texturefile = "gfx/interface/goals/CHL_Eliminate_the_democratic_faction.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Socialism_shall_never_fall"
+		texturefile = "gfx/interface/goals/CHL_Socialism_shall_never_fall.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_is_the_work_of_the_workers_themselves"
+		texturefile = "gfx/interface/goals/CHL_is_the_work_of_the_workers_themselves.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Peoples_Temple"
+		texturefile = "gfx/interface/goals/CHL_Peoples_Temple.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Labor_dignity"
+		texturefile = "gfx/interface/goals/CHL_Labor_dignity.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Enemy_of_the_capitalist_church"
+		texturefile = "gfx/interface/goals/CHL_Enemy_of_the_capitalist_church.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_The_liberation_of_workers"
+		texturefile = "gfx/interface/goals/CHL_The_liberation_of_workers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Controlled_capitalism"
+		texturefile = "gfx/interface/goals/CHL_Controlled_capitalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Local_trade_union_autonomy"
+		texturefile = "gfx/interface/goals/CHL_Local_trade_union_autonomy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Defend_trade_union_independence"
+		texturefile = "gfx/interface/goals/CHL_Defend_trade_union_independence.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Strengthen_the_power_of_the_congress"
+		texturefile = "gfx/interface/goals/CHL_Strengthen_the_power_of_the_congress.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Establish_a_federation_of_trade_unions"
+		texturefile = "gfx/interface/goals/CHL_Establish_a_federation_of_trade_unions.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Revolutionary_syndicalism"
+		texturefile = "gfx/interface/goals/CHL_Revolutionary_syndicalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Expand_trade_union_organizations"
+		texturefile = "gfx/interface/goals/CHL_Expand_trade_union_organizations.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Reformed_syndicalism"
+		texturefile = "gfx/interface/goals/CHL_Reformed_syndicalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Moderate_victory"
+		texturefile = "gfx/interface/goals/CHL_Moderate_victory.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Radical_at_the_helm"
+		texturefile = "gfx/interface/goals/CHL_Radical_at_the_helm.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Chile_Regional_Workers_Federation"
+		texturefile = "gfx/interface/goals/CHL_Chile_Regional_Workers_Federation.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Economic_miracle"
+		texturefile = "gfx/interface/goals/CHL_Economic_miracle.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Use_poetry_as_a_sword"
+		texturefile = "gfx/interface/goals/CHL_Use_poetry_as_a_sword.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Welcome_the_dawn"
+		texturefile = "gfx/interface/goals/CHL_Welcome_the_dawn.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Ensure_one_party_dominance"
+		texturefile = "gfx/interface/goals/CHL_Ensure_one_party_dominance.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Attract_investment"
+		texturefile = "gfx/interface/goals/CHL_Attract_investment.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Participatory_democracy"
+		texturefile = "gfx/interface/goals/CHL_Participatory_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Empower_indigenous_peoples"
+		texturefile = "gfx/interface/goals/CHL_Empower_indigenous_peoples.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Socialist_humanism"
+		texturefile = "gfx/interface/goals/CHL_Socialist_humanism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Socialist_Youth_League"
+		texturefile = "gfx/interface/goals/CHL_Socialist_Youth_League.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Infiltrate_trade_unions"
+		texturefile = "gfx/interface/goals/CHL_Infiltrate_trade_unions.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Invest_in_science_and_technology"
+		texturefile = "gfx/interface/goals/CHL_Invest_in_science_and_technology.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Relief_and_Reconstruction_Company"
+		texturefile = "gfx/interface/goals/CHL_Relief_and_Reconstruction_Company.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Solidarity_economy"
+		texturefile = "gfx/interface/goals/CHL_Solidarity_economy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Our_Latin_American_comrades"
+		texturefile = "gfx/interface/goals/CHL_Our_Latin_American_comrades.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Maintain_equality"
+		texturefile = "gfx/interface/goals/CHL_Maintain_equality.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Technocracy_attracts"
+		texturefile = "gfx/interface/goals/CHL_Technocracy_attracts.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Socialist_trade_union"
+		texturefile = "gfx/interface/goals/CHL_Socialist_trade_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_De_radicalization"
+		texturefile = "gfx/interface/goals/CHL_De_radicalization.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Production_Promotion"
+		texturefile = "gfx/interface/goals/CHL_Production_Promotion.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Industrialization_process"
+		texturefile = "gfx/interface/goals/CHL_Industrialization_process.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Universal_education"
+		texturefile = "gfx/interface/goals/CHL_Universal_education.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Peoples_welfare"
+		texturefile = "gfx/interface/goals/CHL_Peoples_welfare.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Industrial_nationalization"
+		texturefile = "gfx/interface/goals/CHL_Industrial_nationalization.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Continue_the_Popular_Front"
+		texturefile = "gfx/interface/goals/CHL_Continue_the_Popular_Front.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Schnake_comes_to_power"
+		texturefile = "gfx/interface/goals/CHL_Schnake_comes_to_power.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Alcayagas_election_victory"
+		texturefile = "gfx/interface/goals/CHL_Alcayagas_election_victory.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Allendes_victory"
+		texturefile = "gfx/interface/goals/CHL_Allendes_victory.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_Chilean_Socialist_Party"
+		texturefile = "gfx/interface/goals/CHL_Chilean_Socialist_Party.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_ally_liberals"
+		texturefile = "gfx/interface/goals/CHL_ally_liberals.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_legacy_of_poltares"
+		texturefile = "gfx/interface/goals/CHL_legacy_of_poltares.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_true_jacobins"
+		texturefile = "gfx/interface/goals/CHL_true_jacobins.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_intergrate_socialists"
+		texturefile = "gfx/interface/goals/CHL_intergrate_socialists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_traditionistas"
+		texturefile = "gfx/interface/goals/CHL_traditionistas.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_cristno_democratia"
+		texturefile = "gfx/interface/goals/CHL_cristno_democratia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_partido_conservative"
+		texturefile = "gfx/interface/goals/CHL_partido_conservative.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_president_videla"
+		texturefile = "gfx/interface/goals/CHL_president_videla.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_president_montero"
+		texturefile = "gfx/interface/goals/CHL_president_montero.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_president_cerda"
+		texturefile = "gfx/interface/goals/CHL_president_cerda.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_partido_radical"
+		texturefile = "gfx/interface/goals/CHL_partido_radical.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_we_need_ross"
+		texturefile = "gfx/interface/goals/CHL_we_need_ross.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_continue_alexandrism"
+		texturefile = "gfx/interface/goals/CHL_continue_alexandrism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_partido_liberal"
+		texturefile = "gfx/interface/goals/CHL_partido_liberal.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_peoples_caudilo"
+		texturefile = "gfx/interface/goals/CHL_peoples_caudilo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_ibanez_populism"
+		texturefile = "gfx/interface/goals/CHL_ibanez_populism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_authoritian_development_mode"
+		texturefile = "gfx/interface/goals/CHL_authoritian_development_mode.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_state_banks"
+		texturefile = "gfx/interface/goals/CHL_state_banks.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_massive_public_works"
+		texturefile = "gfx/interface/goals/CHL_massive_public_works.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_steadily_end_partisanship"
+		texturefile = "gfx/interface/goals/CHL_steadily_end_partisanship.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_klein_sax_representives"
+		texturefile = "gfx/interface/goals/CHL_klein_sax_representives.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_state_reconstruction"
+		texturefile = "gfx/interface/goals/CHL_state_reconstruction.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_reverse_socialist_reform"
+		texturefile = "gfx/interface/goals/CHL_reverse_socialist_reform.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_wisdom_of_peron"
+		texturefile = "gfx/interface/goals/CHL_wisdom_of_peron.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_ban_left_union"
+		texturefile = "gfx/interface/goals/CHL_ban_left_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_big_tent"
+		texturefile = "gfx/interface/goals/CHL_big_tent.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_libdem_failure"
+		texturefile = "gfx/interface/goals/CHL_libdem_failure.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_realize_estado_socialismo"
+		texturefile = "gfx/interface/goals/CHL_realize_estado_socialismo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_left_corporatist_state"
+		texturefile = "gfx/interface/goals/CHL_left_corporatist_state.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_recontribute_wealth_welfare"
+		texturefile = "gfx/interface/goals/CHL_recontribute_wealth_welfare.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_except_foreign_capital"
+		texturefile = "gfx/interface/goals/CHL_except_foreign_capital.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_halt_production_exceeds"
+		texturefile = "gfx/interface/goals/CHL_halt_production_exceeds.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_production_council"
+		texturefile = "gfx/interface/goals/CHL_production_council.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_complete_nationalize"
+		texturefile = "gfx/interface/goals/CHL_complete_nationalize.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_implement_davila_plan"
+		texturefile = "gfx/interface/goals/CHL_implement_davila_plan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_true_socialists_lol"
+		texturefile = "gfx/interface/goals/CHL_true_socialists_lol.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_nationalist_establishments"
+		texturefile = "gfx/interface/goals/CHL_nationalist_establishments.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_split_the_left"
+		texturefile = "gfx/interface/goals/CHL_split_the_left.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_bolivian_experence"
+		texturefile = "gfx/interface/goals/CHL_bolivian_experence.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_army_loyalty"
+		texturefile = "gfx/interface/goals/CHL_army_loyalty.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_return_of_ibanes_del_campo"
+		texturefile = "gfx/interface/goals/CHL_return_of_ibanes_del_campo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_davila_rule_continue"
+		texturefile = "gfx/interface/goals/CHL_davila_rule_continue.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_maintain_status_quo"
+		texturefile = "gfx/interface/goals/CHL_maintain_status_quo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_our_general_pinochet"
+		texturefile = "gfx/interface/goals/CHL_our_general_pinochet.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_poltares_nap"
+		texturefile = "gfx/interface/goals/CHL_poltares_nap.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_chile_miracle"
+		texturefile = "gfx/interface/goals/CHL_chile_miracle.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_mixed_economy"
+		texturefile = "gfx/interface/goals/CHL_mixed_economy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_arm_against_tryanny"
+		texturefile = "gfx/interface/goals/CHL_arm_against_tryanny.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_remember_our_failure"
+		texturefile = "gfx/interface/goals/CHL_remember_our_failure.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_victory_over_corruption"
+		texturefile = "gfx/interface/goals/CHL_victory_over_corruption.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_localize_syndicalism"
+		texturefile = "gfx/interface/goals/CHL_localize_syndicalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_seek_church_support"
+		texturefile = "gfx/interface/goals/CHL_seek_church_support.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_total_patriot_front"
+		texturefile = "gfx/interface/goals/CHL_total_patriot_front.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_experience_of_chicago_boys"
+		texturefile = "gfx/interface/goals/CHL_experience_of_chicago_boys.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_establish_dina"
+		texturefile = "gfx/interface/goals/CHL_establish_dina.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_continue_emergency_state"
+		texturefile = "gfx/interface/goals/CHL_continue_emergency_state.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_between_democracy_dictatorship"
+		texturefile = "gfx/interface/goals/CHL_between_democracy_dictatorship.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_martial_law"
+		texturefile = "gfx/interface/goals/CHL_martial_law.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_helicopter_rides_lol"
+		texturefile = "gfx/interface/goals/CHL_helicopter_rides_lol.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_army_purge"
+		texturefile = "gfx/interface/goals/CHL_army_purge.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_save_socrep_legacy"
+		texturefile = "gfx/interface/goals/CHL_save_socrep_legacy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_purge_farright"
+		texturefile = "gfx/interface/goals/CHL_purge_farright.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHL_pinochet_coups"
+		texturefile = "gfx/interface/goals/CHL_pinochet_coups.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_National_Ordnance_Factory"
+		texturefile = "gfx/interface/goals/SVK_National_Ordnance_Factory.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_President_Derer"
+		texturefile = "gfx/interface/goals/SVK_President_Derer.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Rational_society"
+		texturefile = "gfx/interface/goals/SVK_Rational_society.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Slovak_Cultural_Association"
+		texturefile = "gfx/interface/goals/SVK_Slovak_Cultural_Association.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Stay_away_from_internationalism"
+		texturefile = "gfx/interface/goals/SVK_Stay_away_from_internationalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Support_farmers"
+		texturefile = "gfx/interface/goals/SVK_Support_farmers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_President_Razus"
+		texturefile = "gfx/interface/goals/SVK_President_Razus.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_President_Srobar"
+		texturefile = "gfx/interface/goals/SVK_President_Srobar.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Sickle_and_Pitchfork"
+		texturefile = "gfx/interface/goals/SVK_Sickle_and_Pitchfork.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_military_expansion"
+		texturefile = "gfx/interface/goals/SVK_military_expansion.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_mobile_operations"
+		texturefile = "gfx/interface/goals/SVK_mobile_operations.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_air_force"
+		texturefile = "gfx/interface/goals/SVK_air_force.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Hegelian_tradition"
+		texturefile = "gfx/interface/goals/SVK_Hegelian_tradition.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Replace_the_entrepreneur"
+		texturefile = "gfx/interface/goals/SVK_Replace_the_entrepreneur.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_The_Gotha_Program"
+		texturefile = "gfx/interface/goals/SVK_The_Gotha_Program.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Farmers_and_workers"
+		texturefile = "gfx/interface/goals/SVK_Farmers_and_workers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_The_Peace_of_A_Generation"
+		texturefile = "gfx/interface/goals/SVK_The_Peace_of_A_Generation.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Realize_Czechoslovakism"
+		texturefile = "gfx/interface/goals/SVK_Realize_Czechoslovakism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Ivan_Derer"
+		texturefile = "gfx/interface/goals/SVK_Ivan_Derer.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Emanuel_Lehocky"
+		texturefile = "gfx/interface/goals/SVK_Emanuel_Lehocky.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Oppose_extreme_socialism"
+		texturefile = "gfx/interface/goals/SVK_Oppose_extreme_socialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_The_Pride_of_Marxism"
+		texturefile = "gfx/interface/goals/SVK_The_Pride_of_Marxism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Collective_patriotism"
+		texturefile = "gfx/interface/goals/SVK_Collective_patriotism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Fruits_of_victory"
+		texturefile = "gfx/interface/goals/SVK_Fruits_of_victory.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Real_social_democracy"
+		texturefile = "gfx/interface/goals/SVK_Real_social_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Democratic_Republic"
+		texturefile = "gfx/interface/goals/SVK_Democratic_Republic.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Ethnic_equality_rights"
+		texturefile = "gfx/interface/goals/SVK_Ethnic_equality_rights.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Administrative_institution_downsizing"
+		texturefile = "gfx/interface/goals/SVK_Administrative_institution_downsizing.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Danube_Federation"
+		texturefile = "gfx/interface/goals/SVK_Danube_Federation.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_The_Road_to_Independence"
+		texturefile = "gfx/interface/goals/SVK_The_Road_to_Independence.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Democratic_Antisemitism"
+		texturefile = "gfx/interface/goals/SVK_Democratic_Antisemitism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Tomas_Masaryk"
+		texturefile = "gfx/interface/goals/SVK_Tomas_Masaryk.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Milan_Hodza"
+		texturefile = "gfx/interface/goals/SVK_Milan_Hodza.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Vavro_Srobar"
+		texturefile = "gfx/interface/goals/SVK_Vavro_Srobar.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Protect_impoverished_farmers"
+		texturefile = "gfx/interface/goals/SVK_Protect_impoverished_farmers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Our_Lajos_Kossuth"
+		texturefile = "gfx/interface/goals/SVK_Our_Lajos_Kossuth.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Catch_the_mouse"
+		texturefile = "gfx/interface/goals/SVK_Catch_the_mouse.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Oppose_Magyar_hegemony"
+		texturefile = "gfx/interface/goals/SVK_Oppose_Magyar_hegemony.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Farmers_rights"
+		texturefile = "gfx/interface/goals/SVK_Farmers_rights.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Everything_for_the_farmers"
+		texturefile = "gfx/interface/goals/SVK_Everything_for_the_farmers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Side_by_side_with_God"
+		texturefile = "gfx/interface/goals/SVK_Side_by_side_with_God.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Slovak_nationality"
+		texturefile = "gfx/interface/goals/SVK_Slovak_nationality.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Slovak_autonomy"
+		texturefile = "gfx/interface/goals/SVK_Slovak_autonomy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Martin_Razus"
+		texturefile = "gfx/interface/goals/SVK_Martin_Razus.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Moderate_nationalism"
+		texturefile = "gfx/interface/goals/SVK_Moderate_nationalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Reverse_Magyarization"
+		texturefile = "gfx/interface/goals/SVK_Reverse_Magyarization.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_National_Committee"
+		texturefile = "gfx/interface/goals/SVK_National_Committee.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Cultural_protectionism"
+		texturefile = "gfx/interface/goals/SVK_Cultural_protectionism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_The_history_of_struggle"
+		texturefile = "gfx/interface/goals/SVK_The_history_of_struggle.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Resurgence_of_Traditional_Spirit"
+		texturefile = "gfx/interface/goals/SVK_Resurgence_of_Traditional_Spirit.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_State_controlled_union"
+		texturefile = "gfx/interface/goals/SVK_State_controlled_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Bind_workers"
+		texturefile = "gfx/interface/goals/SVK_Bind_workers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Establish_yellow_union"
+		texturefile = "gfx/interface/goals/SVK_Establish_yellow_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_For_the_future_of_Slovakia"
+		texturefile = "gfx/interface/goals/SVK_For_the_future_of_Slovakia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Taming_nationalism"
+		texturefile = "gfx/interface/goals/SVK_Taming_nationalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Catholic_values"
+		texturefile = "gfx/interface/goals/SVK_Catholic_values.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Stefan_Suroviak"
+		texturefile = "gfx/interface/goals/SVK_Stefan_Suroviak.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Andrej_Hlinka"
+		texturefile = "gfx/interface/goals/SVK_Andrej_Hlinka.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Loyal_to_Slovakia"
+		texturefile = "gfx/interface/goals/SVK_Loyal_to_Slovakia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Czechoslovak_National_Unity"
+		texturefile = "gfx/interface/goals/SVK_Czechoslovak_National_Unity.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Oppose_extreme_nationalism"
+		texturefile = "gfx/interface/goals/SVK_Oppose_extreme_nationalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Anti_modern_liberalism"
+		texturefile = "gfx/interface/goals/SVK_Anti_modern_liberalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Crackdown_on_socialists"
+		texturefile = "gfx/interface/goals/SVK_Crackdown_on_socialists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_According_to_Hlinkas_will"
+		texturefile = "gfx/interface/goals/SVK_According_to_Hlinkas_will.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Dedicated_to_Slovakia"
+		texturefile = "gfx/interface/goals/SVK_Dedicated_to_Slovakia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Encourage_nationalism"
+		texturefile = "gfx/interface/goals/SVK_Encourage_nationalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Slovak_of_Slovaks"
+		texturefile = "gfx/interface/goals/SVK_Slovak_of_Slovaks.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Christian_social_justice"
+		texturefile = "gfx/interface/goals/SVK_Christian_social_justice.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Crack_down_on_the_opposition"
+		texturefile = "gfx/interface/goals/SVK_Crack_down_on_the_opposition.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Eradicate_famine_completely"
+		texturefile = "gfx/interface/goals/SVK_Eradicate_famine_completely.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Alexander_Mach"
+		texturefile = "gfx/interface/goals/SVK_Alexander_Mach.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Jozef_Tiso"
+		texturefile = "gfx/interface/goals/SVK_Jozef_Tiso.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Defend_independence"
+		texturefile = "gfx/interface/goals/SVK_Defend_independence.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Establish_dictatorial_position"
+		texturefile = "gfx/interface/goals/SVK_Establish_dictatorial_position.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Purge_of_Slovak_Jews"
+		texturefile = "gfx/interface/goals/SVK_Purge_of_Slovak_Jews.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Away_from_Bohemia"
+		texturefile = "gfx/interface/goals/SVK_Away_from_Bohemia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_End_parliamentary_democracy"
+		texturefile = "gfx/interface/goals/SVK_End_parliamentary_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Alternative_path"
+		texturefile = "gfx/interface/goals/SVK_Alternative_path.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Slovak_military_government"
+		texturefile = "gfx/interface/goals/SVK_Slovak_military_government.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Restrict_the_democrats"
+		texturefile = "gfx/interface/goals/SVK_Restrict_the_democrats.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Protect_the_motherland"
+		texturefile = "gfx/interface/goals/SVK_Protect_the_motherland.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Remove_obstacles"
+		texturefile = "gfx/interface/goals/SVK_Remove_obstacles.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Politicization_of_the_military"
+		texturefile = "gfx/interface/goals/SVK_Politicization_of_the_military.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Reward_collaborators"
+		texturefile = "gfx/interface/goals/SVK_Reward_collaborators.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Czechoslovak_Legion"
+		texturefile = "gfx/interface/goals/SVK_Czechoslovak_Legion.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Ukrainian_Insurgent_Army"
+		texturefile = "gfx/interface/goals/SVK_Ukrainian_Insurgent_Army.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Equal_Federation"
+		texturefile = "gfx/interface/goals/SVK_Equal_Federation.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_West_Slavic_youth"
+		texturefile = "gfx/interface/goals/SVK_West_Slavic_youth.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Home_of_Czechoslovakia"
+		texturefile = "gfx/interface/goals/SVK_Home_of_Czechoslovakia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Lend_the_helping_hand"
+		texturefile = "gfx/interface/goals/SVK_Lend_the_helping_hand.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Ukraine_Slovakia"
+		texturefile = "gfx/interface/goals/SVK_Ukraine_Slovakia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_The_Glory_of_Revenge"
+		texturefile = "gfx/interface/goals/SVK_The_Glory_of_Revenge.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Hardline_Communist"
+		texturefile = "gfx/interface/goals/SVK_Hardline_Communist.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Antonin_Janousek"
+		texturefile = "gfx/interface/goals/SVK_Antonin_Janousek.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Stefan_Bastovansky"
+		texturefile = "gfx/interface/goals/SVK_Stefan_Bastovansky.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Centrist_Communist"
+		texturefile = "gfx/interface/goals/SVK_Centrist_Communist.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Laco_Novomesky"
+		texturefile = "gfx/interface/goals/SVK_Laco_Novomesky.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Vasi_Biak"
+		texturefile = "gfx/interface/goals/SVK_Vasi_Biak.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Moderate_Communist"
+		texturefile = "gfx/interface/goals/SVK_Moderate_Communist.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Gustav_Husak"
+		texturefile = "gfx/interface/goals/SVK_Gustav_Husak.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_SVK_Alexander_Dubcek"
+		texturefile = "gfx/interface/goals/SVK_Alexander_Dubcek.dds"
+	}
+	
+}

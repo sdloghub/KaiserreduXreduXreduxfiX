@@ -1,0 +1,78 @@
+spriteTypes = {	
+	
+	spriteType = {
+		name = "GFX_trait_RR_OFFICER"
+		texturefile = "gfx/interface/traits/rr_officer.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_RR_OFFICER_LENSCH"
+		texturefile = "gfx/interface/traits/rr_officer_l.dds"
+	}
+
+	spriteType = {
+		name = "GFX_trait_aimless_bolshevik"
+		texturefile = "gfx/interface/traits/aimless_bolshevik.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_trait_red_guard_leaders"
+		texturefile = "gfx/interface/traits/red_guard_leaders.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_trait_cosmopolitan_war_tourist"
+		texturefile = "gfx/interface/traits/aimless_bolshevik.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_trait_radsoc_rev_leaders"
+		texturefile = "gfx/interface/traits/radsoc_rev.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_trait_Nazbol_rev_leaders"
+		texturefile = "gfx/interface/traits/Nazbol_rev_leaders.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_germsoc_rev_leaders"
+		texturefile = "gfx/interface/traits/germsoc_rev_leaders.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_volkssturm_leader"
+		texturefile = "gfx/interface/traits/SA_sturmfuhrer.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_ns_eagle"
+		texturefile = "gfx/interface/decisions/ns_eagle2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_gru_new_order"
+		texturefile = "gfx/interface/decisions/gru_new_order.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_germanic_socialism_lensch_subtype"
+		texturefile = "gfx/interface/ideologies/subideologies/germanic_socialism_lensch_group.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_strasserism_subtype"
+		texturefile = "gfx/interface/ideologies/subideologies/strasserism_group.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_natpop_goebbels2_subtype"
+		texturefile = "gfx/interface/ideologies/subideologies/goebb_ideology_burg.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_natpop_goebbels3_subtype"
+		texturefile = "gfx/interface/ideologies/subideologies/goebbels_ideology_group3.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_national_socialism_spartanism_subtype"
+		texturefile = "gfx/interface/ideologies/subideologies/national_socialism_spartanism_subtype.dds"
+	}
+	spriteType = {
+		name = "GFX_ideology_despotism_vanguard_anarchism_subtype"
+		texturefile = "gfx/interface/ideologies/subideologies/despotism_vanguard_anarchism_subtype.dds"
+	}
+}

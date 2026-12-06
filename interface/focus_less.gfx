@@ -1,0 +1,484 @@
+spriteTypes = {	
+
+	SpriteType = {
+	name = "GFX_Focus_ssnp_1"
+	texturefile = "gfx/interface/focus/Focus_ssnp_1.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_ssnp_2"
+	texturefile = "gfx/interface/focus/Focus_ssnp_2.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_ssnp_3"
+	texturefile = "gfx/interface/focus/Focus_ssnp_3.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_ssnp_4"
+	texturefile = "gfx/interface/focus/Focus_ssnp_4.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_ssnp_5"
+	texturefile = "gfx/interface/focus/Focus_ssnp_5.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_ssnp_6"
+	texturefile = "gfx/interface/focus/Focus_ssnp_6.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_BOS_1"
+	texturefile = "gfx/interface/focus/Focus_BOS_1.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_BOS_2"
+	texturefile = "gfx/interface/focus/Focus_BOS_2.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_WGR_1"
+	texturefile = "gfx/interface/focus/WGR_1.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_WGR_2"
+	texturefile = "gfx/interface/focus/WGR_2.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_WGR_3"
+	texturefile = "gfx/interface/focus/WGR_3.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_WGR_4"
+	texturefile = "gfx/interface/focus/WGR_4.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_1"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_1.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_2"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_2.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_3"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_3.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_4"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_4.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_5"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_5.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_6"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_6.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_7"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_7.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_8"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_8.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_9"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_9.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_10"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_10.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_11"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_11.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_12"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_12.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_13"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_13.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_14"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_14.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_15"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_15.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_16"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_16.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_17"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_17.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_18"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_18.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_19"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_19.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_20"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_20.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_21"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_21.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_22"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_22.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_23"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_23.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_24"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_24.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_25"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_25.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_26"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_26.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_27"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_27.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_28"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_28.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_29"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_29.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_30"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_30.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_31"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_31.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_32"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_32.dds"			
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BOS_UST_33"
+	texturefile = "gfx/interface/focus/FOCUS_BOS_UST_33.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA1"
+	texturefile = "gfx/interface/focus/Focus_COMFRA1.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA2"
+	texturefile = "gfx/interface/focus/Focus_COMFRA2.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA3"
+	texturefile = "gfx/interface/focus/Focus_COMFRA3.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA4"
+	texturefile = "gfx/interface/focus/Focus_COMFRA4.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA5"
+	texturefile = "gfx/interface/focus/Focus_COMFRA5.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA6"
+	texturefile = "gfx/interface/focus/Focus_COMFRA6.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA7"
+	texturefile = "gfx/interface/focus/Focus_COMFRA7.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA8"
+	texturefile = "gfx/interface/focus/Focus_COMFRA8.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA9"
+	texturefile = "gfx/interface/focus/Focus_COMFRA9.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA10"
+	texturefile = "gfx/interface/focus/Focus_COMFRA10.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_COMFRA11"
+	texturefile = "gfx/interface/focus/Focus_COMFRA11.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH1"
+	texturefile = "gfx/interface/focus/Focus_SZH1.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH2"
+	texturefile = "gfx/interface/focus/Focus_SZH2.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH3"
+	texturefile = "gfx/interface/focus/Focus_SZH3.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH4"
+	texturefile = "gfx/interface/focus/Focus_SZH4.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH5"
+	texturefile = "gfx/interface/focus/Focus_SZH5.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH6"
+	texturefile = "gfx/interface/focus/Focus_SZH6.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH7"
+	texturefile = "gfx/interface/focus/Focus_SZH7.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH8"
+	texturefile = "gfx/interface/focus/Focus_SZH8.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH9"
+	texturefile = "gfx/interface/focus/Focus_SZH9.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH10"
+	texturefile = "gfx/interface/focus/Focus_SZH10.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH11"
+	texturefile = "gfx/interface/focus/Focus_SZH11.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH12"
+	texturefile = "gfx/interface/focus/Focus_SZH12.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH13"
+	texturefile = "gfx/interface/focus/Focus_SZH13.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SZH14"
+	texturefile = "gfx/interface/focus/Focus_SZH14.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SIL1"
+	texturefile = "gfx/interface/focus/Focus_SIL1.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SIL2"
+	texturefile = "gfx/interface/focus/Focus_SIL2.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_SIL3"
+	texturefile = "gfx/interface/focus/Focus_SIL3.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Fighting_in_Sarajevo"
+	texturefile = "gfx/interface/focus/CBOS_Fighting_in_Sarajevo.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Long_live_Pavelich"
+	texturefile = "gfx/interface/focus/CBOS_Long_live_Pavelich.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Long_live_Croatia"
+	texturefile = "gfx/interface/focus/CBOS_Long_live_Croatia.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Principles_of_antisemitism"
+	texturefile = "gfx/interface/focus/CBOS_Principles_of_antisemitism.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Black_Legion"
+	texturefile = "gfx/interface/focus/CBOS_Black_Legion.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Compulsory_Catholic_faith"
+	texturefile = "gfx/interface/focus/CBOS_Compulsory_Catholic_faith.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Organization_of_the_Territorial_Defense_Forces"
+	texturefile = "gfx/interface/focus/CBOS_Organization_of_the_Territorial_Defense_Forces.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Smash_the_parliament"
+	texturefile = "gfx/interface/focus/CBOS_Smash_the_parliament.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Set_off_a_nationalist_frenzy"
+	texturefile = "gfx/interface/focus/CBOS_Set_off_a_nationalist_frenzy.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Convening_of_an_extraordinary_general_meeting"
+	texturefile = "gfx/interface/focus/CBOS_Convening_of_an_extraordinary_general_meeting.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Bullets_are_loaded"
+	texturefile = "gfx/interface/focus/CBOS_Bullets_are_loaded.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Unified_trade_unions"
+	texturefile = "gfx/interface/focus/CBOS_Unified_trade_unions.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Beware_of_traitor_threats"
+	texturefile = "gfx/interface/focus/CBOS_Beware_of_traitor_threats.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_brothers"
+	texturefile = "gfx/interface/focus/CBOS_brothers.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Fight_for_Croatia"
+	texturefile = "gfx/interface/focus/CBOS_Fight_for_Croatia.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_The_teachings_of_the_Iron_Guard"
+	texturefile = "gfx/interface/focus/CBOS_The_teachings_of_the_Iron_Guard.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Purify_the_Territorial_Defense_Forces"
+	texturefile = "gfx/interface/focus/CBOS_Purify_the_Territorial_Defense_Forces.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Rallied"
+	texturefile = "gfx/interface/focus/CBOS_Rallied.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Standing"
+	texturefile = "gfx/interface/focus/CBOS_Standing.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_The_Great_Mobilization"
+	texturefile = "gfx/interface/focus/CBOS_The_Great_Mobilization.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Purge_the_opposition"
+	texturefile = "gfx/interface/focus/CBOS_Purge_the_opposition.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Unite_the_Croats"
+	texturefile = "gfx/interface/focus/CBOS_Unite_the_Croats.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Gods_commandment"
+	texturefile = "gfx/interface/focus/CBOS_Gods_commandment.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Strengthen_the_authority_of_leaders"
+	texturefile = "gfx/interface/focus/CBOS_Strengthen_the_authority_of_leaders.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Patriotic_education"
+	texturefile = "gfx/interface/focus/CBOS_Patriotic_education.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Continued_terrorism"
+	texturefile = "gfx/interface/focus/CBOS_Continued_terrorism.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Enslavement_of_foreigners"
+	texturefile = "gfx/interface/focus/CBOS_Enslavement_of_foreigners.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Agitate_the_people"
+	texturefile = "gfx/interface/focus/CBOS_Agitate_the_people.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_All_for_Croatia"
+	texturefile = "gfx/interface/focus/CBOS_All_for_Croatia.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Marching_towards_Zagreb"
+	texturefile = "gfx/interface/focus/CBOS_Marching_towards_Zagreb.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Centralize_power"
+	texturefile = "gfx/interface/focus/CBOS_Centralize_power.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Clear_the_red_threat"
+	texturefile = "gfx/interface/focus/CBOS_Clear_the_red_threat.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Combat_team"
+	texturefile = "gfx/interface/focus/CBOS_Combat_team.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Croatia_reborn"
+	texturefile = "gfx/interface/focus/CBOS_Croatia_reborn.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Loyal_army"
+	texturefile = "gfx/interface/focus/CBOS_Loyal_army.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Mono_ethnic_state"
+	texturefile = "gfx/interface/focus/CBOS_Mono_ethnic_state.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Croatian_militarism"
+	texturefile = "gfx/interface/focus/CBOS_Croatian_militarism.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Economic_struggle"
+	texturefile = "gfx/interface/focus/CBOS_Economic_struggle.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Full_industrialization"
+	texturefile = "gfx/interface/focus/CBOS_Full_industrialization.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Liberate_the_Motherland"
+	texturefile = "gfx/interface/focus/CBOS_Liberate_the_Motherland.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_National_revival"
+	texturefile = "gfx/interface/focus/CBOS_National_revival.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Practice_corporatism"
+	texturefile = "gfx/interface/focus/CBOS_Practice_corporatism.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Rifles_with_bullets"
+	texturefile = "gfx/interface/focus/CBOS_Rifles_with_bullets.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Worshippers_of_Fumu_City"
+	texturefile = "gfx/interface/focus/CBOS_Worshippers_of_Fumu_City.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Behead_the_prisoners_of_Austria"
+	texturefile = "gfx/interface/focus/CBOS_Behead_the_prisoners_of_Austria.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Wehrmacht_coup"
+	texturefile = "gfx/interface/focus/CBOS_Wehrmacht_coup.dds"			
+	}
+	SpriteType = {
+	name = "CBOS_Hovering_over_Zagreb"
+	texturefile = "gfx/interface/focus/CBOS_Hovering_over_Zagreb.dds"			
+	}
+
+}

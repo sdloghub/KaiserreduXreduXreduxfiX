@@ -1,0 +1,495 @@
+capital = 279
+OOB = "CHL"
+set_naval_oob = "CHL_naval"
+set_cosmetic_tag = CHL_start_cosmetic
+set_technology = {
+	### Infantry ###
+	infantry_weapons = 1
+	basic_train = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_mountaineers = 1
+	gw_artillery = 1
+}
+country_event = { id = chile.69 days = 1 } #Intro event
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+		set_air_oob = "CHL_air_bba"
+		set_technology = {
+			aa_lmg = 1
+			early_bombs = 1
+			engines_1 = 1
+			iw_small_airframe = 1
+		}
+	else = {
+		set_air_oob = "CHL_air_legacy"
+		set_technology = {
+			early_fighter = 1
+		}
+	}
+}
+
+### Navy - MtG ###
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		panzerschiffe = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		early_ship_hull_heavy = 1
+		coastal_defense_ships = 1
+		pre_dreadnoughts = 1
+		
+		basic_naval_mines = 1
+
+		## Modules##
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_depth_charges = 1
+		basic_torpedo = 1
+		improved_ship_torpedo_launcher = 1
+		basic_cruiser_armor_scheme = 1
+
+		### Transport ###
+		mtg_transport = 1
+	}
+}
+
+### Navy - Non MtG ###
+if = {
+	limit = {
+		NOT = {
+			has_dlc = "Man the Guns"
+		}
+	}
+	set_technology = {
+		early_destroyer = 1
+		basic_destroyer = 1
+		early_light_cruiser = 1
+		basic_light_cruiser = 1
+		early_submarine = 1
+		basic_submarine = 1
+		early_heavy_cruiser = 1
+		basic_heavy_cruiser = 1
+		early_battleship = 1
+
+		### Transport ###
+		transport = 1
+	}
+}
+
+set_politics = {
+	ruling_party = radical_socialist
+	last_election = "1935.11.29"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	totalist = 10
+	radical_socialist = 20
+	syndicalist = 12
+	social_democrat = 8
+	social_liberal = 7
+	market_liberal = 7
+	social_conservative = 7
+	authoritarian_democrat = 10
+	paternal_autocrat = 10
+	national_populist = 9
+}
+
+ARG = { embargo_ROOT = yes }
+PRU = { embargo_ROOT = yes }
+
+set_autonomy = {
+	target = FOP
+	autonomy_state = kr_autonomous_puppet
+}
+
+set_convoys = 30
+set_research_slots = 3
+set_country_flag = soc_dems_are_socialists
+add_ideas = {
+	limited_conscription
+	CHL_home_of_south_american_syndicalism_false
+	CHL_dual_regime
+	CHL_reaction_return
+	CHL_economic_disaster
+	CHL_syndicalism_without_syndie
+	CHL_Clotario_Blest_Riffo_hog_syn
+	CHL_Luis_Arteaga_Garcia_for_syn
+	CHL_Augustin_Edwards_eco_syn
+	CHL_Carlos_Gregorio_Davila_Espinoza_sec_syn
+}
+add_pataut_to_coalition = yes
+add_socdem_to_coalition = yes
+
+create_country_leader = {
+	name = "弗朗西斯科·哈维尔·迪亚兹·巴尔德拉马"
+	picture = "gfx/leaders/CHL/Portrait_CHL_Fransico_Javier_Dias_Valderrama.png"
+	expire = "1.1.1"
+	ideology = hispanism_subtype
+}
+create_country_leader = {
+	name = "卡洛斯·达维拉"
+	picture = "gfx/leaders/CHL/Portrait_Chile_Carlos_Davila.dds"
+	expire = "1.1.1"
+	ideology = red_tinted_autocracy_subtype
+}
+#create_country_leader = {
+#	name = "巴托洛梅·吉列尔莫·布兰奇·埃斯佩霍"
+#	picture = "gfx/leaders/CHL/Portrait_Bartolome_Blanche.png"
+#	expire = "1.1.1"
+#	ideology = junta_subtype
+#}
+
+create_country_leader = {
+	name = "卡洛斯·伊瓦涅斯·德尔坎波"
+	picture = "gfx/leaders/CHL/Portrait_Chile_Carlos_Campo.png"
+	expire = "1.1.1"
+	ideology = authdem_caudillo_populism_subtype
+}
+
+create_country_leader = {
+	name = "爱德华多·克鲁兹-科克"
+	picture = "gfx/leaders/CHL/Portrait_CHL_Eduardo_Coke.png"
+	expire = "1.1.1"
+	ideology = christian_democracy_subtype
+}
+
+create_country_leader = {
+	name = "古斯塔沃·罗斯"
+	picture = "gfx/leaders/CHL/Portrait_Chile_Gustavo_Ross.png"
+	expire = "1.1.1"
+	ideology = marlib_classical_liberalism_subtype
+}
+
+create_country_leader = {
+	name = "阿图罗·亚历山德里"
+	picture = "gfx/leaders/CHL/Portrait_Chile_Arturo_Alessandri_Palma.png"
+	expire = "1.1.1"
+	ideology = soclib_authoritarian_liberalism_subtype
+}
+
+#create_country_leader = {
+#	name = "佩德罗·阿吉雷·塞尔达"
+#	picture = "gfx/leaders/CHL/Portrait_Chile_Pedro_Cerda.png"
+#	expire = "1.1.1"
+#	ideology = socdem_democratic_socialism_subtype
+#}
+
+#create_country_leader = {
+#	name = "萨尔瓦多·阿连德"
+#	picture = "gfx/leaders/CHL/Portrait_Chile_Salvador_Allende.png"
+#	expire = "1.1.1"
+#	ideology = moderate_socialist_subtype
+#}
+create_country_leader = {
+	name = "马马杜克·格罗韦"
+	desc = "POLITICS_MARMADUKE_GROVE_DESC"
+	picture = "gfx/leaders/CHL/Portrait_Chile_Marmaduke_Grove.dds"
+	expire = "1.1.1"
+	ideology = syndie_social_democrat_subtype
+}
+create_country_leader = {
+	name = "阿图罗·普加"
+	picture = "gfx/leaders/CHL/Portrait_Chile_Arturo_Puga.png"
+	expire = "1.1.1"
+	ideology = radsoc_clientelism_subtype
+}
+
+create_country_leader = {
+	name = "克洛塔里奥·里福"
+	picture = "gfx/leaders/CHL/Portrait_CHL_clotario_leopoldo_blest_riffo.dds"
+	expire = "1.1.1"
+	ideology = christian_syndicalism_subtype
+}
+
+create_country_leader = {
+	name = "加洛·冈萨雷斯·迪亚兹"
+	picture = "gfx/leaders/CHL/Portrait_CHL_Galo_Gonzalez_Diaz.dds"
+	expire = "1.1.1"
+	ideology = molotovism_subtype
+}
+
+### Field Marshals ###
+create_field_marshal = {
+	name = "阿图罗·普加 "
+	portrait_path = "gfx/leaders/CHL/Portrait_Chile_Arturo_Puga.png"
+	traits = {
+		politically_connected
+		war_hero
+		inspirational_leader
+	}
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 1
+}
+
+### Corps Commanders ###
+create_corps_commander = {
+	name = "巴托洛梅·布朗什 "
+	portrait_path = "gfx/leaders/CHL/Portrait_Bartolome_Blanche.png"
+	traits = {
+		career_officer
+		old_guard
+		hill_fighter
+	}
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 3
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "阿里奥斯托·埃雷拉 "
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Ariosto_Herrera_KX.png"
+	traits = {
+		career_officer
+		old_guard
+		harsh_leader
+		artillery_officer
+	}
+	skill = 2
+	attack_skill = 3
+	defense_skill = 1
+	planning_skill = 2
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "卡洛斯·富恩特斯·拉贝 "
+	portrait_path = "gfx/leaders/Generic/Portrait_South_America_Generic_land_new_2.png"
+	traits = {
+		career_officer
+		trait_cautious
+	}
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "拉斐尔·费尔南德斯·雷耶斯 "
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Rafael_Reyes_KX.png"
+	traits = {
+		war_hero
+		media_personality
+		artillery_officer
+		hill_fighter
+	}
+	skill = 2
+	attack_skill = 2
+	defense_skill = 1
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+
+create_corps_commander = {
+	name = "雷内·维达尔·梅里诺 "
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Vidal_Merino.dds"
+	traits = {
+		trait_mountaineer
+	}
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "胡安·巴勃罗·本尼特 "
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Bennett.png"
+	traits = {
+		harsh_leader
+		inflexible_strategist
+		trait_mountaineer
+	}
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 1
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "奥斯卡·伊泽蕾塔·莫利纳 "
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Molina.png"
+	traits = {
+		infantry_officer
+		career_officer
+		hill_fighter
+	}
+	skill = 2
+	attack_skill = 1
+	defense_skill = 2
+	planning_skill = 1
+	logistics_skill = 3
+}
+
+create_corps_commander = {
+	name = "阿图罗·埃斯皮诺萨 "
+	portrait_path = "gfx/leaders/Generic/Portrait_South_America_Generic_land_new_1.png"
+	traits = {
+		infantry_officer
+		trait_reckless
+		naval_invader
+	}
+	skill = 2
+	attack_skill = 3
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "奥斯卡·埃斯库德罗 "
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Oscar_Escudero_Otarola.png"
+	traits = {
+		harsh_leader
+		career_officer
+	}
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "阿尔弗雷多·波塔莱斯 "
+	portrait_path = "gfx/leaders/Generic/Portrait_Europe_Generic_land_new_1.png"
+	traits = {
+		career_officer
+		trait_cautious
+		ranger
+	}
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "吉列尔莫·巴里奥斯·蒂拉多 "
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Guillermo_Barrios_Tirado_KX.dds"
+	traits = {
+		trait_mountaineer
+		infantry_officer
+	}
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+### Admirals ###
+create_navy_leader = {
+	name = "胡里奥·阿拉德"
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Julio_Allard_Pinto_KX.png"
+	traits = { }
+	skill = 2
+	attack_skill = 1
+	defense_skill = 2
+	maneuvering_skill = 2
+	coordination_skill = 2
+}
+
+create_navy_leader = {
+	name = "Consiglio Rebora"
+	portrait_path = "gfx/leaders/Generic/Portrait_Europe_Generic_navy_new_2.png"
+	traits = { }
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	maneuvering_skill = 1
+	coordination_skill = 1
+}
+
+create_navy_leader = {
+	name = "卡洛斯·朱安·德拉莫特·杜·波尔泰尔"
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Portail.png"
+	traits = {
+		old_guard
+		spotter
+	}
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	maneuvering_skill = 1
+	coordination_skill = 1
+}
+
+create_navy_leader = {
+	name = "Luis Villarroel de la Rosa"
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Luis_Villarroel_de_la_Rosa.png"
+	traits = {
+	}
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	maneuvering_skill = 1
+	coordination_skill = 1
+}
+
+create_navy_leader = {
+	name = "Olegario Reyes Del Río"
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Olegario_Reyes_del_Rio.png"
+	traits = {
+	cruiser_captain
+	superior_tactician
+	}
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	maneuvering_skill = 4
+	coordination_skill = 1
+}
+
+create_navy_leader = {
+	name = "Francisco O'Ryan Orrego"
+	portrait_path = "gfx/leaders/Generic/Portrait_Europe_Generic_navy_new_1.png"
+	traits = {
+		old_guard
+		superior_tactician
+	}
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	maneuvering_skill = 3
+	coordination_skill = 3
+}
+
+create_navy_leader = {
+	name = "Meriño Bielich"
+	portrait_path = "gfx/leaders/CHL/Portrait_CHL_Vicente_Merino_Bielich.png"
+	traits = { }
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	maneuvering_skill = 2
+	coordination_skill = 2
+}
+if = {
+	limit = { has_dlc = "La Resistance" }
+	create_intelligence_agency = yes
+	
+}
+CHL_start_naval_variant = yes

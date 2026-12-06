@@ -1,0 +1,86 @@
+SpriteTypes = {	
+	spriteType = {
+		name = "GFX_idea_Hughes_Aircraft"
+		texturefile = "gfx/interface/ideas/cal/Hughes_Aircraft.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_disney_a_man_of_myth"
+		texturefile = "gfx/interface/ideas/cal/CAL_disney_a_man_of_myth.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_art_of_propaganda_idea"
+		texturefile = "gfx/interface/ideas/cal/CAL_farsighted_nation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_farsighted_nation"
+		texturefile = "gfx/interface/ideas/cal/CAL_farsighted_nation.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_CAL_disney_security_force"
+		texturefile = "gfx/interface/ideas/cal/CAL_disney_security_force.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_CAL_The_aviation_industry"
+		texturefile = "gfx/interface/ideas/cal/CAL_The_aviation_industry.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_Council_of_Buisnessmen_idea"
+		texturefile = "gfx/interface/ideas/cal/CAL_Council_of_Buisnessmen_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_Mormon_mafia"
+		texturefile = "gfx/interface/ideas/cal/CAL_Mormon_mafia.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_Howard_Hughes_dream_country"
+		texturefile = "gfx/interface/ideas/cal/CAL_Howard_Hughes_dream_country.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_business_council_win"
+		texturefile = "gfx/interface/ideas/cal/CAL_business_council_win.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_live_in_disney"
+		texturefile = "gfx/interface/ideas/cal/CAL_live_in_disney.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_The_aftermath_of_the_coup1"
+		texturefile = "gfx/interface/ideas/cal/CAL_The_aftermath_of_the_coup1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_The_aftermath_of_the_coup2"
+		texturefile = "gfx/interface/ideas/cal/CAL_The_aftermath_of_the_coup2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_Embrace_modern_life_and_concepts"
+		texturefile = "gfx/interface/ideas/cal/CAL_Embrace_modern_life_and_concepts.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_NORTON_Cult_of_Personality"
+		texturefile = "gfx/interface/ideas/cal/CAL_NORTON_Cult_of_Personality.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_Anti_monarchy_voices"
+		texturefile = "gfx/interface/ideas/cal/CAL_Anti_monarchy_voices.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_The_golden_age_under_NORTON"
+		texturefile = "gfx/interface/ideas/cal/CAL_The_golden_age_under_NORTON.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_Urban_democracy"
+		texturefile = "gfx/interface/ideas/cal/CAL_Urban_democracy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_Surging_patriotism"
+		texturefile = "gfx/interface/ideas/cal/CAL_Surging_patriotism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_Japanese_architectural_style"
+		texturefile = "gfx/interface/ideas/cal/CAL_Japanese_architectural_style.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CAL_Economic_colonization"
+		texturefile = "gfx/interface/ideas/cal/CAL_Economic_colonization.dds"
+	}
+}

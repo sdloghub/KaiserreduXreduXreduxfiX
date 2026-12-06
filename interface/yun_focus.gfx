@@ -1,0 +1,127 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_goal_Byerley_Turk"
+		texturefile = "gfx/interface/goals/Byerley_Turk.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_Godolphin_Barb"
+		texturefile = "gfx/interface/goals/Godolphin_Barb.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_Darley_Arabian"
+		texturefile = "gfx/interface/goals/Darley_Arabian.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_Contact_Cairo"
+		texturefile = "gfx/interface/goals/Contact_Cairo.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_Contact_Kostantiniye"
+		texturefile = "gfx/interface/goals/Contact_Kostantiniye.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_Noel_Lytton"
+		texturefile = "gfx/interface/goals/Noel_Lytton.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_Peter_Malcolm_King"
+		texturefile = "gfx/interface/goals/Peter_Malcolm_King.dds"
+	}		
+	spriteType = {
+		name = "GFX_goal_Lady_Wentworth"
+		texturefile = "gfx/interface/goals/Lady_Wentworth.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BRY_Call_you_phanes"
+		texturefile = "gfx/interface/goals/BRY_Call_you_phanes.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BF_Rotha_Orman"
+		texturefile = "gfx/interface/goals/BF_Rotha_Orman.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BF_Fuckyou_Mosley"
+		texturefile = "gfx/interface/goals/BF_Fuckyou_Mosley.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BF_Mussolini_Mentor"
+		texturefile = "gfx/interface/goals/BF_Mussolini_Mentor.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_Eastern_Crabbet_Park_Stud"
+		texturefile = "gfx/interface/goals/BRY_Eastern_Crabbet_Park_Stud.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_Panathenaea"
+		texturefile = "gfx/interface/goals/BRY_Panathenaea.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_Lemontov_Pushkin"
+		texturefile = "gfx/interface/goals/BRY_Lemontov_Pushkin.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_Far_East"
+		texturefile = "gfx/interface/goals/BRY_Far_East.dds"
+	}		
+	spriteType = {
+		name = "GFX_goal_BRY_The_Americas"
+		texturefile = "gfx/interface/goals/BRY_The_Americas.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BRY_Orphicism"
+		texturefile = "gfx/interface/goals/BRY_Orphicism.dds"
+	}		
+	spriteType = {
+		name = "GFX_goal_BRY_family_of_poets"
+		texturefile = "gfx/interface/goals/BRY_family_of_poets.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BRY_International_Byron_Society"
+		texturefile = "gfx/interface/goals/BRY_International_Byron_Society.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_St_Simon_No_More"
+		texturefile = "gfx/interface/goals/BRY_St_Simon_No_More.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_Eclipse_Dream"
+		texturefile = "gfx/interface/goals/BRY_Eclipse_Dream.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_Cavalry_Zeal"
+		texturefile = "gfx/interface/goals/BRY_Cavalry_Zeal.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BRY_Horse_Racing_Lottery"
+		texturefile = "gfx/interface/goals/BRY_Horse_Racing_Lottery.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_Greek_Thoroughbred_Bunsiness"
+		texturefile = "gfx/interface/goals/BRY_Greek_Thoroughbred_Bunsiness.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BRY_The_First_Antihero"
+		texturefile = "gfx/interface/goals/BRY_The_First_Antihero.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_Byronism"
+		texturefile = "gfx/interface/goals/BRY_Byronism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BRY_International_Romanticism"
+		texturefile = "gfx/interface/goals/BRY_International_Romanticism.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_BRY_Organizing_Greek_Mythology"
+		texturefile = "gfx/interface/goals/BRY_Organizing_Greek_Mythology.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BRY_Organizing_Oriental_Tales"
+		texturefile = "gfx/interface/goals/BRY_Organizing_Oriental_Tales.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BRY_Against_Germanic_Myths"
+		texturefile = "gfx/interface/goals/BRY_Against_Germanic_Myths.dds"
+	}																							
+}

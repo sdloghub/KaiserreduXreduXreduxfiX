@@ -1,0 +1,245 @@
+capital = 553
+
+set_technology = {
+	### Infantry ###
+	infantry_weapons = 1
+	basic_train = 1
+}
+### Navy - MtG ###
+
+set_cosmetic_tag = LEB_Lebanon_Vilaye
+set_country_flag = LEB_vilayet
+set_stability = 0.31
+set_war_support = 0.23
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_technology = {
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		
+		basic_naval_mines = 1
+
+		## Modules##
+		basic_battery = 1
+		basic_light_battery = 1
+		smoke_generator = 1
+	}
+}
+
+set_country_flag = KXX_LEADER_GUI_VISIBLE
+
+### Navy - Non MtG ###
+
+if = {
+	limit = {
+		NOT = {
+			has_dlc = "Man the Guns"
+		}
+	}
+	set_technology = {
+		early_destroyer = 1
+		basic_destroyer = 1
+		early_light_cruiser = 1
+		basic_light_cruiser = 1
+	}
+}
+country_event = { id = LEB.2 days = 38 }
+
+set_research_slots = 2
+set_politics = {
+	ruling_party = authoritarian_democrat
+	last_election = "1888.6.15"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	totalist = 4
+	radical_socialist = 10
+	syndicalist = 3
+	social_democrat = 4
+	social_liberal = 4
+	market_liberal = 4
+	social_conservative = 13
+	authoritarian_democrat = 34
+	paternal_autocrat = 10
+	national_populist = 14
+}
+add_ideas = {
+	LEB_Bechara_El_Khoury_hog_sco
+	LEB_Emile_Edde_for_mli
+	LEB_Saeb_Salam_eco_sli
+	LEB_Pierre_Gemayel_sec_npo
+	
+	LEB_idea_a_land_hard_to_govern
+	LEB_religious_riots
+	LEB_gate_between_two_worlds
+}
+set_country_flag = Pierre_Gemayel_dead
+
+TUR = {
+	set_autonomy = {
+		target = LEB
+		autonomy_state = kr_ottoman_vilayet
+	}
+}
+
+### Party Leaders
+create_country_leader = {
+	name = "哈立德·巴克达"
+	picture = "gfx/leaders/SYR/Portrait_SYR_Khalid_Bakdash.png"
+	expire = "1.1.1"
+	desc = "POLITICS_KHALID_BAKDASH_DESC"
+	ideology = broad_communism_subtype
+}
+create_country_leader = {
+	name = "阿克拉姆·胡拉尼"
+	picture = "gfx/leaders/SYR/Portrait_SYR_Akram_Hourani.png"
+	desc = "POLITICS_FARAJALLAH_EL_HELOU_DESC"
+	expire = "1.1.1"
+	ideology = arab_socialism
+}
+
+create_country_leader = {
+	name = "哈立德·巴克达"
+	picture = "gfx/leaders/LEB/Portrait_SYR_Khalid_Bakdash.png"
+	desc = "POLITICS_KHALID_BAKDASH_DESC"
+	expire = "1.1.1"
+	ideology = radsoc_communism_subtype
+}
+
+create_country_leader = {
+	name = "卡米勒·夏蒙"
+	desc = "POLITICS_KAMAL_JUMBLATT_DESC"
+	picture = "gfx/leaders/Generic/Portrait_Arabia_Generic_new_2.png"
+	expire = "1.1.1"
+	ideology = socdem_democratic_socialism_subtype
+}
+
+create_country_leader = {
+	name = "赛义夫·萨拉姆"
+	picture = "gfx/leaders/LEB/Portrait_Saeb_Salam.png"
+	desc = "POLITICS_SAEB_SALAM_DESC"
+	expire = "1.1.1"
+	ideology = soclib_progressive_democracy_subtype
+}
+
+create_country_leader = {
+	name = "埃米尔·埃德"
+	picture = "gfx/leaders/LEB/Portrait_Emil_Edde.png"
+	desc = "POLITICS_EMIL_EDDE_DESC"
+	expire = "1.1.1"
+	ideology = marlib_national_liberalism_subtype
+}
+
+create_country_leader = {
+	name = "贝沙拉·扈利"
+	picture = "gfx/leaders/LEB/Portrait_Bechara_el_Khoury.png"
+	desc = "POLITICS_BECHARA_EL_KHOURY_DESC"
+	expire = "1.1.1"
+	ideology = moderate_authoritarianism_subtype
+}
+
+create_country_leader = {
+	name = "奥斯曼行政当局"
+	picture = "gfx/leaders/LEB/Ottoman_Administration.dds"
+	desc = ""
+	expire = "1.1.1"
+	ideology = kemalism_subtype
+}
+
+create_country_leader = {
+	name = "安东·萨阿德"
+	picture = "gfx/leaders/LEB/Portrait_SYR_Antoun_Sadeh.dds"
+	desc = "POLITICS_ANTOINE_PETER_ARIDA_DESC"
+	expire = "1.1.1"
+	ideology = antoun_saadeh_thought_subtype
+}
+
+create_country_leader = {
+	name = "皮埃尔·杰马耶勒"
+	picture = "gfx/leaders/LEB/Portrait_Pierre_Gemayel.dds"
+	expire = "1.1.1"
+	ideology = falangism
+}
+
+### Corps Commanders ###
+create_field_marshal = {
+	name = "福阿德·谢哈卜"
+	portrait_path = "gfx/leaders/LEB/Portrait_Fuad_Chehab.png"
+	traits = { }
+	id = 100201
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+
+create_corps_commander = {
+	name = "埃米尔·布斯塔尼"
+	portrait_path = "gfx/leaders/LEB/Portrait_Emile_Boustany.png"
+	traits = {
+		commando
+	}
+	id = 100202
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	planning_skill = 1
+	logistics_skill = 1
+}
+create_corps_commander = {
+	name = "萨米·希纳维"
+	portrait_path = "gfx/leaders/LEB/SYR_sami_al_hinawi.dds"
+	traits = {
+	}
+	id = 114518
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 1
+	logistics_skill = 1
+}
+create_corps_commander = {
+	name = "阿卜杜拉·赛义德"
+	portrait_path = "gfx/leaders/LEB/SYR_Abdullah_Saad.jpg"
+	traits = {
+	}
+	id = 114519
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 3
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "杰罗格·梅西赫"
+	portrait_path = "gfx/leaders/LEB/SYR_geroge_abd_messih.jpg"
+	traits = {
+	}
+	id = 114520
+	skill = 3
+	attack_skill = 3
+	defense_skill = 3
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+### Admirals ###
+create_navy_leader = {
+	name = "优素福·舍迈特"
+	portrait_path = "gfx/leaders/LEB/Portrait_Youssef_Chmeit.png"
+	traits = { }
+	id = 100203
+	skill = 1
+	attack_skill = 1
+	defense_skill = 1
+	maneuvering_skill = 1
+	coordination_skill = 1
+}

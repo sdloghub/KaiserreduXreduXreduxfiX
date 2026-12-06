@@ -1,0 +1,127 @@
+spriteTypes = {
+#Tanganiyka/Ostafrika
+	SpriteType = {
+		name = "GFX_employthewalimu"
+		texturefile = "gfx/interface/goals/employthewalimu.dds"
+	}
+	SpriteType = {
+		name = "GFX_askaridependence"
+		texturefile = "gfx/interface/goals/askaridependence.dds"
+	}
+	SpriteType = {
+		name = "GFX_antimalariacampaign"
+		texturefile = "gfx/interface/goals/antimalariacampaign.dds"
+	}
+	SpriteType = {
+		name = "GFX_crushtheraiders"
+		texturefile = "gfx/interface/goals/crushtheraiders.dds"
+	}
+	SpriteType = {
+		name = "GFX_incentivisedrelocation"
+		texturefile = "gfx/interface/goals/incentivisedrelocation.dds"
+	}
+	SpriteType = {
+		name = "GFX_thelionslegacy"
+		texturefile = "gfx/interface/goals/thelionslegacy.dds"
+	}
+	SpriteType = {
+		name = "GFX_thetechnologysolution"
+		texturefile = "gfx/interface/goals/thetechnologysolution.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_coopttheurbannatives"
+		texturefile = "gfx/interface/goals/coopttheurbannatives.dds"
+	}
+	SpriteType = {
+		name = "GFX_demandakidaconversions"
+		texturefile = "gfx/interface/goals/demandakidaconversions.dds"
+	}
+	SpriteType = {
+		name = "GFX_zuchtigungsrechtordnance"
+		texturefile = "gfx/interface/goals/zuchtigungsrechtordnance.dds"
+	}
+	SpriteType = {
+		name = "GFX_dealwiththecompany"
+		texturefile = "gfx/interface/goals/dealwiththecompany.dds"
+	}
+	SpriteType = {
+		name = "GFX_solvethepresswar"
+		texturefile = "gfx/interface/goals/solvethepresswar.dds"
+	}
+	SpriteType = {
+		name = "GFX_greeksboersandindians"
+		texturefile = "gfx/interface/goals/greeksboersandindians.dds"
+	}
+	SpriteType = {
+		name = "GFX_thestaathaltersvisit"
+		texturefile = "gfx/interface/goals/thestaathaltersvisit.dds"
+	}
+	SpriteType = {
+		name = "GFX_focusonthebloc"
+		texturefile = "gfx/interface/goals/focusonthebloc.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_reininthemissions"
+		texturefile = "gfx/interface/goals/reininthemissions.dds"
+	}
+	SpriteType = {
+		name = "GFX_supportthefaith"
+		texturefile = "gfx/interface/goals/supportthefaith.dds"
+	}
+	SpriteType = {
+		name = "GFX_thestatusofislam"
+		texturefile = "gfx/interface/goals/thestatusofislam.dds"
+	}
+	SpriteType = {
+		name = "GFX_expirationdoctrine"
+		texturefile = "gfx/interface/goals/expirationdoctrine.dds"
+	}
+	SpriteType = {
+		name = "GFX_whitevolunteerforce"
+		texturefile = "gfx/interface/goals/whitevolunteerforce.dds"
+	}
+	SpriteType = {
+		name = "GFX_solvethezanzibarproblem"
+		texturefile = "gfx/interface/goals/solvethezanzibarproblem.dds"
+	}
+	SpriteType = {
+		name = "GFX_integrationpolicy"
+		texturefile = "gfx/interface/goals/integrationpolicy.dds"
+	}
+	SpriteType = {
+		name = "GFX_inthesultansname"
+		texturefile = "gfx/interface/goals/inthesultansname.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_forceabdication"
+		texturefile = "gfx/interface/goals/forceabdication.dds"
+	}
+	SpriteType = {
+		name = "GFX_zanzibarcitydevelopmentscheme"
+		texturefile = "gfx/interface/goals/zanzibarcitydevelopmentscheme.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_europeanpolicy"
+		texturefile = "gfx/interface/goals/europeanpolicy.dds"
+	}
+	SpriteType = {
+		name = "GFX_restoreruleinzanzibar"
+		texturefile = "gfx/interface/goals/restoreruleinzanzibar.dds"
+	}
+	SpriteType = {
+		name = "GFX_declareostafrikamandate"
+		texturefile = "gfx/interface/goals/declareostafrikamandate.dds"
+	}
+	SpriteType = {
+		name = "GFX_armspurchases"
+		texturefile = "gfx/interface/goals/armspurchases.dds"
+	}
+	SpriteType = {
+		name = "GFX_expelpeople"
+		texturefile = "gfx/interface/goals/expelpeople.dds"
+	}	
+}

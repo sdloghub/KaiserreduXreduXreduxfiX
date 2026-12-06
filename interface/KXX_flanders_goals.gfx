@@ -1,0 +1,89 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_FLN_Thiriart_regime"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_thiriat.dds"
+	}	
+	SpriteType = {
+		name = "GFX_goal_FLN_end_flemish_council"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_end_flemish_council.dds"
+	} 
+	SpriteType = { 
+		name = "GFX_goal_FLN_neither_left_nor_right" 
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_not_left_nor_right.dds" 
+	}  
+	SpriteType = {   
+		name = "GFX_goal_FLN_purge_the_army"  
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_purge_army.dds"
+	} 
+	SpriteType = {    
+		name = "GFX_goal_FLN_Parti_Communautaire_National_Europeen" 
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_PCN.dds"
+	} 
+	SpriteType = {  
+		name = "GFX_goal_FLN_end_zionism"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_crush_zionism.dds"
+	} 
+	SpriteType = {  
+		name = "GFX_goal_FLN_anti_atlanticism" 
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_eurasianism_oppose_atlanticism.dds"
+	} 
+	SpriteType = {  
+		name = "GFX_goal_FLN_brigade_europeen"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_european_brigade.dds"
+	} 
+	SpriteType = {  
+		name = "GFX_goal_FLN_Jeune_Europe"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_JE.dds"
+	} 
+	SpriteType = {  
+		name = "GFX_goal_FLN_correct_democracy_error"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_correct_democracy_error.dds"
+	} 
+	SpriteType = {   
+		name = "GFX_goal_FLN_neojacobinism"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_neojacobin.dds"
+	}   
+	SpriteType = {  
+		name = "GFX_goal_FLN_denounce_kailegie"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_denounce_kailergie.dds"
+	} 
+	SpriteType = {  
+		name = "GFX_goal_FLN_national_liberation_and_self_determination"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_national_liberation.dds"
+	} 
+	SpriteType = {  
+		name = "GFX_goal_FLN_defend_civilization" 
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_defend_civilization.dds" 
+	} 
+	SpriteType = {   
+		name = "GFX_goal_FLN_political_soldier" 
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_political_soldier.dds"
+	}  
+	SpriteType = {   
+		name = "GFX_goal_FLN_from_dublin_to_vladivostok"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_dublin_to_voladivostok.dds"
+	} 
+	SpriteType = {   
+		name = "GFX_goal_FLN_liberation_of_europe"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_europa_liberated.dds"
+	}	
+	SpriteType = {  
+		name = "GFX_goal_FLN_europe_soviet_empire"
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_eurosoviet.dds" 
+	} 		
+	SpriteType = {  
+		name = "GFX_goal_FLN_europe_guided_africa" 
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_liberation_of_africa.dds"  
+	} 		
+	SpriteType = {  
+		name = "GFX_goal_FLN_asian_liberation" 
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_liberation_of_asia.dds"
+	} 		
+	SpriteType = {   
+		name = "GFX_goal_FLN_crusade_against_atlanticism"  
+		texturefile = "gfx/interface/goals/KXX_FLN/FLN_end_atlanticism.dds" 
+	} 	
+	
+
+}
+  

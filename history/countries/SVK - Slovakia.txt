@@ -1,0 +1,310 @@
+capital = 1123
+OOB = "empty"
+
+set_technology = {
+	### Infantry ###
+	infantry_weapons = 1
+	basic_train = 1
+}
+
+add_ideas = {
+	SVK_Ivan_Derer_hog_sde
+	SVK_Ivan_Markovic_for_sde
+	SVK_Emanuel_Lehocky_eco_sde
+	SVK_Paul_Wittich_sec_sde
+
+	SVK_anti_hungarian_sentiment
+	SVK_czechophile
+	SVK_divided_slovakia
+	SVK_economic_collapse
+	SVK_slovak_armed_forces
+	SVK_national_arsenal
+}
+
+set_country_flag = KX_no_naval_tech_decision_enable
+
+set_research_slots = 3
+set_politics = {
+	ruling_party = social_democrat
+	last_election = "1888.6.15"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+    totalist = 3
+    radical_socialist = 10
+    syndicalist = 15
+    social_democrat = 47
+    social_liberal = 11
+    market_liberal = 6
+    social_conservative = 5
+    authoritarian_democrat = 2
+    paternal_autocrat = 1
+    national_populist = 0
+}
+
+set_stability = 0.60
+
+create_country_leader = {
+	name = "斯特凡·巴什佐万斯基"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Stefan_Bastovansky.png"
+	expire = "1.1.1"
+	ideology = socialist_security_state_subtype 
+}
+
+create_country_leader = {
+	name = "古斯塔夫·胡萨克"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Gustav_Husak.png"
+	expire = "1.1.1"
+	ideology = democratic_syndicalism_subtype 
+}
+
+create_country_leader = {
+	name = "拉科·诺沃梅斯基"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Laco_Novomesky.dds"
+	expire = "1.1.1"
+	ideology = radsoc_communism_subtype 
+}
+
+create_country_leader = {
+	name = "伊万·德雷尔"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Ivan_Derer.png"
+	expire = "1.1.1"
+	ideology = social_populism_subtype
+}
+
+create_country_leader = {
+	name = "瓦夫罗·什罗巴尔"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Vavro_Srobar.dds"
+	expire = "1.1.1"
+	ideology = soclib_agrarianism_subtype 
+}
+
+create_country_leader = {
+	name = "米兰·霍扎"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Milan_Hodza.png"
+	expire = "1.1.1"
+	ideology = marlib_agrarianism_subtype 
+}
+
+create_country_leader = {
+	name = "马丁·拉祖斯"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Martin_Razus.dds"
+	expire = "1.1.1"
+	ideology = christian_democracy_subtype 
+}
+
+create_country_leader = {
+	name = "安德烈·赫林卡"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Andrej_Hlinka.png"
+	expire = "1.1.1"
+	ideology = slovak_populism_subtype  
+}
+
+create_country_leader = {
+	name = "鲁道夫·菲斯特"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Rudolf_Viest.dds"
+	expire = "1.1.1"
+	ideology = junta_subtype 
+}
+
+create_country_leader = {
+	name = "亚历山大·马赫"
+	desc = "POLITICS_ALEXANDER_MACH_DESC"
+	picture = "gfx/leaders/SVK/Portrait_SVK_Alexander_Mach.dds"
+	expire = "1.1.1"
+	ideology = natpop_slovak_populism_subtype 
+}
+
+### Field Marshals ###
+create_field_marshal = {
+	name = "鲁道夫·菲斯特 "
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Rudolf_Viest.png"
+	traits = {
+		infantry_officer
+		trait_mountaineer
+	}
+	skill = 4
+	attack_skill = 2
+	defense_skill = 3
+	planning_skill = 2
+	logistics_skill = 3
+}
+
+create_field_marshal = {
+	name = "沃伊泰克·图卡"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Vojtech_Tuka.dds"
+	traits = {
+		brilliant_strategist
+		war_hero
+		trait_mountaineer
+		inspirational_leader
+	}
+	skill = 4
+	attack_skill = 4
+	defense_skill = 4
+	planning_skill = 3
+	logistics_skill = 3
+}
+
+### Corps Commanders ###
+create_corps_commander = {
+	name = "扬·戈利安"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Jan_Golian.png"
+	traits = {
+		trickster
+		trait_mountaineer
+	}
+	skill = 3
+	attack_skill = 3
+	defense_skill = 3
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "亚历山大·马赫"
+	portrait_path = "gfx/leaders/SVK/Portrait_SVK_Alexander_Mach.dds"
+	traits = {
+		politically_connected 
+	}
+	skill = 1
+	attack_skill = 4
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 1
+}
+create_corps_commander = {
+	name = "亚历山大·昆德里克"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Alexander_Cunderlik.dds"
+	traits = {
+		artillery_officer
+		bearer_of_artillery
+	}
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "安东·普拉尼奇"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Anton_Pulanich.dds"
+	traits = {
+		thorough_planner
+		organisational_leader
+	}
+	skill = 3
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 3
+	logistics_skill = 1
+}
+create_corps_commander = {
+	name = "阿洛伊兹·巴莱"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Alojz_Ballay.dds"
+	traits = {
+		trait_mountaineer
+		thorough_planner
+	}
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 3
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "奥古斯丁·马拉尔"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Augustin_Malar.dds"
+	traits = {
+		offensive_doctrine
+		trickster
+	}
+	skill = 2
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+create_corps_commander = {
+	name = "费迪南德·查特洛什"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Ferdinand_Catlos.dds"
+	traits = {
+		trait_engineer
+		organisational_leader
+	}
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 3
+}
+create_corps_commander = {
+	name = "扬·伊姆罗"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Jan_Imro.dds"
+	traits = {
+		trait_mountaineer
+		organisational_leader
+	}
+	skill = 3
+	attack_skill = 3
+	defense_skill = 3
+	planning_skill = 4
+	logistics_skill = 4
+}
+
+create_corps_commander = {
+	name = "约瑟夫·图拉内茨"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Jozef_Turanec.dds"
+	traits = {
+		offensive_doctrine
+		winter_specialist
+	}
+	skill = 3
+	attack_skill = 4
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 3
+}
+create_corps_commander = {
+	name = "卢德维特·扬·斯坦纳"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Ludevit_Jan_Steiner.dds"
+	traits = {
+		organizer
+		trait_mountaineer
+	}
+	skill = 2
+	attack_skill = 3
+	defense_skill = 2
+	planning_skill = 2
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "斯特凡·尤雷奇"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Stefan_Jurech.dds"
+	traits = {
+		organizer
+		fortress_buster
+	}
+	skill = 1
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 1
+	logistics_skill = 2
+}
+
+create_corps_commander = {
+	name = "维利亚姆·卡纳克"
+	portrait_path = "gfx/leaders/SVK/general/Portrait_SVK_Viliam_Kanak.dds"
+	traits = {
+		organizer
+		thorough_planner
+	}
+	skill = 2
+	attack_skill = 2
+	defense_skill = 2
+	planning_skill = 3
+	logistics_skill = 3
+}

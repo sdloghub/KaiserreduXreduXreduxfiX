@@ -1,0 +1,336 @@
+spriteTypes = {	
+
+	SpriteType = {
+	name = "GFX_Focus_FEJONS1"
+	texturefile = "gfx/interface/focus/Focus_FEJONS1.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS2"
+	texturefile = "gfx/interface/focus/Focus_FEJONS2.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS3"
+	texturefile = "gfx/interface/focus/Focus_FEJONS3.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS4"
+	texturefile = "gfx/interface/focus/Focus_FEJONS4.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS5"
+	texturefile = "gfx/interface/focus/Focus_FEJONS5.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS6"
+	texturefile = "gfx/interface/focus/Focus_FEJONS6.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS7"
+	texturefile = "gfx/interface/focus/Focus_FEJONS7.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS8"
+	texturefile = "gfx/interface/focus/Focus_FEJONS8.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS9"
+	texturefile = "gfx/interface/focus/Focus_FEJONS9.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS10"
+	texturefile = "gfx/interface/focus/Focus_FEJONS10.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS11"
+	texturefile = "gfx/interface/focus/Focus_FEJONS11.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS12"
+	texturefile = "gfx/interface/focus/Focus_FEJONS12.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS13"
+	texturefile = "gfx/interface/focus/Focus_FEJONS13.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS14"
+	texturefile = "gfx/interface/focus/Focus_FEJONS14.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS15"
+	texturefile = "gfx/interface/focus/Focus_FEJONS15.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS16"
+	texturefile = "gfx/interface/focus/Focus_FEJONS16.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS17"
+	texturefile = "gfx/interface/focus/Focus_FEJONS17.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS18"
+	texturefile = "gfx/interface/focus/Focus_FEJONS18.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS19"
+	texturefile = "gfx/interface/focus/Focus_FEJONS19.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS20"
+	texturefile = "gfx/interface/focus/Focus_FEJONS20.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS21"
+	texturefile = "gfx/interface/focus/Focus_FEJONS21.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS22"
+	texturefile = "gfx/interface/focus/Focus_FEJONS22.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS23"
+	texturefile = "gfx/interface/focus/Focus_FEJONS23.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS24"
+	texturefile = "gfx/interface/focus/Focus_FEJONS24.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS25"
+	texturefile = "gfx/interface/focus/Focus_FEJONS25.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS26"
+	texturefile = "gfx/interface/focus/Focus_FEJONS26.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS27"
+	texturefile = "gfx/interface/focus/Focus_FEJONS27.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS28"
+	texturefile = "gfx/interface/focus/Focus_FEJONS28.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS29"
+	texturefile = "gfx/interface/focus/Focus_FEJONS29.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS30"
+	texturefile = "gfx/interface/focus/Focus_FEJONS30.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS31"
+	texturefile = "gfx/interface/focus/Focus_FEJONS31.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS32"
+	texturefile = "gfx/interface/focus/Focus_FEJONS32.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS33"
+	texturefile = "gfx/interface/focus/Focus_FEJONS33.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS34"
+	texturefile = "gfx/interface/focus/Focus_FEJONS34.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS35"
+	texturefile = "gfx/interface/focus/Focus_FEJONS35.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS36"
+	texturefile = "gfx/interface/focus/Focus_FEJONS36.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS37"
+	texturefile = "gfx/interface/focus/Focus_FEJONS37.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS38"
+	texturefile = "gfx/interface/focus/Focus_FEJONS38.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS39"
+	texturefile = "gfx/interface/focus/Focus_FEJONS39.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS40"
+	texturefile = "gfx/interface/focus/Focus_FEJONS40.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS41"
+	texturefile = "gfx/interface/focus/Focus_FEJONS41.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS42"
+	texturefile = "gfx/interface/focus/Focus_FEJONS42.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS43"
+	texturefile = "gfx/interface/focus/Focus_FEJONS43.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS44"
+	texturefile = "gfx/interface/focus/Focus_FEJONS44.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS45"
+	texturefile = "gfx/interface/focus/Focus_FEJONS45.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS47"
+	texturefile = "gfx/interface/focus/Focus_FEJONS47.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS48"
+	texturefile = "gfx/interface/focus/Focus_FEJONS48.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS49"
+	texturefile = "gfx/interface/focus/Focus_FEJONS49.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS50"
+	texturefile = "gfx/interface/focus/Focus_FEJONS50.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS51"
+	texturefile = "gfx/interface/focus/Focus_FEJONS51.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS52"
+	texturefile = "gfx/interface/focus/Focus_FEJONS52.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS53"
+	texturefile = "gfx/interface/focus/Focus_FEJONS53.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS55"
+	texturefile = "gfx/interface/focus/Focus_FEJONS55.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS56"
+	texturefile = "gfx/interface/focus/Focus_FEJONS56.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS57"
+	texturefile = "gfx/interface/focus/Focus_FEJONS57.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS60"
+	texturefile = "gfx/interface/focus/Focus_FEJONS60.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS61"
+	texturefile = "gfx/interface/focus/Focus_FEJONS61.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS62"
+	texturefile = "gfx/interface/focus/Focus_FEJONS62.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS64"
+	texturefile = "gfx/interface/focus/Focus_FEJONS64.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS66"
+	texturefile = "gfx/interface/focus/Focus_FEJONS66.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS67"
+	texturefile = "gfx/interface/focus/Focus_FEJONS67.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS68"
+	texturefile = "gfx/interface/focus/Focus_FEJONS68.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS71"
+	texturefile = "gfx/interface/focus/Focus_FEJONS71.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS72"
+	texturefile = "gfx/interface/focus/Focus_FEJONS72.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS73"
+	texturefile = "gfx/interface/focus/Focus_FEJONS73.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS74"
+	texturefile = "gfx/interface/focus/Focus_FEJONS74.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS75"
+	texturefile = "gfx/interface/focus/Focus_FEJONS75.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS76"
+	texturefile = "gfx/interface/focus/Focus_FEJONS76.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS77"
+	texturefile = "gfx/interface/focus/Focus_FEJONS77.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS78"
+	texturefile = "gfx/interface/focus/Focus_FEJONS78.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS79"
+	texturefile = "gfx/interface/focus/Focus_FEJONS79.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS80"
+	texturefile = "gfx/interface/focus/Focus_FEJONS80.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS81"
+	texturefile = "gfx/interface/focus/Focus_FEJONS81.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS82"
+	texturefile = "gfx/interface/focus/Focus_FEJONS82.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS83"
+	texturefile = "gfx/interface/focus/Focus_FEJONS83.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS84"
+	texturefile = "gfx/interface/focus/Focus_FEJONS84.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS85"
+	texturefile = "gfx/interface/focus/Focus_FEJONS85.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS86"
+	texturefile = "gfx/interface/focus/Focus_FEJONS86.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS87"
+	texturefile = "gfx/interface/focus/Focus_FEJONS87.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS88"
+	texturefile = "gfx/interface/focus/Focus_FEJONS88.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS89"
+	texturefile = "gfx/interface/focus/Focus_FEJONS89.dds"			
+	}
+	SpriteType = {
+	name = "GFX_goal_generic_road2"
+	texturefile = "gfx/interface/focus/r56_goal_generic_road2.png"			
+	}
+	SpriteType = {
+	name = "GFX_Focus_FEJONS90"
+	texturefile = "gfx/interface/focus/Focus_FEJONS90.dds"			
+	}
+
+}

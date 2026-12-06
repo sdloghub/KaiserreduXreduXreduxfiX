@@ -1,0 +1,309 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_idea_JAP_black_monday_dirigisme"
+		texturefile = "gfx/interface/ideas/JAP/JAP_black_monday_dirigisme.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_JAP_china_strategy"
+		texturefile = "gfx/interface/ideas/JAP/JAP_china_strategy.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_peasants_favoured"
+		texturefile = "gfx/interface/ideas/JAP/peasants_favoured.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_JAP_supremacy_of_will"
+		texturefile = "gfx/interface/ideas/JAP/JAP_supremacy_of_will.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_JAP_stronger_and_more_advanced"
+		texturefile = "gfx/interface/ideas/JAP/JAP_stronger_and_more_advanced.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_JAP_the_army_and_the_people"
+		texturefile = "gfx/interface/ideas/JAP/JAP_the_army_and_the_people.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_JAP_reserve_mobilizers"
+		texturefile = "gfx/interface/ideas/JAP/JAP_reserve_mobilizers.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_JAP_ethnic_unity"
+		texturefile = "gfx/interface/ideas/JAP/JAP_ethnic_unity.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_zaibatsu_nationalization"
+		texturefile = "gfx/interface/ideas/JAP/zaibatsu_nationalization.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_JAP_heinan_revised"
+		texturefile = "gfx/interface/ideas/JAP/JAP_heinan_revised.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_lotus_sutra"
+		texturefile = "gfx/interface/ideas/JAP/JAP_lotus_sutra.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_writer_legacy"
+		texturefile = "gfx/interface/ideas/JAP/writer_legacy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_new_nationalism"
+		texturefile = "gfx/interface/ideas/JAP/JAP_new_nationalism.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_new_esperanto"
+		texturefile = "gfx/interface/ideas/JAP/JAP_new_esperanto.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_power_secured_yakuza"
+		texturefile = "gfx/interface/ideas/JAP/JAP_power_secured_yakuza.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_fixers"
+		texturefile = "gfx/interface/ideas/JAP/JAP_fixers.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_new_era_yak"
+		texturefile = "gfx/interface/ideas/JAP/JAP_new_era_yak.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_ikki_kita_icon"
+		texturefile = "gfx/interface/ideas/JAP/ikki_kita_icon.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_social_folkdings"
+		texturefile = "gfx/interface/ideas/JAP/JAP_social_folkdings.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_student_unions"
+		texturefile = "gfx/interface/ideas/JAP/JAP_student_unions.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_cherry_trees"
+		texturefile = "gfx/interface/ideas/JAP/cherry_trees.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_bamboo_army"
+		texturefile = "gfx/interface/ideas/JAP/JAP_bamboo_army.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_pan_asian_guidelines_1"
+		texturefile = "gfx/interface/ideas/JAP/JAP_pan_asian_guidelines_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_tojo_icon"
+		texturefile = "gfx/interface/ideas/JAP/tojo_icon.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_nagata_shogunate"
+		texturefile = "gfx/interface/ideas/JAP/JAP_nagata_shogunate.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_koa_cannon"
+		texturefile = "gfx/interface/ideas/JAP/JAP_koa_cannon.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_ultra_militarism"
+		texturefile = "gfx/interface/ideas/JAP/JAP_ultra_militarism.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_maximist_japan"
+		texturefile = "gfx/interface/ideas/JAP/JAP_maximist_japan.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_kempeitai_reforms"
+		texturefile = "gfx/interface/ideas/JAP/JAP_kempeitai_reforms.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_new_age_japanese_socialism"
+		texturefile = "gfx/interface/ideas/JAP/JAP_new_age_japanese_socialism.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_new_army_jsp"
+		texturefile = "gfx/interface/ideas/JAP/JAP_new_army_jsp.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_party_split_jsp"
+		texturefile = "gfx/interface/ideas/JAP/JAP_party_split_jsp.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_no_new_army_jsp"
+		texturefile = "gfx/interface/ideas/JAP/JAP_no_new_army_jsp.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_control_the_unions"
+		texturefile = "gfx/interface/ideas/JAP/JAP_control_the_unions.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_strengthen_government"
+		texturefile = "gfx/interface/ideas/JAP/JAP_strengthen_government.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_national_unity_government"
+		texturefile = "gfx/interface/ideas/JAP/JAP_national_unity_government.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_national_unity_government_kazami"
+		texturefile = "gfx/interface/ideas/JAP/JAP_national_unity_government_kazami.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_satsuma_nakano_1"
+		texturefile = "gfx/interface/ideas/JAP/JAP_satsuma_nakano_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_nation_agriculture_reserve"
+		texturefile = "gfx/interface/ideas/JAP/JAP_nation_agriculture_reserve.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_generic_agrarian_reform"
+		texturefile = "gfx/interface/ideas/JAP/generic_agrarian_reform.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_inukai_icon"
+		texturefile = "gfx/interface/ideas/JAP/inukai_icon.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_party_seiyukai"
+		texturefile = "gfx/interface/ideas/JAP/JAP_party_seiyukai.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_dont_miss_bus"
+		texturefile = "gfx/interface/ideas/JAP/JAP_dont_miss_bus.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_i_am_tengu"
+		texturefile = "gfx/interface/ideas/JAP/JAP_i_am_tengu.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_no_longer_weak_premier"
+		texturefile = "gfx/interface/ideas/JAP/JAP_no_longer_weak_premier.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_hiranumasshogunate"
+		texturefile = "gfx/interface/ideas/JAP/JAP_hiranumasshogunate.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_moving_golden_gears"
+		texturefile = "gfx/interface/ideas/JAP/JAP_moving_golden_gears.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_daikokutent_blessings"
+		texturefile = "gfx/interface/ideas/JAP/JAP_daikokutent_blessings.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSR_dadaism"
+		texturefile = "gfx/interface/ideas/JAP/JSR_dadaism.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_global_revolution_jap"
+		texturefile = "gfx/interface/ideas/JAP/global_revolution_jap.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_asian_revolution_jap"
+		texturefile = "gfx/interface/ideas/JAP/asian_revolution_jap.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_fukumotonoics"
+		texturefile = "gfx/interface/ideas/JAP/fukumotonoics.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSR_honour_martyr"
+		texturefile = "gfx/interface/ideas/JAP/JSR_honour_martyr.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSR_yamakawaist_resistance"
+		texturefile = "gfx/interface/ideas/JAP/JSR_yamakawaist_resistance.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSR_nkvd_2"
+		texturefile = "gfx/interface/ideas/JAP/nkvd_2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSR_red_cherry_blossumss"
+		texturefile = "gfx/interface/ideas/JAP/JSR_red_cherry_blossumss.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSR_party_re_construction"
+		texturefile = "gfx/interface/ideas/JAP/JSR_party_re_construction.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSR_theory_emphasis"
+		texturefile = "gfx/interface/ideas/JAP/JSR_theory_emphasis.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSR_peasant_revolution"
+		texturefile = "gfx/interface/ideas/JAP/JSR_peasant_revolution.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JSR_cultural_revolution"
+		texturefile = "gfx/interface/ideas/JAP/JSR_cultural_revolution.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_red_army_resistance_1"
+		texturefile = "gfx/interface/ideas/JAP/JAP_red_army_resistance_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_iraa_split"
+		texturefile = "gfx/interface/ideas/JAP/JAP_iraa_split.dds"
+	}
+}

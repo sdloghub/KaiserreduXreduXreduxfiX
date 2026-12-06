@@ -1,0 +1,134 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_decision_iron_fist"
+		texturefile = "gfx/interface/decisions/iron_fist.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_Capitalist"
+		texturefile = "gfx/interface/decisions/Capitalist.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_police"
+		texturefile = "gfx/interface/decisions/police.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_Blueprints"
+		texturefile = "gfx/interface/decisions/Blueprints.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_Book"
+		texturefile = "gfx/interface/decisions/Book.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_cash"
+		texturefile = "gfx/interface/decisions/cash.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_Factory"
+		texturefile = "gfx/interface/decisions/Factory.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_Citizen"
+		texturefile = "gfx/interface/decisions/Citizen.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_wood"
+		texturefile = "gfx/interface/decisions/wood.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_rubber"
+		texturefile = "gfx/interface/decisions/rubber.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_Bulldozer"
+		texturefile = "gfx/interface/decisions/Bulldozer.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_farmer"
+		texturefile = "gfx/interface/decisions/farmer.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_king"
+		texturefile = "gfx/interface/decisions/king.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_boot"
+		texturefile = "gfx/interface/decisions/boot.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_brokencuffs"
+		texturefile = "gfx/interface/decisions/brokencuffs.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_crown"
+		texturefile = "gfx/interface/decisions/crown.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_docu"
+		texturefile = "gfx/interface/decisions/docu.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_bunker"
+		texturefile = "gfx/interface/decisions/bunker.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_bomb"
+		texturefile = "gfx/interface/decisions/bomb.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_fire"
+		texturefile = "gfx/interface/decisions/fire.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_bandit"
+		texturefile = "gfx/interface/decisions/bandit.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_political1"
+		texturefile = "gfx/interface/decisions/political1.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_government1"
+		texturefile = "gfx/interface/decisions/government1.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_propaganda1"
+		texturefile = "gfx/interface/decisions/propaganda1.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_smith"
+		texturefile = "gfx/interface/decisions/smith.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_pelley"
+		texturefile = "gfx/interface/decisions/pelley.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_npp"
+		texturefile = "gfx/interface/decisions/npp.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_afp"
+		texturefile = "gfx/interface/decisions/afp.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_cp"
+		texturefile = "gfx/interface/decisions/cp.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_dp"
+		texturefile = "gfx/interface/decisions/dp.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_CAL_Hughes"
+		texturefile = "gfx/interface/decisions/CAL_Hughes.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_USA_civil_war"
+		texturefile = "gfx/interface/decisions/USA_civil_war.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_people"
+		texturefile = "gfx/interface/decisions/people.dds"
+	}
+}

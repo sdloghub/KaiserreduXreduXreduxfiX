@@ -1,0 +1,161 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_button_94x31_spec"
+		texturefile = "gfx/interface/button_94x31.tga"
+	}
+	SpriteType = {
+		name = "GFX_bookmarks_cover_temp"
+		texturefile = "gfx/interface/gui/bookmarks_cover/country_selection_cover.dds"
+	}
+	SpriteType = {
+		name = "GFX_coming_soon_preview"
+		texturefile = "gfx/interface/gui/bookmarks_cover/coming_soon_preview.dds"
+		legacy_lazy_load = no
+	}
+
+	
+	
+
+
+	##city
+	SpriteType = {
+		name = "GFX_gui_chi_city_green"
+		texturefile = "gfx/interface/gui/china_city/chi_city_green.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_city_yellow"
+		texturefile = "gfx/interface/gui/china_city/chi_city_yellow.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_city_list"
+		texturefile = "gfx/interface/gui/china_city/chi_city_list.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_city_red"
+		texturefile = "gfx/interface/gui/china_city/chi_city_red.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_head_title"
+		texturefile = "gfx/interface/gui/china_city/chi_head_title.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_main_frame"
+		texturefile = "gfx/interface/gui/china_city/chi_main_frame.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_main_photo"
+		texturefile = "gfx/interface/gui/china_city/chi_main_photo.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_united_0"
+		texturefile = "gfx/interface/gui/china_city/chi_united_0.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_united_1"
+		texturefile = "gfx/interface/gui/china_city/chi_united_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_united_frame"
+		texturefile = "gfx/interface/gui/china_city/chi_united_frame.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_word_bg"
+		texturefile = "gfx/interface/gui/china_city/chi_word_bg.dds"
+	}
+
+
+	SpriteType = {
+		name = "GFX_gui_chi_city_line_green"
+		texturefile = "gfx/interface/gui/china_city/chi_city_line_green.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_city_line_red"
+		texturefile = "gfx/interface/gui/china_city/chi_city_line_red.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_city_line_empty"
+		texturefile = "gfx/interface/gui/china_city/chi_city_line_empty.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_city_line_yellow"
+		texturefile = "gfx/interface/gui/china_city/chi_city_line_yellow.dds"
+	}
+
+	progressbartype = {
+		name = "GFX_gui_chi_city_line_red_ProgressBar"
+		textureFile1 = "gfx/interface/gui/china_city/chi_city_line_red.dds"
+		textureFile2 = "gfx/interface/gui/china_city/chi_city_line_empty.dds"
+		size = { x = 7 y = 63 }
+		effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+	}
+    frameAnimatedSpriteType = {
+        name = "GFX_gui_chi_city_line_green_frame"
+		texturefile = "gfx/interface/gui/china_city/chi_city_line_green_frame.dds"
+		noOfFrames = 11
+		animation_rate_fps = 4
+		looping = no
+		play_on_show = yes
+    }
+
+	SpriteType = {
+		name = "GFX_gui_chi_main_photo_0"
+		texturefile = "gfx/interface/gui/china_city/chi_main_photo.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_main_photo_1"
+		texturefile = "gfx/interface/gui/china_city/chi_main_photo_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_main_photo_2"
+		texturefile = "gfx/interface/gui/china_city/chi_main_photo_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_main_photo_3"
+		texturefile = "gfx/interface/gui/china_city/chi_main_photo_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_chi_main_photo_4"
+		texturefile = "gfx/interface/gui/china_city/chi_main_photo_4.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_gui_PX_1"
+		texturefile = "gfx/interface/gui/china_city/PX_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_PX_2"
+		texturefile = "gfx/interface/gui/china_city/PX_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_PX_3"
+		texturefile = "gfx/interface/gui/china_city/PX_3.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_gui_QL_1"
+		texturefile = "gfx/interface/gui/china_city/QL_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_QL_2"
+		texturefile = "gfx/interface/gui/china_city/QL_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_QL_3"
+		texturefile = "gfx/interface/gui/china_city/QL_3.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_gui_XN_1"
+		texturefile = "gfx/interface/gui/china_city/XN_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_XN_2"
+		texturefile = "gfx/interface/gui/china_city/XN_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_gui_XN_3"
+		texturefile = "gfx/interface/gui/china_city/XN_3.dds"
+	}
+}
+

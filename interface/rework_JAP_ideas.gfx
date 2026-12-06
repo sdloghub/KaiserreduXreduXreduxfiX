@@ -1,0 +1,66 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_JAP_emperor_hirohito"
+		textureFile = "gfx/interface/ideas/JAP/idea_emperor_hirohito.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JAP_emperor_yasuhito"
+		textureFile = "gfx/interface/ideas/JAP/idea_emperor_yasuhito.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JAP_imperial_regency"
+		textureFile = "gfx/interface/ideas/JAP/Idea_JAP_imperial_regency.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JAP_naval_support"
+		textureFile = "gfx/interface/ideas/JAP/Idea_JAP_naval_support.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JAP_no_emperor"
+		textureFile = "gfx/interface/ideas/JAP/Idea_JAP_no_emperor.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JAP_no_navy"
+		textureFile = "gfx/interface/ideas/JAP/Idea_JAP_no_navy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_workers_unite"
+		textureFile = "gfx/interface/ideas/JAP/Idea_JAP_workers_unite.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JAP_imperial_support"
+		textureFile = "gfx/interface/ideas/JAP/Idea_JAP_imperial_support.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JAP_mitsubishi_support"
+		textureFile = "gfx/interface/ideas/JAP/idea_JAP_mitsubishi_support.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JAP_pan_asoianism_kita"
+		textureFile = "gfx/interface/ideas/JAP/idea_JAP_pan_asoianism_kita.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JAP_I_blacksmith"
+		textureFile = "gfx/interface/ideas/JAP/idea_JAP_I_blacksmith.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSI_new_village_movement"
+		textureFile = "gfx/interface/ideas/JSI/GFX_idea_JSI_new_village_movement.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JSI_republican_strife"
+		textureFile = "gfx/interface/ideas/JSI/GFX_idea_JSI_republican_strife.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_JSI_ijn_defecting"
+		textureFile = "gfx/interface/ideas/JSI/GFX_idea_JSI_ijn_defecting.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_JSI_isolated_by_water"
+		textureFile = "gfx/interface/ideas/JSI/GFX_idea_JSI_isolated_by_water.dds"
+	}
+}

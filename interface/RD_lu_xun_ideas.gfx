@@ -1,0 +1,256 @@
+spriteTypes = {
+	
+	####Natspirits####
+	
+	spriteType = {
+		name = "GFX_idea_LEC_union_support"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_union_support.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_LEC_red_militias"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_red_militias.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_LEC_localized_study_socialist"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_localized_study_socialist.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_LEC_red_economy"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_red_economy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_Planned_legation_economy"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_Planned_legation_economy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_Lu_Xun"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_Lu_Xun.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_Ah_Q"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_Ah_Q.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_reactionary_dead"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_reactionary_dead.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_revolutionary_education"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_revolutionary_education.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_kmt_attack"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_kmt_attack.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_land_reform_good"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_idea_LEC_land_reform_good.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_land_reform_bad"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_land_reform_bad.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_land_reform_industry"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_land_reform_industry.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_utopian_qiubai"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_utopian_qiubai.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_crit_confuci"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_crit_confuci.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_National_Healthcare_System"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_National_Healthcare_System.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_New_Socialist_Things"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_New_Socialist_Things.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_avant_guard"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_avant_guard.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_marxist_economy"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_marxist_economy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_justice_peasants"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_justice_peasants.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_glf_bad"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_glf_bad.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_glf_good"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_glf_good.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_freedom_from_slavery"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_freedom_from_slavery.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_salvation_daily"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_salvation_daily.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_nationalism_sexualism"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_nationalism_sexualism.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_new_chinese"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_new_chinese.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_red_guards"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_red_guards.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_revolutionary_plays"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_revolutionary_plays.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_no_drugs"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_no_drugs.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_women_revolution"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_women_revolution.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_LEC_peoples_revolution_zhang"
+		texturefile = "gfx/interface/ideas/LUXUN/GFX_ideas_LEC_peoples_revolution_zhang.dds"
+	}
+	
+	#####Event Pics####
+	
+	spriteType = {
+		name = "GFX_report_event_picture_ku_xun_league"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_picture_ku_xun_league.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_LEC_lu_xun_dead"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_LEC_lu_xun_dead.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_shanghai_commune_uprising"
+		texturefile = "gfx/event_pictures/East Asia/CNH/GFX_LEC_report_event_shanghai_commune_uprising.png"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_congress_shanghai_1"
+		texturefile = "gfx/event_pictures/LEC/GFX_LEC_report_event_congress_shanghai_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_congress_shanghai_2"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_picture_LEC_congress_shanghai_2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_congress_shanghai_3"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_picture_LEC_congress_shanghai_3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_chunqiao"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_picture_LEC_congress_shanghai_4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_congress_shanghai_4"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_picture_LEC_chunqiao.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_nieer"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_picture_LEC_nieer.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_land_reforms"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_picture_LEC_land_reforms.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_great_leap"
+		texturefile = "gfx/event_pictures/LEC/LEC_report_event_picture_LEC_GLF.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_report_event_LEC_cultural_rev_shanghai_1"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_picture_LEC_cultural_rev_shanghai_1.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_LEC_jiang_qing"
+		texturefile = "gfx/event_pictures/LEC/LEC_report_event_picture_LEC_jiang_qing.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_LEC_cultur_rev_shanghai_2"
+		texturefile = "gfx/event_pictures/LEC/LEC_report_event_picture_LEC_cultur_rev_shanghai_2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_LEC_cultur_rev_shanghai_3"
+		texturefile = "gfx/event_pictures/LEC/LEC_report_event_picture_LEC_cultur_rev_shanghai_3.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_LEC_cultur_rev_shanghai_4"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_LEC_cultur_rev_shanghai_4.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_LEC_cultur_rev_shanghai_5"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_LEC_cultur_rev_shanghai_5.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_LEC_cultur_rev_shanghai_6"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_LEC_cultur_rev_shanghai_6.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_LEC_cultur_rev_shanghai_7"
+		texturefile = "gfx/event_pictures/LEC/GFX_report_event_LEC_cultur_rev_shanghai_7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_shanghai_revolution_1"
+		texturefile = "gfx/event_pictures/News_Events/news_event_shanghai_revolution_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_shanghai_revolution_2"
+		texturefile = "gfx/event_pictures/News_Events/news_event_shanghai_revolution_2.dds"
+	}
+}

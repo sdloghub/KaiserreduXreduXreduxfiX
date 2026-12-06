@@ -1,0 +1,2219 @@
+spriteTypes = {
+	#Ideology Bling
+	#NatSoc
+	
+	#social_liberal
+	
+	spriteType = {
+		name = "GFX_ideology_soclib_lib_narodism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/lib_narodism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_soclib_lib_narodism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/lib_narodism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_social_liberal_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/social_liberal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_centrist_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/centrist.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_soclib_agrarianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/soclib_agrarianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_soclib_true_whigs_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/true_whigs.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_soclib_warlordism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/soclib_warlordism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_soclib_longism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/soclib_longism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_soclib_republican_panafricanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/soclib_republican_panafricanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_national_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/national_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_paneuropeanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/paneuropeanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kerenskyism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/kerenskyism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_national_liberalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/national_liberalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_marlib_radical_liberalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/marlib_radical_liberalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_socdem_jadidism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/socdem_jadidism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_soclib_tridemism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/soclib_tridemism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mccarthyism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/mccarthyism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_indigenous_communitarianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/indigenous_communitarianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_tribal_councilism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/tribal_councilism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_meritocratic_liberalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/meritocratic_liberalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_colonial_govt_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/colonial_govt.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_classical_liberalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/classical_liberalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kimbanguism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/kimbangu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_humanistic_capitalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/humanist_capital.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_dixiecrat_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/dixiecrat.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pan_somalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/pan_somalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_islamism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/islamism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_jacksonianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/jacksonianism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_jeffersonianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/jeffersonianism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kotahitanga_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/kotahitanga.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_progressive_democracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/progressive_democracy.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_sardism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/sardism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_christian_democracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/christian_democracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pharaonism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/pharaonism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_regionalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/regionalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_spiritualism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/spiritualism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_crime_syndicate_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/crime_syndicate.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_cossack_democracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/cossack_democracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_popular_patriotism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/popular_patriotism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_authoritarian_liberalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/authoritarian_liberalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_noirism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/noirisme.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_scandinavism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/scandinavism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mazzinianesimo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/mazzinianesimo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_liberal_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/libsoc.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_radical_progressivism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/radprogress.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_teetotalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/teetotalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_national_progressivism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/national_progressivism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_utopian_technocracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/utopian_technocracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_burkhanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/burkhanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_euro_panafricanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/euro_panafricanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_cultural_mannism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/cultural_mannism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_liberal_feminism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/liberal_feminism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_socialist_federalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/socialist_federalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_community_movement_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/community_movement.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_laurentism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/laurentism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_bernardismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/bernardismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mambu_theology_subtype_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/mambu_theology_subtype.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_organic_liberalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/social_liberal/organic_liberalism.dds"
+		legacy_lazy_load = no
+	}
+
+	#tot
+	spriteType = {
+		name = "GFX_ideology_afrofuturism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/afrofuturism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_anarcho_bolshevik_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/anarcho_bolshevik.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_anarcho_pastrolism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/anarcho_pastrolism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_authcom_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/authcom.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_autocratic_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/autocratic_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_bordiga_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/bordiga.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_british_maximalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/british_maximalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_broad_com_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/broad_com.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_burnham_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/burnham.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_caponism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/caponism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_comrade_coast_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/comrade_coast.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_corn_communism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/corn_communism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_fitzhugh_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/fitzhugh.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_foster_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/foster.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_georgia_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/georgia_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_hardline_bolshevik_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/hardline_bolshevik.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_hoxha_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/hoxha.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_juche_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/juche.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kadroism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/kadroism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_boulanger_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_boulanger.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_internationalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_internationalism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_italian_futurism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_italian_futurism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_lovecraft_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_lovecraft.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_panafricanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_panafricanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_roreich_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_roreich.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_townerism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_townerism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_lovestone_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/lovestone.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_machiavellian_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/machiavellian_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mariategui_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/mariategui.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_massimalismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/massimalismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_maximato_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/maximato.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mexicayotlism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/mexicayotlism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_militant_atheism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/militant_atheism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_molotov_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/molotov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_nat_jacobin_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/nat_jacobin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_natcom_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/natcom.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_natsynd_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/natsynd.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_negritude_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/negritude.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_neo_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/neo_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_obamaism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/obamaism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_popcom_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/popcom.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_red_jacobin_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/red_jacobin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_red_junta_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/red_junta.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_red_socred_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/red_socred.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_reform_charter_totalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/reform_charter_totalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_revolutionary_savinkovism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/revolutionary_savinkovism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_social_futurism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/social_futurism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_social_monarchy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/social_monarchy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_social_security_state_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/social_security_state.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_technocracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/technocracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_technocratic_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/technocratic_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ukapist_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/ukapist.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ultra_hoxha_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/ultra_hoxha.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_social_feminism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/social_feminism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_agrarian_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/agrarian_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_market_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/market_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_paneuropeanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_paneuropeanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_sorelian_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/sorelian.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_totalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/totalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_eurasia_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_eurasia.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_authentice_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/authentice.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_developing_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/developing_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_right_panafricanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/right_panafricanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_anarcho_communism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/anarcho_communism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_illegalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/illegalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_red_cossack_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/red_cossack.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_islamic_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/islamic_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_bahai_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/bahai.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_noirisme_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/noirisme.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_christcom_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/christcom.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_nkruma_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/nkruma.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kleptocrat_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/kleptocrat.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_bukharin_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/bukharin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_nationalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/left_nationalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_council_communism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/council_communism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_zinovievism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/zinovievism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_peasant_charterism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/peasant_charterism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_waisi_movement_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/waisi_movement.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_evidentist_technocracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/evidentist_technocracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_arab_ihya_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/arab_ihya.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_lindholmism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/lindholmism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_cargo_cult_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/cargo_cult.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_macianismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/macianismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_militant_feminism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/militant_feminism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_vorticism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/vorticism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ngara_modekngei_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/ngara_modekngei.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_maximist_ruralism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/maximist_ruralism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_haeusserbund_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/tot/haeusserbund.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_syn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/syn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_anarsyn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/anarsyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_fascism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/fascism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_afrosyn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/afrosyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_libsyn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/libsyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_centralsyn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/centralsyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_demsyn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/demsyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_agrarian_syn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/agrarian_syn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_de_leon_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/de_leon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_georgism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/left_georgism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ecosyn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/ecosyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_esperanto_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/esperanto.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_buddhisyn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/buddhisyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_left_intern_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/left_intern.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_cowboycom_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/cowboycom.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_christsyn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/christsyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_modern_nicaragua_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/modern_nicaragua.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_radprogress_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/radprogress.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_anarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/anarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_yellowsyn_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/yellowsyn.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_aboriginal_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/aboriginal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_guild_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/guild_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mutualism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/mutualism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_anarcha_feminism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/anarcha_feminism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_laskian_syndicalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/laskian_syndicalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_reformed_sorelianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/reformed_sorelianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_platformism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/platformism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_synthesis_anarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/synthesis_anarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mystical_anarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/syn/mystical_anarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ecosocialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/ecosocialism.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_eco_anarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/eco_anarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_radsoc_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/radsoc.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_alcoholism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/alcoholism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_christ_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/christ_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_monsoc_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/monsoc.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_moderate_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/moderate_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kimbangu_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/kimbangu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_austromarxism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/austromarxism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_moderate_obama_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/moderate_obama.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_zhidanov_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/zhidanov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_bellamy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/bellamy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_sandino_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/sandino.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_boer_nationalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/boer_nationalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_indigenous_communitarianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/indigenous_communitarianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_narodism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/narodism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_quaker_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/quaker.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_frontier_soc_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/frontier_soc.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_social_hive_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/social_hive.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_hoahao_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/hoahao.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_coconut_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/coconut.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_caodaism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/caodaism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_revi_marx_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/revi_marx.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_libsoc_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/libsoc.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_christ_anarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/christ_anarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_humanist_capital_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/humanist_capital.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_jermanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/jermanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_vardaman_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/vardaman.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_gandhi_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/gandhi.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_market_lenin_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/market_lenin.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_soltangaliev_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/soltangaliev.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_rev_bolivar_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/rev_bolivar.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_clientelism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/clientelism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_rev_ustase_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/rev_ustase.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_volks_commu_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/volks_commu.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_laborismo_esperantista_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/laborismo_esperantista.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_matswanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/matswanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_francoism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/francoism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_saavedrista_republicanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/saavedrista_republicanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_malthusianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/malthusianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ujamaa_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/ujamaa.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_freiwirtschaft_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/freiwirtschaft.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_rangga_theory_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/radsoc/rangga_theory.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_socdem_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/socdem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_syn_socdem_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/syn_socdem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mareshal_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/mareshal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_true_whigs_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/true_whigs.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_demsoc_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/demsoc.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_dem_hussite_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/dem_hussite.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_populist_dixie_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/populist_dixie.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_socdem_junta_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/socdem_junta.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_figuerismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/figuerismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pop_vlasov_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/pop_vlasov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_bonapartism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/bonapartism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_lib_sandino_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/lib_sandino.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_patern_soc_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/patern_soc.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_reform_belgicism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/reform_belgicism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mercenary_democracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/mercenary_democracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_lib_intern_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/lib_intern.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_progressive_conservative_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/progressive_conservative.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_concretismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/concretismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_auth_socdem_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/auth_socdem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_lensch_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/lensch.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_langism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/langism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_sino_federalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/sino_federalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_batllismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/batllismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_nordic_model_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/nordic_model.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_calderonismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/calderonismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_spiritual_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/spiritual_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_janismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/janismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_apartheid_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/apartheid_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_milazzismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/milazzismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_islamism2_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/socdem/islamism2.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kritarchy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/kritarchy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_jindyworobak_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/jindyworobak.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_managerial_technicracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/managerial_technicracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_marlib_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/marlib.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_free_market_capitalist_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/free_market_capitalist.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_libertarian_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/libertarian.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ancap_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/ancap.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_liberal_conservative_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/liberal_conservative.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pan_asianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/pan_asianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_hamiltonianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/hamiltonianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_police_state_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/police_state.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_minarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/minarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_right_georgism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/right_georgism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_objectivism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/objectivism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_toryism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/toryism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kemalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/kemalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_marlib_paneuropeanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/marlib_paneuropeanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_liberalism_spirit_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/liberalism_spirit.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_qualunquismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/qualunquismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_oligarchy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/oligarchy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_weberian_liberalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/weberian_liberalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_futuriblesisme_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/futuriblesisme.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_enlightened_conservatism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/enlightened_conservatism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_aulic_liberalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/aulic_liberalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_marlib_austropopulism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/marlib_austropopulism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_soccon_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/soccon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_moderate_authoritarianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/moderate_authoritarianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_conservative_populism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/conservative_populism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_national_conservative_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/national_conservative.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ukrainian_conservatism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/ukrainian_conservatism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_tribal_chiefdom_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/tribal_chiefdom.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_christian_technocracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/christian_technocracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_whiggism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/whiggism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_neo_feudalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/neo_feudalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_neo_confucianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/neo_confucianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_generic_national_democracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/generic_national_democracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_optimal_system_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/optimal_system.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_maurras_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/maurras.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_gaullism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/gaullism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_popularism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/popularism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pelleyism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/pelleyism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_occultism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/occultism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_theosophy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/theosophy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_qadim_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/qadim.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_costa_rican_nationalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/costa_rican_nationalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_prussian_constitutionalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/prussian_constitutionalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_humanisme_integral_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/humanisme_integral.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_synarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/synarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_herrerismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/herrerismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_conservative_feminism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/conservative_feminism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ulmanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/ulmanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_castilhismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/castilhismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_sidonismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/sidonismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_soccon_nupela_pasin_subtype_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/soccon_nupela_pasin_subtype.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_hilozoismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/soccon/hilozoismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_authdem_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/authdem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_autdem_christian_democracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/autdem_christian_democracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_junta_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/junta.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_cossack_dictatorship_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/cossack_dictatorship.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_eurasianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/eurasianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_polish_natdem_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/polish_natdem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_czech_natdem_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/czech_natdem.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_social_machine_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/social_machine.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_vlasov_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/vlasov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_washingtonism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/washingtonism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_caudillo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/caudillo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_revolution_nationale_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/revolution_nationale.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_bolivarianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/bolivarianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_austropopulism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/austropopulism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_socred_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/socred.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pirate_republic_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/pirate_republic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_diemism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/diemism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_roerich_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/roerich.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_social_nationalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/social_nationalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_security_state_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/security_state.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_corporatocracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/corporatocracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_rocquisme_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/rocquisme.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_hearstian_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/hearstian.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_savinkov_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/savinkov.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_cariato_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/cariato.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_poujade_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/poujade.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_vorbeck_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/vorbeck.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_peronism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/peronism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_marhaenism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/marhaenism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_christian_crusade_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/christian_crusade.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_estado_novo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/estado_novo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_antarctic_expedition_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/antarctic_expedition.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_gustavianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/gustavianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_yali_gurek_theology_subtype_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/yali_gurek_theology_subtype.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pataut_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/pataut.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mili_dictat_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/mili_dictat.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_absolute_monarchy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/absolute_monarchy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_red_tint_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/red_tint.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_crime_state_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/crime_state.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_hussite_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/hussite.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pataut_ukrainian_conservatism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/pataut_ukrainian_conservatism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_teuton_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/teuton.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_righttechnocrat_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/righttechnocrat.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_porfiriatoismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/porfiriatoismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_belgicism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/belgicism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_flemish_nationalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/flemish_nationalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_legionarism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/legionarism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_hispanism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/hispanism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_carlist_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/carlist.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_minarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/marlib/minarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_right_syndicalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/right_syndicalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_laurismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/laurismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_neoborbonismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/neoborbonismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_yugoslavism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/yugoslavism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_scientific_monarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/scientific_monarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_valkism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/valkism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_elective_monarchy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/elective_monarchy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pan_netherlandism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/pan_netherlandism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_spectral_state_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/spectral_state.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_terrismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/terrismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_nuevo_ideal_nacional_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/nuevo_ideal_nacional.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_duplessism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/duplessism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_vapsism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/vapsism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_universism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/universism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_getulismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/getulismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_socialismo_militar_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/socialismo_militar.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_trujillato_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/trujillato.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_imaginism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/pataut/imaginism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_natpop_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/natpop.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_integral_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/integral.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_foundamentalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/foundamentalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_theocracy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/theocracy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_militarism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/militarism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_solidarism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/solidarism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_scythianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/scythianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_lovecraft_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/lovecraft.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_natpop_true_whigs_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/natpop_true_whigs.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pioism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/pioism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_authentico_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/authentico.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_merc_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/merc.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kkk_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/kkk.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_goering_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/goering.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_townerism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/townerism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ariosophy_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/ariosophy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_right_paneuropianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/right_paneuropianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_national_radicalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/national_radicalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_mathengeism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/mathengeism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_national_restorationism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/national_restorationism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ukrainian_nationalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/ukrainian_nationalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_crnogoroslavlje_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/crnogoroslavlje.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_tseghakronism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/tseghakronism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_rexism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/rexism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_vasconcelosismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/vasconcelosismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_wandervogel_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/wandervogel.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_anarcho_totalitarianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/anarcho_totalitarianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_british_israelism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/british_israelism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_nordicism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/nordicism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_leopardism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/leopardism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_national_maximalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/national_maximalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_black_hebrew_israelism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/black_hebrew_israelism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_islamic_black_nationalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/islamic_black_nationalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_moorish_science_temple_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/moorish_science_temple.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_nation_of_islam_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/nation_of_islam.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_scientology_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/scientology.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_monopolized_anarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/monopolized_anarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pirate_republic_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/authdem/pirate_republic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ethereal_noirism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/ethereal_noirism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_sicilianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/sicilianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_italian_right_futurism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/italian_right_futurism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_italian_legionarism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/italian_legionarism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_dionysian_yoga_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/dionysian_yoga.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_god_knowers_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/god_knowers.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_neokonservatismus_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/neokonservatismus.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_panchayat_system_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/panchayat_system.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_neo_maurrassism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/neo_maurrassism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_lepenisme_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/lepenisme.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_nacionalismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/nacionalismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_taarausk_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/taarausk.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_neo_rexurdimento_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/neo_rexurdimento.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_phalangism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/phalangism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_cultured_magic_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/cultured_magic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_evolian_thought_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/evolian_thought.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_kryvianism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/kryvianism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_muertismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/muertismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_hindutva_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/hindutva.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_korpelaism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/korpelaism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_socialist_falange_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/socialist_falange.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_nacismo_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/nacismo.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_lapuanliike_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/lapuanliike.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_great_way_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/great_way.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_riksvitalism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/riksvitalism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_tagarab_theology_subtype_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/tagarab_theology_subtype.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_shintaisei_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/shintaisei.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_misteryism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/misteryism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_credo_legionario_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/credo_legionario.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_manhem_nordicism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/manhem_nordicism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_balli_kombetar_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/balli_kombetar.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_natpop_surrealism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/natpop_surrealism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ariokatholizismus_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/natpop/ariokatholizismus.dds"
+		legacy_lazy_load = no
+	}
+}

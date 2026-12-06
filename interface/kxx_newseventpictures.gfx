@@ -1,0 +1,107 @@
+spriteTypes = {
+
+	##########
+	# GREECE #
+	##########
+	
+	spriteType = {
+		name = "GFX_world_event_GRE_conservatives_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_conservatives_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_liberals_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_liberals_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_metaxas_crisis"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_metaxas_crisis.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_metaxas_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_metaxas_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_socialist_march"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_socialist_march.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_orphists_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_orphists_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_surrealists_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_surrealists_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_svolos_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_svolos_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_leninists_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_leninists_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_conservatives_final"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_conservatives_final.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_orphists_final"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_orphists_final.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_surrealists_final"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_surrealists_final.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_svolos_final"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_svolos_final.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_leninists_final"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_leninists_final.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_gre_turks_war"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_gre_turks_war.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_liberals_megali"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_liberals_megali.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_liberals_megali"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_liberals_megali.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_glre_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_glre_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_golden_dawn_right"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_golden_dawn_right.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_golden_dawn_left"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_golden_dawn_left.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_radsoc_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_radsoc_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_good_ending"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_good_ending.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_eee_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_eee_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_nrp_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_nrp_win.dds"
+	}
+	spriteType = {
+		name = "GFX_world_event_GRE_theocracy_win"
+		texturefile = "gfx/event_pictures/world_news/GFX_world_event_GRE_theocracy_win.dds"
+	}
+}

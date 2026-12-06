@@ -1,0 +1,52 @@
+spriteTypes = {
+	##Soccred
+	spriteType = {
+		name = "GFX_idea_ENG_Economy_Planning"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/Economy_Planning.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_ERC_Influence_Low"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/ERC_influence_low.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_ERC_Influence_Medium"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/ERC_influence_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_ERC_Influence_High"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/ERC_influence_high.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_ERC_Influence_Overwhelming"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/ERC_influence_overwhelming.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_Soccred_Purges"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/Soccred_Purges.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_Paying_Bills"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/Paying_Bills.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_Soccred_Boom_Idea"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/Soccred_Boom_Idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_Soccred_War_Idea"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/Soccred_war.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_Soccred_Mixed"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/Soccred_mixed.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_Soccred_Peace_Idea"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/Soccred_peace.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ENG_Ministry_Information"
+		texturefile = "gfx/interface/ideas/ENG/Soccred/Ministry_Information.dds"
+	}
+
+}

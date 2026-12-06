@@ -1,0 +1,49 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_SSNP_gui_no_unit"
+		texturefile = "gfx/interface/GUI/SSNP/SSNP_gui_no_unit.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SSNP_gui_freely"
+		texturefile = "gfx/interface/GUI/SSNP/SSNP_gui_freely.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SSNP_gui_liability"
+		texturefile = "gfx/interface/GUI/SSNP/SSNP_gui_liability.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SSNP_gui_discipline"
+		texturefile = "gfx/interface/GUI/SSNP/SSNP_gui_discipline.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SSNP_gui_power"
+		texturefile = "gfx/interface/GUI/SSNP/SSNP_gui_power.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SSNP_Antun_Saadeh_GUI"
+		texturefile = "gfx/interface/GUI/SSNP/SSNP_Antun_Saadeh_GUI.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SSNP_Great_Syria_Map_GUI"
+		texturefile = "gfx/interface/GUI/SSNP/SSNP_Great_Syria_Map_GUI.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_SSNP_button_GUI"
+		texturefile = "gfx/interface/GUI/SSNP/SSNP_button_GUI.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_notices_GUI"
+		texturefile = "gfx/interface/GUI/notices.dds"
+		transparencecheck = yes
+	}
+	
+}

@@ -1,0 +1,354 @@
+spriteTypes = {
+	spriteType = {
+		name = "pp_background"
+		texturefile = "gfx/interface/USAGUI/pp_background.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "pp_long"
+		texturefile = "gfx/interface/USAGUI/pp_long.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "pp_reed"
+		texturefile = "gfx/interface/USAGUI/pp_reed.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "pp_aiken"
+		texturefile = "gfx/interface/USAGUI/pp_aiken.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "pp_cutting"
+		texturefile = "gfx/interface/USAGUI/pp_cutting.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "pp_upton"
+		texturefile = "gfx/interface/USAGUI/pp_upton.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "pp_norman"
+		texturefile = "gfx/interface/USAGUI/pp_norman.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_background"
+		texturefile = "gfx/interface/USAGUI/npp_background.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_ford"
+		texturefile = "gfx/interface/USAGUI/npp_ford.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_kemp"
+		texturefile = "gfx/interface/USAGUI/npp_kemp.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_rankin"
+		texturefile = "gfx/interface/USAGUI/npp_rankin.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_thurmond"
+		texturefile = "gfx/interface/USAGUI/npp_thurmond.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_green"
+		texturefile = "gfx/interface/USAGUI/npp_green.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_hearst"
+		texturefile = "gfx/interface/USAGUI/npp_hearst.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_lindbergh"
+		texturefile = "gfx/interface/USAGUI/npp_lindbergh.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_murray"
+		texturefile = "gfx/interface/USAGUI/npp_murray.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_pelley"
+		texturefile = "gfx/interface/USAGUI/npp_pelley.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_russell"
+		texturefile = "gfx/interface/USAGUI/npp_pelley.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "npp_smith"
+		texturefile = "gfx/interface/USAGUI/npp_pelley.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "csa_button"
+		texturefile = "gfx/interface/USAGUI/csa_button.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "cor_button"
+		texturefile = "gfx/interface/USAGUI/cor_button.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "cal_button"
+		texturefile = "gfx/interface/USAGUI/cal_button.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "nee_button"
+		texturefile = "gfx/interface/USAGUI/nee_button.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "wcc_button"
+		texturefile = "gfx/interface/USAGUI/wcc_button.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "tex_button"
+		texturefile = "gfx/interface/USAGUI/tex_button.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "Reconstruction"
+		texturefile = "gfx/interface/USAGUI/Reconstruction.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "Reconstruction2"
+		texturefile = "gfx/interface/USAGUI/Reconstruction2.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "Reconstruction3"
+		texturefile = "gfx/interface/USAGUI/Reconstruction3.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "background"
+		texturefile = "gfx/interface/USAGUI/background.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "background2"
+		texturefile = "gfx/interface/USAGUI/background2.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "flag"
+		texturefile = "gfx/interface/USAGUI/flag.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "map"
+		texturefile = "gfx/interface/USAGUI/map.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "afp_usa"
+		texturefile = "gfx/interface/USAGUI/afp.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "establishment"
+		texturefile = "gfx/interface/USAGUI/establishment.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "iww"
+		texturefile = "gfx/interface/USAGUI/iww.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "military"
+		texturefile = "gfx/interface/USAGUI/military.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "od"
+		texturefile = "gfx/interface/USAGUI/od.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "mac_background_1"
+		texturefile = "gfx/interface/USAGUI/mac_background_1.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "mac_background_2"
+		texturefile = "gfx/interface/USAGUI/mac_background_2.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "mac_background_3"
+		texturefile = "gfx/interface/USAGUI/mac_background_3.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "Little_Cavalry_Project"
+		texturefile = "gfx/interface/USAGUI/Little_Cavalry_Project.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "USA_Patriotic_League"
+		texturefile = "gfx/interface/USAGUI/USA_Patriotic_League.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "USA_National_Security_Bureau"
+		texturefile = "gfx/interface/USAGUI/USA_National_Security_Bureau.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "Voluntary_military_training"
+		texturefile = "gfx/interface/USAGUI/Voluntary_military_training.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "Law_on_Punishing_Rebellion"
+		texturefile = "gfx/interface/USAGUI/Law_on_Punishing_Rebellion.dds"
+		transparencecheck = yes
+	}
+
+	progressbartype = { #太平洋重建
+		name = GFX_USA_CAL_REBUILD
+		textureFile1 = "gfx/interface/USAGUI/USA_CAL_REBUILD_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/USA_CAL_REBUILD.dds"
+    	size = { x = 80 y = 198 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+
+	progressbartype = { #西部重建
+		name = GFX_USA_WCC_REBUILD
+		textureFile1 = "gfx/interface/USAGUI/USA_WCC_REBUILD_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/USA_WCC_REBUILD.dds"
+    	size = { x = 156 y = 210 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+	
+	progressbartype = { #联盟国重建
+		name = GFX_USA_TEX_REBUILD
+		textureFile1 = "gfx/interface/USAGUI/USA_TEX_REBUILD_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/USA_TEX_REBUILD.dds"
+    	size = { x = 166 y = 262 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+
+	progressbartype = { #宪政国重建
+		name = GFX_USA_COR_REBUILD
+		textureFile1 = "gfx/interface/USAGUI/USA_COR_REBUILD_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/USA_COR_REBUILD.dds"
+    	size = { x = 148 y = 154 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+
+	progressbartype = { #联合工团重建
+		name = GFX_USA_CSA_REBUILD
+		textureFile1 = "gfx/interface/USAGUI/USA_CSA_REBUILD_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/USA_CSA_REBUILD.dds"
+    	size = { x = 151 y = 118 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+
+	progressbartype = { #东海岸重建
+		name = GFX_USA_USA_REBUILD
+		textureFile1 = "gfx/interface/USAGUI/USA_USA_REBUILD_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/USA_USA_REBUILD.dds"
+    	size = { x = 70 y = 66}
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+
+	progressbartype = { #新英格兰重建
+		name = GFX_USA_NEE_REBUILD
+		textureFile1 = "gfx/interface/USAGUI/USA_NEE_REBUILD_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/USA_NEE_REBUILD.dds"
+    	size = { x = 90 y = 80 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+
+	progressbartype = { #3k党
+		name = GFX_KKK_Resistance
+		textureFile1 = "gfx/interface/USAGUI/KKK_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/KKK.dds"
+    	size = { x = 100 y = 100 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+
+	progressbartype = { #黑色军团
+		name = GFX_Black_Legion
+		textureFile1 = "gfx/interface/USAGUI/BL_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/BL.dds"
+    	size = { x = 100 y = 100 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+
+	progressbartype = { #工团
+		name = GFX_Syndicalist
+		textureFile1 = "gfx/interface/USAGUI/CSA_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/CSA.dds"
+    	size = { x = 100 y = 100 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+
+	progressbartype = { #工团
+		name = GFX_Minutemen
+		textureFile1 = "gfx/interface/USAGUI/TEX_full.dds"
+		textureFile2 = "gfx/interface/USAGUI/TEX.dds"
+    	size = { x = 100 y = 100 }
+    	effectFile = "gfx/FX/progress.lua"
+		horizontal = no
+		steps = 100
+	}
+}

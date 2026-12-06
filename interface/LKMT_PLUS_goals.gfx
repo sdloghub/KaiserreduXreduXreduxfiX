@@ -1,0 +1,584 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_goal_CHI_chengligongyebu"
+		texturefile = "gfx/interface/goals/CHI_chengligongyebu.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_getijingjitihua"
+		texturefile = "gfx/interface/goals/CHI_getijingjitihua.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_gongsiheying"
+		texturefile = "gfx/interface/goals/CHI_gongsiheying.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_guofangdaxue"
+		texturefile = "gfx/interface/goals/CHI_guofangdaxue.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_hejie"
+		texturefile = "gfx/interface/goals/CHI_hejie.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_hongtongtongdeshijie"
+		texturefile = "gfx/interface/goals/CHI_hongtongtongdeshijie.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_junshigaizu"
+		texturefile = "gfx/interface/goals/CHI_junshigaizu.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_kuodatongyizhanxian"
+		texturefile = "gfx/interface/goals/CHI_kuodatongyizhanxian.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_new_way"
+		texturefile = "gfx/interface/goals/CHI_new_way.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_quanguogaokao"
+		texturefile = "gfx/interface/goals/CHI_quanguogaokao.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_shengchanjianshebingtuan"
+		texturefile = "gfx/interface/goals/CHI_shengchanjianshebingtuan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_shzygzjbwc"
+		texturefile = "gfx/interface/goals/CHI_shzygzjbwc.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_SONG_CHURENZHUXI"
+		texturefile = "gfx/interface/goals/CHI_SONG_CHURENZHUXI.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_teidaobinggaige"
+		texturefile = "gfx/interface/goals/CHI_teidaobinggaige.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_tonghewuyuan"
+		texturefile = "gfx/interface/goals/CHI_tonghewuyuan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_tongyizhanxiandezhongjie"
+		texturefile = "gfx/interface/goals/CHI_tongyizhanxiandezhongjie.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_yiwujihua"
+		texturefile = "gfx/interface/goals/CHI_yiwujihua.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_zhenghejunshiyuanxiao"
+		texturefile = "gfx/interface/goals/CHI_zhenghejunshiyuanxiao.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_zhenghesanqingtuan"
+		texturefile = "gfx/interface/goals/CHI_zhenghesanqingtuan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_zhixianguoda"
+		texturefile = "gfx/interface/goals/CHI_zhixianguoda.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JSWYH"
+		texturefile = "gfx/interface/goals/CHI_JSWYH.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_xxxf"
+		texturefile = "gfx/interface/goals/CHI_xxxf.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_mgcc"
+		texturefile = "gfx/interface/goals/CHI_mgcc.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_HPJX"
+		texturefile = "gfx/interface/goals/CHI_HPJX.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_gmjdyzpc"
+		texturefile = "gfx/interface/goals/CHI_gmjdyzpc.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_LSLY"
+		texturefile = "gfx/interface/goals/CHI_LSLY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_hepingjiefang"
+		texturefile = "gfx/interface/goals/CHI_hepingjiefang.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_jinjundaihe"
+		texturefile = "gfx/interface/goals/CHI_jinjundaihe.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_CHI_MHXL"
+		texturefile = "gfx/interface/goals/CHI_MHXL.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_QHTK"
+		texturefile = "gfx/interface/goals/CHI_QHTK.dds"
+	}
+
+
+	SpriteType = {
+		name = "GFX_goal_FNG_HGT"
+		texturefile = "gfx/interface/goals/FNG_HGT.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FNG_MDZXL"
+		texturefile = "gfx/interface/goals/FNG_MDZXL.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FNG_MBFS"
+		texturefile = "gfx/interface/goals/FNG_MBFS.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FNG_qbftaq"
+		texturefile = "gfx/interface/goals/FNG_qbftaq.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FNG_LALONGLAOJIANG"
+		texturefile = "gfx/interface/goals/FNG_LALONGLAOJIANG.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FNG_QBSBZC"
+		texturefile = "gfx/interface/goals/FNG_QBSBZC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FNG_dysgx"
+		texturefile = "gfx/interface/goals/FNG_dysgx.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FNG_FZRBST"
+		texturefile = "gfx/interface/goals/FNG_FZRBST.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FNG_QBYYT"
+		texturefile = "gfx/interface/goals/FNG_QBYYT.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FNG_ZXLKZDB"
+		texturefile = "gfx/interface/goals/FNG_ZXLKZDB.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_FDP"
+		texturefile = "gfx/interface/goals/CHI_FDP.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_XDD"
+		texturefile = "gfx/interface/goals/CHI_XDD.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_CHI_CGB"
+		texturefile = "gfx/interface/goals/CHI_CGB.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_SRZZ"
+		texturefile = "gfx/interface/goals/CHI_SRZZ.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_WNJHH"
+		texturefile = "gfx/interface/goals/CHI_WNJHH.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JTLD"
+		texturefile = "gfx/interface/goals/CHI_JTLD.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZYJW"
+		texturefile = "gfx/interface/goals/CHI_ZYJW.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_DANGWUDIAOCHA"
+		texturefile = "gfx/interface/goals/CHI_DANGWUDIAOCHA.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_TYZB"
+		texturefile = "gfx/interface/goals/CHI_TYZB.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_mingan"
+		texturefile = "gfx/interface/goals/CHI_mingan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_XUEXIXIFANG"
+		texturefile = "gfx/interface/goals/CHI_XUEXIXIFANG.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_NEWNRA"
+		texturefile = "gfx/interface/goals/CHI_NEWNRA.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_RDAM"
+		texturefile = "gfx/interface/goals/CHI_RDAM.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_gansidui"
+		texturefile = "gfx/interface/goals/CHI_gansidui.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JLBGC"
+		texturefile = "gfx/interface/goals/CHI_JLBGC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JUNFA"
+		texturefile = "gfx/interface/goals/CHI_JUNFA.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_WGYZ"
+		texturefile = "gfx/interface/goals/CHI_WGYZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_nanjingzhengfu"
+		texturefile = "gfx/interface/goals/CHI_nanjingzhengfu.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_guanliao"
+		texturefile = "gfx/interface/goals/CHI_guanliao.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_LIFAYUAN"
+		texturefile = "gfx/interface/goals/CHI_LIFAYUAN.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GMGMCY"
+		texturefile = "gfx/interface/goals/CHI_GMGMCY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_rmzz"
+		texturefile = "gfx/interface/goals/CHI_rmzz.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GZDH3"
+		texturefile = "gfx/interface/goals/CHI_GZDH3.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_BFXC"
+		texturefile = "gfx/interface/goals/CHI_BFXC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_KMT2"
+		texturefile = "gfx/interface/goals/CHI_KMT2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_WAIJIAO2"
+		texturefile = "gfx/interface/goals/CHI_WAIJIAO2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_buji"
+		texturefile = "gfx/interface/goals/CHI_buji.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_diaocha"
+		texturefile = "gfx/interface/goals/CHI_diaocha.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_weisheng"
+		texturefile = "gfx/interface/goals/CHI_weisheng.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_SHANGHAI"
+		texturefile = "gfx/interface/goals/CHI_SHANGHAI.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_QBZ"
+		texturefile = "gfx/interface/goals/CHI_QBZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_DHKZ"
+		texturefile = "gfx/interface/goals/CHI_DHKZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZCMB"
+		texturefile = "gfx/interface/goals/CHI_ZCMB.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_PLSC"
+		texturefile = "gfx/interface/goals/CHI_PLSC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_junguantuan"
+		texturefile = "gfx/interface/goals/CHI_junguantuan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_shentou"
+		texturefile = "gfx/interface/goals/CHI_shentou.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_YDZ"
+		texturefile = "gfx/interface/goals/CHI_YDZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_SSZ"
+		texturefile = "gfx/interface/goals/CHI_SSZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_BZH"
+		texturefile = "gfx/interface/goals/CHI_BZH.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_BQHY"
+		texturefile = "gfx/interface/goals/CHI_BQHY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JGC"
+		texturefile = "gfx/interface/goals/CHI_JGC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZGZJS"
+		texturefile = "gfx/interface/goals/CHI_ZGZJS.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ANFANG"
+		texturefile = "gfx/interface/goals/CHI_ANFANG.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_junlingbu"
+		texturefile = "gfx/interface/goals/CHI_junlingbu.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JXHZZ"
+		texturefile = "gfx/interface/goals/CHI_JXHZZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_DBZLHZZ"
+		texturefile = "gfx/interface/goals/CHI_DBZLHZZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_CTBZ"
+		texturefile = "gfx/interface/goals/CHI_CTBZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZYHWBD"
+		texturefile = "gfx/interface/goals/CHI_ZYHWBD.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZMKD"
+		texturefile = "gfx/interface/goals/CHI_ZMKD.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_wangdeshengli"
+		texturefile = "gfx/interface/goals/CHI_wangdeshengli.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_BAOWEI"
+		texturefile = "gfx/interface/goals/CHI_BAOWEI.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GMWZ"
+		texturefile = "gfx/interface/goals/CHI_GMWZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_LZZW"
+		texturefile = "gfx/interface/goals/CHI_LZZW.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JXH"
+		texturefile = "gfx/interface/goals/CHI_JXH.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GMSM"
+		texturefile = "gfx/interface/goals/CHI_GMSM.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZYYJY"
+		texturefile = "gfx/interface/goals/CHI_ZYYJY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_FNJF"
+		texturefile = "gfx/interface/goals/CHI_FNJF.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GMWH"
+		texturefile = "gfx/interface/goals/CHI_GMWH.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_KDHY"
+		texturefile = "gfx/interface/goals/CHI_KDHY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GRCB"
+		texturefile = "gfx/interface/goals/CHI_GRCB.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_qz"
+		texturefile = "gfx/interface/goals/CHI_qz.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_beiping"
+		texturefile = "gfx/interface/goals/CHI_beiping.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JHJJ"
+		texturefile = "gfx/interface/goals/CHI_JHJJ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_gjmszy"
+		texturefile = "gfx/interface/goals/CHI_gjmszy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GJJHJJWYH"
+		texturefile = "gfx/interface/goals/CHI_GJJHJJWYH.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_WHNHHP"
+		texturefile = "gfx/interface/goals/CHI_WHNHHP.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JIAQIANGGENJVD"
+		texturefile = "gfx/interface/goals/CHI_JIAQIANGGENJVD.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_XUANJV"
+		texturefile = "gfx/interface/goals/CHI_XUANJV.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_YIJIAO"
+		texturefile = "gfx/interface/goals/CHI_YIJIAO.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_PMZQ"
+		texturefile = "gfx/interface/goals/CHI_PMZQ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_TYZX"
+		texturefile = "gfx/interface/goals/CHI_TYZX.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_minsheng"
+		texturefile = "gfx/interface/goals/CHI_minsheng.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_KXNY"
+		texturefile = "gfx/interface/goals/CHI_KXNY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GMDSJD"
+		texturefile = "gfx/interface/goals/CHI_GMDSJD.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_MZDP"
+		texturefile = "gfx/interface/goals/CHI_MZDP.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GMSX"
+		texturefile = "gfx/interface/goals/CHI_GMSX.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_HSNPL"
+		texturefile = "gfx/interface/goals/CHI_HSNPL.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_FYJSHZ"
+		texturefile = "gfx/interface/goals/CHI_FYJSHZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_TFDGZY"
+		texturefile = "gfx/interface/goals/CHI_TFDGZY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZWGC"
+		texturefile = "gfx/interface/goals/CHI_ZWGC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_QCFDP"
+		texturefile = "gfx/interface/goals/CHI_QCFDP.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZGGMDL"
+		texturefile = "gfx/interface/goals/CHI_ZGGMDL.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZXDZBYB"
+		texturefile = "gfx/interface/goals/CHI_ZXDZBYB.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_HEPING"
+		texturefile = "gfx/interface/goals/CHI_HEPING.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_FSJY"
+		texturefile = "gfx/interface/goals/CHI_FSJY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_GZYQT"
+		texturefile = "gfx/interface/goals/CHI_GZYQT.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_WYCL"
+		texturefile = "gfx/interface/goals/CHI_WYCL.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_XPLFY"
+		texturefile = "gfx/interface/goals/CHI_XPLFY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_ZSGMGMJ"
+		texturefile = "gfx/interface/goals/CHI_ZSGMGMJ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_HSWYZ"
+		texturefile = "gfx/interface/goals/CHI_HSWYZ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_MZFXZH"
+		texturefile = "gfx/interface/goals/CHI_MZFXZH.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JRTXJ"
+		texturefile = "gfx/interface/goals/CHI_JRTXJ.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_XSMZY"
+		texturefile = "gfx/interface/goals/CHI_XSMZY.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_SHENHUAGAIZU"
+		texturefile = "gfx/interface/goals/CHI_SHENHUAGAIZU.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_mzcs"
+		texturefile = "gfx/interface/goals/CHI_mzcs.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_BJBT"
+		texturefile = "gfx/interface/goals/CHI_BJBT.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_MINQUANZHUYI"
+		texturefile = "gfx/interface/goals/CHI_MINQUANZHUYI.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_MINSHENGZHUYI"
+		texturefile = "gfx/interface/goals/CHI_MINSHENGZHUYI.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_MINZUZHUYI"
+		texturefile = "gfx/interface/goals/CHI_MINZUZHUYI.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_DFJH"
+		texturefile = "gfx/interface/goals/CHI_DFJH.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_QGZX"
+		texturefile = "gfx/interface/goals/CHI_QGZX.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_BJZFSL"
+		texturefile = "gfx/interface/goals/CHI_BJZFSL.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_JLGYGC"
+		texturefile = "gfx/interface/goals/CHI_JLGYGC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_CHI_QAJC"
+		texturefile = "gfx/interface/goals/CHI_QAJC.dds"
+	}
+}
+

@@ -1,0 +1,215 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "nakichan"
+		texturefile = "gfx/interface/decisions/nakichan.dds"
+	}
+	spriteType = {
+		name = "nakichan2"
+		texturefile = "gfx/interface/decisions/nakichan2.dds"
+	}	
+	spriteType = {
+		name = "dehya"
+		texturefile = "gfx/interface/decisions/dehya.dds"
+	}
+	spriteType = {
+		name = "mrcb"
+		texturefile = "gfx/interface/decisions/mrcb.dds"
+	}	
+	spriteType = {
+		name = "fuji_kiseki"
+		texturefile = "gfx/interface/decisions/fuji_kiseki.dds"
+	}		
+	spriteType = {
+		name = "tanino_gimlet"
+		texturefile = "gfx/interface/decisions/tanino_gimlet.dds"
+	}	
+	spriteType = {
+		name = "Nikaidou_Saki"
+		texturefile = "gfx/interface/decisions/Nikaidou_Saki.dds"
+	}	
+	spriteType = {
+		name = "Sara_Kujou"
+		texturefile = "gfx/interface/decisions/Sara_Kujou.dds"
+	}
+	spriteType = {
+		name = "Ange_Katrina"
+		texturefile = "gfx/interface/decisions/Ange_Katrina.dds"
+	}	
+	spriteType = {
+		name = "Nakayama_Satsuki"
+		texturefile = "gfx/interface/decisions/Nakayama_Satsuki.dds"
+	}						
+	spriteType = {
+		name = "GFX_decision_sonko_chan"
+		texturefile = "gfx/interface/decisions/decision_sonko_chan.dds"
+	}
+	spriteType = {
+		name = "hyper_muteki"
+		texturefile = "gfx/interface/decisions/hyper_muteki.dds"
+	}		
+	spriteType = {
+		name = "de_industrialization"
+		texturefile = "gfx/interface/decisions/de_industrialization.dds"
+	}	
+	spriteType = {
+		name = "meiguo_neizhan"
+		texturefile = "gfx/interface/decisions/meiguo_neizhan.dds"
+	}
+	spriteType = {
+		name = "yun_skull_army"
+		texturefile = "gfx/interface/decisions/yun_skull_army.dds"
+	}	
+	spriteType = {
+		name = "handsome_women"
+		texturefile = "gfx/interface/decisions/ikemen_joshi.dds"
+	}
+	spriteType = {
+		name = "Luuchuu_icon"
+		texturefile = "gfx/interface/decisions/Luuchuu_icon.dds"
+	}
+	spriteType = {
+		name = "Joseon_icon"
+		texturefile = "gfx/interface/decisions/Joseon_icon.dds"
+	}	
+	spriteType = {
+		name = "Letzebuerg_icon"
+		texturefile = "gfx/interface/decisions/Letzebuerg_icon.dds"
+	}	
+	spriteType = {
+		name = "Tatarstan_icon"
+		texturefile = "gfx/interface/decisions/Tatarstan_icon.dds"
+	}
+	spriteType = {
+		name = "Viet_Nam_icon"
+		texturefile = "gfx/interface/decisions/Viet_Nam_icon.dds"
+	}	
+	spriteType = {
+		name = "Apsny_icon"
+		texturefile = "gfx/interface/decisions/Apsny_icon.dds"
+	}	
+	spriteType = {
+		name = "Yucatan_icon"
+		texturefile = "gfx/interface/decisions/Yucatan_icon.dds"
+	}			
+	spriteType = {
+		name = "Banat_icon"
+		texturefile = "gfx/interface/decisions/Banat_icon.dds"
+	}				
+	spriteType = {
+		name = "Crimea_icon"
+		texturefile = "gfx/interface/decisions/Crimea_icon.dds"
+	}
+	spriteType = {
+		name = "Sakha_icon"
+		texturefile = "gfx/interface/decisions/Sakha_icon.dds"
+	}	
+	spriteType = {
+		name = "Aotearoa_icon"
+		texturefile = "gfx/interface/decisions/Aotearoa_icon.dds"
+	}		
+	spriteType = {
+		name = "Karjalan_icon"
+		texturefile = "gfx/interface/decisions/Karjalan_icon.dds"
+	}	
+	spriteType = {
+		name = "Walonreye_icon"
+		texturefile = "gfx/interface/decisions/Walonreye_icon.dds"
+	}	
+	spriteType = {
+		name = "Vlaams_icon"
+		texturefile = "gfx/interface/decisions/Vlaams_icon.dds"
+	}	
+	spriteType = {
+		name = "Buryat_icon"
+		texturefile = "gfx/interface/decisions/Buryat_icon.dds"
+	}	
+	spriteType = {
+		name = "Riga_icon"
+		texturefile = "gfx/interface/decisions/Riga_icon.dds"
+	}	
+	spriteType = {
+		name = "SACW_newengland"
+		texturefile = "gfx/interface/decisions/SACW_newengland.dds"
+	}	
+	spriteType = {
+		name = "SACW_newyork"
+		texturefile = "gfx/interface/decisions/SACW_newyork.dds"
+	}
+	spriteType = {
+		name = "SACW_tejas"
+		texturefile = "gfx/interface/decisions/SACW_tejas.dds"
+	}
+	spriteType = {
+		name = "SACW_alaska"
+		texturefile = "gfx/interface/decisions/SACW_alaska.dds"
+	}
+	spriteType = {
+		name = "SACW_hawaii"
+		texturefile = "gfx/interface/decisions/SACW_hawaii.dds"
+	}	
+	spriteType = {
+		name = "SACW_southwest"
+		texturefile = "gfx/interface/decisions/SACW_southwest.dds"
+	}	
+	spriteType = {
+		name = "SACW_usa"
+		texturefile = "gfx/interface/decisions/SACW_usa.dds"
+	}			
+	spriteType = {
+		name = "SACW_csa"
+		texturefile = "gfx/interface/decisions/SACW_csa.dds"
+	}	
+	spriteType = {
+		name = "SACW_long_union"
+		texturefile = "gfx/interface/decisions/SACW_long_union.dds"
+	}	
+	spriteType = {
+		name = "SACW_dixie"
+		texturefile = "gfx/interface/decisions/SACW_dixie.dds"
+	}		
+	spriteType = {
+		name = "SACW_wcc"
+		texturefile = "gfx/interface/decisions/SACW_wcc.dds"
+	}		
+	spriteType = {
+		name = "SACW_california"
+		texturefile = "gfx/interface/decisions/SACW_california.dds"
+	}	
+	spriteType = {
+		name = "SACW_arizona"
+		texturefile = "gfx/interface/decisions/SACW_arizona.dds"
+	}		
+	spriteType = {
+		name = "SACW_navajo"
+		texturefile = "gfx/interface/decisions/SACW_navajo.dds"
+	}		
+	spriteType = {
+		name = "SACW_blackbelt"
+		texturefile = "gfx/interface/decisions/SACW_blackbelt.dds"
+	}		
+	spriteType = {
+		name = "SACW_canada"
+		texturefile = "gfx/interface/decisions/SACW_canada.dds"
+	}		
+	spriteType = {
+		name = "SACW_mejico"
+		texturefile = "gfx/interface/decisions/SACW_mejico.dds"
+	}		
+	spriteType = {
+		name = "unknown_nation_icon"
+		texturefile = "gfx/interface/decisions/unknown_nation_icon.dds"
+	}			
+	spriteType = {
+		name = "SACW_CAN_Attack_CAL"
+		texturefile = "gfx/interface/decisions/SACW_CAN_Attack_CAL.dds"
+	}	
+	spriteType = {
+		name = "SACW_CAN_Attack_CSA"
+		texturefile = "gfx/interface/decisions/SACW_CAN_Attack_CSA.dds"
+	}		
+	spriteType = {
+		name = "Dongbai_Rome"
+		texturefile = "gfx/interface/decisions/Dongbai_Rome.dds"
+	}																										
+}

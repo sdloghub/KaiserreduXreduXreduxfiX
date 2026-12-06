@@ -1,0 +1,111 @@
+capital = 1202
+
+oob = "PSL_1936"
+set_cosmetic_tag = PSL
+
+set_research_slots = 3 
+
+set_convoys = 0
+
+set_country_flag = is_russian_warlord
+
+add_ideas = {
+	
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_recon = 1
+	tech_engineers = 1
+	tech_trucks =1
+	motorised_infantry = 1
+	early_fighter = 1
+	CAS1 = 1
+}
+
+set_politics = {
+	ruling_party = market_liberal
+	last_election = "1933.10.25"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	totalist = 8
+	syndicalist = 8
+	radical_socialist = 7
+	social_liberal = 6
+	market_liberal = 25
+	social_democrat = 9
+	social_conservative = 5
+	authoritarian_democrat = 2
+	paternal_autocrat = 10
+	national_populist = 20
+}
+create_country_leader = {
+	name = "PSL_DEAF_4"
+	picture = "gfx/leaders/PVZ/daifu.dds"
+	expire = "1965.1.1"
+	ideology = authdem_waibibabuism_subtype
+}
+create_country_leader = {
+	name = "PSL_DEAF_3"
+	picture = "gfx/leaders/PVZ/daifu.dds"
+	expire = "1965.1.1"
+	ideology = pataut_waibibabuism_subtype
+}
+create_country_leader = {
+	name = "PSL_DEAF_2"
+	picture = "gfx/leaders/PVZ/daifu.dds"
+	expire = "1965.1.1"
+	ideology = socdem_waibibabuism_subtype
+}
+create_country_leader = {
+	name = "PSL_DEAF_1"
+	picture = "gfx/leaders/PVZ/daifu.dds"
+	expire = "1965.1.1"
+	ideology = soclib_waibibabuism_subtype
+}
+create_country_leader = {
+	name = "PSL_JIANGSHI_3"
+	picture = "gfx/leaders/PVZ/qizhijiangshi.dds"
+	expire = "1965.1.1"
+	ideology = synd_Zombies_subtype
+}
+create_country_leader = {
+	name = "PSL_JIANGSHI_4"
+	picture = "gfx/leaders/PVZ/qizhijiangshi.dds"
+	expire = "1965.1.1"
+	ideology = Zombies_subtype
+}
+create_country_leader = {
+	name = "PSL_JIANGSHI_2"
+	picture = "gfx/leaders/PVZ/qizhijiangshi.dds"
+	expire = "1965.1.1"
+	ideology = natpop_Zombies_subtype
+}
+create_country_leader = {
+	name = "PSL_JIANGSHI_1"
+	picture = "gfx/leaders/PVZ/qizhijiangshi.dds"
+	expire = "1965.1.1"
+	ideology = radsoc_Zombies_subtype
+}
+create_country_leader = {
+	name = "PSL_DEAF"
+	picture = "gfx/leaders/PVZ/daifu.dds"
+	expire = "1965.1.1"
+	ideology = waibibabuism_subtype
+}
+create_country_leader = {
+	name = "PSL_DEAF_5"
+	picture = "gfx/leaders/PVZ/daifu.dds"
+	expire = "1965.1.1"
+	ideology = soccon_waibibabuism_subtype
+}
+
+set_stability = 0.4
+
+
+
+

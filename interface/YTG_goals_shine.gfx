@@ -1,0 +1,2372 @@
+spriteTypes = {
+  SpriteType = {
+  name  =  "GFX_YTF_epstein_guide_shine"
+  texturefile  =  "gfx/interface/goals/YTF_epstein_guide.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTF_epstein_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTF_epstein_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_add_partner_shine"
+  texturefile  =  "gfx/interface/goals/YTG_add_partner.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_add_partner.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_add_partner.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_aid_countryman_shine"
+  texturefile  =  "gfx/interface/goals/YTG_aid_countryman.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_aid_countryman.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_aid_countryman.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_almost_landscape_shine"
+  texturefile  =  "gfx/interface/goals/YTG_almost_landscape.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_almost_landscape.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_almost_landscape.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_alone_inworld_shine"
+  texturefile  =  "gfx/interface/goals/YTG_alone_inworld.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_alone_inworld.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_alone_inworld.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_at_foreign_land_shine"
+  texturefile  =  "gfx/interface/goals/YTG_at_foreign_land.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_at_foreign_land.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_at_foreign_land.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_broke_can_shine"
+  texturefile  =  "gfx/interface/goals/YTG_broke_can.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_broke_can.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_broke_can.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_buildup_transition_zone_shine"
+  texturefile  =  "gfx/interface/goals/YTG_buildup_transition_zone.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_buildup_transition_zone.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_buildup_transition_zone.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_callup_chinese_shine"
+  texturefile  =  "gfx/interface/goals/YTG_callup_chinese.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_callup_chinese.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_callup_chinese.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_contact_comjap_shine"
+  texturefile  =  "gfx/interface/goals/YTG_contact_comjap.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_contact_comjap.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_contact_comjap.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_contact_usaanduk_shine"
+  texturefile  =  "gfx/interface/goals/YTG_contact_usaanduk.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_contact_usaanduk.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_contact_usaanduk.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_democracy_best_shine"
+  texturefile  =  "gfx/interface/goals/YTG_democracy_best.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_democracy_best.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_democracy_best.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_divide_field_shine"
+  texturefile  =  "gfx/interface/goals/YTG_divide_field.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_divide_field.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_divide_field.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_east_jew_conference_shine"
+  texturefile  =  "gfx/interface/goals/YTG_east_jew_conference.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_east_jew_conference.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_east_jew_conference.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_expand_bank_shine"
+  texturefile  =  "gfx/interface/goals/YTG_expand_bank.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_expand_bank.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_expand_bank.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_fawn_national_organization_shine"
+  texturefile  =  "gfx/interface/goals/YTG_fawn_national_organization.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_fawn_national_organization.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_fawn_national_organization.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_friend_from_shanghai_shine"
+  texturefile  =  "gfx/interface/goals/YTG_friend_from_shanghai.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_friend_from_shanghai.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_friend_from_shanghai.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_full_of_ambition_shine"
+  texturefile  =  "gfx/interface/goals/YTG_full_of_ambition.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_full_of_ambition.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_full_of_ambition.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_gather_organization_shine"
+  texturefile  =  "gfx/interface/goals/YTG_gather_organization.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_gather_organization.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_gather_organization.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_german_experience_shine"
+  texturefile  =  "gfx/interface/goals/YTG_german_experience.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_german_experience.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_german_experience.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_getgold_bygun_shine"
+  texturefile  =  "gfx/interface/goals/YTG_getgold_bygun.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_getgold_bygun.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_getgold_bygun.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_guaranteed_survive_range_shine"
+  texturefile  =  "gfx/interface/goals/YTG_guaranteed_survive_range.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_guaranteed_survive_range.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_guaranteed_survive_range.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_hand_of_harbin_shine"
+  texturefile  =  "gfx/interface/goals/YTG_hand_of_harbin.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_hand_of_harbin.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_hand_of_harbin.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_hanmanyou_united_shine"
+  texturefile  =  "gfx/interface/goals/YTG_hanmanyou_united.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_hanmanyou_united.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_hanmanyou_united.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_hanyou_cooperate_shine"
+  texturefile  =  "gfx/interface/goals/YTG_hanyou_cooperate.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_hanyou_cooperate.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_hanyou_cooperate.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_hunsberger_guide_shine"
+  texturefile  =  "gfx/interface/goals/YTG_hunsberger_guide.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_hunsberger_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_hunsberger_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_industry_working_shine"
+  texturefile  =  "gfx/interface/goals/YTG_industry_working.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_industry_working.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_industry_working.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_invest_democratic_shine"
+  texturefile  =  "gfx/interface/goals/YTG_invest_democratic.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_invest_democratic.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_invest_democratic.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_invest_organization_shine"
+  texturefile  =  "gfx/interface/goals/YTG_invest_organization.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_invest_organization.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_invest_organization.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_ironman_shine"
+  texturefile  =  "gfx/interface/goals/YTG_ironman.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_ironman.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_ironman.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_jew_east_north_university_shine"
+  texturefile  =  "gfx/interface/goals/YTG_jew_east_north_university.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_jew_east_north_university.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_jew_east_north_university.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_jew_from_germany_shine"
+  texturefile  =  "gfx/interface/goals/YTG_jew_from_germany.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_jew_from_germany.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_jew_from_germany.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_jew_hospital_shine"
+  texturefile  =  "gfx/interface/goals/YTG_jew_hospital.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_jew_hospital.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_jew_hospital.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_just_effective_shine"
+  texturefile  =  "gfx/interface/goals/YTG_just_effective.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_just_effective.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_just_effective.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_kaufman_guide_shine"
+  texturefile  =  "gfx/interface/goals/YTG_kaufman_guide.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_kaufman_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_kaufman_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_knowledge_important_shine"
+  texturefile  =  "gfx/interface/goals/YTG_knowledge_important.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_knowledge_important.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_knowledge_important.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_leopold_guide_shine"
+  texturefile  =  "gfx/interface/goals/YTG_leopold_guide.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_leopold_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_leopold_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_lightmoon_overlake_shine"
+  texturefile  =  "gfx/interface/goals/YTG_lightmoon_overlake.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_lightmoon_overlake.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_lightmoon_overlake.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_loan_without_deadline_shine"
+  texturefile  =  "gfx/interface/goals/YTG_loan_without_deadline.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_loan_without_deadline.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_loan_without_deadline.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_make_chance_by_cooperating_shine"
+  texturefile  =  "gfx/interface/goals/YTG_make_chance_by_cooperating.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_make_chance_by_cooperating.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_make_chance_by_cooperating.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_manager_ofsky_shine"
+  texturefile  =  "gfx/interface/goals/YTG_manager_ofsky.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_manager_ofsky.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_manager_ofsky.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_many_brothers_shine"
+  texturefile  =  "gfx/interface/goals/YTG_many_brothers.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_many_brothers.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_many_brothers.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_mean_shine"
+  texturefile  =  "gfx/interface/goals/YTG_mean.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_mean.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_mean.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_most_effective_shine"
+  texturefile  =  "gfx/interface/goals/YTG_most_effective.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_most_effective.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_most_effective.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_mudanriver_protective_screen_shine"
+  texturefile  =  "gfx/interface/goals/YTG_mudanriver_protective_screen.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_mudanriver_protective_screen.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_mudanriver_protective_screen.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_my_land_shine"
+  texturefile  =  "gfx/interface/goals/YTG_my_land.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_my_land.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_my_land.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_my_warlord_friend_shine"
+  texturefile  =  "gfx/interface/goals/YTG_my_warlord_friend.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_my_warlord_friend.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_my_warlord_friend.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_national_core_shine"
+  texturefile  =  "gfx/interface/goals/YTG_national_core.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_national_core.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_national_core.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_new_promised_land_shine"
+  texturefile  =  "gfx/interface/goals/YTG_new_promised_land.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_new_promised_land.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_new_promised_land.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_not_fear_march_shine"
+  texturefile  =  "gfx/interface/goals/YTG_not_fear_march.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_not_fear_march.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_not_fear_march.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_patriotic_education_shine"
+  texturefile  =  "gfx/interface/goals/YTG_patriotic_education.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_patriotic_education.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_patriotic_education.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_poisoning_japanese_shine"
+  texturefile  =  "gfx/interface/goals/YTG_poisoning_japanese.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_poisoning_japanese.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_poisoning_japanese.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_powerful_worker_shine"
+  texturefile  =  "gfx/interface/goals/YTG_powerful_worker.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_powerful_worker.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_powerful_worker.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_power_ofdebt_collection_shine"
+  texturefile  =  "gfx/interface/goals/YTG_power_ofdebt_collection.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_power_ofdebt_collection.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_power_ofdebt_collection.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_precise_protect_system_shine"
+  texturefile  =  "gfx/interface/goals/YTG_precise_protect_system.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_precise_protect_system.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_precise_protect_system.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_protectionism_shine"
+  texturefile  =  "gfx/interface/goals/YTG_protectionism.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_protectionism.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_protectionism.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_protect_charter_shine"
+  texturefile  =  "gfx/interface/goals/YTG_protect_charter.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_protect_charter.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_protect_charter.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_protect_oneself_wisely_shine"
+  texturefile  =  "gfx/interface/goals/YTG_protect_oneself_wisely.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_protect_oneself_wisely.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_protect_oneself_wisely.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_protect_security_shine"
+  texturefile  =  "gfx/interface/goals/YTG_protect_security.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_protect_security.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_protect_security.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_raise_fund_shine"
+  texturefile  =  "gfx/interface/goals/YTG_raise_fund.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_raise_fund.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_raise_fund.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_realest_shine"
+  texturefile  =  "gfx/interface/goals/YTG_realest.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_realest.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_realest.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_redsea_at_land_shine"
+  texturefile  =  "gfx/interface/goals/YTG_redsea_at_land.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_redsea_at_land.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_redsea_at_land.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_repay_chinese_shine"
+  texturefile  =  "gfx/interface/goals/YTG_repay_chinese.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_repay_chinese.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_repay_chinese.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_research_industry_shine"
+  texturefile  =  "gfx/interface/goals/YTG_research_industry.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_research_industry.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_research_industry.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_sell_weapon_shine"
+  texturefile  =  "gfx/interface/goals/YTG_sell_weapon.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_sell_weapon.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_sell_weapon.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_setup_exploration_bureau_shine"
+  texturefile  =  "gfx/interface/goals/YTG_setup_exploration_bureau.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_setup_exploration_bureau.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_setup_exploration_bureau.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_setup_shipcompany_shine"
+  texturefile  =  "gfx/interface/goals/YTG_setup_shipcompany.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_setup_shipcompany.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_setup_shipcompany.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_share_effective_shine"
+  texturefile  =  "gfx/interface/goals/YTG_share_effective.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_share_effective.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_share_effective.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_soskin_guide_shine"
+  texturefile  =  "gfx/interface/goals/YTG_soskin_guide.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_soskin_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_soskin_guide.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_takein_mercenary_army_shine"
+  texturefile  =  "gfx/interface/goals/YTG_takein_mercenary_army.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_takein_mercenary_army.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_takein_mercenary_army.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_threepm_shine"
+  texturefile  =  "gfx/interface/goals/YTG_threepm.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_threepm.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_threepm.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_tianjin_aid_shine"
+  texturefile  =  "gfx/interface/goals/YTG_tianjin_aid.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_tianjin_aid.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_tianjin_aid.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_tunnel_warfare_shine"
+  texturefile  =  "gfx/interface/goals/YTG_tunnel_warfare.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_tunnel_warfare.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_tunnel_warfare.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_unite_jew_shine"
+  texturefile  =  "gfx/interface/goals/YTG_unite_jew.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_unite_jew.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_unite_jew.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_useful_web_shine"
+  texturefile  =  "gfx/interface/goals/YTG_useful_web.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_useful_web.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_useful_web.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_widest_shine"
+  texturefile  =  "gfx/interface/goals/YTG_widest.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_widest.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_widest.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_workandpull_together_shine"
+  texturefile  =  "gfx/interface/goals/YTG_workandpull_together.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_workandpull_together.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_workandpull_together.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_working_is_honor_shine"
+  texturefile  =  "gfx/interface/goals/YTG_working_is_honor.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_working_is_honor.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_working_is_honor.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+  SpriteType = {
+  name  =  "GFX_YTG_work_hard_shine"
+  texturefile  =  "gfx/interface/goals/YTG_work_hard.dds"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_work_hard.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = -90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+
+  animation = {
+    animationmaskfile = "gfx/interface/goals/YTG_work_hard.dds"
+    animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+    animationrotation = 90.0
+    animationlooping = no
+    animationtime = 0.75
+    animationdelay = 0
+    animationblendmode = "add"
+    animationtype = "scrolling"
+    animationrotationoffset = { x = 0.0 y = 0.0 }
+    animationtexturescale = { x = 1.0 y = 1.0 }
+   }
+  }
+}

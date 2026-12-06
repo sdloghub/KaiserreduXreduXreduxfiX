@@ -1,0 +1,57 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_ALB_albanian_land_forces"
+		texturefile = "gfx/interface/ideas/ALB/ALB_albanian_land_forces.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_albanian_naval_force"
+		texturefile = "gfx/interface/ideas/ALB/ALB_albanian_naval_force.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_albanian_air_force"
+		texturefile = "gfx/interface/ideas/ALB/ALB_albanian_air_force.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_purify_albania"
+		texturefile = "gfx/interface/ideas/ALB/ALB_purify_albania.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_national_alliance"
+		texturefile = "gfx/interface/ideas/ALB/ALB_national_alliance.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_blackshirts"
+		texturefile = "gfx/interface/ideas/ALB/ALB_blackshirts.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_corporatism"
+		texturefile = "gfx/interface/ideas/ALB/ALB_corporatism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_nationalist_pride"
+		texturefile = "gfx/interface/ideas/ALB/ALB_nationalist_pride.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_elite_system"
+		texturefile = "gfx/interface/ideas/ALB/ALB_elite_system.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_producing_soldiers"
+		texturefile = "gfx/interface/ideas/ALB/ALB_producing_soldiers.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_socialized_economic"
+		texturefile = "gfx/interface/ideas/ALB/ALB_socialized_economic.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_alberesh"
+		texturefile = "gfx/interface/ideas/ALB/ALB_alberesh.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ALB_italian_support"
+		texturefile = "gfx/interface/ideas/ALB/ALB_italian_support.dds"
+	}
+	
+}
+	

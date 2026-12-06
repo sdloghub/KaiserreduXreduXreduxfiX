@@ -1,0 +1,222 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_CHI_tiedaobu"
+		texturefile = "gfx/interface/companies/CHI/CHI_tiedaobu.png"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_guofangjiaoyv_idea"
+		texturefile = "gfx/interface/ideas/CHI_guofangjiaoyv.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_gaizuzhengfu_idea"
+		texturefile = "gfx/interface/ideas/CHI_gaizuzhengfu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_gaoxiaozhengfu_idea"
+		texturefile = "gfx/interface/ideas/CHI_gaoxiaozhengfu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_qnt_idea"
+		texturefile = "gfx/interface/ideas/CHI_qnt.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_shzyzg_idea"
+		texturefile = "gfx/interface/ideas/CHI_shzyzg.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_saoluan_idea"
+		texturefile = "gfx/interface/ideas/CHI_saoluan.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_jxhs_idea"
+		texturefile = "gfx/interface/ideas/CHI_jxhs.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_gczyyl_idea"
+		texturefile = "gfx/interface/ideas/CHI_gczyyl.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_mzddym_idea"
+		texturefile = "gfx/interface/ideas/CHI_mzddym.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_GMGMJ_idea"
+		texturefile = "gfx/interface/ideas/CHI_GMGMJ.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_jianzao_idea"
+		texturefile = "gfx/interface/ideas/CHI_jianzao.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_gmxf_idea"
+		texturefile = "gfx/interface/ideas/CHI_gmxf.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_NRA_idea"
+		texturefile = "gfx/interface/ideas/CHI_NRA.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_SXZZ_idea"
+		texturefile = "gfx/interface/ideas/CHI_SXZZ.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_MZJX_idea"
+		texturefile = "gfx/interface/ideas/CHI_MZJX.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_WCJJXFD_idea"
+		texturefile = "gfx/interface/ideas/CHI_WCJJXFD.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_NHHZS_idea"
+		texturefile = "gfx/interface/ideas/CHI_NHHZS.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_NONGYE_idea"
+		texturefile = "gfx/interface/ideas/CHI_NONGYE.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_ZGJX_idea"
+		texturefile = "gfx/interface/ideas/CHI_ZGJX.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_CSGH_idea"
+		texturefile = "gfx/interface/ideas/CHI_CSGH.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_JHJJ_idea"
+		texturefile = "gfx/interface/ideas/CHI_JHJJ.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_MSS2_idea"
+		texturefile = "gfx/interface/ideas/CHI_MSS2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_KR_CHI_popular_support_1_idea"
+		texturefile = "gfx/interface/ideas/KR_CHI_popular_support_1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_KR_CHI_popular_support_2_idea"
+		texturefile = "gfx/interface/ideas/KR_CHI_popular_support_2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_KR_CHI_popular_support_3_idea"
+		texturefile = "gfx/interface/ideas/KR_CHI_popular_support_3.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_KR_CHI_popular_support_4_idea"
+		texturefile = "gfx/interface/ideas/KR_CHI_popular_support_4.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_KR_CHI_popular_support_5_idea"
+		texturefile = "gfx/interface/ideas/KR_CHI_popular_support_5.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_GFDG_idea"
+		texturefile = "gfx/interface/ideas/CHI_GFDG.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_WCJJWL_idea"
+		texturefile = "gfx/interface/ideas/CHI_WCJJWL.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_MXMZ_idea"
+		texturefile = "gfx/interface/ideas/CHI_MXMZ.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_ZGTS_idea"
+		texturefile = "gfx/interface/ideas/CHI_ZGTS.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_GFGZ_idea"
+		texturefile = "gfx/interface/ideas/CHI_GFGZ.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_DTZA_idea"
+		texturefile = "gfx/interface/ideas/CHI_DTZA.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_MXSHGM_idea"
+		texturefile = "gfx/interface/ideas/CHI_MXSHGM.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_ZLYJ_idea"
+		texturefile = "gfx/interface/ideas/CHI_ZLYJ.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_ZLZD_idea"
+		texturefile = "gfx/interface/ideas/CHI_ZLZD.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_LXCB_idea"
+		texturefile = "gfx/interface/ideas/CHI_LXCB.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_WSWG_idea"
+		texturefile = "gfx/interface/ideas/CHI_WSWG.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_gmxf2_idea"
+		texturefile = "gfx/interface/ideas/CHI_gmxf2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_republic_of_china_air_force_idea"
+		texturefile = "gfx/interface/ideas/CHI_republic_of_china_air_force.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_republic_of_china_navy_idea"
+		texturefile = "gfx/interface/ideas/CHI_republic_of_china_navy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_zhengwei_idea"
+		texturefile = "gfx/interface/ideas/CHI_zhengwei.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_gmgmjxdh_idea"
+		texturefile = "gfx/interface/ideas/CHI_gmgmjxdh.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_JJFR_idea"
+		texturefile = "gfx/interface/ideas/CHI_JJFR.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_BQEYY_idea"
+		texturefile = "gfx/interface/ideas/CHI_BQEYY.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_MINQUAN_idea"
+		texturefile = "gfx/interface/ideas/CHI_MINQUAN.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_MINSHENG_idea"
+		texturefile = "gfx/interface/ideas/CHI_MINSHENG.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_MINZU_idea"
+		texturefile = "gfx/interface/ideas/CHI_MINZU.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_SMZY_idea"
+		texturefile = "gfx/interface/ideas/CHI_SMZY.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_LHZF_idea"
+		texturefile = "gfx/interface/ideas/CHI_LHZF.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_BZGG_idea"
+		texturefile = "gfx/interface/ideas/CHI_BZGG.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_BZGGWC_idea"
+		texturefile = "gfx/interface/ideas/CHI_BZGGWC.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_MMIC_idea"
+		texturefile = "gfx/interface/ideas/CHI_MMIC.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_ZLZY_idea"
+		texturefile = "gfx/interface/ideas/CHI_ZLZY.dds"
+	}
+}

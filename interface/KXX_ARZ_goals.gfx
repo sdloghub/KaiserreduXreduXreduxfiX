@@ -1,0 +1,134 @@
+SpriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_ARZ_artistry"
+		texturefile = "gfx/interface/goals/ARZ_artistry.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_cement"
+		texturefile = "gfx/interface/goals/ARZ_cement.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_cement_1"
+		texturefile = "gfx/interface/goals/ARZ_cement_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_fellowship"
+		texturefile = "gfx/interface/goals/ARZ_fellowship.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_goldwater"
+		texturefile = "gfx/interface/goals/ARZ_goldwater.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_planning"
+		texturefile = "gfx/interface/goals/ARZ_planning.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_usonia"
+		texturefile = "gfx/interface/goals/ARZ_usonia.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_collective_ranches"
+		texturefile = "gfx/interface/goals/ARZ_collective_ranches.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_Sword"
+		texturefile = "gfx/interface/goals/ARZ_Sword.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_Cowboy_Hat"
+		texturefile = "gfx/interface/goals/ARZ_Cowboy_Hat.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_beautiful"
+		texturefile = "gfx/interface/goals/ARZ_beautiful.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_Arizona_Flag"
+		texturefile = "gfx/interface/goals/ARZ_Arizona_Flag.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_Democracy_in_Flames"
+		texturefile = "gfx/interface/goals/ARZ_Democracy_in_Flames.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_border_seal"
+		texturefile = "gfx/interface/goals/ARZ_border_seal.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_Arizona_and_japan"
+		texturefile = "gfx/interface/goals/ARZ_Arizona_and_Japan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_building"
+		texturefile = "gfx/interface/goals/ARZ_building.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_red_roadrunner"
+		texturefile = "gfx/interface/goals/ARZ_red_roadrunner.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_civil_rights"
+		texturefile = "gfx/interface/goals/ARZ_civil_rights.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_flags"
+		texturefile = "gfx/interface/goals/ARZ_flags.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_pen"
+		texturefile = "gfx/interface/goals/ARZ_pen.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_Arizona_Flag_on_gears"
+		texturefile = "gfx/interface/goals/ARZ_Arizona_Flag_on_gears.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_power"
+		texturefile = "gfx/interface/goals/ARZ_power.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_stop_1"
+		texturefile = "gfx/interface/goals/ARZ_stop_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_stop2"
+		texturefile = "gfx/interface/goals/ARZ_stop2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_jail"
+		texturefile = "gfx/interface/goals/ARZ_jail.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_paint"
+		texturefile = "gfx/interface/goals/ARZ_paint.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_burnham"
+		texturefile = "gfx/interface/goals/ARZ_burnham.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_burm"
+		texturefile = "gfx/interface/goals/ARZ_burm.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_frank"
+		texturefile = "gfx/interface/goals/ARZ_frank.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_12"
+		texturefile = "gfx/interface/goals/ARZ_12.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_CSA"
+		texturefile = "gfx/interface/goals/ARZ_CSA.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_3rd"
+		texturefile = "gfx/interface/goals/ARZ_3rd.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_ARZ_symbol"
+		texturefile = "gfx/interface/goals/ARZ_symbol.dds"
+	}
+}

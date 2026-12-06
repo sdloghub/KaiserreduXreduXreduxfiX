@@ -1,0 +1,582 @@
+spriteTypes = {
+	spriteType  = {
+		name = "GFX_TEX_1"
+		texturefile = "gfx/event_pictures/GFX_tex_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_2"
+		texturefile = "gfx/event_pictures/GFX_tex_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_3"
+		texturefile = "gfx/event_pictures/GFX_tex_3.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_4"
+		texturefile = "gfx/event_pictures/GFX_tex_4.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_5"
+		texturefile = "gfx/event_pictures/GFX_tex_5.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_6"
+		texturefile = "gfx/event_pictures/GFX_tex_6.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_7"
+		texturefile = "gfx/event_pictures/GFX_tex_7.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_8"
+		texturefile = "gfx/event_pictures/GFX_tex_8.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_9"
+		texturefile = "gfx/event_pictures/GFX_tex_9.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_10"
+		texturefile = "gfx/event_pictures/GFX_tex_10.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_11"
+		texturefile = "gfx/event_pictures/GFX_tex_11.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_12"
+		texturefile = "gfx/event_pictures/GFX_tex_12.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_13"
+		texturefile = "gfx/event_pictures/GFX_tex_13.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_14"
+		texturefile = "gfx/event_pictures/GFX_tex_14.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_15"
+		texturefile = "gfx/event_pictures/GFX_tex_15.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_16"
+		texturefile = "gfx/event_pictures/GFX_tex_16.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_17"
+		texturefile = "gfx/event_pictures/GFX_tex_17.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_18"
+		texturefile = "gfx/event_pictures/GFX_tex_18.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_19"
+		texturefile = "gfx/event_pictures/GFX_tex_19.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_20"
+		texturefile = "gfx/event_pictures/GFX_tex_20.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_21"
+		texturefile = "gfx/event_pictures/GFX_tex_21.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_27"
+		texturefile = "gfx/event_pictures/GFX_tex_27.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_30"
+		texturefile = "gfx/event_pictures/GFX_tex_30.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_33"
+		texturefile = "gfx/event_pictures/GFX_tex_33.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_34"
+		texturefile = "gfx/event_pictures/GFX_tex_34.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_35"
+		texturefile = "gfx/event_pictures/GFX_tex_35.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_36"
+		texturefile = "gfx/event_pictures/GFX_tex_36.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_37"
+		texturefile = "gfx/event_pictures/GFX_tex_37.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_38"
+		texturefile = "gfx/event_pictures/GFX_tex_38.dds"
+	}
+	spriteType  = {
+		name = "GFX_TEX_39"
+		texturefile = "gfx/event_pictures/GFX_tex_39.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber1"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber1.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber2"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber2.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber3"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber3.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber4"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber4.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber5"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber5.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber6"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber6.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber7"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber7.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber8"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber8.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber9"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber9.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber10"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber10.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_rieber11"
+		texturefile = "gfx/event_pictures/GFX_TXS_rieber11.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_1011"
+		texturefile = "gfx/event_pictures/GFX_TXS_1011.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_1012"
+		texturefile = "gfx/event_pictures/GFX_TXS_1012.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_1013"
+		texturefile = "gfx/event_pictures/GFX_TXS_1013.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_1014"
+		texturefile = "gfx/event_pictures/GFX_TXS_1014.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_1015"
+		texturefile = "gfx/event_pictures/GFX_TXS_1015.dds"
+	}
+	spriteType  = {
+		name = "GFX_TXS_1016"
+		texturefile = "gfx/event_pictures/GFX_TXS_1016.png"
+	}
+	spriteType  = {
+		name = "GFX_WCC_hearst"
+		texturefile = "gfx/event_pictures/GFX_WCC_hearst.dds"
+	}
+	spriteType  = {
+		name = "GFX_CAL_cal_1"
+		texturefile = "gfx/event_pictures/GFX_CAL_cal_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_CAL_cal_3"
+		texturefile = "gfx/event_pictures/GFX_CAL_cal_3.dds"
+	}
+	spriteType  = {
+		name = "GFX_CAL_cal_4"
+		texturefile = "gfx/event_pictures/GFX_CAL_cal_4.dds"
+	}
+	spriteType  = {
+		name = "GFX_CAL_cal_5"
+		texturefile = "gfx/event_pictures/GFX_CAL_cal_5.dds"
+	}
+	spriteType  = {
+		name = "GFX_CAL_cal_7"
+		texturefile = "gfx/event_pictures/GFX_CAL_cal_7.dds"
+	}
+	spriteType  = {
+		name = "GFX_CAL_cal_8"
+		texturefile = "gfx/event_pictures/GFX_CAL_cal_8.dds"
+	}
+	spriteType  = {
+		name = "GFX_CAL_cal_9"
+		texturefile = "gfx/event_pictures/GFX_CAL_cal_9.dds"
+	}
+	spriteType  = {
+		name = "GFX_CAL_cal_10"
+		texturefile = "gfx/event_pictures/GFX_CAL_cal_10.dds"
+	}
+	spriteType  = {
+		name = "GFX_CAL_cal_18"
+		texturefile = "gfx/event_pictures/GFX_CAL_cal_18.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_byrd"
+		texturefile = "gfx/event_pictures/GFX_USA_byrd.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_kkk"
+		texturefile = "gfx/event_pictures/GFX_USA_kkk.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_hoover1"
+		texturefile = "gfx/event_pictures/GFX_USA_hoover1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_hoover2"
+		texturefile = "gfx/event_pictures/GFX_USA_hoover2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_hoover3"
+		texturefile = "gfx/event_pictures/GFX_USA_hoover3.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_dies"
+		texturefile = "gfx/event_pictures/GFX_USA_dies.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_lovestone"
+		texturefile = "gfx/event_pictures/GFX_USA_lovestone.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_knox"
+		texturefile = "gfx/event_pictures/GFX_USA_knox.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_ger"
+		texturefile = "gfx/event_pictures/GFX_USA_ger.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_communist"
+		texturefile = "gfx/event_pictures/GFX_USA_communist.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_citizen"
+		texturefile = "gfx/event_pictures/GFX_USA_citizen.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_patriots"
+		texturefile = "gfx/event_pictures/GFX_USA_patriots.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_capone"
+		texturefile = "gfx/event_pictures/GFX_USA_capone.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_gm"
+		texturefile = "gfx/event_pictures/GFX_USA_gm.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_norris_1"
+		texturefile = "gfx/event_pictures/GFX_USA_norris_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_norris_2"
+		texturefile = "gfx/event_pictures/GFX_USA_norris_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_wallace_1"
+		texturefile = "gfx/event_pictures/GFX_USA_norris_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_wallace_2"
+		texturefile = "gfx/event_pictures/GFX_USA_norris_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_roosevelt_1"
+		texturefile = "gfx/event_pictures/GFX_USA_roosevelt_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_roosevelt_2"
+		texturefile = "gfx/event_pictures/GFX_USA_roosevelt_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_roosevelt_3"
+		texturefile = "gfx/event_pictures/GFX_USA_roosevelt_3.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_mcnary_1"
+		texturefile = "gfx/event_pictures/GFX_USA_mcnary_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_mcnary_2"
+		texturefile = "gfx/event_pictures/GFX_USA_mcnary_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_mcnary_3"
+		texturefile = "gfx/event_pictures/GFX_USA_mcnary_3.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_lafollette_1"
+		texturefile = "gfx/event_pictures/GFX_USA_lafollette_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_lafollette_2"
+		texturefile = "gfx/event_pictures/GFX_USA_lafollette_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_borah_1"
+		texturefile = "gfx/event_pictures/GFX_USA_borah_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_borah_2"
+		texturefile = "gfx/event_pictures/GFX_USA_borah_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_gop_1"
+		texturefile = "gfx/event_pictures/GFX_USA_gop_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_gop_2"
+		texturefile = "gfx/event_pictures/GFX_USA_gop_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_gop_3"
+		texturefile = "gfx/event_pictures/GFX_USA_gop_3.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_gop_4"
+		texturefile = "gfx/event_pictures/GFX_USA_gop_4.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_dewey_1"
+		texturefile = "gfx/event_pictures/GFX_USA_dewey_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_dewey_2"
+		texturefile = "gfx/event_pictures/GFX_USA_dewey_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_brick_1"
+		texturefile = "gfx/event_pictures/GFX_USA_brick_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_brick_2"
+		texturefile = "gfx/event_pictures/GFX_USA_brick_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_taft_1"
+		texturefile = "gfx/event_pictures/GFX_USA_taft_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_garnar_1"
+		texturefile = "gfx/event_pictures/GFX_USA_garnar_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_Gerrymandering"
+		texturefile = "gfx/event_pictures/GFX_USA_Gerrymandering.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_pp_1"
+		texturefile = "gfx/event_pictures/GFX_USA_pp_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_npp_1"
+		texturefile = "gfx/event_pictures/GFX_USA_npp_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_science_1"
+		texturefile = "gfx/event_pictures/GFX_USA_science_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_science_2"
+		texturefile = "gfx/event_pictures/GFX_USA_science_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_flavor_1"
+		texturefile = "gfx/event_pictures/GFX_USA_flavor_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA1"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA1.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA2"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA2.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_1"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_2"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_3"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_3.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_4"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_4.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_5"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_5.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_6"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_6.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_7"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_7.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_8"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_8.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_9"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_9.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_10"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_10.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_11"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_11.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_12"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_12.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_13"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_13.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_14"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_14.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_15"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_15.png"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_16"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_16.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA_MAC_17"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA_MAC_17.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA3"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA3.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA4"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA4.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA5"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA5.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA6"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA6.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA7"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA7.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA8"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA8.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA9"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA9.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA10"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA10.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA11"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA11.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA12"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA12.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA913"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA13.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA15"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA15.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA16"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA16.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA17"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA17.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA18"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA18.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA19"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA19.dds"
+	}
+	spriteType  = {
+		name = "GFX_report_event_USA20"
+		texturefile = "gfx/event_pictures/GFX_report_event_USA20.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_PRO_1"
+		texturefile = "gfx/event_pictures/GFX_USA_PRO_1.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_PRO_2"
+		texturefile = "gfx/event_pictures/GFX_USA_PRO_2.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_PRO_3"
+		texturefile = "gfx/event_pictures/GFX_USA_PRO_3.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_PRO_4"
+		texturefile = "gfx/event_pictures/GFX_USA_PRO_4.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_PRO_5"
+		texturefile = "gfx/event_pictures/GFX_USA_PRO_5.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_americas_canada"
+		texturefile = "gfx/event_pictures/GFX_USA_americas_canada.dds"
+	}
+	spriteType  = {
+		name = "GFX_USA_americas_mexican"
+		texturefile = "gfx/event_pictures/GFX_USA_americas_mexican.dds"
+	}
+	spriteType  = {
+		name = "GFX_news_event_macarthur_news_event"
+		texturefile = "gfx/event_pictures/North_America/United_States/macarthur_news_event.dds"
+	}
+}

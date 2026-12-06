@@ -1,0 +1,310 @@
+SpriteTypes = {	
+	SpriteType = {
+		name = "GFX_WCC_reunify"
+		texturefile = "gfx/interface/goals/WCC/WCC_reunify.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_American_Pompey"
+		texturefile = "gfx/interface/goals/WCC/WCC_American_Pompey.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_End_tyrant"
+		texturefile = "gfx/interface/goals/WCC/WCC_End_tyrant.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_salute_comrades"
+		texturefile = "gfx/interface/goals/WCC/WCC_salute_comrades.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_lead_heroes_to_their_home"
+		texturefile = "gfx/interface/goals/WCC/WCC_lead_heroes_to_their_home.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Perfectly_functioning_democratic_government"
+		texturefile = "gfx/interface/goals/WCC/WCC_Perfectly_functioning_democratic_government.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Remember_Declaration_of_Independence"
+		texturefile = "gfx/interface/goals/WCC/WCC_Remember_Declaration_of_Independence.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Fixing_Congress"
+		texturefile = "gfx/interface/goals/WCC/WCC_Fixing_Congress.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_model_new_law"
+		texturefile = "gfx/interface/goals/WCC/WCC_model_new_law.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Bridging_North_South_divide"
+		texturefile = "gfx/interface/goals/WCC/WCC_Bridging_North_South_divide.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_defend_american_military_spirit"
+		texturefile = "gfx/interface/goals/WCC/WCC_defend_american_military_spirit.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Fairness_morality_progress"
+		texturefile = "gfx/interface/goals/WCC/WCC_Fairness_morality_progress.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Make_founding_Fathers_proud"
+		texturefile = "gfx/interface/goals/WCC/WCC_Make_founding_Fathers_proud.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_LeMay"
+		texturefile = "gfx/interface/goals/WCC/WCC_LeMay.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Unite_MacArthur_faction"
+		texturefile = "gfx/interface/goals/WCC/WCC_Unite_MacArthur_faction.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_power_of_lemay"
+		texturefile = "gfx/interface/goals/WCC/WCC_power_of_lemay.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_olive_branch_of_the_South"
+		texturefile = "gfx/interface/goals/WCC/WCC_olive_branch_of_the_South.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Foment_Red_panic"
+		texturefile = "gfx/interface/goals/WCC/WCC_Foment_Red_panic.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Absolute_air_supremacy"
+		texturefile = "gfx/interface/goals/WCC/WCC_Absolute_air_supremacy.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Strongman_politics"
+		texturefile = "gfx/interface/goals/WCC/WCC_Strongman_politics.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Simple_but_strong_patriotism"
+		texturefile = "gfx/interface/goals/WCC/WCC_Simple_but_strong_patriotism.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_American_military_political_system"
+		texturefile = "gfx/interface/goals/WCC/WCC_American_military_political_system.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Global_intervention"
+		texturefile = "gfx/interface/goals/WCC/WCC_Global_intervention.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Eisenhower"
+		texturefile = "gfx/interface/goals/WCC/WCC_Eisenhower.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_new_American_dream"
+		texturefile = "gfx/interface/goals/WCC/WCC_new_American_dream.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Go_into_space"
+		texturefile = "gfx/interface/goals/WCC/WCC_Go_into_space.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Large_military_order"
+		texturefile = "gfx/interface/goals/WCC/WCC_Large_military_order.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_progressive_conservative_party"
+		texturefile = "gfx/interface/goals/WCC/WCC_progressive_conservative_party.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_I_LIKE_IKE"
+		texturefile = "gfx/interface/goals/WCC/WCC_I_LIKE_IKE.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Ikes_political_machine"
+		texturefile = "gfx/interface/goals/WCC/WCC_Ikes_political_machine.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_New_cabinet"
+		texturefile = "gfx/interface/goals/WCC/WCC_New_cabinet.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Strengthen_presidency"
+		texturefile = "gfx/interface/goals/WCC/WCC_Strengthen_presidency.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_give_power_to_military_industrial_complex"
+		texturefile = "gfx/interface/goals/WCC/WCC_give_power_to_military_industrial_complex.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_together_for_victory"
+		texturefile = "gfx/interface/goals/WCC/WCC_together_for_victory.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_martial_law_rebuild"
+		texturefile = "gfx/interface/goals/WCC/WCC_martial_law_rebuild.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_root_out_traitors"
+		texturefile = "gfx/interface/goals/WCC/WCC_root_out_traitors.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_start_rebuild"
+		texturefile = "gfx/interface/goals/WCC/WCC_start_rebuild.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Amendment_to_the_Sedition_Act"
+		texturefile = "gfx/interface/goals/WCC/WCC_Amendment_to_the_Sedition_Act.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Civic_education"
+		texturefile = "gfx/interface/goals/WCC/WCC_Civic_education.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_fate_of_traitorous_enterprise"
+		texturefile = "gfx/interface/goals/WCC/WCC_fate_of_traitorous_enterprise.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Public_employment"
+		texturefile = "gfx/interface/goals/WCC/WCC_Public_employment.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Grand_ourt_martial"
+		texturefile = "gfx/interface/goals/WCC/WCC_Grand_ourt_martial.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Rural_revitalization_law"
+		texturefile = "gfx/interface/goals/WCC/WCC_Rural_revitalization_law.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Bring_back_the_Good_road_campaign"
+		texturefile = "gfx/interface/goals/WCC/WCC_Bring_back_the_Good_road_campaign.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Coffee_chocolate_icecream"
+		texturefile = "gfx/interface/goals/WCC/WCC_Coffee_chocolate_icecream.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Demobilize_army_and_build_motherland"
+		texturefile = "gfx/interface/goals/WCC/WCC_Demobilize_army_and_build_motherland.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Wall_Street_tycoons"
+		texturefile = "gfx/interface/goals/WCC/WCC_Wall_Street_tycoons.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Better_days_will_come_again"
+		texturefile = "gfx/interface/goals/WCC/WCC_Better_days_will_come_again.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_mac_shall_return"
+		texturefile = "gfx/interface/goals/WCC/WCC_mac_shall_return.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_conscript"
+		texturefile = "gfx/interface/goals/WCC/WCC_conscript.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_CIA"
+		texturefile = "gfx/interface/goals/WCC/WCC_CIA.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Infiltration_operation"
+		texturefile = "gfx/interface/goals/WCC/WCC_Infiltration_operation.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_all_are_soldiers"
+		texturefile = "gfx/interface/goals/WCC/WCC_all_are_soldiers.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Military_intelligence"
+		texturefile = "gfx/interface/goals/WCC/WCC_Military_intelligence.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Promote_officers"
+		texturefile = "gfx/interface/goals/WCC/WCC_Promote_officers.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Military_first_policy"
+		texturefile = "gfx/interface/goals/WCC/WCC_Military_first_policy.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Alliance_of_interests"
+		texturefile = "gfx/interface/goals/WCC/WCC_Alliance_of_interests.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Mobile_force"
+		texturefile = "gfx/interface/goals/WCC/WCC_Mobile_force.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Praise_patriots"
+		texturefile = "gfx/interface/goals/WCC/WCC_Praise_patriots.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_All_for_front"
+		texturefile = "gfx/interface/goals/WCC/WCC_All_for_front.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Come_back_from_failure"
+		texturefile = "gfx/interface/goals/WCC/WCC_Come_back_from_failure.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_incredible_victory"
+		texturefile = "gfx/interface/goals/WCC/WCC_incredible_victory.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_watchman"
+		texturefile = "gfx/interface/goals/WCC/WCC_watchman.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Media_control"
+		texturefile = "gfx/interface/goals/WCC/WCC_Media_control.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Special_court"
+		texturefile = "gfx/interface/goals/WCC/WCC_Special_court.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_tax_collection"
+		texturefile = "gfx/interface/goals/WCC/WCC_tax_collection.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Military_education_for_children"
+		texturefile = "gfx/interface/goals/WCC/WCC_Military_education_for_children.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Status_of_states_rights"
+		texturefile = "gfx/interface/goals/WCC/WCC_Status_of_states_rights.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Supervised_civic_life"
+		texturefile = "gfx/interface/goals/WCC/WCC_Supervised_civic_life.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Stir_up_nationalism"
+		texturefile = "gfx/interface/goals/WCC/WCC_Stir_up_nationalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Preferential_treatment_for_veterans"
+		texturefile = "gfx/interface/goals/WCC/WCC_Preferential_treatment_for_veterans.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Ban_political_parties"
+		texturefile = "gfx/interface/goals/WCC/WCC_Ban_political_parties.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_American_emperor"
+		texturefile = "gfx/interface/goals/WCC/WCC_American_emperor.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_High_morale"
+		texturefile = "gfx/interface/goals/WCC/WCC_High_morale.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_Red_Ball_Express_team"
+		texturefile = "gfx/interface/goals/WCC/WCC_Red_Ball_Express_team.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_protect_the_skies"
+		texturefile = "gfx/interface/goals/WCC/WCC_protect_the_skies.dds"
+	}
+	SpriteType = {
+		name = "GFX_WCC_counter_propaganda"
+		texturefile = "gfx/interface/goals/WCC/WCC_counter_propaganda.dds"
+	}
+}

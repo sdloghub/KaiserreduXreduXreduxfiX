@@ -1,0 +1,2093 @@
+SpriteTypes = {
+
+	SpriteType = {
+		name = "GFX_goal_AST_AAPA_shine"
+		texturefile = "gfx/interface/goals/AST/AST_AAPA.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_AAPA.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_AAPA_unionisation_shine"
+		texturefile = "gfx/interface/goals/AST/AST_AAPA_unionisation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_AAPA_unionisation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_aborigonal_citizenship_achived_shine"
+		texturefile = "gfx/interface/goals/AST/AST_aborigonal_citizenship_achived.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_aborigonal_citizenship_achived.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_aborigonal_land_shine"
+		texturefile = "gfx/interface/goals/AST/AST_aborigonal_land.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_aborigonal_land.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_across_the_tasman_shine"
+		texturefile = "gfx/interface/goals/AST/AST_across_the_tasman.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_across_the_tasman.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_ACTU_shine"
+		texturefile = "gfx/interface/goals/AST/AST_ACTU.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_ACTU.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_actu_big_union_shine"
+		texturefile = "gfx/interface/goals/AST/AST_actu_big_union.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_actu_big_union.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_all_for_me_grog_shine"
+		texturefile = "gfx/interface/goals/AST/AST_all_for_me_grog.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_all_for_me_grog.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_american_socialism_imported_shine"
+		texturefile = "gfx/interface/goals/AST/AST_american_socialism_imported.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_american_socialism_imported.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_Angaisnt_rascism_shine"
+		texturefile = "gfx/interface/goals/AST/AST_Angaisnt_rascism.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_Angaisnt_rascism.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_anti-conscription_shine"
+		texturefile = "gfx/interface/goals/AST/AST_anti-conscription.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_anti-conscription.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_australasian_iww_shine"
+		texturefile = "gfx/interface/goals/AST/AST_australasian_iww.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_australasian_iww.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_Australia_red_blood_shine"
+		texturefile = "gfx/interface/goals/AST/AST_Australia_red_blood.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_Australia_red_blood.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_auxillery_union_militarisation_shine"
+		texturefile = "gfx/interface/goals/AST/AST_auxillery_union_militarisation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_auxillery_union_militarisation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_awu_in_line_shine"
+		texturefile = "gfx/interface/goals/AST/AST_awu_in_line.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_awu_in_line.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_batler_shine"
+		texturefile = "gfx/interface/goals/AST/AST_batler.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_batler.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_beneath_the_southern_cross_shine"
+		texturefile = "gfx/interface/goals/AST/AST_beneath_the_southern_cross.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_beneath_the_southern_cross.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_bennet_shine"
+		texturefile = "gfx/interface/goals/AST/AST_bennet.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_bennet.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_bind_together_the_unions_shine"
+		texturefile = "gfx/interface/goals/AST/AST_bind_together_the_unions.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_bind_together_the_unions.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_black_hand_shine"
+		texturefile = "gfx/interface/goals/AST/AST_black_hand.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_black_hand.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_bosses_picket_line_shine"
+		texturefile = "gfx/interface/goals/AST/AST_bosses_picket_line.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_bosses_picket_line.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_bumped_into_parliment_shine"
+		texturefile = "gfx/interface/goals/AST/AST_bumped_into_parliment.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_bumped_into_parliment.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_capitalism_wrangled_shine"
+		texturefile = "gfx/interface/goals/AST/AST_capitalism_wrangled.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_capitalism_wrangled.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_commited_aborigonal_rights_shine"
+		texturefile = "gfx/interface/goals/AST/AST_commited_aborigonal_rights.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_commited_aborigonal_rights.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_CPA_victory_shine"
+		texturefile = "gfx/interface/goals/AST/AST_CPA_victory.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_CPA_victory.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_crush_cpa_shine"
+		texturefile = "gfx/interface/goals/AST/AST_crush_cpa.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_crush_cpa.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_css_turned_cheka_shine"
+		texturefile = "gfx/interface/goals/AST/AST_css_turned_cheka.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_css_turned_cheka.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_dreamtime_shine"
+		texturefile = "gfx/interface/goals/AST/AST_dreamtime.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_dreamtime.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_Ecological_shine"
+		texturefile = "gfx/interface/goals/AST/AST_Ecological.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_Ecological.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_english_support_shine"
+		texturefile = "gfx/interface/goals/AST/AST_english_support.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_english_support.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_every_capitalist_a_picket_line_shine"
+		texturefile = "gfx/interface/goals/AST/AST_every_capitalist_a_picket_line.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_every_capitalist_a_picket_line.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_expand_ranks_shine"
+		texturefile = "gfx/interface/goals/AST/AST_expand_ranks.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_expand_ranks.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_expand_social_services_shine"
+		texturefile = "gfx/interface/goals/AST/AST_expand_social_services.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_expand_social_services.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_extinction_shine"
+		texturefile = "gfx/interface/goals/AST/AST_extinction.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_extinction.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_factionalism_increases_shine"
+		texturefile = "gfx/interface/goals/AST/AST_factionalism_increases.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_factionalism_increases.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_factional_collapse_shine"
+		texturefile = "gfx/interface/goals/AST/AST_factional_collapse.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_factional_collapse.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_federalise_unions_shine"
+		texturefile = "gfx/interface/goals/AST/AST_federalise_unions.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_federalise_unions.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_further_gender_equality_shine"
+		texturefile = "gfx/interface/goals/AST/AST_further_gender_equality.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_further_gender_equality.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_Garveite_shine"
+		texturefile = "gfx/interface/goals/AST/AST_Garveite.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_Garveite.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_golden_miles_shine"
+		texturefile = "gfx/interface/goals/AST/AST_golden_miles.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_golden_miles.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_hunting_shine"
+		texturefile = "gfx/interface/goals/AST/AST_hunting.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_hunting.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_Industral_parliments_shine"
+		texturefile = "gfx/interface/goals/AST/AST_Industral_parliments.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_Industral_parliments.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_industrial_congress_shine"
+		texturefile = "gfx/interface/goals/AST/AST_industrial_congress.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_industrial_congress.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_industrial_democracy_shine"
+		texturefile = "gfx/interface/goals/AST/AST_industrial_democracy.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_industrial_democracy.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_investigation_shine"
+		texturefile = "gfx/interface/goals/AST/AST_investigation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_investigation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_iron_fist_agaisnt_capitalism_shine"
+		texturefile = "gfx/interface/goals/AST/AST_iron_fist_agaisnt_capitalism.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_iron_fist_agaisnt_capitalism.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_iww_incorperated_shine"
+		texturefile = "gfx/interface/goals/AST/AST_iww_incorperated.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_iww_incorperated.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_iww_in_place_shine"
+		texturefile = "gfx/interface/goals/AST/AST_iww_in_place.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_iww_in_place.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_i_slp_shine"
+		texturefile = "gfx/interface/goals/AST/AST_i_slp.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_i_slp.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_kill_afm_shine"
+		texturefile = "gfx/interface/goals/AST/AST_kill_afm.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_kill_afm.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_labor_intergartion_shine"
+		texturefile = "gfx/interface/goals/AST/AST_labor_intergartion.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_labor_intergartion.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_land_grants_to_supporters_shine"
+		texturefile = "gfx/interface/goals/AST/AST_land_grants_to_supporters.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_land_grants_to_supporters.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_land_socialisation_shine"
+		texturefile = "gfx/interface/goals/AST/AST_land_socialisation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_land_socialisation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_leninism_down_under_shine"
+		texturefile = "gfx/interface/goals/AST/AST_leninism_down_under.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_leninism_down_under.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_lockout_the_ruling_class_shine"
+		texturefile = "gfx/interface/goals/AST/AST_lockout_the_ruling_class.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_lockout_the_ruling_class.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_maintain_fedralisation_shine"
+		texturefile = "gfx/interface/goals/AST/AST_maintain_fedralisation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_maintain_fedralisation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_maintain_local_autonomy_shine"
+		texturefile = "gfx/interface/goals/AST/AST_maintain_local_autonomy.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_maintain_local_autonomy.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_mass_ACTU_unionisation_shine"
+		texturefile = "gfx/interface/goals/AST/AST_mass_ACTU_unionisation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_mass_ACTU_unionisation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_mass_education_shine"
+		texturefile = "gfx/interface/goals/AST/AST_mass_education.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_mass_education.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_mass_nationalise_shine"
+		texturefile = "gfx/interface/goals/AST/AST_mass_nationalise.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_mass_nationalise.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_mass_socialist_education_shine"
+		texturefile = "gfx/interface/goals/AST/AST_mass_socialist_education.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_mass_socialist_education.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_merge_the_unions_shine"
+		texturefile = "gfx/interface/goals/AST/AST_merge_the_unions.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_merge_the_unions.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_militarised_unions_shine"
+		texturefile = "gfx/interface/goals/AST/AST_militarised_unions.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_militarised_unions.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_militarise_aborigonal_defence_shine"
+		texturefile = "gfx/interface/goals/AST/AST_militarise_aborigonal_defence.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_militarise_aborigonal_defence.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_nation_guided_by_army_shine"
+		texturefile = "gfx/interface/goals/AST/AST_nation_guided_by_army.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_nation_guided_by_army.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_naval_power_shine"
+		texturefile = "gfx/interface/goals/AST/AST_naval_power.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_naval_power.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_never_defeated_shine"
+		texturefile = "gfx/interface/goals/AST/AST_never_defeated.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_never_defeated.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_new_republic_shine"
+		texturefile = "gfx/interface/goals/AST/AST_new_republic.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_new_republic.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_non_syndiclist_big_union_shine"
+		texturefile = "gfx/interface/goals/AST/AST_non_syndiclist_big_union.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_non_syndiclist_big_union.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_nzl_strike_shine"
+		texturefile = "gfx/interface/goals/AST/AST_nzl_strike.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_nzl_strike.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_one_big_union_shine"
+		texturefile = "gfx/interface/goals/AST/AST_one_big_union.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_one_big_union.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_our_american_allies_shine"
+		texturefile = "gfx/interface/goals/AST/AST_our_american_allies.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_our_american_allies.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_party_ranks_expansion_shine"
+		texturefile = "gfx/interface/goals/AST/AST_party_ranks_expansion.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_party_ranks_expansion.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_puppet_parliment_shine"
+		texturefile = "gfx/interface/goals/AST/AST_puppet_parliment.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_puppet_parliment.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_rapid_socialisation_shine"
+		texturefile = "gfx/interface/goals/AST/AST_rapid_socialisation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_rapid_socialisation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_red_trade_unions_shine"
+		texturefile = "gfx/interface/goals/AST/AST_red_trade_unions.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_red_trade_unions.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_resumtion_of_monopoly_shine"
+		texturefile = "gfx/interface/goals/AST/AST_resumtion_of_monopoly.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_resumtion_of_monopoly.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_return_children_shine"
+		texturefile = "gfx/interface/goals/AST/AST_return_children.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_return_children.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_revenge_against_the_traitor_shine"
+		texturefile = "gfx/interface/goals/AST/AST_revenge_against_the_traitor.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_revenge_against_the_traitor.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_rum_corp_enrichment_shine"
+		texturefile = "gfx/interface/goals/AST/AST_rum_corp_enrichment.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_rum_corp_enrichment.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_rural_development_shine"
+		texturefile = "gfx/interface/goals/AST/AST_rural_development.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_rural_development.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_rural_Incorperation_shine"
+		texturefile = "gfx/interface/goals/AST/AST_rural_Incorperation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_rural_Incorperation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_save_our_culture_shine"
+		texturefile = "gfx/interface/goals/AST/AST_save_our_culture.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_save_our_culture.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_scabs_crushed_shine"
+		texturefile = "gfx/interface/goals/AST/AST_scabs_crushed.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_scabs_crushed.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_scab_extintion_shine"
+		texturefile = "gfx/interface/goals/AST/AST_scab_extintion.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_scab_extintion.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_second_rum_rebellion_shine"
+		texturefile = "gfx/interface/goals/AST/AST_second_rum_rebellion.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_second_rum_rebellion.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_seize_anti_socialist_shine"
+		texturefile = "gfx/interface/goals/AST/AST_seize_anti_socialist.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_seize_anti_socialist.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_slp_vicotria_shine"
+		texturefile = "gfx/interface/goals/AST/AST_slp_vicotria.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_slp_vicotria.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_SLP_victory_shine"
+		texturefile = "gfx/interface/goals/AST/AST_SLP_victory.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_SLP_victory.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_socialist_trade_unionism_shine"
+		texturefile = "gfx/interface/goals/AST/AST_socialist_trade_unionism.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_socialist_trade_unionism.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_social_security_shine"
+		texturefile = "gfx/interface/goals/AST/AST_social_security.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_social_security.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_sovreignty_vanguard_shine"
+		texturefile = "gfx/interface/goals/AST/AST_sovreignty_vanguard.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_sovreignty_vanguard.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_strengthen_production_shine"
+		texturefile = "gfx/interface/goals/AST/AST_strengthen_production.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_strengthen_production.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_teacher_union_supported_shine"
+		texturefile = "gfx/interface/goals/AST/AST_teacher_union_supported.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_teacher_union_supported.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_Terra_Nullius_shine"
+		texturefile = "gfx/interface/goals/AST/AST_Terra_Nullius.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_Terra_Nullius.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_throw_out_blamey_shine"
+		texturefile = "gfx/interface/goals/AST/AST_throw_out_blamey.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_throw_out_blamey.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_unionisation_effort_shine"
+		texturefile = "gfx/interface/goals/AST/AST_unionisation_effort.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_unionisation_effort.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_unions_in_every_workplace_shine"
+		texturefile = "gfx/interface/goals/AST/AST_unions_in_every_workplace.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_unions_in_every_workplace.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_unions_support_teachers_shine"
+		texturefile = "gfx/interface/goals/AST/AST_unions_support_teachers.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_unions_support_teachers.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_united_on_side_shine"
+		texturefile = "gfx/interface/goals/AST/AST_united_on_side.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_united_on_side.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_usf_incorperation_shine"
+		texturefile = "gfx/interface/goals/AST/AST_usf_incorperation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_usf_incorperation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_white_australia_dead_shine"
+		texturefile = "gfx/interface/goals/AST/AST_white_australia_dead.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_white_australia_dead.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_white_supremecy_shine"
+		texturefile = "gfx/interface/goals/AST/AST_white_supremecy.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_white_supremecy.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_womens_rights_push_shine"
+		texturefile = "gfx/interface/goals/AST/AST_womens_rights_push.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_womens_rights_push.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_workers_media_shine"
+		texturefile = "gfx/interface/goals/AST/AST_workers_media.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_workers_media.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_workers_rights_permanently_enshrined_shine"
+		texturefile = "gfx/interface/goals/AST/AST_workers_rights_permanently_enshrined.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_workers_rights_permanently_enshrined.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_workers_united_shine"
+		texturefile = "gfx/interface/goals/AST/AST_workers_united.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_workers_united.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_worker_democracy_shine"
+		texturefile = "gfx/interface/goals/AST/AST_worker_democracy.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_worker_democracy.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_AST_wringed_with_menace_shine"
+		texturefile = "gfx/interface/goals/AST/AST_wringed_with_menace.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/AST_wringed_with_menace.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+	SpriteType = {
+		name = "GFX_goal_r_shine"
+		texturefile = "gfx/interface/goals/AST/r.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AST/r.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.png"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+        }
+
+}

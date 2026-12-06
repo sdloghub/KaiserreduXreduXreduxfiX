@@ -1,0 +1,400 @@
+spriteTypes = {	
+	
+	spriteType = {
+		name = "GFX_idea_LEB_Adib_al_Shishakli_eco_pau"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Adib_al_Shishakli.png"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Antoun_Sadeh_hog_pau"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Antoun_Sadeh.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_George_Abd_Messih_sec_pau"
+		texturefile = "gfx/interface/ministers/LEB/LEB_George_Abd_Messih.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Saeed_Taqi_al_Din_for_pau"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Saeed_Taqi_al_Din.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Pierre_Amine_Gemayel_hog_pau"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Pierre_Amine_Gemayel.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Alfred_Georges_Naccache_for_npo"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Alfred_Georges_Naccache.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Charles_Helou_eco_npo"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Charles_Helou.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Fouad_Chehab_sec_npo"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Fouad_Chehab.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Akram_al_Haurani_hog_syn"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Akram_al_Haurani.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Michel_Aflaq_hog_rso"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Michel_Aflaq.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Amin_al_Hafiz_hog_pau"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Amin_al_Hafiz.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Munif_al_Razzaz_eco_rso"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Munif_al_Razzaz.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Munif_al_Razzaz_for_syn"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Munif_al_Razzaz.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Michel_Aflaq_for_syn"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Michel_Aflaq.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Salah_al_Din_al_Bitar_eco_syn"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Salah_al_Din_al_Bitar.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Zaki_al_Arsuzi_sec_syn"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Zaki_al_Arsuzi.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Akram_al_Hourani_sec_rso"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Akram_al_Hourani.png"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Sadr_al_Din_al_Sadr_hog_sco"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Sadr_al_Din_al_Sadr.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Adel_Osseiran_for_sco"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Adel_Osseiran.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Sabri_Hamadeh_eco_sco"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Sabri_Hamadeh.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_LEB_Abdul_Hussein_Sharaf_Eddin_sec_sco"
+		texturefile = "gfx/interface/ministers/LEB/LEB_Abdul_Hussein_Sharaf_Eddin.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_CYP_Fevzi_Cakmak_hog_ade"
+		texturefile = "gfx/interface/ministers/CYP/CYP_Fevzi_Cakmak.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_CYP_Ismet_Inonu_for_ade"
+		texturefile = "gfx/interface/ministers/CYP/CYP_Ismet_Inonu.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_CYP_Mahmut_Esat_Bozkurt_eco_ade"
+		texturefile = "gfx/interface/ministers/CYP/CYP_Mahmut_Esat_Bozkurt.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_CYP_Recep_Peker_sec_ade"
+		texturefile = "gfx/interface/ministers/CYP/CYP_Recep_Peker.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Amin_housaini_hog_npo"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Amin_housaini.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Hassan_al_Banna_eco_npo"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Hassan_al_Banna.png"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Jamal_al_Husayni_for_npo"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Jamal_al_Husayni.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Sayyid_Qutb_sec_npo"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Sayyid_Qutb.png"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Abdullah_I_bin_Al_Hussein_hog_sco"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Abdullah_I_bin_Al_Hussein.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Institute_of_Islamic_Studies_eco_sco"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Government_departments.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Muin_al_Madi_for_sli"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Muin_al_Madi.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Amin_housaini_sec_npo"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Amin_housaini.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Rafiq_al_Tamimi_hog_ade"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Rafiq_al_Tamimi.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Ministry_of_Economy_eco"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Government_departments.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Ministry_of_Foreign_for"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Government_departments.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Ministry_of_Interior_sec"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Government_departments.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Fahmi_al_Abboushi_hog_sco"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Fahmi_al_Abboushi.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Hussein_Khalidi_hog_sli"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Hussein_Khalidi.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Fuad_Nassar_hog_syn"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Fuad_Nassar.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Musa_Alami_hog_rso"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Musa_Alami.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Hasan_Salama_hog_pau"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Hasan_Salama.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Younis_al_Sabawi_eco_tot"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Younis_al_Sabawi.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Akram_Zuaiter_for_pau"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Akram_Zuaiter.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLS_Younis_Bahri_sec_tot"
+		texturefile = "gfx/interface/ministers/PLS/PLS_Younis_Bahri.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Shuhdi_Atiya_ash_Shafi_hog_rso"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Shuhdi_Atiya_ash_Shafi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Ismail_Sabri_Abdullah_eco_rso"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Ismail_Sabri_Abdullah.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Hosni_al_Arabi_for_rso"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Hosni_al_Arabi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Henri_Curiel_sec_rso"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Henri_Curiel.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Abbas_Halim_hog_syn"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Abbas_Halim.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Youssef_Siddiq_eco_syn"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Youssef_Siddiq.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Youssef_Darwish_for_syn"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Youssef_Darwish.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Zaki_Murad_sec_syn"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Zaki_Murad.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Ibrahim_Shoukry_hog_tot"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Ibrahim_Shoukry.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Ali_Sabri_eco_tot"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Ali_Sabri.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Adel_Hussein_for_tot"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Adel_Hussein.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Mustafa_Kamel_Murad_sec_tot"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Mustafa_Kamel_Murad.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Ahmed_Hussein_hog_npo"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Ahmed_Hussein.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Hussein_El_Shafei_eco_npo"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Hussein_El_Shafei.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Fathi_Radwan_for_npo"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Fathi_Radwan.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Dear_Ali_Al_Masry_sec_npo"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Dear_Ali_Al_Masry.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Khaled_Mohieddin_hog_rso"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Khaled_Mohieddin.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Abdel_Hakim_Amer_eco_rso"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Abdel_Hakim_Amer.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Salah_Nasr_for_rso"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Salah_Nasr.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Kamal_el_Din_Hussein_sec_rso"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Kamal_el_Din_Hussein.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Anwar_Sadat_hog_pau"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Anwar_Sadat.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Hosni_Mubarak_eco_pau"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Hosni_Mubarak.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Abdel_Latif_Boghdadi_for_pau"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Abdel_Latif_Boghdadi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EGY_Zakaria_Mohieddin_sec_pau"
+		texturefile = "gfx/interface/ministers/EGY/EGY_Zakaria_Mohieddin.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Ibrahim_Hananu_hog_mli"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Ibrahim_Hananu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Nazik_Abid_hog_sli"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Nazik_Abid.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Sabri_Asali_hog_sco"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Sabri_Asali.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Wahib_Al_Ghanim_sec_syn"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Wahib_Al_Ghanim.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Abdullah_Rimawi_for_syn"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Abdullah_Rimawi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Hani_al_Hindi_eco_syn"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Hani_al_Hindi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Salah_Jadid_hog_tot"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Salah_Jadid.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Muhammad_Umran_for_tot"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Muhammad_Umran.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Salim_Hatum_eco_tot"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Salim_Hatum.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Ghassan_Jadid_sec_tot"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Ghassan_Jadid.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Salah_Jadid_sec_tot"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Salah_Jadid.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Nasim_al_Safarjalani_sec_rso"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Nasim_al_Safarjalani.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_George_Abd_Messih_for_pau"
+		texturefile = "gfx/interface/ministers/LEB/LEB_George_Abd_Messih.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Ali_Sulayman_Assad_hog_sde"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Ali_Sulayman_Assad.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Sheikh_Saleh_al_Ali_sec_sde"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Sheikh_Saleh_al_Ali.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Salman_al_Murshid_eco_sli"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Salman_al_Murshid.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Sultan_al_Atrash_hog_sli"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Sultan_al_Atrash.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Said_al_As_for_sli"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Said_al_As.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_SYR_Mansur_al_Atrash_sec_sde"
+		texturefile = "gfx/interface/ministers/SYR/SYR_Mansur_al_Atrash.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Abdul_Salam_Arif_hog_syn"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Abdul_Salam_Arif.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Abdul_Rahman_Al_Bazzaz_for_syn"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Abdul_Rahman_Al_Bazzaz.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Abdul_Rahman_Arif_eco_syn"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Abdul_Rahman_Arif.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Arif_Abdul_Razzaq_sec_syn"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Arif_Abdul_Razzaq.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Ahmed_Hassan_Al_Bakr_hog_rso"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Ahmed_Hassan_Al_Bakr.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Talib_al_Shabib_for_rso"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Talib_al_Shabib.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Naji_Talib_eco_rso"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Naji_Talib.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Izzat_Mustafa_Al_Ani_sec_rso"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Izzat_Mustafa_Al_Ani.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Mohsen_Al_Hakim_hog_sco"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Mohsen_Al_Hakim.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Muhammadus_Al_Khalisi_eco_sco"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Muhammadus_Al_Khalisi.dds"			
+	}
+	spriteType = {
+		name = "GFX_idea_IRQ_Mirza_Mahdi_Shirazi_sec_sco"
+		texturefile = "gfx/interface/ministers/IRQ/IRQ_Mirza_Mahdi_Shirazi.dds"			
+	}
+
+}

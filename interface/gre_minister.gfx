@@ -1,0 +1,39 @@
+spriteTypes = {	
+
+	SpriteType = {
+		name = "GFX_idea_GRE_Nicolas_Kitsikis_hog_tot"
+		texturefile = "gfx/interface/ministers/GRE/GFX_idea_GRE_Nicolas_Kitsikis_ECM.dds"			
+	}
+	SpriteType = {
+		name = "GFX_idea_GRE_Angelos_Sikelianos_for_tot"
+		texturefile = "gfx/interface/ministers/GRE/GFX_idea_GRE_Angelos_Sikelianos_HOG.dds"			
+	}
+	SpriteType = {
+		name = "GFX_idea_GRE_Patroklos_Karantinos_eco_tot"
+		texturefile = "gfx/interface/ministers/GRE/GFX_idea_GRE_Patroklos_Karantinos_FAM.dds"			
+	}
+	SpriteType = {
+		name = "GFX_idea_GRE_Yanis_Kordatos_sec_tot"
+		texturefile = "gfx/interface/ministers/GRE/GFX_idea_GRE_Yanis_Kordatos_IAM.dds"			
+	}
+	SpriteType = {
+		name = "GFX_idea_GRE_Benjamin_I_hog_ade"
+		texturefile = "gfx/interface/ministers/GRE/GRE_Benjamin_I.dds"			
+	}
+	SpriteType = {
+		name = "GFX_idea_GRE_Sotirios_Gotzamanis_hog_ade"
+		texturefile = "gfx/interface/ministers/GRE/GRE_Sotirios_Gotzamanis.dds"			
+	}
+	SpriteType = {
+		name = "GFX_idea_GRE_Konstantinos_Logothetopoulos_for_ade"
+		texturefile = "gfx/interface/ministers/GRE/GRE_Konstantinos_Logothetopoulos.dds"			
+	}
+	SpriteType = {
+		name = "GFX_idea_GRE_Nikolaos_Kanellopoulos_eco_ade"
+		texturefile = "gfx/interface/ministers/GRE/GRE_Nikolaos_Kanellopoulos.dds"			
+	}
+	SpriteType = {
+		name = "GFX_idea_GRE_Kostas_Kotzias_sec_ade"
+		texturefile = "gfx/interface/ministers/GRE/GRE_Kostas_Kotzias.dds"			
+	}
+}

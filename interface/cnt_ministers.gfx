@@ -1,0 +1,184 @@
+spriteTypes = {	
+	
+	SpriteType = {
+	name = "GFX_idea_CUB_Ramiro_Ledesma_Ramos_hog_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Ramiro_Ledesma_Ramos.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CUB_Jose_Antonio_Primo_de_Rivera_for_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Antonio_Primo_de_Rivera.png"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CUB_Onesimo_Redondo_Ortega_eco_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Onesimo_Redondo_Ortega.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CUB_Santiago_Montero_Dias_sec_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Santiago_Montero_Dias.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_felipe_emilo_sandoval_cabrerizo_hog_rso"
+	texturefile = "gfx/interface/ministers/CNT/CNT_felipe_emilo_sandoval_cabrerizo.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Ramiro_Ledesma_Ramos_hog_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Ramiro_Ledesma_Ramos.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Onesimo_Redondo_Ortega_eco_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Onesimo_Redondo_Ortega.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Ernesto_Gimenez_Caballero_for_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Ernesto_Gimenez_Caballero.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Santiago_Montero_Dias_sec_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Santiago_Montero_Dias.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Jose_Antonio_Primo_de_Rivera_hog_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Antonio_Primo_de_Rivera.png"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Pedro_Lain_Entralgo_for_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Pedro_Lain_Entralgo.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Jose_Maria_Peman_sec_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Maria_Peman.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Rafael_Sanchez_Mazas_eco_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Rafael_Sánchez_Mazas.png"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Pedro_Lain_Entralgo_for_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Pedro_Lain_Entralgo.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Jose_Maria_Peman_sec_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Maria_Peman.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Rafael_Sanchez_Mazas_eco_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Rafael_Sánchez_Mazas.png"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Julio_Martinez_Santa_Olalla_hog_npo"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Julio_Martinez_Santa_Olalla.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Eugenio_Montes_hog_npo"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Eugenio_Montes.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Jose_Millan_Astray_hog_pau"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Jose_Millan_Astray.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Dionisio_Ridruejo_hog_tot"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Dionisio_Ridruejo.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Marciano_Pedro_Durruti_hog_rso"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Marciano_Pedro_Durruti.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Juan_Antonio_Ansaldo_hog_npo"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Juan_Antonio_Ansaldo.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Agustin_de_Foxa_y_Torroba_hog_npo"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Agustin_de_Foxa_y_Torroba.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Mohamed_ben_Mizzian_hog_pau"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Mohamed_ben_Mizzian.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Javier_I_hog_npo"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Javier_I.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Don_Javier_hog_tot"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Javier_I.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CAR_Juan_Laguia_Lliteras_hog_syn"
+	texturefile = "gfx/interface/ministers/CAR/CAR_Juan_Laguia_Lliteras.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_antonio_de_hoyos_y_vinent_hog_rso"
+	texturefile = "gfx/interface/ministers/CNT/CNT_antonio_de_hoyos_y_vinent.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_isaac_puente_amestoy_hog_rso"
+	texturefile = "gfx/interface/ministers/CNT/CNT_isaac_puente_amestoy.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_miguel_jimenez_igualada_hog_sde"
+	texturefile = "gfx/interface/ministers/CNT/CNT_miguel_jimenez_igualada.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Juan_Aparicio_Lopez_eco_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Juan_Aparicio_Lopez.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Onesimo_Redondo_Ortega_hog_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Onesimo_Redondo_Ortega.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Juan_Bautista_Perez_de_Cabo_sec_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Juan_Bautista_Perez_de_Cabo.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Ramiro_de_Maeztu_eco_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Ramiro_de_Maeztu.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Jose_Luis_Arrese_for_npo"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Luis_Arrese.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Federica_Monsteny_Mane_hog_rso"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Federica_Monsteny_Mane.png"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Abraham_Guillen_hog_rso"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Abraham_Guillen.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Francisco_Guillen_Salaya_hog_syn"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Francisco_Guillen_Salaya.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Jose_Buenaventura_Durruti_Dumange_hog_syn"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Buenaventura_Durruti_Dumange.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Juan_Lopez_Sanchez_hog_syn"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Juan_Lopez_Sanchez.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_andreu_nin_perez_hog_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_andreu_nin_perez.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Joaquin_Maurin_Julia_hog_rso"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Joaquin_Maurin_Julia.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Francisco_Largo_Caballero_hog_rso"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Francisco_Largo_Caballero.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Helios_Gomez_Rodriguez_hog_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Helios_Gomez_Rodriguez.dds"			
+	}
+	SpriteType = {
+	name = "GFX_idea_CNT_Dolores_Ibaurri_Gomez_hog_tot"
+	texturefile = "gfx/interface/ministers/CNT/CNT_Dolores_Ibaurri_Gomez.png"			
+	}
+
+}

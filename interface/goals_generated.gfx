@@ -1,0 +1,241 @@
+spriteTypes = {   
+	spriteType = {
+		name = "GFX_PER_ancient_throne"
+		texturefile = "gfx/interface/goals/PER/PER_ancient_throne.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_arabia_proper"
+		texturefile = "gfx/interface/goals/PER/PER_arabia_proper.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_armenia_mod"
+		texturefile = "gfx/interface/goals/PER/PER_armenia_mod.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_aryan_cult"
+		texturefile = "gfx/interface/goals/PER/PER_aryan_cult.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_asabara"
+		texturefile = "gfx/interface/goals/PER/PER_asabara.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_aswaran"
+		texturefile = "gfx/interface/goals/PER/PER_aswaran.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_at_the_gates_of_babylon"
+		texturefile = "gfx/interface/goals/PER/PER_at_the_gates_of_babylon.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_azerbajian"
+		texturefile = "gfx/interface/goals/PER/PER_azerbajian.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_a_new_dynasty"
+		texturefile = "gfx/interface/goals/PER/PER_a_new_dynasty.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_bactria"
+		texturefile = "gfx/interface/goals/PER/PER_bactria.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_baluchistan_mod"
+		texturefile = "gfx/interface/goals/PER/PER_baluchistan_mod.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_beyond_the_hydaspes"
+		texturefile = "gfx/interface/goals/PER/PER_beyond_the_hydaspes.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_burn_athens"
+		texturefile = "gfx/interface/goals/PER/PER_burn_athens.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_butcher_basileus"
+		texturefile = "gfx/interface/goals/PER/PER_butcher_basileus.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_caucasus"
+		texturefile = "gfx/interface/goals/PER/PER_caucasus.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_chariots"
+		texturefile = "gfx/interface/goals/PER/PER_chariots.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_chorsmia"
+		texturefile = "gfx/interface/goals/PER/PER_chorsmia.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_clibanarii"
+		texturefile = "gfx/interface/goals/PER/PER_clibanarii.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_control_opium"
+		texturefile = "gfx/interface/goals/PER/PER_control_opium.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_croesus"
+		texturefile = "gfx/interface/goals/PER/PER_croesus.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_curtail_aristocracy"
+		texturefile = "gfx/interface/goals/PER/PER_curtail_aristocracy.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_dearabification"
+		texturefile = "gfx/interface/goals/PER/PER_dearabification.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_eastern_regions"
+		texturefile = "gfx/interface/goals/PER/PER_eastern_regions.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_egypt_libya_israel"
+		texturefile = "gfx/interface/goals/PER/PER_egypt_libya_israel.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_end_tribal_authority"
+		texturefile = "gfx/interface/goals/PER/PER_end_tribal_authority.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_georgia"
+		texturefile = "gfx/interface/goals/PER/PER_georgia.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_hellus_pont"
+		texturefile = "gfx/interface/goals/PER/PER_hellus_pont.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_hijaz"
+		texturefile = "gfx/interface/goals/PER/PER_hijaz.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_immortals"
+		texturefile = "gfx/interface/goals/PER/PER_immortals.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_into_arabia"
+		texturefile = "gfx/interface/goals/PER/PER_into_arabia.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_kamangir"
+		texturefile = "gfx/interface/goals/PER/PER_kamangir.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_kardaka"
+		texturefile = "gfx/interface/goals/PER/PER_kardaka.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_kingdom_of_yahud"
+		texturefile = "gfx/interface/goals/PER/PER_kingdom_of_yahud.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_mazun"
+		texturefile = "gfx/interface/goals/PER/PER_mazun.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_never_salamis"
+		texturefile = "gfx/interface/goals/PER/PER_never_salamis.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_new_achaemenid_empire"
+		texturefile = "gfx/interface/goals/PER/PER_new_achaemenid_empire.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_new_cossack_state"
+		texturefile = "gfx/interface/goals/PER/PER_new_cossack_state.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_penteconter"
+		texturefile = "gfx/interface/goals/PER/PER_penteconter.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_quinquereme"
+		texturefile = "gfx/interface/goals/PER/PER_quinquereme.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_remilitarize_nation"
+		texturefile = "gfx/interface/goals/PER/PER_remilitarize_nation.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_reunite_empire"
+		texturefile = "gfx/interface/goals/PER/PER_reunite_empire.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_reza_khan_coup"
+		texturefile = "gfx/interface/goals/PER/PER_reza_khan_coup.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_slavic_horde"
+		texturefile = "gfx/interface/goals/PER/PER_slavic_horde.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_sparabara"
+		texturefile = "gfx/interface/goals/PER/PER_sparabara.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_takabara"
+		texturefile = "gfx/interface/goals/PER/PER_takabara.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_trireme"
+		texturefile = "gfx/interface/goals/PER/PER_trireme.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_west_rome"
+		texturefile = "gfx/interface/goals/PER/PER_west_rome.dds"
+	}
+   
+	spriteType = {
+		name = "GFX_PER_yemen"
+		texturefile = "gfx/interface/goals/PER/PER_yemen.dds"
+	}
+}

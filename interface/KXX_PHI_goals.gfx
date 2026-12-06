@@ -1,0 +1,652 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_Aguinalfo_Left"
+		texturefile = "gfx/interface/bop/aguinaldo_left_side.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_Aguinalfo_Right"
+		texturefile = "gfx/interface/bop/aguinaldo_bop_right.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PHI_ayala_corporation"
+		texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/companies/ayala_corporation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PHI_army_research"
+		texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/companies/army_research.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_benguet_mining_corporation"
+		texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/companies/benguet_mining_corporation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_san_miguel_corporation"
+		texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/companies/san_miguel_corporation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_bpi"
+		texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/companies/bpi.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_PHI_revive_statehood_movement"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_revive_statehood_movement.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_revive_statehood_movement_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_revive_statehood_movement.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_revive_statehood_movement.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_revive_statehood_movement.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_economist_take_power"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_economist_take_power.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_economist_take_power_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_economist_take_power.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_economist_take_power.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_economist_take_power.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_my_unfinised_business"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_my_unfinised_business.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_my_unfinised_business_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_my_unfinised_business.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_my_unfinised_business.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_my_unfinised_business.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_philippize_the_positivism"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_philippize_the_positivism.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_philippize_the_positivism_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_philippize_the_positivism.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_philippize_the_positivism.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_philippize_the_positivism.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_federalista"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_federalista.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_federalista_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_federalista.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_federalista.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_federalista.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_al_capone_in_filipino"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_al_capone_in_filipino.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_al_capone_in_filipino_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_al_capone_in_filipino.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_al_capone_in_filipino.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_al_capone_in_filipino.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_follw_rizal"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_follw_rizal.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_follw_rizal_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_follw_rizal.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_follw_rizal.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_follw_rizal.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_free_pagpag"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_free_pagpag.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_free_pagpag_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_free_pagpag.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_free_pagpag.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_free_pagpag.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_red_jolly_flag_in_south_sea"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_red_jolly_flag_in_south_sea.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_red_jolly_flag_in_south_sea_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_red_jolly_flag_in_south_sea.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_red_jolly_flag_in_south_sea.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_red_jolly_flag_in_south_sea.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_robinhood_in_filipino"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_robinhood_in_filipino.dds"
+	}	
+	spriteType = {
+    	name = "GFX_goal_PHI_robinhood_in_filipino_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_robinhood_in_filipino.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_robinhood_in_filipino.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_robinhood_in_filipino.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+	SpriteType = {
+		name = "GFX_goal_PHI_proud_khaki"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_proud_khaki.dds"
+	}	
+	SpriteType = {
+		name = "GFX_goal_PHI_Cimmerii_and_Their_Future"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_Cimmerii_and_Their_Future.dds"
+	} 
+	SpriteType = { 
+		name = "GFX_goal_PHI_expand_eurasian_collective" 
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_expand_eurasian_collective.dds" 
+	}  
+	SpriteType = {   
+		name = "GFX_goal_PHI_eurasianism_in_philippines"  
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_eurasianism_in_philippines.dds"
+	} 
+	SpriteType = {    
+		name = "GFX_goal_PHI_half_caste" 
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_half_caste.dds"
+	} 
+	SpriteType = {  
+		name = "GFX_goal_PHI_encourage_intermarry"
+		texturefile = "gfx/interface/goals/KXX_PHI/PHI_encourage_intermarry.dds"
+	} 
+
+	spriteType = {
+        name = "GFX_idea_PHI_aeda_construction_subsidies"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_aeda_construction_subsidies.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_aeda_economic_aid"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_aeda_economic_aid.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_aeda_resource_exploration"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_aeda_resource_exploration.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_general_staff"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_general_staff.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_german_refugees"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_german_refugees.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_guided_by_the_philippines"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_guided_by_philippines.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_hacienda_questions"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_hacienda_questions.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_lunas_legacy"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_lunas_legacy.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_morale"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_morale.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_nationalism"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_nationalism.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_promises_of_elections"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_promises_of_election.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_public_works"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_public_works.dds"
+    }
+	spriteType = {
+        name = "GFX_idea_PHI_ships"
+        texturefile = "gfx/interface/ideas/KXX_FX_ideas/PHI/PHI_ships.dds"
+    }
+
+
+	spriteType = {
+    	name = "GFX_goal_PHI_proud_khaki_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_proud_khaki.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_proud_khaki.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_proud_khaki.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+
+	spriteType = {
+    	name = "GFX_goal_PHI_Cimmerii_and_Their_Future_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_Cimmerii_and_Their_Future.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_Cimmerii_and_Their_Future.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_Cimmerii_and_Their_Future.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+
+	spriteType = {
+    	name = "GFX_goal_PHI_expand_eurasian_collective_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_expand_eurasian_collective.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_expand_eurasian_collective.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_expand_eurasian_collective.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+
+	spriteType = {
+    	name = "GFX_goal_PHI_eurasianism_in_philippines_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_eurasianism_in_philippines.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_eurasianism_in_philippines.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_eurasianism_in_philippines.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+
+	spriteType = {
+    	name = "GFX_goal_PHI_half_caste_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_half_caste.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_half_caste.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_half_caste.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+
+	spriteType = {
+    	name = "GFX_goal_PHI_encourage_intermarry_shine"
+    	texturefile = "gfx/interface/goals/KXX_PHI/PHI_encourage_intermarry.dds"
+    	effectFile = "gfx/FX/buttonstate.lua"
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_encourage_intermarry.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = -90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+
+    	animation = {
+      		animationmaskfile = "gfx/interface/goals/KXX_PHI/PHI_encourage_intermarry.dds"
+      		animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+      		animationrotation = 90.0
+      		animationlooping = no
+      		animationtime = 0.75
+      		animationdelay = 0
+      		animationblendmode = "add"
+      		animationtype = "scrolling"
+      		animationrotationoffset = { x = 0.0 y = 0.0 }
+      		animationtexturescale = { x = 1.0 y = 1.0 }
+    	}
+    	legacy_lazy_load = no
+ 	}
+}
+  

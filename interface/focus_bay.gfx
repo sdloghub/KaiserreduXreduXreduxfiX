@@ -1,0 +1,72 @@
+spriteTypes = {	
+
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_1"
+	texturefile = "gfx/interface/focus/BAY_NR_1.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_2"
+	texturefile = "gfx/interface/focus/BAY_NR_2.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_3"
+	texturefile = "gfx/interface/focus/BAY_NR_3.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_4"
+	texturefile = "gfx/interface/focus/BAY_NR_4.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_5"
+	texturefile = "gfx/interface/focus/BAY_NR_5.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_6"
+	texturefile = "gfx/interface/focus/BAY_NR_6.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_7"
+	texturefile = "gfx/interface/focus/BAY_NR_7.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_8"
+	texturefile = "gfx/interface/focus/BAY_NR_8.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_9"
+	texturefile = "gfx/interface/focus/BAY_NR_9.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_10"
+	texturefile = "gfx/interface/focus/BAY_NR_10.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_11"
+	texturefile = "gfx/interface/focus/BAY_NR_11.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_12"
+	texturefile = "gfx/interface/focus/BAY_NR_12.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_13"
+	texturefile = "gfx/interface/focus/BAY_NR_13.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_14"
+	texturefile = "gfx/interface/focus/BAY_NR_14.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_15"
+	texturefile = "gfx/interface/focus/BAY_NR_15.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_16"
+	texturefile = "gfx/interface/focus/BAY_NR_16.dds"
+	}
+	SpriteType = {
+	name = "GFX_FOCUS_BAY_NR_17"
+	texturefile = "gfx/interface/focus/BAY_NR_17.dds"
+	}
+
+}

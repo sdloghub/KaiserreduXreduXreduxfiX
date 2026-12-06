@@ -1,0 +1,716 @@
+spriteTypes = {	
+	spriteType = {
+		name = "GFX_KXX_Pax_Super_Event_Window"
+		texturefile = "gfx/Pax_Super_Event_Window.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_GRU_Super_Event_Quote_Background"
+		texturefile = "gfx/Super_Event_Quote_Background.png"
+		legacy_lazy_load = no
+	}
+	
+	###kxx
+	spriteType = {
+		name = "GFX_SPEVNT_civl_gru"
+		texturefile = "gfx/super_events/SPEVNT_civl_gru.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_greater_germanic_state_goebbels"
+		texturefile = "gfx/super_events/SPEVNT_greater_germanic_state_goebbels.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_endsieg_goebbels"
+		texturefile = "gfx/super_events/SPEVNT_endsieg_goebbels.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_EUROPE_UNIFICATION_thirart"
+		texturefile = "gfx/super_events/GFX_SPEVNT_EUROPE_UNIFICATION_thirart.dds"
+		legacy_lazy_load = no
+	}
+
+	###KX
+	spriteType = {
+		name = "GFX_SPEVNT_Valoi_Dead"
+		texturefile = "gfx/super_events/SPEVNT_Valoi_Dead.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Anarchist_Frances"
+		texturefile = "gfx/super_events/SPEVNT_Anarchist_France.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Caucasus_Chao"
+		texturefile = "gfx/super_events/SPEVNT_Caucasus_Chaos.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Romania_Restoration"
+		texturefile = "gfx/super_events/SPEVNT_Romanian_Restoration.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Collapse_Britains"
+		texturefile = "gfx/super_events/SPEVNT_Collapse_Britain.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Gastev_Technocracys"
+		texturefile = "gfx/super_events/SPEVNT_Gastev_Technocracy.png"
+		legacy_lazy_load = no
+	}
+
+	###民族与革命
+	spriteType = {
+		name = "GFX_SPEVNT_WSU_ukraine_civilwar"
+		texturefile = "gfx/super_events/Super_Event_Image_ukraine_civilwar.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_west_ukraine_win"
+		texturefile = "gfx/super_events/Super_Event_Image_west_ukraine_win.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_west_ukraine_lost"
+		texturefile = "gfx/super_events/Super_Event_Image_west_ukraine_lost.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_WGR_sco_unit_germany"
+		texturefile = "gfx/super_events/Super_Event_Image_sco_unit_germany.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_WGR_syn_unit_germany"
+		texturefile = "gfx/super_events/Super_Event_Image_syn_unit_germany.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_DDR_the_pop_po_war"
+		texturefile = "gfx/super_events/SPEVNT_Second_Weltkrieg.png"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_DDR_Prussia_Collapsed"
+		texturefile = "gfx/super_events/SPEVNT_Second_Weltkrieg.png"
+		legacy_lazy_load = no
+	}
+
+	###红龙
+	spriteType = {
+		name = "GFX_SPEVNT_JAPAN_CW"
+		texturefile = "gfx/super_events/Super_Event_Image_SPEVNT_JAPAN_CW.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_JAPAN_CW_Socialist_win"
+		texturefile = "gfx/super_events/GFX_SPEVNT_JAPAN_CW_Commie.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_JAPAN_CW_Military_win"
+		texturefile = "gfx/super_events/GFX_SPEVNT_JAPAN_CW_army.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_TIBET_UNITE_CHINA_ZHANG_GUOHUA_win"
+		texturefile = "gfx/super_events/GFX_SPEVNT_CHINA_UNITE_ZHANG_GUOHUA.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_TIBET_UNITE_CHINA_YUEXE"
+		texturefile = "gfx/super_events/GFX_SPEVNT_UNITE_CHINA_SANGGYAI_YEXE.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_TIBET_UNITE_CHINA_JIGME"
+		texturefile = "gfx/super_events/GFX_SPEVNT_CHINA_UNITE_JIGME.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_TAIWAN_XIONGZHENG_UNITE_CHINA"
+		texturefile = "gfx/super_events/GFX_SPEVNT_TAIWAN_XIONGZHENG_UNITE_CHINA.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_TAIWAN_TPP_UNITE_CHINA"
+		texturefile = "gfx/super_events/GFX_SPEVNT_TAIWAN_TPP_UNITE_CHINA.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_TAIWAN_COMMIE_UNITE_CHINA"
+		texturefile = "gfx/super_events/GFX_SPEVNT_TAIWAN_COMMIE_UNITE_CHINA.dds"
+		legacy_lazy_load = no
+	}
+
+	###超事件扩展
+	spriteType = {
+		name = "GFX_SPEVNT_Imperial_Federation"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Imperial_Federation.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Kibbo_ImpFed"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Kibbo_ImpFed.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Celtics"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Celtics.dds"
+		legacy_lazy_load = no
+	}
+
+	###################
+	##World Conquests##
+	###################
+	spriteType = {
+		name = "GFX_SPEVNT_Hoxha_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Hoxha_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Loeb_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Loeb_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Pio_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Pio_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Poland_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Poland_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Sun_Ra_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Sun_Ra_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Technocracy_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Technocracy_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Tomlinson_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Tomlinson_World.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SPEVNT_Lovecraft_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Lovecraft_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Leftcraft_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Leftcraft_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Roerich_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Roerich_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Willkie_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Willkie_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Coconut_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Coconut_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Hoa_Hao_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Hoa_Hao_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Cao_Dai_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Cao_Dai_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Vasconcelos_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Vasconcelos_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Burnham_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Burnham_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Posadas_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Posadas_World.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_Fonte_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Fonte_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Guenon_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Guenon_World.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Clem_World"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Clem_World.dds"
+		legacy_lazy_load = no
+	}
+
+	#################
+	##American ones##
+	#################
+	#BBR
+	spriteType = {
+		name = "GFX_SPEVNT_Normal_BBR_America"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Holesum_BBR.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Socialist_BBR_America"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Black_Socialist_America.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_UNIA"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_UNIA.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_NOI"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_NOI.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_ABB"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_ABB.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Israelites_America"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Israelites_America.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Sun_Ra_America"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Sun_Ra_America.dds"
+		legacy_lazy_load = no
+	}
+
+	##NYC
+
+	spriteType = {
+		name = "GFX_SPEVNT_Roosevelt"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Roosevelt.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Trump"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Trump.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Steinbeck"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Steinbeck.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Tammany"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Tammany.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_NYPD"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_NYPD.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Italian_Mob"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Italian_Mob.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_Harlem_Mob"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Harlem_Mob.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Harlem_Nationalist"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Harlem_Nationalist.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Harlem_Syndies"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Harlem_Syndies.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Sufi_Abdul"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Hamid.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Conshankin"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Conshankin.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Welles"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Welles.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_LaGuardia"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_LaGuardia.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_LaGuardia_Successors"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_LaGuardia_Successors.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Christians"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Christians.dds"
+		legacy_lazy_load = no
+	}
+
+	##AUS
+	spriteType = {
+		name = "GFX_SPEVNT_Huey"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Huey.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Follette"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Follette.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Pelley"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Pelley.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Marland"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Marland.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Pappy"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Pappy.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Pendergast"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Pendergast.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Catholic"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Catholic.dds"
+		legacy_lazy_load = no
+	}
+
+	##USA military (Mac and navy)
+
+	spriteType = {
+		name = "GFX_SPEVNT_MacArthur"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_MacArthur.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Navy"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Navy.dds"
+		legacy_lazy_load = no
+	}
+
+	##NEE
+	spriteType = {
+		name = "GFX_SPEVNT_NEE_Military"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_NEE_Military.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Pershing"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Pershing.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Lermond"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Lermond.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Nordic"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Nordic_America.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_American_Monarchy"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_American_Monarchy.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_SPEVNT_Quaker"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Quaker.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Ancap"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Ancap.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Prohib"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Prohib.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_NEE_Democracy"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_NEE_Democracy.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Irish_America"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Irish_America.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Dominionists"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Dominionists.dds"
+		legacy_lazy_load = no
+	}
+	#PSA
+	spriteType = {
+		name = "GFX_SPEVNT_PSA_Military"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_PSA_Military.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_PSA_Democracy"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_PSA_Democracy.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Spiritualists"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Spiritualists.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Norton"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Norton.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Progressives"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Progressives.dds"
+		legacy_lazy_load = no
+	}
+	
+	spriteType = {
+		name = "GFX_SPEVNT_Wallace_Shambhala"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_WallaceIsNuts.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Japanese_America"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Japanese_America.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Hughes"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Hughes.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Hearst"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Hearst.dds"
+		legacy_lazy_load = no
+	}
+
+	##COR
+	spriteType = {
+		name = "GFX_SPEVNT_Lindbergh"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Lindbergh.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Fordist"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Fordist.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Russell_Jr"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Russell_Jr.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Crump"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Crump.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Murray"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Murray.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_COR_Generic"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_COR_Generic.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Klan"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Klan.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Patton"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Patton.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_FortyEight"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_FortyEight.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_SPEVNT_Armstrong"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Armstrong.dds"
+		legacy_lazy_load = no
+	}
+
+	##Funny/Meme Mode ones##
+	spriteType = {
+		name = "GFX_SPEVNT_Cao_Dai_World_Funny"
+		texturefile = "gfx/EnhancedSuperEvents/SPEVNT_Cao_Dai_World_Funny.dds"
+		legacy_lazy_load = no
+	}
+
+
+
+
+
+	
+	spriteType = {
+		name = "GFX_REMARK"
+		texturefile = "gfx/Super_Event_Remark_Button.png"
+		legacy_lazy_load = no
+	}
+
+	corneredTileSpriteType = {
+		name = "GFX_tiled_window_thin_border"
+		size= { x=192 y=192 }
+		textureFile = "gfx//interface//tiles//tiled_window_thin_border.png"
+		borderSize = { x=64 y=64 }
+		tilingCenter = yes
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+}

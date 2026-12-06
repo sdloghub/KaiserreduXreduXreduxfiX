@@ -1,0 +1,135 @@
+spriteTypes = {
+
+
+
+####SVK####
+
+spriteType = {
+		name = "GFX_idea_SVK_Rudolf_Viest_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Rudolf_Viest.dds"
+	}
+
+
+spriteType = {
+		name = "GFX_idea_SVK_Karol_Smidke_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Karol_Smidke.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_Emanuel_Lehocky_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Emanuel_Lehocky.dds"
+	}
+
+spriteType = {
+		name = "GFX_idea_SVK_Vavro_Srobar_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Vavro_Srobar.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_Vavro_Srobar_marklib_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Vavro_Srobar.dds"
+	}
+
+spriteType = {
+		name = "GFX_idea_SVK_Milan_Hodza_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Milan_Hodza.dds"
+	}
+
+spriteType = {
+		name = "GFX_idea_SVK_Otto_Habsburg_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Otto_Habsburg.dds"
+	}
+
+spriteType = {
+		name = "GFX_idea_SVK_Milan_Stefanik_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Milan_Stefanik.dds"
+	}
+
+spriteType = {
+		name = "GFX_idea_SVK_Alexander_Mach_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Alexander_Mach.dds"
+	}
+
+
+
+
+  ###totalist###
+   spriteType = {
+		name = "GFX_idea_SVK_Viliam_Siroky_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Viliam_Siroky.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_POI_Karol_Bacilek_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Karol_Bacilek.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_POI_Vasil_Bilak_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Vasil_Bilak.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_POI_Jozef_Lenart_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Jozef_Lenart.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_POI_Ludovit_Pezlar_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Ludovit_Pezlar.dds"
+	}
+	###syndicalist###
+   spriteType = {
+		name = "GFX_idea_SVK_Gustav_Husak_hog_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Gustav_Husak.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_POI_Viliam_Salgovic_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Viliam_Salgovic.tga"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_POI_Elena_Litvajova_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Elena_Litvajova.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_POI_Ignac_Janak_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Ignac_Janak.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SVK_POI_Pavol_Hrivnak_npo"
+		texturefile = "gfx/interface/ministers/SVK/SVK_Pavol_Hrivnák.tga"
+	}
+####FRG####
+
+spriteType = {
+		name = "GFX_idea_FRG_Robert_Brasillach_hog_npo"
+		texturefile = "gfx/interface/ministers/FRG/FRG_Robert_Brasillach.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FRG_POI_Leon_Degrelle_npo"
+		texturefile = "gfx/interface/ministers/FRG/FRG_Leon_Degrelle.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FRG_POI_Maurice_Papon_npo"
+		texturefile = "gfx/interface/ministers/FRG/FRG_Maurice_Papon.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FRG_POI_Rene_Binet_npo"
+		texturefile = "gfx/interface/ministers/FRG/FRG_Rene_Binet.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_FRG_POI_Francis_Delaisi_npo"
+		texturefile = "gfx/interface/ministers/FRG/FRG_Francis_Delaisi.dds"
+	}
+
+
+	
+}

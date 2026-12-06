@@ -1,0 +1,44 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_faction_entry_cnt_background"
+		texturefile = "gfx/interface/gui/CNT/faction_entry_cnt_background.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_faction_entry_fai_background"
+		texturefile = "gfx/interface/gui/CNT/faction_entry_fai_background.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_faction_entry_pce_background"
+		texturefile = "gfx/interface/gui/CNT/faction_entry_pce_background.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_faction_entry_psoe_background"
+		texturefile = "gfx/interface/gui/CNT/faction_entry_psoe_background.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_PartidoSocialistaObreroEspanolPic"
+		textureFile = "gfx/interface/gui/CNT/PartisePic/PartidoSocialistaObreroEspanolPic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_PartidoComunistadeEspanolPic"
+		textureFile = "gfx/interface/gui/CNT/PartisePic/PartidoComunistadeEspanolPic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_FederacionAnarquistaIbericaPic"
+		textureFile = "gfx/interface/gui/CNT/PartisePic/FederacionAnarquistaIbericaPic.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ConfederacionNacionaldelTrabajoPic"
+		textureFile = "gfx/interface/gui/CNT/PartisePic/ConfederacionNacionaldelTrabajoPic.dds"
+		legacy_lazy_load = no
+	}
+	
+}

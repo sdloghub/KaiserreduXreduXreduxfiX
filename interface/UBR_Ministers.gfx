@@ -1,0 +1,43 @@
+#Head of Government
+spriteTypes = {
+	##HOG##
+	spriteType = {
+		name = "GFX_idea_UBR_Adolf_Hitler_hog_npo"
+		texturefile = "gfx/interface/ministers/UBR/UBR_Adolf_Hitler.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_UBR_Rudolf_Hess_hog_npo"
+		texturefile = "gfx/interface/ministers/UBR/UBR_Rudolf_Hess.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_UBR_Joseph_Goebbels_sec_npo"
+		texturefile = "gfx/interface/ministers/GRU/GRU_Joseph_Goebbels.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_UBR_Joseph_Goebbels_hog_npo"
+		texturefile = "gfx/interface/ministers/GRU/GRU_Joseph_Goebbels.dds"
+	}
+
+
+	##FOR##
+	spriteType = {
+		name = "GFX_idea_UBR_Gregor_Strasser_eco_npo"
+		texturefile = "gfx/interface/ministers/UBR/UBR_Gregor_Strasser.png"
+	}
+	spriteType = {
+		name = "GFX_idea_UBR_Albert_Speer_eco_npo"
+		texturefile = "gfx/interface/ministers/GRU/GRU_Albert_Speer.dds"
+	}
+
+	spriteType = {
+		name = "GFX_idea_UBR_Joachim_Ribbentrop_for_npo"
+		texturefile = "gfx/interface/ministers/UBR/UBR_Joachim_Ribbentrop.dds"
+	}
+
+	##SEC##
+	spriteType = {
+		name = "GFX_idea_UBR_Ernst_Roehm_sec_npo"
+		texturefile = "gfx/interface/ministers/GRU/GRU_Ernst_Roehm.dds"
+	}
+
+}

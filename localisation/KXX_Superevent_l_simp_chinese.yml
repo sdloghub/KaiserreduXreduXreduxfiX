@@ -1,0 +1,525 @@
+﻿l_simp_chinese:
+ KXX_SPEVNT_QUOTE_DAY: "今日名言"
+ GFX_SPEVNT_UNITE_CHINA_ZHANG_GUOHUA:0 "张国华统一中国"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_ZHANG_GUOHUA_DESC:0 "通过巩固在青藏高原上的统治，张国华在自己的社会主义愿景下在西藏掌权并解放了中国。"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_ZHANG_GUOHUA_TEXT:0 "不丹人、锡金人和拉达克人与他们的中国同志在西藏组成了一个团结的大家庭。——张国华"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_ZHANG_GUOHUA_REMARK:0 "巴扎嘿！"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_YUEXE:0 "天宝统一中国"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_YUEXE_DESC:0 "经过西藏社会党的巩固和改组，天宝在西藏社会党的权力斗争中取得了显着的成功。现在他已经做到了解放全中国。"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_YUEXE_TEXT:0 "融化百年冰雪！——才旦卓玛"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_YUEXE_REMARK:0 "白色卡塔将被举起"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_JIGME:0 "阿沛·阿旺晋美统一中国"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_JIGME_DESC:0 "经过西藏社会党的胜利，以及之后的派系斗争，现在阿沛·阿旺晋美掌管了新的社会主义西藏，最终统一了社会主义中国。"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_JIGME_TEXT:0 "我们必须采取特殊的政策来应对历史上的特殊性。——阿沛·阿旺晋美"
+ GFX_SPEVNT_TIBET_UNITE_CHINA_JIGME_REMARK:0 "起来，自由的农奴们！"
+ GFX_SPEVNT_TAIWAN_XIONGZHENG_UNITE_CHINA:0 "林熊征统一中国"
+ GFX_SPEVNT_TAIWAN_XIONGZHENG_UNITE_CHINA_DESC:0 "日本帝国灭亡后，林雄正设法将台湾的权力巩固到他和他的同伙手中。现在，林已成功地“解放”了中国，并宣布在他的领导下建立了一个新的共和国。"
+ GFX_SPEVNT_TAIWAN_XIONGZHENG_UNITE_CHINA_TEXT:0 "我会撑起一顶黑松伞，为你遮风挡雨。——闻一多"
+ GFX_SPEVNT_TAIWAN_XIONGZHENG_UNITE_CHINA_REMARK:0 "新共和国必将绽放光芒！"
+ GFX_SPEVNT_TAIWAN_TPP_UNITE_CHINA:0 "台湾民众党统一中国"
+ GFX_SPEVNT_TAIWAN_TPP_UNITE_CHINA_DESC:0 "在驱逐日本帝国的革命中获得独立后，台湾国民党（又名台湾民众党）掌握了台湾的政权。由于大陆国民党本身已经崩溃，现在轮到台湾民众党来接过革命的火炬，创造一个永远统一的中国了！"
+ GFX_SPEVNT_TAIWAN_TPP_UNITE_CHINA_TEXT:0 "Who is the first to wake up from the great dream of Dazhi all the people return to the commonwealth, hope for merit, rely on the common will to build a city, and overcome all difficulties. The drunken king wakes up alone."
+ GFX_SPEVNT_TAIWAN_TPP_UNITE_CHINA_REMARK:0 "革命万岁！"
+ GFX_SPEVNT_TAIWAN_COMMIE_UNITE_CHINA:0 "台湾社会主义者统一中国"
+ GFX_SPEVNT_TAIWAN_COMMIE_UNITE_CHINA_DESC:0 "在驱逐日本帝国的革命中获得独立后，二十七旅等台湾社会主义力量领导了一场成功的革命，现在由简吉和谢雪红领导。随着大陆反动势力战胜革命势力，台湾社会主义者承诺在社会主义下统一中国。"
+ GFX_SPEVNT_TAIWAN_COMMIE_UNITE_CHINA_TEXT:0 "从共产党人的人生观来看，泥泞中的生活应该是光荣的。——谢雪红"
+ GFX_SPEVNT_TAIWAN_COMMIE_UNITE_CHINA_REMARK:0 "革命万岁！"
+ GFX_SPEVNT_JAPAN_CW:0 "日本内战"
+ GFX_SPEVNT_JAPAN_CW_TEXT:0 "社会主义者将统治世界......\n §N -片山潜- §!"
+ GFX_SPEVNT_JAPAN_CW_REMARK:0 "红色海啸已经来临"
+ GFX_SPEVNT_JAPAN_CW_DESC:0 "在工团主义者企图发动政变后，帝国军队成功地组织了针对东京社会主义者的反政变，并迫使他们回到地下。但现在，工团主义者已经在日本赤军的旗帜下，组织起来了反对日本帝国的大规模叛乱。"
+ GFX_SPEVNT_JAPAN_CW_Socialist_win:0 "日本社会主义者掌控日本"
+ GFX_SPEVNT_JAPAN_CW_Socialist_win_TEXT:0 "日本的新纪元已经来临……\n §N -幸德秋水- §!"
+ GFX_SPEVNT_JAPAN_CW_Socialist_win_REMARK:0 "东京的天空染成了红色！"
+ GFX_SPEVNT_JAPAN_CW_Socialist_win_DESC:0 "经过与日本帝国的长期斗争，（以广泛的社会主义者为代表的）统一战线成功地推翻了日本皇军并将日本置于社会主义之下。"
+ GFX_SPEVNT_JAPAN_CW_military_win:0 "大日本帝国幸存"
+ GFX_SPEVNT_JAPAN_CW_military_win_TEXT:0 "日本的使命是成为至高无上的...\n §G -荒木贞夫- §!"
+ GFX_SPEVNT_JAPAN_CW_military_win_REMARK:0 "旭日将永远升起！"
+ GFX_SPEVNT_JAPAN_CW_military_win_DESC:0 "当我们为帝国荣耀而前进并消灭工团主义恶魔时，东京的红旗已被撤下。现在我们已经消灭了工团主义恐怖分子，我们现在将建立一个新的大日本帝国。"
+
+ ###KX
+ GFX_SPEVNT_Valoi_Dead:0 "乔治·瓦卢瓦之死"
+ GFX_SPEVNT_Valoi_Dead_TEXT:0 "革命工团主义活在人民对罢工的渴望之中，且只有在伴随着暴力的大罢工之中，才能熠熠生辉。\n§Y乔治·索雷尔§!"
+ GFX_SPEVNT_Valoi_Dead_REMARK:0 "结果十拿九稳"
+ GFX_SPEVNT_Valoi_Dead_DESC:0 "乔治·瓦卢瓦，法兰西公社索雷尔派的革命领袖，今天已经被宣布逝世。人民因这位伟大的索雷尔派领袖的死而悲伤，同时其他人则试图夺取他的遗产和名望。不用说，他的死将会导致公社内部的许多连锁反应......\n\n\n但是这会有什么好结果吗？"
+ GFX_SPEVNT_Anarchist_Frances:0 "无政府主义掌管了法兰西公社"
+ GFX_SPEVNT_Anarchist_Frances_TEXT:0 "若有需要，逮捕所有的政府官员...拆除监狱，消灭刽子手，根除所有的国家权力！\n§Y内斯托尔·马赫诺§!"
+ GFX_SPEVNT_Anarchist_Frances_REMARK:0 "法国再次陷入了无序。"
+ GFX_SPEVNT_Anarchist_Frances_DESC:0 "在乔治·瓦卢瓦死后，一场让国家陷入混乱的权力斗争在法国爆发了。随着混乱的蔓延，先前受压迫的工人们转向了无政府主义。同时内斯托尔·马赫诺召集了黑卫兵，就像他在乌克兰做的那样。在中央政府失灵之后，他设法夺取了国家政权。\n\n现在法兰西已经挣脱了名为“国家”的枷锁。"
+ GFX_SPEVNT_Caucasus_Chao:0 "高加索山脉的大混乱"
+ GFX_SPEVNT_Caucasus_Chao_TEXT:0 "死亡是解决一切问题的方法。没有提出问题的人——就没有问题。\n§Y约瑟夫·B·朱加什维利§!"
+ GFX_SPEVNT_Caucasus_Chao_REMARK:0 "重大的进展"
+ GFX_SPEVNT_Caucasus_Chao_DESC:0 "当约瑟夫·朱加什维利和他新生的格鲁吉亚激进政权开始寻求扩张时，邻国都颤抖了起来。有充分证据显示,朱加什维利的政权将走上与包括但不限于顿河-库班联盟，阿塞拜疆和亚美尼亚在内的邻国开战的道路。对于全格鲁吉亚和高加索地区的人民来说，最大的问题在于德国是否会容忍一个如此激进的政权获取强大的影响力。\n\n世界等待着德皇的决定。"
+ GFX_SPEVNT_Romania_Restoration:0 "卡罗尔二世再征服罗马尼亚"
+ GFX_SPEVNT_Romania_Restoration_TEXT:0 "他们（铁卫团）没给我们罗马尼亚干过一件好事。现在我感到了某种解脱——但罗马尼亚在这个时代还有更多的事情要完成。\n§Y国王卡罗尔二世§!"
+ GFX_SPEVNT_Romania_Restoration_REMARK:0 "真令人惊讶"
+ GFX_SPEVNT_Romania_Restoration_DESC:0 "在流亡多年后，卡罗尔二世夺回了罗马尼亚的王位。在保皇派流亡者于巴纳特上台，并随之踏上夺回家园的征程后，这个曾经被认为不可能实现的幻梦变为了现实。但现在，新的保皇党政府只能收拾旧政府的残局，并对付叛乱的铁卫团。\n\n但也许终于，罗马尼亚和巴尔干半岛可以迎来一个稳定的局面了。"
+ GFX_SPEVNT_Collapse_Britains:0 "不列颠的灾难"
+ GFX_SPEVNT_Collapse_Britains_TEXT:0 "自被英格兰合并的一百多年以来，苏格兰第一次从英格兰人统治的枷锁中挣脱。所以，诸位苏格兰人民：让阿尔巴翱翔吧！\n§Y约翰·麦考密克§!"
+ GFX_SPEVNT_Collapse_Britains_REMARK:0 "苏格兰万岁！"
+ GFX_SPEVNT_Collapse_Britains_DESC:0 "在准则派将英国变成一个独裁国家后，这个国家慢慢开始崩溃。随着“国土守望者”的政变，反动的威尔士地方自治军和“国土守望者”都利用这个机会夺取了各自国家的控制权。在正式宣布独立后，苏格兰和威尔士都脱离了英格兰。约翰·麦考密克统治苏格兰，尼古拉斯·格莱斯统治威尔士。\n\n 联盟已死。"
+ GFX_SPEVNT_Gastev_Technocracys:0 "苏维埃工团技官主义的凯旋"
+ GFX_SPEVNT_Gastev_Technocracys_TEXT:0 "思想运动得越快，对一个愚人来说，就越好像没有什么重要的事情发生。\n§Y阿列克谢·加斯捷夫§!"
+ GFX_SPEVNT_Gastev_Technocracys_REMARK:0 "社会主义最伟大的成就"
+ GFX_SPEVNT_Gastev_Technocracys_DESC:0 "土地荒芜，受尽屈辱的[SOV.GetNameDefCap]如今在经济、政治和科学方面都取得了快速的进步。[SOV.GetLeader]和他的苏维埃-工团政府体制正在推动国家生活的各个领域向着实现完全的社会平等的进步方向发展。"
+
+ ###KXX
+ SPEVNT_ger_civl:0 "德国内战"
+ SPEVNT_ger_civl_TEXT:0 "无根臣民…\n（威廉二世论革命者）\n\n§Y— 威廉二世·霍亨索伦 —§!"
+ SPEVNT_ger_civl_REMARK:0 "帝国将无法再度展翅翱翔。"
+ SPEVNT_ger_civl_DESC:0 "在德皇针对黑色星期一经济危机破产的人民毫无救援之后。随着大规模饥荒的出现，叛乱领导人宣布“第二次十一月革命”开始。当地的赤卫队最先加入了这场血战。日子一天天过去，一股不屈不挠的报复浪潮席卷了德国各个城市，直接将威胁带到了德皇身上。很明显，德国已经陷入了一场血腥的内战，接下来会发生什么还是个未知数。法兰西公社和不列颠联盟紧急召开代表大会，宣布全力支持革命者，并提供人道主义和军事援助……"
+ GFX_SPEVNT_greater_germanic_state_goebbels:0 "大日耳曼国"
+ GFX_SPEVNT_greater_germanic_state_goebbels_TEXT:0 "民族主义和社会主义，孰先孰后？首先是社会主义的救赎，然后是像飓风一样的民族复兴！\n§Y— 约瑟夫·戈培尔 —§!"
+ GFX_SPEVNT_greater_germanic_state_goebbels_REMARK:0 "德国重现辉煌"
+ GFX_SPEVNT_greater_germanic_state_goebbels_DESC:0 "约瑟夫·戈培尔，被称为德意志帝国的“人民元首”，宣布成立大德意志帝国后，震惊和惊讶席卷了整个世界。这一雄心勃勃的举措是在征服部分土地后立即提出的“生存空间”原则，他宣称这是德国民族未来繁荣的关键。\n“东方建设”一词与一个正在逐渐成熟的新政权的骄傲和野心产生共鸣，该政权将目光投向东方。世界舞台上的紧张局势已达到顶峰，世界正在等待德国实现其东方计划后将面临的变化......"
+ GFX_SPEVNT_endsieg_goebbels:0 "最终胜利！"
+ GFX_SPEVNT_endsieg_goebbels_TEXT:0 "总有一天，所有的谎言都会在自己的重压下崩溃，而真相将再次获胜。 \n\n§Y-保罗·约瑟夫·戈培尔-§!"
+ GFX_SPEVNT_endsieg_goebbels_REMARK:0 "超越世间一切"
+ GFX_SPEVNT_endsieg_goebbels_DESC:0 "德国军队不屈不挠、势不可挡，一路冲破重重障碍，到达斯堪的纳维亚半岛的顶峰和东欧的边缘。伟大的德国坚持其不可动摇的生存空间原则。东部被征服的土地成为新秩序机构的可塑对象，当地居民在占领者的威力下沦陷。\n那些怀疑这个繁荣世界能否持续的人注定会陷入幻觉，因为只有一件事是明确的——新秩序已经到来！"
+ GFX_SPEVNT_EUROPE_UNIFICATION_thirart:0 "蒂里亚特统一欧洲"
+ GFX_SPEVNT_EUROPE_UNIFICATION_thirart_TEXT:0 "我认为欧洲需要一种以人民为导向的民族主义，而欧洲的民族共产主义将会引起巨大的连锁反应。\n §N -让-弗朗索瓦·蒂里亚特- §!"
+ GFX_SPEVNT_EUROPE_UNIFICATION_thirart_REMARK:0 "凯尔特十字照耀欧亚！"
+ GFX_SPEVNT_EUROPE_UNIFICATION_thirart_DESC:0 "从佛兰德斯的海滨到欧洲统一，让-弗朗索瓦·蒂里亚特实现了前所未有的功绩。欧洲解放阵线的军队摧毁了一切欧洲的反动资产阶级国家，从都柏林到符拉迪沃斯托克皆已经统一在名为欧罗巴苏维埃帝国的新生政治实体下。然而，蒂里亚特的野心似乎不止于此，全世界的观察家都摒住了呼吸，等待统一的欧洲迈出下一步。"
+
+ ###超事件扩展
+ ##世界征服
+GFX_SPEVNT_Hoxha_World:0"一个为了霍查的世界！"
+GFX_SPEVNT_Hoxha_World_TEXT:0"清理扔在恩维尔身上的污泥，才能让他永远活着。 \n §Y-涅奇米叶·霍查-§!"
+GFX_SPEVNT_Hoxha_World_REMARK:0"谁也不应该忘记他的名字"
+GFX_SPEVNT_Hoxha_World_DESC:0"随着恩维尔·霍查的死，涅奇米叶的度过了一段心理路程。她的强烈的渴望，想看看这个曾经孕育着恩维尔的计划和梦想的世界，现在变成了一座以他的名字命名的纪念碑。现在她控制了地球上的七大洋和七大洲，而每个人都应该知道恩维尔·霍查这个名字：无论是出于恐惧，冷漠，还是对这个只有一人才能高举的男人的爱。霍查的名字将永远活在所有曾经妄图违逆他的幻象的墙壁和场地之中。"
+
+GFX_SPEVNT_Loeb_World:0"盖亚科技已然矗立"
+GFX_SPEVNT_Loeb_World_TEXT:0"我们所做任何事都必须符合人性。我们不能强迫驱使人们；我们必须是指导他们的发展。 \n §Y-亨利·甘特-§!"
+GFX_SPEVNT_Loeb_World_REMARK:0"需要之时的希望"
+GFX_SPEVNT_Loeb_World_DESC:0"在一个被混乱、战争、瘟疫和饥荒撕裂的世界里，全球霸权乌托邦的可能性一度只存在于科幻作品中。但[CSA.GetLeader]，现在盖亚乌托邦技术领联盟的领导者，把这个想法变成了现实。以古希腊之神泰坦的先母命名，技术领现在将致力于重建世界，使其成为诸多伟大城市的统一，美丽，和平与进步的乐园，而所有个人都可以蓬勃发展。"
+
+GFX_SPEVNT_Pio_World:0"帕特雷·毕奥之救赎"
+GFX_SPEVNT_Pio_World_TEXT:0"你必须对神的良善有无限的信心，因为胜利是绝对确定的。 \n §Y-帕特雷·毕奥-§!"
+GFX_SPEVNT_Pio_World_REMARK:0"三位一体的上帝"
+GFX_SPEVNT_Pio_World_DESC:0"毕奥被带到的这个世界曾经神圣，但现在已经堕落成一个对他想象中的上帝天国充满仇恨的世界。在一场反对一切形式意识形态的伟大运动中，无论他们是民族主义者还是工团主义者，进步主义者还是保守主义者，现在全都扫进了历史的垃圾堆。毕奥神父现在创造了一个神圣的王国，在这里，上帝的每一个孩子都可以把自己奉献给信仰和内在的神圣力量，不会再受以前国家强加给他们人民的负担的束缚。"
+
+GFX_SPEVNT_Poland_World:0"狂野灵魂之世界"
+GFX_SPEVNT_Poland_World_TEXT:0"进入永恒的黑暗，进入火和冰。\n §Y-但丁·阿利吉耶里-§!"
+GFX_SPEVNT_Poland_World_REMARK:0"旧世界化为灰烬"
+GFX_SPEVNT_Poland_World_DESC:0"在潘克拉西的领导下，世界上狂野的灵魂终于摆脱了束缚他们的负担。从美国的摩天大楼到中国的乡村，旧世界的一切已经被撕裂和烧毁，只留下自由。自由奔放地奔向人们可能拥有的任何梦想，可能怀有的任何欲望，以及困扰他们的需求。让灵魂自由，不受束缚，不受束缚。"
+
+GFX_SPEVNT_Sun_Ra_World:0"桑·拉的宇宙一统"
+GFX_SPEVNT_Sun_Ra_World_TEXT:0"这种可能曾经尝试过，但失败了。现在是时候尝试不可能了。 \n §Y-桑·拉-§!"
+GFX_SPEVNT_Sun_Ra_World_REMARK:0"人类的巨大飞跃"
+GFX_SPEVNT_Sun_Ra_World_DESC:0"土星环曾经是一个人类无法触及的世界，但在桑·拉的领导下，土星环从未如此接近。只要目标一致，人类伟大旅程的最终追求就可以向宏伟的星辰大海和起源之地进发，向整个世界发出前所未闻的艺术未来之声。尽管太空中不会有声音，但在这个新的非裔未来主义时代，作为太空探险者的最后一站，阿克斯特拉号将永远萦绕在土星和她的9个卫星周围。"
+
+GFX_SPEVNT_Technocracy_World:0"科学领导下的世界"
+GFX_SPEVNT_Technocracy_World_TEXT:0"罪犯是有掠夺本能却没有足够资金成立公司的人。 \n §Y-霍华德·斯科特-§!"
+GFX_SPEVNT_Technocracy_World_REMARK:0"未来由我们来塑造"
+GFX_SPEVNT_Technocracy_World_DESC:0"尽管霍华德·斯科特的资历令人怀疑，但这个曾经的技术官僚公司的追随者小集团逐渐控制了重新统一的美国各州。最终他们选择采取一种激进的方法，将他们的控制范围扩大到整个地球表面，让整个世界成为真正进步开始的舞台。现在，数学家、科学家、工程师和计算机专家共同聚集的诸巨大建筑可以推动世界进入一个真正实现进步和增长的新时代——确保所有人都能为这个新社会做出贡献。"
+
+GFX_SPEVNT_Tomlinson_World:0"基督教世界之王"
+GFX_SPEVNT_Tomlinson_World_TEXT:0"承认马基雅维利是天才，是因为他说过，群众的本性需要一只强有力的手和一个优越的大脑来统治和剥削他们。\n §Y-查尔斯·科夫林-§!"
+GFX_SPEVNT_Tomlinson_World_REMARK:0"没有大卫的歌利亚"
+GFX_SPEVNT_Tomlinson_World_DESC:0"在许多人看来，汤姆林森要控制世界的宣言不过是另一个疯狂的主张，这在历史上，从皇帝到农民的口中听到了成千上万次。但为了反抗那些怀疑他的人，一场伟大的十字军东征已经开始了。现在，一场盛大的仪式即将在耶路撒冷宣布汤姆林森为“万国与人民之王”，这里是基督教的诞生地，也是人类唯一虔诚国王的新出生地。"
+
+GFX_SPEVNT_Lovecraft_World:0"旧印之地成真"
+GFX_SPEVNT_Lovecraft_World_TEXT:0"我始终知道自己是个局外人：一个陌生人在这个世纪和那些仍然是人的家伙。 \n §Y-霍华德·菲利普·洛夫克拉夫特-§!"
+GFX_SPEVNT_Lovecraft_World_REMARK:0"能与“阿萨托斯”匹敌的大师"
+GFX_SPEVNT_Lovecraft_World_DESC:0"人类对未知的恐惧本可以导致一个简单的结果：把自己的世界封闭起来，排斥一切他觉得可怕的东西，选择转向内心，躲避潜伏的恐怖。然而,[NEE.GetLeader] 选择了相反的方式——站起来与之抗争。随着最后的战斗在这个充满混乱和不确定的世界结束，一个新的世界从黑暗中诞生了。没有什么是未知的，宇宙的恐怖将被视为一个整体：不管他们来自心里的最深处还是最遥远的星球。"
+
+GFX_SPEVNT_Leftcraft_World:0"宇宙梦境的国度"
+GFX_SPEVNT_Leftcraft_World_TEXT:0"因为我一直是一个探索者，一个梦想家，一个寻找和作者梦的沉思者……\n §Y-霍华德·菲利普·洛夫克拉夫特-§!"
+GFX_SPEVNT_Leftcraft_World_REMARK:0"未知中蕴藏着美"
+GFX_SPEVNT_Leftcraft_World_DESC:0"在通过假死考验继任者之后，霍华德·菲利普·洛夫克拉夫特带着全新的人生观回到了这个世界。这种新的观点带来了所有人类共有的共同身份中的美的概念，以及对更美好社会的梦想。随着有计划的全球征服的完成，这一想法重新焕发了活力，确保那些对未知感到恐惧的人不会感到孤独——世界为他们而存在，无须担心外界可能潜伏着什么。"
+
+GFX_SPEVNT_Roerich_World:0"香巴拉之尘世王国"
+GFX_SPEVNT_Roerich_World_TEXT:0"只要苦难没有得到治愈，人类的伟大帮助者就不会抛弃地球。 \n §Y-尼古拉斯·洛里奇-§!"
+GFX_SPEVNT_Roerich_World_REMARK:0"香巴拉平原等着你"
+GFX_SPEVNT_Roerich_World_DESC:0"从遥远的山脉和雪峰西藏启程，伟大的香巴拉王国终于被带到地球之上。许多人把这称为真弥勒的到来——第五个也是最后一个佛陀的到来是在一个混乱的时代被预言的；由于最近的冲突，这种预期愈发浓郁。现在，全世界都在等待着新时代的新教义，这样所有人都可以获得许多人如释迦牟尼所寻求的启示。"
+
+GFX_SPEVNT_Willkie_World:0"天下一家建成"
+GFX_SPEVNT_Willkie_World_TEXT:0"我相信美国和美国人民的未来充满光明，因为我们拥有伟大的梦想，也因为我们有机会实现这些梦想。 \n §Y-温德尔·威尔基-§!"
+GFX_SPEVNT_Willkie_World_REMARK:0"民主是不容谈判的"
+GFX_SPEVNT_Willkie_World_DESC:0"威尔基的书《天下一家》似乎与数以亿计的人的生活产生了共鸣；最有可能是因为大家生活在一个充满不稳定、抑郁、压迫和战争的世界。从他的写作的反应开始，威尔基现在把这一理论付诸实践，解放被压迫者，打击激进分子；“天下一家”已经从旧世界的灰烬中重生，现在可以仔细倾听人民的声音。君主和独裁者的时代结束了，民主和公平的时代取而代之。"
+
+GFX_SPEVNT_Coconut_World:0"圣椰之领域"
+GFX_SPEVNT_Coconut_World_TEXT:0"我是唯一一个拥有通往和平的钥匙却没有时机释放它的人。 \n §Y-椰子僧-§!"
+GFX_SPEVNT_Coconut_World_REMARK:0"多可爱的一群人"
+GFX_SPEVNT_Coconut_World_DESC:0"越南从被占领到独立的奇特之路最终导致了一个完全出乎意料的结果。椰子之僧，把他的想法带给了全世界的人民，同样的欲望迫使他首先爬上“棕榈树”，获得和平与宁静。随着椰子道与基督教和佛教等不同宗教思想的融合，世界可能会进入一个新的时代，而永远睿智的僧侣将指引道路。"
+
+GFX_SPEVNT_Hoa_Hao_World:0"成就全球重生"
+GFX_SPEVNT_Hoa_Hao_World_TEXT:0"在家庭祭坛前用一颗纯洁的心祈祷，比在宝塔里进行华丽的仪式更好。 \n §Y-黄富楚-§!"
+GFX_SPEVNT_Hoa_Hao_World_REMARK:0"一个开明的世界"
+GFX_SPEVNT_Hoa_Hao_World_DESC:0"尽管和好教在湄公河三角洲艰难起步，但现在其已经发展成为一个遍布全球的宗教。在经历了德皇殖民军队的压迫和对印度支那叛乱的反抗之后，现在和好教可以开始将整个世界转变为内在信仰和神圣的美，向更田园、更简单、最重要的是更和平的生活方式转变，将为这个新世界的人民带来一个新时代。"
+
+GFX_SPEVNT_Cao_Dai_World:0"第三次宇宙救赎"
+GFX_SPEVNT_Cao_Dai_World_TEXT:0"人们并不总是能和睦相处。这就是为什么我决定把我的思想合并成一个伟大的救赎方式——“高台”。 \n §Y-范公稷-§!"
+GFX_SPEVNT_Cao_Dai_World_REMARK:0"在“左眼”的注视下联合起来"
+GFX_SPEVNT_Cao_Dai_World_DESC:0"高台教，伟大的“左眼”，现在可以安全地守护世界人民——团结一致，不受宗教的分裂。从越南的森林和山脉起步，高台教的前路发展迅速，似乎从未放缓。尽管佛教教导非暴力，[VIN.GetLeader]认为，要结束所有战争，给地球带来和平，就必须最后“拥抱”这个世界。一个伟大的重生被授予她的人民，所以现在所有人都可以感受到重生可能带来的启蒙。"
+
+GFX_SPEVNT_Vasconcelos_World:0"宇宙种族联合"
+GFX_SPEVNT_Vasconcelos_World_TEXT:0"灵魂会为我的种族说话。 \n §Y-何塞·巴斯孔塞略斯-§!"
+GFX_SPEVNT_Vasconcelos_World_REMARK:0"不再因种族而分裂"
+GFX_SPEVNT_Vasconcelos_World_DESC:0"随着巴斯孔塞略斯关于大种族团结的想法在许多墨西哥人心中引起共鸣，此时这个梦想已经成为现实。旧世界的许多人似乎在他们的家园中不会再遵守种族、文化或民族的界限，彻底摆脱了这些界限的束缚，人类的第五种族可以开始一个新的时代。尽管世界上现在已经消亡的国家和她们的少数公民进行了抵制，但人类的下一个时代现在可以开始了。文明的新凤凰从旧文明的灰烬中升起——并永远存续。"
+
+GFX_SPEVNT_Burnham_World:0"新社会主义之一统"
+GFX_SPEVNT_Burnham_World_TEXT:0"能够赢得广大人民群众接受的意识形态是将任何特定类型的社会结构维系在一起的不可或缺的语言粘合剂。 \n §Y-詹姆斯·伯纳姆-§!"
+GFX_SPEVNT_Burnham_World_REMARK:0"权力是目的，而非手段"
+GFX_SPEVNT_Burnham_World_DESC:0"詹姆斯·伯纳姆建立世界政府的梦想终于实现了。尽管许多人称之为“世界帝国”，但毫无疑问，这是为了全人类的利益——伯纳姆将领导这个新的全球政府。他声称，没有国家，就不会有战争，因此，他这是把人类从自我毁灭的方式中拯救出来，而曾经的国家领导人似乎都迷恋这种自毁的末路。一个政府，一个世界，需要一个领导人，而也只有我一个人能胜任这项工作……"
+
+GFX_SPEVNT_Posadas_World:0"原子打破了资本主义的枷锁"
+GFX_SPEVNT_Posadas_World_TEXT:0"毁灭总是先于创造。 \n §Y-胡安·波萨达斯-§!"
+GFX_SPEVNT_Posadas_World_REMARK:0"波萨达斯同志万岁！"
+GFX_SPEVNT_Posadas_World_DESC:0"奥梅罗·罗慕洛·克里斯塔利·弗拉斯内利，更广为人知的是他的笔名胡安·波萨达斯，在他自己的社会主义思想下推动并统一了世界。他认为只有“战争——革命”才是通往真正社会主义乌托邦的道路。世界现在可能将会看到，这是否真的是唯一的出路。这个世界向一个新的世界的转变，现在终于可以开始了：所有配得上先进外星生命的人，他们可以与所有那些被蹂躏和剥削的星球分享他们掌握的技术。"
+
+GFX_SPEVNT_Fonte_World:0"强盗之王的全球领地"
+GFX_SPEVNT_Fonte_World_TEXT:0"你们告我偷窃，好像一个一无所有的工人也会是贼似的。 \n §Y-让·德雷维尔-§!"
+GFX_SPEVNT_Fonte_World_REMARK:0"没有神明，也没有主人"
+GFX_SPEVNT_Fonte_World_DESC:0"人的自由是世界的自然法则之一，但在资本主义剥削下，人可能永远不会自由。阿尔弗雷多·丰特不满足于仅仅解放巴塔哥尼亚和南美洲的人民，他继续前进，把全世界从旧的压迫方式中解放出来。现在，在一个没有小气的统治者和愚蠢的独裁者们的辽阔土地上，一切都可能是自由和野性的。一个自由人的世界已经从旧世界的外壳中崛起，强盗国王和他的帮派可以在这片未知的新土地上无拘无束地自由驰骋。"
+
+GFX_SPEVNT_Guenon_World:0"人类的共同苏丹"
+GFX_SPEVNT_Guenon_World_TEXT:0"这的确是现代社会最显著的特征：需要不断的激荡，需要无休止的变化，需要不断加快的速度。 \n §Y-雷内·格农-§!"
+GFX_SPEVNT_Guenon_World_REMARK:0"联合成一"
+GFX_SPEVNT_Guenon_World_DESC:0"来自摩洛哥沙漠的叶海亚苏丹带着真主的力量崛起，最终成为人类真正的唯一的苏丹。利用原子的力量：在地球上资金最雄厚的实验室进行这种实验，属实是闻所未闻的，叶海亚所谓的“神圣科学”将世界置于一种新的融合思想的领导之下。有了这种力量，叶海亚的军队在安拉、原子和“阿迪提”的陪伴下，成功地横扫了地球，走上了毁灭和启蒙的道路。"
+
+GFX_SPEVNT_Clem_World:0"一个全球主义联盟的成立"
+GFX_SPEVNT_Clem_World_TEXT:0"我已经完全放弃了对民族主义忠诚和信仰的任何想法。我们必须把世界秩序置于对自己国家的忠诚之上。 \n §Y-克莱门特·艾德礼-§!"
+GFX_SPEVNT_Clem_World_REMARK:0"人民群众高于一切"
+GFX_SPEVNT_Clem_World_DESC:0"尽管英联邦是“国际组织”的首批创始成员之一，但其并不是这个政府将世界团结在红旗下的组织。克莱门特·艾德礼，这位作风相对温和的英国政治家，反而是担负起这项伟大任务的人。在反对莫斯利造成的不稳定的反革命事变和自由政府的权力转移之后，艾德礼现在坐在一个没有激进主义的世界里，而激进主义曾经困扰着他称之为家的国家。"
+
+##American Unification##
+
+##BBR
+GFX_SPEVNT_Normal_BBR_America:0"黑带恢复美利坚秩序"
+GFX_SPEVNT_Normal_BBR_America_TEXT:0"在正义像海水覆盖海洋一样覆盖美利坚合众国之前，这片土地上不会有安宁与和平。 \n §Y-拉尔夫·大卫·阿伯内西-§!"
+GFX_SPEVNT_Normal_BBR_America_REMARK:0"献给和解"
+GFX_SPEVNT_Normal_BBR_America_DESC:0"在反抗宪政政府给予他们的压迫待遇后，黑带选择了接过美国的衣钵。看着曾经伟大的联邦陷入仇恨和贪婪的激进主义，重新点燃了所有美国人的共同认同感。尽管黑带有受虐待的历史，但他们似乎坚持着人人享有自由和正义的理念，现在站在一个伟大的位置上，成为这个新的、更公平的美国的缔造者；黑人、白人、富人和穷人都一样。"
+
+GFX_SPEVNT_Socialist_BBR_America:0"一个为了工人的美国"
+GFX_SPEVNT_Socialist_BBR_America_TEXT:0"现在是公认的最佳时间，而不是明天，也不是什么更方便的时节。正是在今天，我们才能完成最好的工作。 \n §Y-W·E·B·杜波伊斯-§!"
+GFX_SPEVNT_Socialist_BBR_America_REMARK:0"新联合之工会"
+GFX_SPEVNT_Socialist_BBR_America_DESC:0"尽管美利坚联合工团失败了，但黑带在统一美国方面取得了更大的成功。从被三k党暴力压迫到征服前美利坚广袤的土地，所有种族的工人现在都可以昂首阔步，走向更美好的未来。美国的工人们将不再受华盛顿那些虚伪政客的操纵，也许现在他们会开始向外看向这个世界：它仍然不能像现在在美国之内普遍存在的那样给予真正的自由。"
+
+GFX_SPEVNT_UNIA:0"加维派统一美利坚"
+GFX_SPEVNT_UNIA_TEXT:0"让非洲成为我们的指路之星：我们的命运之星。 \n §Y-马库斯·加维-§!"
+GFX_SPEVNT_UNIA_REMARK:0"首先是美洲，然后是非洲"
+GFX_SPEVNT_UNIA_DESC:0"在[BBR.GetLeader]的领导下，新阿非利加共和国已经征服了失落的美国的领土。在与美国民主崩溃后出现的其他派系进行了反压迫斗争之后，新阿非利加共和国现在可以开始伟大地重返非洲。如今，殖民列强占领了这片被加维称为“人类之母”的广阔土地，而他们现在只能紧张地看着危险到来，因为非洲人的非洲可能很快就会成为现实——通过他们近60年前首次占领这片土地的同样方式。"
+
+GFX_SPEVNT_NOI:0"安拉之美国"
+GFX_SPEVNT_NOI_TEXT:0"白人不想和黑人混在一起，而黑人想做自己，不是别人。 \n §Y-伊利贾·穆罕默德-§!"
+GFX_SPEVNT_NOI_REMARK:0"不再是诡计的受害者"
+GFX_SPEVNT_NOI_DESC:0"伊斯兰民族组织在伊利贾·穆罕默德阁下的领导下，现在已经获得了美国曾经占领的土地。由于白人占多数的领土现在被寻求伊斯兰事业的种族隔离所征服，许多人都想知道这个新国家将如何治理它的人民。为了与白人保持距离，解放散居在外的黑人，伊斯兰民族组织可能很快就会开始返回圣地的旅程，在这个过程中，解除在雅各布子民手中近六千年的压迫。"
+
+GFX_SPEVNT_ABB:0"非洲血亲兄弟会统一美利坚"
+GFX_SPEVNT_ABB_TEXT:0"黑人种族族给世界带来了埃及和埃塞俄比亚的文明，创造了文明和科学的基础和基本原则，我们可以相信自己能够自我管理。 \n §Y-西里尔·布里格斯-§!"
+GFX_SPEVNT_ABB_REMARK:0"武装起来对抗种族主义"
+GFX_SPEVNT_ABB_DESC:0"非洲血亲兄弟会，“黑人之磐石”的理想，现在已经统一了美国。由于非洲血亲兄弟会的许多成员都是第一次美国内战中获得自由的奴隶的后代，同时随着美国黑人从吉姆·克劳法的压迫中解放出来，历史似乎又一次重演了。有了这种新获得的自由，非洲血亲兄弟会的军队现在可以转向更广阔的世界——为他人的自由而死，远比在不公正的压迫下白白牺牲来得伟大。"
+
+GFX_SPEVNT_Israelites_America:0"新以色列的诞生"
+GFX_SPEVNT_Israelites_America_TEXT:0"让我们奏响《阿东·奥兰》！让我们如此歌唱，好叫我们的仇敌都知道我们是耶和华所拣选的儿女。 \n §Y-温特沃斯·亚瑟·马修-§!"
+GFX_SPEVNT_Israelites_America_REMARK:0"你当行在我面前，就必得痊愈"
+GFX_SPEVNT_Israelites_America_DESC:0"被认为是所罗门王朝真正继承人的黑以色列人，终于统一了美国。自从十失落部落被驱逐出他们的家园以来，已经有近两千七百人被宣布为这些部落的后裔，他们已经获得了一块新的土地来进行定居，并由此诞生了一个新的锡安之地。尽管如此，这个新家园可能只是即将到来的圣战东征的起点——最终将这些失落部落的后裔归还他们曾经从合法的所有权中夺走的土地。"
+
+GFX_SPEVNT_Sun_Ra_America:0"通往太空的基石"
+GFX_SPEVNT_Sun_Ra_America_TEXT:0"人类一直在寻求自由。 \n §Y-桑·拉-§!"
+GFX_SPEVNT_Sun_Ra_America_REMARK:0"人类的一小步……"
+GFX_SPEVNT_Sun_Ra_America_DESC:0"“勒·索尼尔·拉”，世界上很多人更熟悉的名字是“桑·拉”，如今他已经将美国统一在自己的激进统治之下。为了进一步巩固自己的地位，这位前阿克斯特拉乐队的首席指挥与黑带中一些更为极端的政治分子结盟，为这个新国家的人民去完成了另一项伟大的工作。随着新征服的领土已经被推进到新的非裔未来主义时代，这个领域的发展方向只能由现在统治的艺术梦想家看到。"
+
+##NYC
+GFX_SPEVNT_Roosevelt:0"罗斯福的红色美国"
+GFX_SPEVNT_Roosevelt_TEXT:0"那些在国民心目中享有荣誉和尊敬的人，在正视事实方面却显得犹豫不决。  \n §Y-小富兰克林·D·罗斯福-§!"
+GFX_SPEVNT_Roosevelt_REMARK:0"真正公社崛起"
+GFX_SPEVNT_Roosevelt_DESC:0"在纽约的街道和高楼上，奥斯瓦尔德·莫斯利的前辈小富兰克林·德拉诺·罗斯福重新统一了曾经伟大的美利坚各州。父亲去世后，小罗斯福回到美国，将革命的火炬传递到大西洋彼岸，让美国的工人去掌握。随着美国崩溃后的各种激进派别的斗争之火开始消退，“大苹果”可能开始重新点燃最初导致崩溃的变革热情……"
+
+GFX_SPEVNT_Trump:0"富人的美利坚"
+GFX_SPEVNT_Trump_TEXT:0"进去，把它做完，把它做好，然后离开。 \n §Y-佛雷德·川普-§!"
+GFX_SPEVNT_Trump_REMARK:0"有钱使鬼推磨"
+GFX_SPEVNT_Trump_DESC:0"随着弗雷德·特朗普最近的选举胜利，他和改革党成功地让分崩离析的美国重新团结起来。从打击停滞不前的经济和纽约街头的犯罪分子到粉碎工会的激进分子，改革党现在正准备为美国带来一个以个人为中心的商业和贸易的新时代。在利润至上的前提下，这片自由的土地可能会寻求对全球市场的投资，也可能会怀揣利润只属于自己的梦想，将外部世界拒之门外"
+
+GFX_SPEVNT_Steinbeck:0"人人共享的美国"
+GFX_SPEVNT_Steinbeck_TEXT:0"没有冬天的寒冷，谁又能体会到夏天的温暖的好处呢？\n §Y-约翰·斯坦贝克-§!"
+GFX_SPEVNT_Steinbeck_REMARK:0"让这里成为伊甸园"
+GFX_SPEVNT_Steinbeck_DESC:0"作为最激进的和最温和的社会主义派别之间的中间地带，约翰·斯坦贝克再次为美国带来了和平。斯坦贝克认为沾满鲜血的革命旗帜是不可接受的，他现在将会给美国人民带来改革和振兴，这可能会首先再次阻止内战的爆发。有了他新获得的权力和现有的威望，成千上万的声音现在会被一个真正关心做出如此迫切需要的改变的人听到。"
+
+GFX_SPEVNT_Tammany:0"坦慕尼协会称霸美利坚"
+GFX_SPEVNT_Tammany_TEXT:0"能说就不要写；能点头就不要说话；能眨眼的时候也不要点头。 \n §Y-查尔斯·墨菲-§!"
+GFX_SPEVNT_Tammany_REMARK:0"猛虎掌控局势"
+GFX_SPEVNT_Tammany_DESC:0"选择的自由，是开国元勋们为美国制定的核心原则。尽管有自由的梦想，坦慕尼协会对民主的把握已经变得具体，并扩展到现在统一的美利坚国家。其拥有超过100年的政治交易和剥削经验，这些人背后的名字都是坦慕尼协会和纽约市。作为他们行动的傀儡，美国的权贵们现在可能把这个新联盟塑造得更符合他们对财富和影响力的需要。"
+
+GFX_SPEVNT_NYPD:0"纽约警察局保卫着美国"
+GFX_SPEVNT_NYPD_TEXT:0"警棍的末端展示着很多法律。 \n §Y-格罗弗·惠伦-§!"
+GFX_SPEVNT_Sinatra_TEXT:0"你最好赶紧活下去，因为死是件痛苦的事。 \n §Y-弗兰克·西纳特拉-§!"
+GFX_SPEVNT_NYPD_REMARK:0"安全，需有代价"
+GFX_SPEVNT_NYPD_DESC:0"美国内战导致了纽约地下暴徒和帮派的壮大，也因此将纽约警察局的势力推向了极限。由于犯罪猖獗，纽约警察局被赋予了前所未有的权力来打击和恢复纽约街头的秩序。清理工作完成后，美国的其他激进分子被视为下一个目标。以牺牲个人自由为代价，秩序和正义终于得以恢复——在最近的流血内战之后，很多人都愿意做这样的交易。"
+
+GFX_SPEVNT_Italian_Mob:0"纽约黑帮统治美国"
+GFX_SPEVNT_Italian_Mob_TEXT:0"人是最难杀死的动物。如果他跑了，他就会反回来杀了你。 \n §Y-萨尔瓦多·卢西亚诺-§!"
+GFX_SPEVNT_Italian_Mob_REMARK:0"一个歹徒的游乐场诞生"
+GFX_SPEVNT_Italian_Mob_DESC:0"在新老大领导下的五大家族，为他们的新帝国获得了全美国的领土。在纽约警察局日渐衰弱的掌控带来了一个走出阴影的机会之后，黑手党现在坚定地站在阳光下，成为复兴美国的新领袖。随着犯罪集团的全面控制，世界上其他地方只想知道这个新的美国将走向何方，法律的谨慎目光将被五大家族和他们的手下们的警惕目光所取代……"
+
+GFX_SPEVNT_Harlem_Mob:0"哈林黑帮至高无上"
+GFX_SPEVNT_Harlem_Mob_TEXT:0"一分耕耘，一分收获。 \n §Y-斯蒂芬妮·圣克莱尔-§!"
+GFX_SPEVNT_Harlem_Mob_REMARK:0"让激荡开始吧"
+GFX_SPEVNT_Harlem_Mob_DESC:0"来自纽约市哈林区的[NYC.GetLeader]公然声称这些前美国领土的合并是为了他们自己的非法需求。在卢西亚诺的“委员会”占领纽约后，哈林区的犯罪头目密谋推翻他们的意大利裔美国对手，最终成功地扩张了他们的势力，尽管他们对抗的是一个巨人。哈林黑帮在美国各地不同的黑人民族主义组织中都有盟友，预计这种新的骗局不会很快被禁止……"
+
+GFX_SPEVNT_Harlem_Nationalist:0"哈林民族主义者掌权"
+GFX_SPEVNT_Harlem_Nationalist_TEXT:0"完成一件事的唯一方法就是开始做，然后坚持做下去，最后你会完成的。 \n §Y-兰斯顿·休斯-§!"
+GFX_SPEVNT_Harlem_Nationalist_REMARK:0"伪造的新身份"
+GFX_SPEVNT_Harlem_Nationalist_DESC:0"哈林区高度多元化的黑人民族主义者出人意料地重新征服了美国。随着新领土的获取和政府的重组以适应这些更大的领土，[纽约市。[NYC. GetLeader] 宣布了一项对美国黑人侨民的重大振奋的政策。在白人给他们带来了多年的折磨和痛苦之后，可以预料，这个新的黑人至上主义领导人可能会对他们的前任领导们进行报复……"
+
+#harlem syndies if it wasnt obvious
+GFX_SPEVNT_Harlem_Syndies:0"工团主义与文艺复兴"
+GFX_SPEVNT_Harlem_Syndies_TEXT:0"我宁愿睁着眼睛进坟墓。 \n §Y-休伯特·哈里森-§!"
+GFX_SPEVNT_Harlem_Syndies_REMARK:0"为了艺术和自由"
+GFX_SPEVNT_Harlem_Syndies_DESC:0"由于哈林区文艺复兴在几年前才结束，很少有人预料到第二次文艺复兴会来得这么快。作为现在重新统一的美国各州的领袖，纽约市，给美国带来了一场伟大的革命。随着暴力升级，纽约警察局和前任政府未能控制骚乱，权力最终移交给了纽约的边缘群体。随着整个美国都在他们的控制之下，一个新的自由和公平的黎明降临了。"
+
+GFX_SPEVNT_Sufi_Abdul:0"美利坚酋长国的崛起"
+GFX_SPEVNT_Sufi_Abdul_TEXT:0"对佛的敬仰；对基督的信仰；对赫尔墨斯的崇拜；对历代先知的追随。 \n §Y-苏菲·阿卜杜勒·哈米德-§!"
+GFX_SPEVNT_Sufi_Abdul_REMARK:0"愿真主引导他们所有的手"
+GFX_SPEVNT_Sufi_Abdul_DESC:0"在完成朝觐后，更名为苏非·阿卜杜勒·哈米德的领袖，成功地占领了美国的原领土。哈米德以其融合了加维民族主义和伊斯兰信仰的综合观点而闻名，他在哈林区地下犯罪团伙的帮助下，发起了对抗美国崩溃后产生的种种其他派系的运动，他可能会把美国推向一个黑人启蒙的新时代，而安拉是他们的向导。"
+
+GFX_SPEVNT_Conshankin:0"僧院式的美国"
+GFX_SPEVNT_Conshankin_TEXT:0"对佛的敬仰；对基督的信仰；对赫尔墨斯的崇拜；对历代先知的追随。 \n §Y-苏菲·阿卜杜勒·哈米德-§!"
+GFX_SPEVNT_Conshankin_REMARK:0"也许是一个新的和平时代？"
+GFX_SPEVNT_Conshankin_DESC:0"苏菲·阿卜杜勒·哈米德在皈依佛教之后，以“康斯汉金主教”的称号重新统一了美国本土。随着暴力种族骚乱迅速超出纽约警察局的控制，哈米德成功地赢得了由不同黑人民族主义团体组成的摇摇欲坠的联盟，并成为了纽约市的领导人。随着美国现在在他的控制之下，康斯汉金主教现在可能会带领黑人进入释迦牟尼所说的新天堂，彻底远离白人的腐化影响。"
+
+GFX_SPEVNT_Welles:0"美国民主的胜利"
+GFX_SPEVNT_Welles_TEXT:0"一个自由人应尽其所能为世界上的奴隶做到一切。 \n §Y-奥逊·威尔斯-§!"
+GFX_SPEVNT_Welles_REMARK:0"变化即将到来"
+GFX_SPEVNT_Welles_DESC:0"奥逊·威尔斯，著名和受人喜爱的纽约演员，已经超越预期，掌控了整个前美国领土。在以温和而进步的政纲赢得选举胜利后，威尔斯终于为美国带来了和平——现在他可以开始实施他在竞选中承诺的、这个曾经伟大的国家迫切需要的改革。许多人已经在想，随着他下一场伟大演出的临近，威尔斯是打算保护住国内的和平，还是打算走向更广阔的世界。"
+
+GFX_SPEVNT_LaGuardia:0"美丽之花朵再次盛开"
+GFX_SPEVNT_LaGuardia_TEXT:0"一个美国人同情自由事业是很自然的，就像一个母亲爱自己的孩子一样。 \n §Y-菲奥雷落·H·拉瓜迪亚-§!"
+GFX_SPEVNT_LaGuardia_REMARK:0"太阳照常照耀"
+GFX_SPEVNT_LaGuardia_DESC:0"从纽约市市长到现在的美利坚合众国总统，菲奥雷洛·拉瓜迪亚完成了看似不可能的事情。通过老练的政治手腕、军事行动以及对国家内部最极端团体的去极端化，这朵美丽的花再次为美国带来了和平与民主。现在，许多人都想知道这种民主是否会持续下去，或者拉瓜迪亚是否会成为以前困扰该国领导人的同样问题的受害者。"
+
+GFX_SPEVNT_LaGuardia_Successors:0"民主依然存续于美利坚"
+GFX_SPEVNT_LaGuardia_Successors_TEXT:0"如果目的不能证明手段是正当的，那该做什么？ \n §Y-罗伯特·摩西-§!"
+GFX_SPEVNT_LaGuardia_Successors_REMARK:0"让真正的工作开始吧"
+GFX_SPEVNT_LaGuardia_Successors_DESC:0"面对源源不断的针对自己和家人的威胁，拉瓜迪亚结束了自己的政治生涯，选择将纽约市给交[NYC.GetLeader]，作为他的继任者。让支持者和批评者都感到惊讶的是，新领导人成功地统一了美国各州。在与坦慕尼协会、基督教激进分子和黑人民族主义者的斗争之后，加上专业人士的军事规划，内战中的其他派系都被击败了。愿自由和民主再次在美国永存。"
+
+GFX_SPEVNT_Christians:0"美国的第二次归来"
+GFX_SPEVNT_Christians_TEXT:0"你得到了你想要的。我要求你遵守你的决定。我已经警告过你一千遍了。那些警告过你的人现在应该低下头了。\n §Y-查尔斯·科夫林-§!"
+GFX_SPEVNT_Christians_REMARK:0"主是我的指明灯"
+GFX_SPEVNT_Christians_DESC:0"在激进的基督教阵线的控制下，美国在[NYC.GetLeader]的指导下重新统一。最初被置于坦慕尼协会的控制之下，基督教阵线策划了一场权力争夺，将曾经庞大的政治机器赶下台。随着基督教阵线的成员开始占领美国的众多大城市，上帝之光可能会再次照耀美国，世界上大部分地区可能成为这个新时代救赎的下一个目标……"
+
+#AUS
+GFX_SPEVNT_Huey:0"王鱼的美利坚"
+GFX_SPEVNT_Huey_TEXT:0"我们要么实行天赐的法律，要么我们的国家将不复存在。 \n §Y-休伊·朗-§!"
+GFX_SPEVNT_Huey_REMARK:0"真正的穷人的捍卫者？"
+GFX_SPEVNT_Huey_DESC:0"路易斯安纳州的政治领袖休伊·朗魅力非凡却颇具争议，他成功地继承了美国的衣钵。作为宣称的“美利坚联邦”的领导人，王鱼成功地战胜了所有试图夺取权力的内部敌人，以及希望摧毁摆在他们面前的新愿景的外部民兵。随着革命之火的熄灭，每个人都能像国王一样生活的梦想越来越近，这个伟大计划的创新者将领导美国前进。"
+
+GFX_SPEVNT_Follette:0"福莱特的新人民联盟"
+GFX_SPEVNT_Follette_TEXT:0"我相信，我们大多数人首先不是农民，也不是劳动者——我们必须以美国人的身份来吸引他们。 \n §Y-菲利普·拉福莱特-§!"
+GFX_SPEVNT_Follette_REMARK:0"变革之风吹来"
+GFX_SPEVNT_Follette_DESC:0"菲利普·拉·福莱特是受人尊敬的进步人士罗伯特·拉·福莱特的儿子，他现在把美国统一起来，意图实现一个崭新的、经过改革的美国的梦想。在联邦解体和对休伊·朗的民主胜利之后，国家进步党在内战中取得了胜利，现在正准备为最初击垮美国的支离破碎的体制带来振兴和革新。愿各州为农民和工厂工人获得新生。"
+
+GFX_SPEVNT_Pelley:0"联合的基督教联邦"
+GFX_SPEVNT_Pelley_TEXT:0"人是个体，不同于动物、植物和矿物被强制分成不同的种类。它们都不像人那样具有个性。 \n §Y-马克斯·海德尔-§!"
+GFX_SPEVNT_Pelley_REMARK:0"为了上帝和国家"
+GFX_SPEVNT_Pelley_DESC:0"威廉·达德利·佩利，银衫军的创始人和美利坚联盟国的当选总统，重新征服了美国。佩利将其他基督教民主国家的许多政策融合在一起，提出了自己独特的专制倾向的民主，希望在现在重新统一的国家中建立一个“基督教联邦”。正如佩利的许多反对者指出的那样，他不太会接受那些他认为“无益”的人的信仰，世界将拭目以待，看看这个新的、更有“精神”的美国的方向。"
+
+GFX_SPEVNT_Marland:0"马兰过滤美国民主"
+GFX_SPEVNT_Marland_TEXT:0"如果一个政府不致力于解决对公众福利至关重要的劳动和失业问题，那它就名不实。 \n §Y-E·W·马兰-§!"
+GFX_SPEVNT_Marland_REMARK:0"让和平归来"
+GFX_SPEVNT_Marland_DESC:0"著名的石油大亨E·W·马兰是联邦州为数不多的幸存的民主党成员之一，他把美国带回了世界舞台。马兰在战时选举中战胜了休伊·朗的美国至上党后，向美国民众承诺要改革这个国家让很多人失望的制度，首先就要修复引发内战的不人道制度。当美国的工厂再次灯火通明时，让人们被他们的炉火温暖吧。"
+
+GFX_SPEVNT_Pappy:0"“帕皮·丹尼尔”宣布新美国成立"
+GFX_SPEVNT_Pappy_TEXT:0" 我接受我的同胞们的评价和判断；我离开这里是为了迎接时间带来的考验，我已经完成的工作。\n §Y-威尔伯特·李-§!"
+GFX_SPEVNT_Pappy_REMARK:0"为了美国的儿女们"
+GFX_SPEVNT_Pappy_DESC:0"帕皮·丹尼尔，这位极具魅力的电台主持人，带领他的“轻皮面团男孩”在全国巡回演出而闻名，却也是他成功地战胜了所有的困难，统一了美国。丹尼尔在战争中期的选举中击败了休伊·朗，在一个充满危险的世界里，他给全联盟人民带来了希望。通过他的广播节目，积极的政治巡回演出，对上帝的奉献和对美国一切的热爱，帕皮使美利坚再次完整——并打算通过将国家置于一切之上来保持这种完整。"
+
+GFX_SPEVNT_Pendergast:0"堪萨斯城之王的完全胜利"
+GFX_SPEVNT_Pendergast_TEXT:0"人们总是在渴求着。 \n §Y-汤姆·彭得格斯特-§!"
+GFX_SPEVNT_Pendergast_REMARK:0"堪萨斯城：必去的地方"
+GFX_SPEVNT_Pendergast_DESC:0"从堪萨斯城摇摆的街道，汤姆·彭得格斯特和他的亲信们的势力已经扩展到曾经伟大的美国领土之上，并在一个旗帜下宣称美国的领导权。在朗开始蚕食竞争对手的政治机器的控制范围后，“老板”看到了为自己和他的下属把联盟连为一个整体的机会。有传言说彭得格斯特政治机器的反对者和批评者被活埋在堪萨斯城的街道下，已经很少有人敢站起来挑战这位堪萨斯城之王。"
+
+GFX_SPEVNT_Catholic:0"新天主教主权"
+GFX_SPEVNT_Catholic_TEXT:0"伟大的宪章，对它的几次确认，权利请愿书，权利法案，都是力量和必然性的幸福结果。 \n §Y-卡罗尔顿的查尔斯·卡罗尔-§!"
+GFX_SPEVNT_Catholic_REMARK:0"荣耀"
+GFX_SPEVNT_Catholic_DESC:0"和他们的新领导人一样出人意料的是，美国的领土现在已经重新统一了。神圣美利坚联盟在内战期间崛起为一个规模虽小但颇具影响力的天主教民兵组织，如今在菲利普·卡罗尔的领导下，确立了自己作为重生美国领袖的地位。卡罗尔是独立宣言唯一一位天主教签署人的后裔。在新教徒占多数的这个国家，这是一个极具争议的组织，许多人担心这个新组织的激进变革不会局限于美国之内……"
+
+##USA
+GFX_SPEVNT_MacArthur:0"美国陆军恢复美利坚秩序"
+GFX_SPEVNT_MacArthur_TEXT:0"这个世界上没有绝对的安全，只有机遇。 \n §Y-道格拉斯·麦克阿瑟-§!"
+GFX_SPEVNT_MacArthur_REMARK:0"向首长致敬"
+GFX_SPEVNT_MacArthur_DESC:0"随着暴力和混乱的升级，麦克阿瑟将军自视为美国理想的捍卫者，并成功地取得了领导权，最终设法在美国陆军的烟与火下恢复了控制权。在一个以张扬个性著称的人的领导下，美国正在崩溃的民主和激进主义被秩序和纪律所取代。虽然这对激发士气很有好处，但它将如何影响这个新恢复的国家的政治路程……还有待观察。"
+
+GFX_SPEVNT_Navy:0"美国海军恢复美利坚秩序"
+GFX_SPEVNT_Navy_TEXT:0"如果愿意付出任何代价，每个人都可以得到和平。 \n §Y-威廉·D·莱希-§!"
+GFX_SPEVNT_Navy_REMARK:0"七大洋在等待"
+GFX_SPEVNT_Navy_DESC:0"由于麦克阿瑟拒绝向美国海军让步，并且看到了他的独裁的统治方式，美国海军部介入推翻了这位美国暴君。在驱逐“凯撒”后，海军上将[USA. GetLeader] 被选来领导国家打败叛乱派系。随着战争余烬的消退，这个国家可能会被推回到进步的道路上，再次走向海洋——或者成为另一个独裁者，但是被认为是人民的捍卫者。"
+
+##NEE
+
+GFX_SPEVNT_NEE_Military:0"新英格兰军队拯救了美利坚"
+GFX_SPEVNT_NEE_Groves_TEXT:0"我们这些目睹了原子时代曙光的人现在知道，只要任何人愿意努力，他就几乎可以完成任何事情。 \n §Y-莱斯利·格洛夫斯-§!"
+GFX_SPEVNT_NEE_Bingham_TEXT:0"我们周围的整个世界都有我们一直害怕的疾病。我们只能祈祷人类的本性能战胜瘟疫。 \n §Y-海勒姆·宾厄姆三世-§!"
+GFX_SPEVNT_NEE_Military_REMARK:0"回归常态？"
+GFX_SPEVNT_NEE_Military_DESC:0"在对加拿大的占领进行了长期的一系列反抗之后，新的自由之子统一了一个曾经堕落的美国。在[NEE.GetLeader]的军事领导下，阻碍新英格兰发展的枷锁被打破，向统一的进军开始了。随着反对真正美国梦的诸多派系的垮台，新成立的政府现在可以看到美国重建得比以前更强大，正如他们的前辈所做的那样，这符合他们的愿景。"
+
+GFX_SPEVNT_Pershing:0"第二次美国独立宣言"
+GFX_SPEVNT_Pershing_TEXT:0"我们是美国人。我们将保持美国人的身份，带着古老的荣耀去战斗。 \n §Y-约翰·J·潘兴-§!"
+GFX_SPEVNT_Pershing_REMARK:0"新国父诞生了"
+GFX_SPEVNT_Pershing_DESC:0"约翰·J·潘兴，一个在美国陆军服役的人中具有神话般传说的人物，最终使美国统一起来。他以其领导能力、军事战略和对美国理想的坚定信念而闻名，在他英勇地战胜了美国崩溃后出现的诸反叛派别后，许多人都宣称他是美国的“第八位开国元勋”。剩下的就是看这个新华盛顿是否会像他的前任那样给美国带来民主，或者仅仅是作为美国各州的唯一统治者。"
+
+GFX_SPEVNT_Lermond:0"美国的保护者"
+GFX_SPEVNT_Lermond_TEXT:0"每两棵松树之间都有一扇通往新生活方式的门。 \n §Y-约翰·缪尔-§!"
+GFX_SPEVNT_Lermond_REMARK:0"让自然和人类繁荣昌盛"
+GFX_SPEVNT_Lermond_DESC:0"看到对国家和自然造成的破坏，[NEE.GetLeader]领导的新英格兰社会主义党，选择进行干预并尽可能地挽救。在对较大的反叛派系进行多次军事行动之后，这个崭新的美国，更重要的是大自然母亲，已经取得了最后的胜利。随着战争的火焰逐渐熄灭，人们不禁要问，重建工作将如何开始，重建失去，保留剩下。"
+
+GFX_SPEVNT_Nordic:0"北欧战士守望着美利坚"
+GFX_SPEVNT_Nordic_TEXT:0"人类事务的基本因素不是政治，而是种族。 \n §Y-罗斯洛普·斯托达德-§!"
+GFX_SPEVNT_Nordic_REMARK:0"这只是开始……"
+GFX_SPEVNT_Nordic_DESC:0"许多人担心的结果发生了。由[NEE.GetLeader]领导的极具争议的北欧联盟，已经为北欧人宣称了美国的领土，并旨在将所谓的优越的“北欧种族”与其他被认为低贱的种族完全隔离，并最终净化那些具有北欧种族血统的人。毫无疑问，将会有反对这个新政府的抵抗，但在现在的美国，一个建立在奴隶制基础上的国家，这种抵抗可能不会强大。"
+
+GFX_SPEVNT_American_Monarchy:0"君主制归于美国"
+GFX_SPEVNT_American_Monarchy_TEXT:0"死于嫉妒的人比死于癌症的人要多得多。 \n §Y-老约瑟夫·P·肯尼迪-§!"
+GFX_SPEVNT_American_Monarchy_REMARK:0"美利坚人的美利坚"
+GFX_SPEVNT_American_Monarchy_DESC:0"尽管这个国家诞生之初就有人人平等的传统，但君主制似乎也可以是美国人民的选择。在一次盛大的加冕仪式中被宣布为国王，并进行了大规模的军事行动后，[NEE.GetLeader]在民主的失败和不作为催生了摧毁旧联盟的激进分子之后，再次将美国人民团结在一面旗帜下。现在一位美国国王坐上了王位，愿他忠诚的臣民再次获得和平。"
+
+GFX_SPEVNT_Quaker:0"公谊会之美利坚"
+GFX_SPEVNT_Quaker_TEXT:0"解开生命之绳的结，我们才能了解它。 \n §Y-基恩·图默-§!"
+GFX_SPEVNT_Quaker_REMARK:0"一个欢迎所有人的地方"
+GFX_SPEVNT_Quaker_DESC:0"美国内战带来的沮丧和死亡导致了新英格兰和平主义公谊会党的胜利。公谊会，由[NEE.GetLeader]领导，现在已经把这种和平和生活方式带到了美国的其他地方。其实与他们的信仰有些矛盾的是，在他们自己和崩溃后产生的敌对派系之间发生暴力冲突之后，总之，公谊会终于可以欢迎这个新国家的其他成员加入他们的怀抱。"
+
+GFX_SPEVNT_Ancap:0"自由的美国"
+GFX_SPEVNT_Ancap_TEXT:0"我们被告知，公司要摧毁这个国家。但如果没有企业，这个国家，会变成什么样子？ \n §Y-杰伊·古尔德-§!"
+GFX_SPEVNT_Ancap_REMARK:0"不受管制的自由"
+GFX_SPEVNT_Ancap_DESC:0"政府已经有了他们无限的空余时间。这种情况在美国最为普遍，美国在其失败的官僚机构和人民承受的压力的重压下崩溃了。[NEE.GetLeader]作为现已统一的美国领土的统治者，他无意支配现在生活在这些新自由领土上的人民的生活。每个人都可以自由地按照自己的选择生活：从大公司总裁到孤独的流浪者，没有人会被政府控制的刺耳的声音告诉如何生活。"
+
+GFX_SPEVNT_Prohib:0"保守的美国"
+GFX_SPEVNT_Prohib_TEXT:0"成功的人是那些有机会并抓住它的人。 \n §Y-罗杰·巴布森-§!"
+GFX_SPEVNT_Prohib_REMARK:0"第二次魅力..."
+GFX_SPEVNT_Prohib_DESC:0"魔鬼的酒在美国再也没有立足之地了。[NEE.GetLeader]，最近重组的禁酒党的领袖，宣称这片曾经的美国土地是为那些从罪恶中解脱出来的清醒的人而生的。随着大量民众通过酗酒来麻痹战争带来的恐惧，禁酒令已经开始在全国范围内强制实施，其禁止任何酒精饮料以及人类可能转向的其他罪恶的享乐。随着枪声的沉寂，铁栏也随之沉寂。"
+
+GFX_SPEVNT_NEE_Democracy:0"新英格兰民主复兴美利坚"
+GFX_SPEVNT_NEE_Democracy_TEXT:0"我是美国人；在这里，我不承认任何人比我优越，除非他有自己的优点；也不承认任何人比我低劣，除非他有自己的缺点。 \n §Y-西奥多·罗斯福-§!"
+GFX_SPEVNT_NEE_Democracy_REMARK:0"一个新国家的诞生"
+GFX_SPEVNT_NEE_Democracy_DESC:0"当美国的民主在激进主义和仇恨的重压下崩溃时，民主的余烬似乎并没有完全消失。[NEE.GetLeader]带领新英格兰人民走上了收复美国的伟大道路。精心选择战斗，对立的激进派系一个接一个地倒在新英格兰军队的枪炮下。随着大陆在他们的控制之下，美国的民主似乎获得了许多人梦寐以求的复活。"
+
+GFX_SPEVNT_Irish_America:0"一颗新翡翠的诞生"
+GFX_SPEVNT_Irish_America_TEXT:0"我请求每一个虔诚的公民，把波士顿从银行和铁路中拯救出来。 \n §Y-詹姆斯·M·柯利-§!"
+GFX_SPEVNT_Irish_America_REMARK:0"美国闪耀绿色光芒"
+GFX_SPEVNT_Irish_America_DESC:0"在美国的爱尔兰人一直有一段遭受虐待的艰难历史，看起来他们是最受欢迎的。新英格兰地区的民选领导人詹姆斯·M·柯利在敌对派系垮台后，成为美国的新一任总统。许多人认为他和休伊·朗有“相似”之处；既专制又腐败。然而，随着新英格兰新学校和医院的扩展至全国，这种腐败可能被许多人忽视了……"
+
+GFX_SPEVNT_Dominionists:0"再次成为自治领"
+GFX_SPEVNT_Dominionists_TEXT:0"不列颠人来了。 \n §Y-保罗·里维尔-§!"
+GFX_SPEVNT_Dominionists_REMARK:0"未完的历史"
+GFX_SPEVNT_Dominionists_DESC:0"美国独立战争结束150多年后，一位来自英国的君主再次登上了美国的王位。在加拿大对新英格兰的干预和安置 [NEE.GetLeader]之后，在新统治者的宝座上，征服美国的战争再次结束。随着战争的结束，开国元勋们建立独立美国的梦想破灭了。但问题仍然存在，是第二次美国革命将会肆虐这片新领土，还是英国人最终会保住他们的殖民地。"
+
+##PSA
+GFX_SPEVNT_PSA_Military:0"百家户之子让数百万性命得救"
+GFX_SPEVNT_PSA_Military_TEXT:0"如果一个人有很高的士气和决心，他可以用很少的钱做很多事情。 \n §Y-乔治·马歇尔-§!"
+GFX_SPEVNT_PSA_Military_REMARK:0"和平是我们的职责"
+GFX_SPEVNT_PSA_Military_DESC:0"尽管乔治·马歇尔和亨利·阿诺德的初衷是没有那么长远，但看着美国同胞的死和西部的安全形势似乎激起了战争的热情。为了防止数百万无辜者的死亡，太平洋国家再次将美国团结在一面旗帜之下。凭借落基山脉的自上而下的优势，美利坚忠诚的儿子们的浪潮席卷了各州，肩负着和平的使命；尽管伤亡惨重，但这场行动似乎取得了成功。"
+
+GFX_SPEVNT_PSA_Democracy:0"太平洋国恢复美利坚民主"
+GFX_SPEVNT_PSA_Democracy_TEXT:0"公民权是人的基本权利，因为它不亚于拥有生命权的权利。 \n §Y-厄尔·沃伦-§!"
+GFX_SPEVNT_PSA_Democracy_REMARK:0"民主永存"
+GFX_SPEVNT_PSA_Democracy_DESC:0"在前美国政府的许多参议员逃到西海岸后，他们现在似乎终于回到了华盛顿。在太平洋各州举行选举后，[CAL.GetLeader]成功地向东部推进，使美利坚大陆重新统一。利用落基山脉崎岖的地形，一种新的民主制度在旧的民主制度之后兴起。随着重建的开始，美国人民可能会期待一个新的美国梦的诞生。"
+
+GFX_SPEVNT_Spiritualists:0"灵性飞升"
+GFX_SPEVNT_Spiritualists_TEXT:0"努力的最大限度是创造性的工作。否则就太接近简单的生存，直到死亡来临。\n §Y-L·罗恩·哈伯德-§!"
+GFX_SPEVNT_Spiritualists_REMARK:0"心灵所愿"
+GFX_SPEVNT_Spiritualists_DESC:0"尽管在灵性运动的不同派系之间存在着各种各样的观点，但似乎某种形式的一致性取得了胜利。[CAL.GetLeader]将美利坚大陆的其他地区置于他们的控制之下，最终为这个摇摇欲坠的国家带来了和平。尽管大多数人仍然对一些有影响力的灵性论者成员所持的信仰感到担忧，但毫无疑问，在看似无休止的流血事件结束之后，和平是受欢迎的。"
+
+GFX_SPEVNT_Norton:0"美利坚的皇帝"
+GFX_SPEVNT_Norton_TEXT:0"在所有的访客中，我想我最喜欢的是诺顿皇帝；只要一提到他的名字，我就会想起我对旧金山人民还不够公正。 \n §Y-罗伯特·路易斯·史蒂文森-§!"
+GFX_SPEVNT_Norton_REMARK:0"向皇帝致敬！"
+GFX_SPEVNT_Norton_DESC:0"[CAL.GetLeader]，原美利坚帝国皇帝诺顿一世的后裔宣布建立新的美利坚帝国。尽管最初的诺顿皇帝被认为是一个古怪的疯子，但在所谓的“诺顿派”的政治支持下，这个复兴的王朝似乎会取得更大的成功。违背开国元勋的意愿，一位皇帝统治着美国；但他会用他的臣民的爱和奉献来带领国家永远前进。"
+
+GFX_SPEVNT_Progressives:0"一个进步的美国"
+GFX_SPEVNT_Progressives_TEXT:0"我自己就是一个活生生的证据，证明武力能够而且确实解决了问题——当它与智慧一起使用时。 \n §Y-厄普顿·辛克莱-§!"
+GFX_SPEVNT_Progressives_REMARK:0"第二次觉醒"
+GFX_SPEVNT_Progressives_DESC:0"进步的梦想对美国人来说一直是遥不可及的。不到20年前结束的伟大进步时代带来了自第一次美国内战结束以来美国见证的一些最伟大的社会和政治变革。然而，最近当选的太平洋国家领导人[CAL.GetLeader]拒绝让这个时代走向消亡。在收复国土的过程中，第二个进步时代开始了，美国人民将张开双臂欢迎它。"
+
+GFX_SPEVNT_Wallace_Shambhala:0"西方香巴拉"
+GFX_SPEVNT_Wallace_Shambhala_TEXT:0"男人和女人只有在有足够的食物，有时间和能力阅读、思考和讨论问题时，他们才能真正自由。\n §Y-亨利·华莱士-§!"
+GFX_SPEVNT_Wallace_Shambhala_REMARK:0"意想不到的结果"
+GFX_SPEVNT_Wallace_Shambhala_DESC:0"亨利·华莱士把东方哲学带到了新统一的美国，这一结果令许多人吃惊，更让人困惑。在以进步党候选人的身份赢得太平洋国选举后，他对精神启蒙的追求似乎与他的政治生涯完全交织在了一起，甚至鼓励全国人民效仿。由于对战争的恐惧仍然困扰着这个国家，东方神秘主义的和平性质可能正是这个国家所需要的。"
+
+GFX_SPEVNT_Japanese_America:0"美国的太平洋繁荣"
+GFX_SPEVNT_Japanese_America_TEXT:0"绝望的贫困助长了对个人主义的强调，这是对民族团结的又一个障碍。 \n §Y-拉尔夫·汤森-§!"
+GFX_SPEVNT_Japanese_America_REMARK:0"从富士山到菲涅尔峰"
+GFX_SPEVNT_Japanese_America_DESC:0"尽管地球上最深的海洋将两国隔开了近五千二百英里，但太平洋国在日本的政治援助下，独自成为了美国内战的胜利者。鉴于日本对东南亚其他国家已经采取了咄咄逼人的外交政策，许多人担心这可能是一个太平洋帝国的新开端——毕竟其拥有世界上最大的工业生产力之一。只有时间才能告诉我们这个新联盟的走向。"
+
+GFX_SPEVNT_Hughes:0"创新的国度"
+GFX_SPEVNT_Hughes_TEXT:0"一旦你同意了一些让步，你就永远不能取消它，从而让事情回到原来的样子。 \n §Y-霍华德·休斯-§!"
+GFX_SPEVNT_Hughes_REMARK:0"豪斯先生永远是赢家"
+GFX_SPEVNT_Hughes_DESC:0"霍华德·休斯，以其古怪和经常古怪的性格而闻名，现在在太平洋的旗帜下团结了美国。在被阿诺德将军授予太平洋沿岸各州的控制权后，休斯履行了最初的约定，甚至在他提出的创新和财富方面加倍努力，给西海岸的公民带来了财富和财富——远离了内战的破坏。虽然许多人指责休斯滥用近乎独裁的权力，但不可否认的是，这场赌博得到了回报……"
+
+GFX_SPEVNT_Hearst:0"新版本的民主"
+GFX_SPEVNT_Hearst_TEXT:0"政治家为了保住自己的职位，什么都愿意做——甚至成为一名爱国者。 \n §Y-威廉·伦道夫·赫斯特-§!"
+GFX_SPEVNT_Hearst_REMARK:0"好好读一遍吧！"
+GFX_SPEVNT_Hearst_DESC:0"作为强大的媒体巨头和现任美国总统，威廉·伦道夫·赫斯特实现了许多人的梦想，并宣称了整个原美国的领土。凭借强大的轰动效应和庞大的宣传网络，赫斯特在太平洋沿岸各州获得了领导地位，并继续推进他的美国梦，从而结束了内战。随着被摧毁的激进派系开始重建，赫斯特的故事远未结束。"
+
+##COR
+GFX_SPEVNT_Lindbergh:0"孤鹰屹立不倒"
+GFX_SPEVNT_Lindbergh_TEXT:0"任何懦夫都可以坐在家里批评飞行员在雾中飞进山中。但到目前为止，我就是宁愿死在山腰上，也不愿死在床上。 \n §Y-查尔斯·林德伯格-§!"
+GFX_SPEVNT_Lindbergh_REMARK:0"是时候把美国放在第一位了"
+GFX_SPEVNT_Lindbergh_DESC:0"查尔斯·林德伯格，因其横跨大西洋的冒险而闻名，他的第二个伟大壮举是重新统一了分裂的美国。林德伯格是美国宪政共和国所谓“福特派”的一员，他可能会看到这个新成立的国家朝着追求进步的方向前进——但这只适用于那些被认为是真正的美国人的人民。他曾带着勇气和无畏横渡大洋，愿他再一次推动美国走向未来。"
+
+GFX_SPEVNT_Fordist:0"福特主义者推动着美国前进"
+GFX_SPEVNT_Fordist_TEXT:0"两类人会赔钱：那些软弱得不能保护自己所有的人；用诡计赢钱的人。他们最后都输得精光。 \n §Y-亨利·福特-§!"
+GFX_SPEVNT_Fordist_REMARK:0"美利坚的一次换挡"
+GFX_SPEVNT_Fordist_DESC:0"[COR.GetLeader] 加上强大的福特派的支持，确保了美国的安全。在著名的飞行员查尔斯·林德伯格带领国家走上威权主义道路之后，领导权被交给了亨利·福特及其核心集团的主要技术官僚核心。随着内战一天比一天遥远，进步的熔炉开始燃烧得越来越亮。与所有伟大的公司一样，预计向新市场扩张将是下一个议程……"
+
+GFX_SPEVNT_Russell_Jr:0"南方民主党人统一美利坚"
+GFX_SPEVNT_Russell_Jr_TEXT:0"如果我们必须从亚当和夏娃重新开始，我希望他们是美国人。 \n §Y-小理查德·罗素-§!"
+GFX_SPEVNT_Russell_Jr_REMARK:0"属于白人的民主"
+GFX_SPEVNT_Russell_Jr_DESC:0"美国的民主及其对人民选择的承诺导致了种族隔离的选择。来自美国解体后兴起的宪政派的南方民主党热门候选人小理查德·罗素统一了美国本土。在一个维护各州州权和种族隔离的平台上，人们可以预料，而且几乎可以肯定，美国黑人和白人之间的鸿沟会越来越深；而这正是当初让美国元气大伤的问题之一……"
+
+GFX_SPEVNT_Crump:0"臭老板大赚一笔"
+GFX_SPEVNT_Crump_TEXT:0"棉花在涨，河水在跌，而艾德·克伦普先生，掌管着这个小镇。 \n §Y-孟菲斯工歌-§!"
+GFX_SPEVNT_Crump_REMARK:0"没有伤害，没有越界"
+GFX_SPEVNT_Crump_DESC:0"[COR.GetLeader],“克伦普政治机器”（得名于其创造者）的领导者，统一了崩溃的美国。通过民粹主义政策和吸引在宪政国统治下遭受巨大苦难的黑人的政纲，孟菲斯委员会在ODP和威廉·穆雷下台后的选举中获得了权力。随着整个国家的财富流入那些帮助这台政治机器的人的口袋和钱包，可以预见，腐败的齿轮将在未来数年里滚滚翻腾。"
+
+GFX_SPEVNT_Murray:0"正如开国元勋们所希望的那样"
+GFX_SPEVNT_Murray_TEXT:0"公职人员是一个诚实到不能被收买的、聪明到不会被欺骗、勇敢到不怕被吓倒的人。 \n §Y-威廉·H·默里-§!"
+GFX_SPEVNT_Murray_REMARK:0"南部联盟得救"
+GFX_SPEVNT_Murray_DESC:0"旧民主党领袖威廉·h·默里已经做到了，他的目标是将美国恢复到写入曾经美国历史的形式。默里将美国再次统一到一个旗帜下，他可能会进行改革并把土地交还给农民和劳动者——这些人创造了这个国家和世界。随着内战的结束，美国人民进入了一个新的时代，《苜蓿法案》指引着那些像他们的祖先一样在土地上劳作的人们。"
+
+GFX_SPEVNT_COR_Generic:0"南方保卫了联邦"
+GFX_SPEVNT_COR_Generic_TEXT:0"女士们先生们，我想告诉你们，现在军队中没有足够的兵力来迫使南方人民打破种族隔离。 \n §Y-斯特罗姆·瑟蒙德-§!"
+GFX_SPEVNT_COR_Generic_REMARK:0"再次联合，依然分裂"
+GFX_SPEVNT_COR_Generic_DESC:0"在威廉·H·默里倒台后，[COR.GetLeader]接替了他的位置，带领美国继续前进。在这个过程中，随着对立派系的失败和美国的弱点被消除，一个白人美国的新时代正在出现。在一个强烈的种族隔离主义的纲领下，现在在全国领先的民主党可以开始实施南方各州几个世纪以来梦寐以求的改革：一个将各州的权利放在首位，与白人的需要携手并进的国家。 "
+
+GFX_SPEVNT_Klan:0"隐形帝国现身于世"
+GFX_SPEVNT_Klan_TEXT:0"三k党是赢家，但它不仅仅是一个组织。它是一种理念，一种信仰，一种目标，一场有组织的运动。 \n §Y-海勒姆·韦斯利·埃文斯 -§!"
+GFX_SPEVNT_Klan_REMARK:0"白色兜帽继续前进……"
+GFX_SPEVNT_Klan_DESC:0"尽管内战造成了混乱，但很少有人预料到会是这一结果，甚至很少有人想到它会发生。现在美利坚的帝国巫师已经“保卫”了这个国家，把三k党从潜伏在阴影中变成重生的国家的领导者，可以预料，许多人将开始在这个领导层的手中遭受巨大的痛苦。无论新政府追求什么目标，有一件事是肯定的：美国现在属于白人。"
+
+GFX_SPEVNT_Patton:0"在血胆老将之下的统一"
+GFX_SPEVNT_Patton_TEXT:0"任何各行各业中满足于平庸的人都是对他自己和美国传统的不真实感的来源。 \n §Y-乔治·巴顿-§!"
+GFX_SPEVNT_Patton_REMARK:0"军队继续行军"
+GFX_SPEVNT_Patton_DESC:0"乔治·s·巴顿，被敌人和盟友都称为“血胆老将”，取得了胜利，并守护了美国的原国土。看到宪政共和国中其他激进派别所持有的反美理念的弱点，巴顿最终选择像任何伟大的军事领袖一样，自己动手解决问题。现在，随着美国崩溃的结束，巴顿可能会选择把民主还给人民，或者继续作为英雄在前线进行领导。"
+
+GFX_SPEVNT_FortyEight:0"从仇恨到希望"
+GFX_SPEVNT_FortyEight_TEXT:0"只有一件事永远不会改变——人心。革命和意识形态可能会撕裂它，甚至破坏它，但它们无法改变它的本质。 \n §Y-威廉·亚历山大·珀西-§!"
+GFX_SPEVNT_FortyEight_REMARK:0"为了人民"
+GFX_SPEVNT_FortyEight_DESC:0"尽管宪政派由美国一些最具种族主义色彩的政客和个人组成，但那些更能接受他人存在的人似乎坚持了下来。四十八州委员会成功地战胜了其他派系，并宣称美利坚的土地属于他们自己。复兴最初建立于1919年的梦想，新四十八州委员会可以推动这个国家走向进步，在这个过程中把立宪主义者所持有的仇恨信念都抛在后面。"
+
+GFX_SPEVNT_Armstrong:0"基督的使徒统一了美国"
+GFX_SPEVNT_Armstrong_TEXT:0"不是要相信我——是相信你的圣经——相信主！\n §Y-赫伯特·W·阿姆斯特朗-§!"
+GFX_SPEVNT_Armstrong_REMARK:0"世界的恶魔在哭泣"
+GFX_SPEVNT_Armstrong_DESC:0"让许多人震惊的是，锡安教会的创始人赫伯特·w·阿姆斯特朗现在保住了美国失去的领土。帝国巫师西蒙斯的死导致了不可避免的派系斗争，阿姆斯特朗成功地战胜了相对改革的新三k党和强硬的旧三k党，为地球上的孩子们带来了一个新的上帝王国。由于许多反对者对这一结果感到愤怒，阿姆斯特朗的信念可能会在未来的考验中受到严峻挑战……"
+
+##Formables (yes the loc and images etc for these exists but i havent put the triggers back in)
+GFX_SPEVNT_Imperial_Federation:0 "帝国联邦的成立"
+GFX_SPEVNT_Imperial_Federation_TEXT:0 "我是最后一个国王，你知道的。我兄弟有一段时间是，但后来不得不放弃了。我没有。\n §Y-爱德华八世-§!"
+GFX_SPEVNT_Imperial_Federation_REMARK:0 "日不落的太阳不再落下"
+GFX_SPEVNT_Imperial_Federation_DESC:0 "帝国联邦曾经只是一个被提议的理念，但现在已不再是一个梦。英伦国家的人民被战争撕裂，被迫迁移到异国他乡，这些被流放的英国人现在保住了大英帝国的永恒。这个联邦涵盖了各大洲的大片土地，而问题仍然是，这个联邦将如何选择对它现在占据的领域施加影响，或者保护它们免受外来威胁，无论是对上帝、国王还是国家。"
+
+GFX_SPEVNT_Kibbo_ImpFed:0 "帝国的血裔重返联邦"
+GFX_SPEVNT_Kibbo_ImpFed_TEXT:0 "这些话语是直接说出来的，又是隐晦的；意思是隐藏的，又是显明的。 \n §Y-阿莱斯特·克劳利-§!"
+GFX_SPEVNT_Kibbo_ImpFed_REMARK:0 "属于白狐的新世界"
+GFX_SPEVNT_Kibbo_ImpFed_DESC:0 "领导地球上最强大的军事力量的旅程的并不是约翰·哈格里夫，在族人中被称为白狐，在建立基博基夫时所期望的。然而，尽管他天性平和，联邦现在已经在血裔的领导下团结起来了。在他的教导下，一个个人的新时代可能会在一个科学与自然和谐合作以改善所有人的世界中蓬勃发展。"
+
+GFX_SPEVNT_Celtics:0 "潘德利亚的胜利"
+GFX_SPEVNT_Celtics_TEXT:0 "你以为我们都完蛋了。我们不是。你等着瞧吧——属于我们的日子就要来了。\n §Y-Gearóid Ó Cuinneagáin-§!"
+GFX_SPEVNT_Celtics_REMARK:0 "凯撒噩梦成真"
+GFX_SPEVNT_Celtics_DESC:0 "在英国人第一次入侵爱尔兰近八百年后，翡翠之岛终于摆脱了盎格鲁撒克逊人的压迫。通过一系列大规模的军事行动，凯尔特军队席卷了整个欧洲大陆，在历史上第一次将古代民族联合起来。从苏格兰岛到黑海沿岸，再也没有人能威胁凯尔特人。现在，全世界都在等着看凯尔特人是否打算阻止他们的进攻。"
+
+##Meme mode/Funny## 
+GFX_SPEVNT_Cao_Dai_World_Funny:0"人类的第三次普遍救赎"
+GFX_SPEVNT_Cao_Dai_World_Funny_TEXT:0"上帝在他的天堂，世界一切都好。 \n §Y-罗伯特·布朗宁-§!"
+GFX_SPEVNT_Cao_Dai_World_Funny_REMARK:0"看向天国"
+GFX_SPEVNT_Cao_Dai_World_Funny_DESC:0"这是一个我们都是一体的世界\n\n\n\n这是你所希望的世界。"
+

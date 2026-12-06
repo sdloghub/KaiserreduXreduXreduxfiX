@@ -1,0 +1,144 @@
+spriteTypes = {	
+
+	SpriteType = {
+	name = "GFX_decision_friend_to_france"
+	texturefile = "gfx/interface/decision/friend_to_france.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_JONS_the_power_struggles"
+	texturefile = "gfx/interface/decision/JONS_the_power_struggles.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_war_to_france"
+	texturefile = "gfx/interface/decision/war_to_france.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_war_to_ruassian"
+	texturefile = "gfx/interface/decision/war_to_russian.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_war_to_national_france"
+	texturefile = "gfx/interface/decision/war_to_national_france.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_war_to_germany"
+	texturefile = "gfx/interface/decision/war_to_germany.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_National_Reconstruction_Commission"
+	texturefile = "gfx/interface/decision/National_Reconstruction_Commission.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_Croatian_Revolu_ionary_Movement"
+	texturefile = "gfx/interface/decision/Croatian_Revolu_ionary_Movement.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_Croatian_Revolu_ionary_Movement2"
+	texturefile = "gfx/interface/decision/Croatian_Revolu_ionary_Movement2.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_The_Suzhou_Revolution"
+	texturefile = "gfx/interface/decision/The_Suzhou_Revolution.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_Parliament_of_Ukraine"
+	texturefile = "gfx/interface/decision/Parliament_of_Ukraine.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_Fighting_in_Silesia"
+	texturefile = "gfx/interface/decision/Fighting_in_Silesia.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_Guderian_thought"
+	texturefile = "gfx/interface/decision/Guderian_thought.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_Father_Uritsk"
+	texturefile = "gfx/interface/decision/Father_Uritsk.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_Hankes_delusions"
+	texturefile = "gfx/interface/decision/Hankes_delusions.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_Democratic_Assembly"
+	texturefile = "gfx/interface/decision/Democratic_Assembly.dds"			
+	}
+	SpriteType = {
+	name = "GFX_The_Ruins_of_Spain"
+	texturefile = "gfx/interface/decision/The_Ruins_of_Spain.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Julio_Martinez_Santa_Olalla"
+	texturefile = "gfx/interface/decision/Julio_Martinez_Santa_Olalla.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Madrid_Street"
+	texturefile = "gfx/interface/decision/Madrid_Street.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Madrid_Police_Department"
+	texturefile = "gfx/interface/decision/Madrid_Police_Department.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Madrid_Government_Building"
+	texturefile = "gfx/interface/decision/Madrid_Government_Building.dds"			
+	}
+	SpriteType = {
+	name = "GFX_The_Jose_Antonio_think"
+	texturefile = "gfx/interface/decision/The_Jose_Antonio_think.dds"			
+	}
+	SpriteType = {
+	name = "GFX_The_UPA"
+	texturefile = "gfx/interface/decision/The_UPA.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Icefield_World_Theory"
+	texturefile = "gfx/interface/decision/Icefield_World_Theory.dds"			
+	}
+	SpriteType = {
+	name = "GFX_news_event_Uprising_in_Western_Ukraine"
+	texturefile = "gfx/event_news_pictures/GFX_news_event_Uprising_in_Western_Ukraine.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Krim_in_Rif"
+	texturefile = "gfx/interface/decision/Krim_in_Rif.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Rif_won_by_a_big_margin"
+	texturefile = "gfx/interface/decision/Rif_won_by_a_big_margin.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Second_Rif_Uprising"
+	texturefile = "gfx/interface/decision/Second_Rif_Uprising.dds"			
+	}
+	SpriteType = {
+	name = "GFX_Spain_returns"
+	texturefile = "gfx/interface/decision/Spain_returns.dds"			
+	}
+	SpriteType = {
+	name = "GFX_The_bandits_marched"
+	texturefile = "gfx/interface/decision/The_bandits_marched.dds"			
+	}
+	SpriteType = {
+	name = "GFX_The_martyrdom_of_the_saints"
+	texturefile = "gfx/interface/decision/The_martyrdom_of_the_saints.dds"			
+	}
+	SpriteType = {
+	name = "GFX_The_Death_of_the_Eagle"
+	texturefile = "gfx/interface/decision/The_Death_of_the_Eagle.dds"			
+	}
+	SpriteType = {
+	name = "GFX_The_last_empire_of_the_Phoenicians"
+	texturefile = "gfx/interface/decision/The_last_empire_of_the_Phoenicians.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_Lebanon_Mountain_Counter_Revolution"
+	texturefile = "gfx/interface/decision/Lebanon_Mountain_Counter_Revolution.dds"			
+	}
+	SpriteType = {
+	name = "GFX_decision_The_Falange_in_Cuba"
+	texturefile = "gfx/interface/decision/The_Falange_in_Cuba.dds"			
+	}
+
+}

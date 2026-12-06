@@ -1,0 +1,1438 @@
+SpriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_LEB_a_land_hard_to_govern"
+		texturefile = "gfx/interface/goals/LEB_a_land_hard_to_govern.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_the_fluttering_cedar"
+		texturefile = "gfx/interface/goals/LEB_the_fluttering_cedar.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_emergency_food_assistance"
+		texturefile = "gfx/interface/goals/LEB_emergency_food_assistance.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_agricultural_subsidies"
+		texturefile = "gfx/interface/goals/LEB_agricultural_subsidies.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_let_overseas_remittance_return"
+		texturefile = "gfx/interface/goals/LEB_let_overseas_remittance_return.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_ottoman_gendarme"
+		texturefile = "gfx/interface/goals/LEB_ottoman_gendarme.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_check_the_disorder"
+		texturefile = "gfx/interface/goals/LEB_check_the_disorder.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_a_straw_from_capital"
+		texturefile = "gfx/interface/goals/LEB_a_straw_from_capital.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_storm_has_dissipated"
+		texturefile = "gfx/interface/goals/LEB_storm_has_dissipated.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_the_dark_tide"
+		texturefile = "gfx/interface/goals/LEB_the_dark_tide.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_the_heir_of_antioch"
+		texturefile = "gfx/interface/goals/LEB_the_heir_of_antioch.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_operation_broken_spear"
+		texturefile = "gfx/interface/goals/LEB_operation_broken_spear.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_the_gathering_whirlwind"
+		texturefile = "gfx/interface/goals/LEB_the_gathering_whirlwind.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_printing_factory_incident"
+		texturefile = "gfx/interface/goals/LEB_printing_factory_incident.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_meet_patriarch"
+		texturefile = "gfx/interface/goals/LEB_meet_patriarch.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_operation_breezeless"
+		texturefile = "gfx/interface/goals/LEB_operation_breezeless.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_the_red_devil"
+		texturefile = "gfx/interface/goals/LEB_the_red_devil.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_operation_red_dusk"
+		texturefile = "gfx/interface/goals/LEB_operation_red_dusk.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_the_shape_of_imam"
+		texturefile = "gfx/interface/goals/LEB_the_shape_of_imam.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_anti_communist_mullah"
+		texturefile = "gfx/interface/goals/LEB_anti_communist_mullah.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_operation_resurrection"
+		texturefile = "gfx/interface/goals/LEB_operation_resurrection.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_meet_mujtahid"
+		texturefile = "gfx/interface/goals/LEB_meet_mujtahid.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_the_calm_sea"
+		texturefile = "gfx/interface/goals/LEB_the_calm_sea.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_the_path_to_prosperous"
+		texturefile = "gfx/interface/goals/LEB_the_path_to_prosperous.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_revitalization_of_the_tourism"
+		texturefile = "gfx/interface/goals/LEB_revitalization_of_the_tourism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_casino_grand_prix"
+		texturefile = "gfx/interface/goals/LEB_casino_grand_prix.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_ancient_ruins"
+		texturefile = "gfx/interface/goals/LEB_ancient_ruins.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_alpine_skiing"
+		texturefile = "gfx/interface/goals/LEB_alpine_skiing.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_countryside_revitalized"
+		texturefile = "gfx/interface/goals/LEB_countryside_revitalized.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_beirut_racecourse"
+		texturefile = "gfx/interface/goals/LEB_beirut_racecourse.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_let_the_oil_flow"
+		texturefile = "gfx/interface/goals/LEB_let_the_oil_flow.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_reopen_the_bank"
+		texturefile = "gfx/interface/goals/LEB_reopen_the_bank.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_micro_credit"
+		texturefile = "gfx/interface/goals/LEB_micro_credit.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_alpine_skiing"
+		texturefile = "gfx/interface/goals/LEB_alpine_skiing.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_port_for_hajj"
+		texturefile = "gfx/interface/goals/LEB_port_for_hajj.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_the_new_jerusalam"
+		texturefile = "gfx/interface/goals/LEB_the_new_jerusalam.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_domestic_storage_facilities"
+		texturefile = "gfx/interface/goals/LEB_domestic_storage_facilities.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_refining_industry"
+		texturefile = "gfx/interface/goals/LEB_refining_industry.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_international_airport"
+		texturefile = "gfx/interface/goals/LEB_international_airport.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_1st_mid_east_trade_expo"
+		texturefile = "gfx/interface/goals/LEB_1st_mid_east_trade_expo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_industry_plan"
+		texturefile = "gfx/interface/goals/LEB_industry_plan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_tyre_shipyard"
+		texturefile = "gfx/interface/goals/LEB_tyre_shipyard.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_tripoli_soap_factory"
+		texturefile = "gfx/interface/goals/LEB_tripoli_soap_factory.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_expand_beirut_university"
+		texturefile = "gfx/interface/goals/LEB_expand_beirut_university.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_model_vilayet"
+		texturefile = "gfx/interface/goals/LEB_model_vilayet.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_LEB_beirut_ordnance"
+		texturefile = "gfx/interface/goals/LEB_beirut_ordnance.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Ring_the_bell_of_nationalism"
+		texturefile = "gfx/interface/goals/NLEB_Ring_the_bell_of_nationalism.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Sweep_up_the_Maroon_faction_inferior_breeds"
+		texturefile = "gfx/interface/goals/NLEB_Sweep_up_the_Maroon_faction_inferior_breeds.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Crush_the_resistance"
+		texturefile = "gfx/interface/goals/NLEB_Crush_the_resistance.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Towards_the_ultimate_victory"
+		texturefile = "gfx/interface/goals/NLEB_Towards_the_ultimate_victory.dds"
+	}
+	SpriteType = {
+		name = "NLEB_freely"
+		texturefile = "gfx/interface/goals/NLEB_freely.dds"
+	}
+	SpriteType = {
+		name = "NLEB_liability"
+		texturefile = "gfx/interface/goals/NLEB_liability.dds"
+	}
+	SpriteType = {
+		name = "NLEB_discipline"
+		texturefile = "gfx/interface/goals/NLEB_discipline.dds"
+	}
+	SpriteType = {
+		name = "NLEB_power"
+		texturefile = "gfx/interface/goals/NLEB_power.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Fight_for_it_with_blood"
+		texturefile = "gfx/interface/goals/NLEB_Fight_for_it_with_blood.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Secularization_of_the_country"
+		texturefile = "gfx/interface/goals/NLEB_Secularization_of_the_country.dds"
+	}
+	SpriteType = {
+		name = "NELEB_War_in_Heaven"
+		texturefile = "gfx/interface/goals/NELEB_War_in_Heaven.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Liquidate_reactionary_religious_forces"
+		texturefile = "gfx/interface/goals/NLEB_Liquidate_reactionary_religious_forces.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_relationship_between_the_individual_and_society"
+		texturefile = "gfx/interface/goals/NLEB_The_relationship_between_the_individual_and_society.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Expand_the_Whirlwind_Eagle"
+		texturefile = "gfx/interface/goals/NLEB_Expand_the_Whirlwind_Eagle.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Agitation_of_Syrians_abroad"
+		texturefile = "gfx/interface/goals/NLEB_Agitation_of_Syrians_abroad.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Ensuring_womens_rights"
+		texturefile = "gfx/interface/goals/NLEB_Ensuring_womens_rights.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Syria_fight_for_yourself"
+		texturefile = "gfx/interface/goals/NLEB_Syria_fight_for_yourself.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Crush_the_imperialist_agents"
+		texturefile = "gfx/interface/goals/NLEB_Crush_the_imperialist_agents.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Nationalism_took_root"
+		texturefile = "gfx/interface/goals/NLEB_Nationalism_took_root.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Against_Zionism"
+		texturefile = "gfx/interface/goals/NLEB_Against_Zionism.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Loyalty_to_the_leader"
+		texturefile = "gfx/interface/goals/NLEB_Loyalty_to_the_leader.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Restrain_the_troops"
+		texturefile = "gfx/interface/goals/NLEB_Restrain_the_troops.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Rectify_the_partys_style"
+		texturefile = "gfx/interface/goals/NLEB_Rectify_the_partys_style.dds"
+	}
+	SpriteType = {
+		name = "NLEB_End_the_chaos_of_poverty"
+		texturefile = "gfx/interface/goals/NLEB_End_the_chaos_of_poverty.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Compulsory_education_is_introduced"
+		texturefile = "gfx/interface/goals/NLEB_Compulsory_education_is_introduced.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Relief_for_people_in_need"
+		texturefile = "gfx/interface/goals/NLEB_Relief_for_people_in_need.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Industrialization_and_mechanization"
+		texturefile = "gfx/interface/goals/NLEB_Industrialization_and_mechanization.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Work_hard_for_the_countrypng"
+		texturefile = "gfx/interface/goals/NLEB_Work_hard_for_the_countrypng.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Build_the_country_of_Syria"
+		texturefile = "gfx/interface/goals/NLEB_Build_the_country_of_Syria.dds"
+	}
+	SpriteType = {
+		name = "NLEB_National_health_insurance"
+		texturefile = "gfx/interface/goals/NLEB_National_health_insurance.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Do_whatever_it_takes_for_the_sake_of_the_Motherland"
+		texturefile = "gfx/interface/goals/NLEB_Do_whatever_it_takes_for_the_sake_of_the_Motherland.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Confiscation_of_super_rich_assets"
+		texturefile = "gfx/interface/goals/NLEB_Confiscation_of_super_rich_assets.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Implementation_of_agrarian_reform"
+		texturefile = "gfx/interface/goals/NLEB_Implementation_of_agrarian_reform.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Supporting_local_businessespng"
+		texturefile = "gfx/interface/goals/NLEB_Supporting_local_businessespng.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Tell_the_Motherland_that_we_are_not_afraid_of_sacrifice"
+		texturefile = "gfx/interface/goals/NLEB_Tell_the_Motherland_that_we_are_not_afraid_of_sacrifice.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Expand_the_power_of_the_Social_Nationalist_Party"
+		texturefile = "gfx/interface/goals/NLEB_Expand_the_power_of_the_Social_Nationalist_Party.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Recruit_loyal_warriors"
+		texturefile = "gfx/interface/goals/NLEB_Recruit_loyal_warriors.dds"
+	}
+	SpriteType = {
+		name = "NELB_Establishment_of_the_Syrian_Council"
+		texturefile = "gfx/interface/goals/NELB_Establishment_of_the_Syrian_Council.dds"
+	}
+	SpriteType = {
+		name = "NELB_Communicate_with_the_elite"
+		texturefile = "gfx/interface/goals/NELB_Communicate_with_the_elite.dds"
+	}
+	SpriteType = {
+		name = "NELB_Integrate_resistance_fighters"
+		texturefile = "gfx/interface/goals/NELB_Integrate_resistance_fighters.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Compatriots_in_Mesopotamia"
+		texturefile = "gfx/interface/goals/NLEB_Compatriots_in_Mesopotamia.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Back_to_Syria"
+		texturefile = "gfx/interface/goals/NLEB_Back_to_Syria.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Leads_to_Euphrates"
+		texturefile = "gfx/interface/goals/NLEB_Leads_to_Euphrates.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Destroy_the_Arab_monarchies"
+		texturefile = "gfx/interface/goals/NLEB_Destroy_the_Arab_monarchies.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Stand_up_Lebanon"
+		texturefile = "gfx/interface/goals/NLEB_Stand_up_Lebanon.dds"
+	}
+	SpriteType = {
+		name = "NELB_Elimination_of_Assyrian_influence"
+		texturefile = "gfx/interface/goals/NELB_Elimination_of_Assyrian_influence.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Second_Battle_of_the_Dabik_Steppe"
+		texturefile = "gfx/interface/goals/NLEB_Second_Battle_of_the_Dabik_Steppe.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Travel_to_the_Nile"
+		texturefile = "gfx/interface/goals/NLEB_Travel_to_the_Nile.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Integration_of_the_Sinai_Peninsula"
+		texturefile = "gfx/interface/goals/NLEB_Integration_of_the_Sinai_Peninsula.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Eliminate_the_Ottoman_lackeys"
+		texturefile = "gfx/interface/goals/NLEB_Eliminate_the_Ottoman_lackeys.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Conquest_of_Arabia"
+		texturefile = "gfx/interface/goals/NLEB_Conquest_of_Arabia.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Extinguish_the_flame"
+		texturefile = "gfx/interface/goals/NLEB_Extinguish_the_flame.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Phoenicia_agreed"
+		texturefile = "gfx/interface/goals/NLEB_Phoenicia_agreed.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Rooted_in_youth"
+		texturefile = "gfx/interface/goals/NLEB_Rooted_in_youth.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Mastery_of_the_army"
+		texturefile = "gfx/interface/goals/NLEB_Mastery_of_the_army.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Civil_society"
+		texturefile = "gfx/interface/goals/NLEB_Civil_society.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Lebanese_national_outlook"
+		texturefile = "gfx/interface/goals/NLEB_Lebanese_national_outlook.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Promote_individualism"
+		texturefile = "gfx/interface/goals/NLEB_Promote_individualism.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Against_Jewish_power"
+		texturefile = "gfx/interface/goals/NLEB_Against_Jewish_power.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Expand_the_Marlon_Church"
+		texturefile = "gfx/interface/goals/NLEB_Expand_the_Marlon_Church.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Purge_of_the_Social_Nationalist_Party"
+		texturefile = "gfx/interface/goals/NLEB_Purge_of_the_Social_Nationalist_Party.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Only_Lebanon"
+		texturefile = "gfx/interface/goals/NLEB_Only_Lebanon.dds"
+	}
+	SpriteType = {
+		name = "NLEB_For_the_Lebanese_nation"
+		texturefile = "gfx/interface/goals/NLEB_For_the_Lebanese_nation.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Mobilize_the_masses"
+		texturefile = "gfx/interface/goals/NLEB_Mobilize_the_masses.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Industrialization_of_the_whole_country"
+		texturefile = "gfx/interface/goals/NLEB_Industrialization_of_the_whole_country.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Reorganize_the_Palangist_militia"
+		texturefile = "gfx/interface/goals/NLEB_Reorganize_the_Palangist_militia.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Step_into_modernization"
+		texturefile = "gfx/interface/goals/NLEB_Step_into_modernization.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Agricultural_mechanization"
+		texturefile = "gfx/interface/goals/NLEB_Agricultural_mechanization.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Motorized_infantry"
+		texturefile = "gfx/interface/goals/NLEB_Motorized_infantry.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Artillery_Symphony"
+		texturefile = "gfx/interface/goals/NLEB_Artillery_Symphony.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Organize_the_workers_and_peasants"
+		texturefile = "gfx/interface/goals/NLEB_Organize_the_workers_and_peasants.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Building_the_Lebanese_Fatherland"
+		texturefile = "gfx/interface/goals/NLEB_Building_the_Lebanese_Fatherland.dds"
+	}
+	SpriteType = {
+		name = "NLEB_War_with_the_Jewish_devil"
+		texturefile = "gfx/interface/goals/NLEB_War_with_the_Jewish_devil.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Defenders_of_the_cedars"
+		texturefile = "gfx/interface/goals/NLEB_Defenders_of_the_cedars.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Sweep_away_Islamic_influencepng"
+		texturefile = "gfx/interface/goals/NLEB_Sweep_away_Islamic_influencepng.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Raise_your_spear"
+		texturefile = "gfx/interface/goals/NLEB_Raise_your_spear.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Fire"
+		texturefile = "gfx/interface/goals/NLEB_Fire.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Soak_up_the_sun"
+		texturefile = "gfx/interface/goals/NLEB_Soak_up_the_sun.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Two_spears"
+		texturefile = "gfx/interface/goals/NLEB_Two_spears.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Nationalization_was_carried_out"
+		texturefile = "gfx/interface/goals/NLEB_Nationalization_was_carried_out.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Defend_workers_rights"
+		texturefile = "gfx/interface/goals/NLEB_Defend_workers_rights.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Unite_under_the_leadership_of_the_leader"
+		texturefile = "gfx/interface/goals/NLEB_Unite_under_the_leadership_of_the_leader.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Dissolution_of_parliament"
+		texturefile = "gfx/interface/goals/NLEB_Dissolution_of_parliament.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Hierarchy"
+		texturefile = "gfx/interface/goals/NLEB_Hierarchy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Progress_of_the_National_Syndicates"
+		texturefile = "gfx/interface/goals/NLEB_Progress_of_the_National_Syndicates.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_discipline_of_the_Falangists"
+		texturefile = "gfx/interface/goals/NLEB_The_discipline_of_the_Falangists.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Follow_the_Empire_of_the_Sun"
+		texturefile = "gfx/interface/goals/NLEB_Follow_the_Empire_of_the_Sun.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Brotherhood"
+		texturefile = "gfx/interface/goals/NLEB_Brotherhood.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Left_and_right"
+		texturefile = "gfx/interface/goals/NLEB_Left_and_right.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Dedication"
+		texturefile = "gfx/interface/goals/NLEB_Dedication.dds"
+	}
+	SpriteType = {
+		name = "NLEB_God_Fatherland_Family"
+		texturefile = "gfx/interface/goals/NLEB_God_Fatherland_Family.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Enter_the_world"
+		texturefile = "gfx/interface/goals/NLEB_Enter_the_world.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Assimilation_of_Syrians"
+		texturefile = "gfx/interface/goals/NLEB_Assimilation_of_Syrians.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Reconstruction_movement"
+		texturefile = "gfx/interface/goals/NLEB_Reconstruction_movement.dds"
+	}
+	SpriteType = {
+		name = "NELB_Cedar_a_symbol_of_freedom"
+		texturefile = "gfx/interface/goals/NELB_Cedar_a_symbol_of_freedom.dds"
+	}
+	SpriteType = {
+		name = "NELB_Reorganization_of_the_workers_congress"
+		texturefile = "gfx/interface/goals/NELB_Reorganization_of_the_workers_congress.dds"
+	}
+	SpriteType = {
+		name = "NELB_Wealth_redistribution"
+		texturefile = "gfx/interface/goals/NELB_Wealth_redistribution.dds"
+	}
+	SpriteType = {
+		name = "NELB_Advocate_the_union_of_workers_and_peasants"
+		texturefile = "gfx/interface/goals/NELB_Advocate_the_union_of_workers_and_peasants.dds"
+	}
+	SpriteType = {
+		name = "NELB_Integrate_social_resources"
+		texturefile = "gfx/interface/goals/NELB_Integrate_social_resources.dds"
+	}
+	SpriteType = {
+		name = "NELB_Dispossession_of_the_wealthy"
+		texturefile = "gfx/interface/goals/NELB_Dispossession_of_the_wealthy.dds"
+	}
+	SpriteType = {
+		name = "NELB_Close_the_gap_between_rich_and_poor"
+		texturefile = "gfx/interface/goals/NELB_Close_the_gap_between_rich_and_poor.dds"
+	}
+	SpriteType = {
+		name = "NELB_Build_a_classless_society"
+		texturefile = "gfx/interface/goals/NELB_Build_a_classless_society.dds"
+	}
+	SpriteType = {
+		name = "NELB_Workers_representation"
+		texturefile = "gfx/interface/goals/NELB_Workers_representation.dds"
+	}
+	SpriteType = {
+		name = "NELB_Adhere_to_Marxism"
+		texturefile = "gfx/interface/goals/NELB_Adhere_to_Marxism.dds"
+	}
+	SpriteType = {
+		name = "NELB_All_as_one"
+		texturefile = "gfx/interface/goals/NELB_All_as_one.dds"
+	}
+	SpriteType = {
+		name = "NELB_Expulsion_of_reactionaries"
+		texturefile = "gfx/interface/goals/NELB_Expulsion_of_reactionaries.dds"
+	}
+	SpriteType = {
+		name = "NELB_Bridging_divisions"
+		texturefile = "gfx/interface/goals/NELB_Bridging_divisions.dds"
+	}
+	SpriteType = {
+		name = "NELB_Forming_a_left_wing_coalition"
+		texturefile = "gfx/interface/goals/NELB_Forming_a_left_wing_coalition.dds"
+	}
+	SpriteType = {
+		name = "NELB_The_pan_Arab_flame_is_burning"
+		texturefile = "gfx/interface/goals/NELB_The_pan_Arab_flame_is_burning.dds"
+	}
+	SpriteType = {
+		name = "NELB_The_native_communists_won"
+		texturefile = "gfx/interface/goals/NELB_The_native_communists_won.dds"
+	}
+	SpriteType = {
+		name = "NELB_Convening_of_a_national_workers_congress"
+		texturefile = "gfx/interface/goals/NELB_Convening_of_a_national_workers_congress.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Improve_social_security"
+		texturefile = "gfx/interface/goals/NLEB_Improve_social_security.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Peoples_well_being_comes_first"
+		texturefile = "gfx/interface/goals/NLEB_Peoples_well_being_comes_first.dds"
+	}
+	SpriteType = {
+		name = "NLEB_to_plan_into_the_modern_age"
+		texturefile = "gfx/interface/goals/NLEB_to_plan_into_the_modern_age.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Comprehensive_agrarian_reform"
+		texturefile = "gfx/interface/goals/NLEB_Comprehensive_agrarian_reform.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Expansion_of_the_Port_of_Beirut"
+		texturefile = "gfx/interface/goals/NLEB_Expansion_of_the_Port_of_Beirut.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Set_off_a_construction_boom"
+		texturefile = "gfx/interface/goals/NLEB_Set_off_a_construction_boom.dds"
+	}
+	SpriteType = {
+		name = "NLEB_National_Industrial_Plan"
+		texturefile = "gfx/interface/goals/NLEB_National_Industrial_Plan.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Milk_and_honey_flowing"
+		texturefile = "gfx/interface/goals/NLEB_Milk_and_honey_flowing.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Solidarity_under_Arab_revival_and_socialism"
+		texturefile = "gfx/interface/goals/NLEB_Solidarity_under_Arab_revival_and_socialism.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Praise_the_socialist_motherland"
+		texturefile = "gfx/interface/goals/NLEB_Praise_the_socialist_motherland.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Promotion_of_young_officers"
+		texturefile = "gfx/interface/goals/NLEB_Promotion_of_young_officers.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_bond_of_the_fate_of_the_Arabs"
+		texturefile = "gfx/interface/goals/NLEB_The_bond_of_the_fate_of_the_Arabs.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_positive_role_of_the_Social_National_Party"
+		texturefile = "gfx/interface/goals/NLEB_The_positive_role_of_the_Social_National_Party.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Call_for_Arab_unity"
+		texturefile = "gfx/interface/goals/NLEB_Call_for_Arab_unity.dds"
+	}
+	SpriteType = {
+		name = "NLEB_National_avant_garde"
+		texturefile = "gfx/interface/goals/NLEB_National_avant_garde.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Expose_the_uselessness_of_democracy"
+		texturefile = "gfx/interface/goals/NLEB_Expose_the_uselessness_of_democracy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Summarize_the_partys_program"
+		texturefile = "gfx/interface/goals/NLEB_Summarize_the_partys_program.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Creation_of_the_Revival_Enlightenment_Committee"
+		texturefile = "gfx/interface/goals/NLEB_Creation_of_the_Revival_Enlightenment_Committee.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Support_for_the_anti_colonial_policies_of_the_Third_International"
+		texturefile = "gfx/interface/goals/NLEB_Support_for_the_anti_colonial_policies_of_the_Third_International.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Persist_in_taking_class_struggle_as_the_key_link"
+		texturefile = "gfx/interface/goals/NLEB_Persist_in_taking_class_struggle_as_the_key_link.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_auxiliary_role_of_Islam"
+		texturefile = "gfx/interface/goals/NLEB_The_auxiliary_role_of_Islam.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Awakening_Arab_national_identity"
+		texturefile = "gfx/interface/goals/NLEB_Awakening_Arab_national_identity.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Strengthen_the_interests_of_workers_and_peasants"
+		texturefile = "gfx/interface/goals/NLEB_Strengthen_the_interests_of_workers_and_peasants.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_flame_of_hope_ignites_Lebanon"
+		texturefile = "gfx/interface/goals/NLEB_The_flame_of_hope_ignites_Lebanon.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Control_of_military_and_political_organs"
+		texturefile = "gfx/interface/goals/NLEB_Control_of_military_and_political_organs.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Sweep_away_the_modernists"
+		texturefile = "gfx/interface/goals/NLEB_Sweep_away_the_modernists.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Liquidation_of_the_nationalists"
+		texturefile = "gfx/interface/goals/NLEB_Liquidation_of_the_nationalists.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Harakat_Amal_was_victorious"
+		texturefile = "gfx/interface/goals/NLEB_Harakat_Amal_was_victorious.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Islam_peace_and_goodness"
+		texturefile = "gfx/interface/goals/NLEB_Islam_peace_and_goodness.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Spear_of_Islam"
+		texturefile = "gfx/interface/goals/NLEB_Spear_of_Islam.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Hire_a_foreign_military_attache"
+		texturefile = "gfx/interface/goals/NLEB_Hire_a_foreign_military_attache.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Capital_Defense_Forces"
+		texturefile = "gfx/interface/goals/NLEB_Capital_Defense_Forces.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Tripoli_to_the_north"
+		texturefile = "gfx/interface/goals/NLEB_Tripoli_to_the_north.dds"
+	}
+	SpriteType = {
+		name = "NLEB_South_is_Haifa_City"
+		texturefile = "gfx/interface/goals/NLEB_South_is_Haifa_City.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Strengthen_border_defenses"
+		texturefile = "gfx/interface/goals/NLEB_Strengthen_border_defenses.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Lebanon_will_never_give_in"
+		texturefile = "gfx/interface/goals/NLEB_Lebanon_will_never_give_in.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Denominational_Ruling_Act"
+		texturefile = "gfx/interface/goals/NLEB_Denominational_Ruling_Act.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Establishment_of_religious_districts"
+		texturefile = "gfx/interface/goals/NLEB_Establishment_of_religious_districts.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_Legacy_of_Ibn_Machi"
+		texturefile = "gfx/interface/goals/NLEB_The_Legacy_of_Ibn_Machi.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Equality_and_justice"
+		texturefile = "gfx/interface/goals/NLEB_Equality_and_justice.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Banuamilas_legacy"
+		texturefile = "gfx/interface/goals/NLEB_Banuamilas_legacy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Tracing_the_legacy_of_the_Arab_nation"
+		texturefile = "gfx/interface/goals/NLEB_Tracing_the_legacy_of_the_Arab_nation.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Lessons_for_Arab_socialists"
+		texturefile = "gfx/interface/goals/NLEB_Lessons_for_Arab_socialists.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Propaganda_of_pan_Arab_ideas"
+		texturefile = "gfx/interface/goals/NLEB_Propaganda_of_pan_Arab_ideas.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_experience_of_Mount_Shermail"
+		texturefile = "gfx/interface/goals/NLEB_The_experience_of_Mount_Shermail.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Thunder_in_the_Malwa_Mountains"
+		texturefile = "gfx/interface/goals/NLEB_Thunder_in_the_Malwa_Mountains.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Islamic_State_of_Lebanon"
+		texturefile = "gfx/interface/goals/NLEB_Islamic_State_of_Lebanon.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Nurturing_Imam_fanaticism"
+		texturefile = "gfx/interface/goals/NLEB_Nurturing_Imam_fanaticism.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Lebanese_Order_style_dictatorship"
+		texturefile = "gfx/interface/goals/NLEB_Lebanese_Order_style_dictatorship.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Exclusion_of_non_Shiites"
+		texturefile = "gfx/interface/goals/NLEB_Exclusion_of_non_Shiites.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Clergy_in_politics"
+		texturefile = "gfx/interface/goals/NLEB_Clergy_in_politics.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Encourage_faith_fanaticism"
+		texturefile = "gfx/interface/goals/NLEB_Encourage_faith_fanaticism.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Remember_the_shame_of_1785"
+		texturefile = "gfx/interface/goals/NLEB_Remember_the_shame_of_1785.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Red_white_and_green_fluttered_again"
+		texturefile = "gfx/interface/goals/NLEB_Red_white_and_green_fluttered_again.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Anti_Turkic_vanguard"
+		texturefile = "gfx/interface/goals/NLEB_Anti_Turkic_vanguard.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_atrocities_of_Jazar_Pasha"
+		texturefile = "gfx/interface/goals/NLEB_The_atrocities_of_Jazar_Pasha.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_sword_of_Islam"
+		texturefile = "gfx/interface/goals/NLEB_The_sword_of_Islam.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Alis_loyal_scimitar"
+		texturefile = "gfx/interface/goals/NLEB_Alis_loyal_scimitar.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Imam_in_the_army"
+		texturefile = "gfx/interface/goals/NLEB_Imam_in_the_army.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Pioneering_Lebanese_tactics"
+		texturefile = "gfx/interface/goals/NLEB_Pioneering_Lebanese_tactics.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Shiites_are_encouraged_to_join_the_army"
+		texturefile = "gfx/interface/goals/NLEB_Shiites_are_encouraged_to_join_the_army.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_green_cedar_stands_proudly"
+		texturefile = "gfx/interface/goals/NLEB_The_green_cedar_stands_proudly.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Empower_the_Faith_Police"
+		texturefile = "gfx/interface/goals/NLEB_Empower_the_Faith_Police.dds"
+	}
+	SpriteType = {
+		name = "NLEB_First_Religious_Census"
+		texturefile = "gfx/interface/goals/NLEB_First_Religious_Census.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Renovation_of_Sunni_mosques"
+		texturefile = "gfx/interface/goals/NLEB_Renovation_of_Sunni_mosques.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Heresy_Segregation"
+		texturefile = "gfx/interface/goals/NLEB_Heresy_Segregation.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_twelve_imams_are_supreme"
+		texturefile = "gfx/interface/goals/NLEB_The_twelve_imams_are_supreme.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Revive_the_glory_of_Mount_Amir"
+		texturefile = "gfx/interface/goals/NLEB_Revive_the_glory_of_Mount_Amir.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_warriors_of_Ikhwan"
+		texturefile = "gfx/interface/goals/NLEB_The_warriors_of_Ikhwan.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Resurrection_of_the_martyr_Hussein"
+		texturefile = "gfx/interface/goals/NLEB_Resurrection_of_the_martyr_Hussein.dds"
+	}
+	SpriteType = {
+		name = "NLEB_I_think_its_very_close"
+		texturefile = "gfx/interface/goals/NLEB_I_think_its_very_close.dds"
+	}
+	SpriteType = {
+		name = "NLEB_They_thought_the_punishment_was_far_away"
+		texturefile = "gfx/interface/goals/NLEB_They_thought_the_punishment_was_far_away.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Accompanied_by_the_Seven_Sleeping_Immortals"
+		texturefile = "gfx/interface/goals/NLEB_Accompanied_by_the_Seven_Sleeping_Immortals.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_last_festival_of_Ashura"
+		texturefile = "gfx/interface/goals/NLEB_The_last_festival_of_Ashura.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Armed_with_the_Sword_of_Ali"
+		texturefile = "gfx/interface/goals/NLEB_Armed_with_the_Sword_of_Ali.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Hidden_for_thousands_of_years_back_to_the_world"
+		texturefile = "gfx/interface/goals/NLEB_Hidden_for_thousands_of_years_back_to_the_world.dds"
+	}
+	SpriteType = {
+		name = "NLEB_That_was_the_day_the_warning_was_fulfilled"
+		texturefile = "gfx/interface/goals/NLEB_That_was_the_day_the_warning_was_fulfilled.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_trumpet_will_sound"
+		texturefile = "gfx/interface/goals/NLEB_The_trumpet_will_sound.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Until_death_comes_upon_us"
+		texturefile = "gfx/interface/goals/NLEB_Until_death_comes_upon_us.dds"
+	}
+	SpriteType = {
+		name = "NLEB_I_have_denied_the_Day_of_Retribution"
+		texturefile = "gfx/interface/goals/NLEB_I_have_denied_the_Day_of_Retribution.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Wave_Schalke"
+		texturefile = "gfx/interface/goals/NLEB_Wave_Schalke.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Destroy_the_Maghreb"
+		texturefile = "gfx/interface/goals/NLEB_Destroy_the_Maghreb.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Stop_at_Al_Andalus"
+		texturefile = "gfx/interface/goals/NLEB_Stop_at_Al_Andalus.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Go_south_to_Sahada"
+		texturefile = "gfx/interface/goals/NLEB_Go_south_to_Sahada.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Turn_into_Kinana"
+		texturefile = "gfx/interface/goals/NLEB_Turn_into_Kinana.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Marching_into_the_Ulupa"
+		texturefile = "gfx/interface/goals/NLEB_Marching_into_the_Ulupa.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Bloodbath_in_Khorasan"
+		texturefile = "gfx/interface/goals/NLEB_Bloodbath_in_Khorasan.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Liberation_of_Arsin"
+		texturefile = "gfx/interface/goals/NLEB_Liberation_of_Arsin.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Capture_the_Kaba"
+		texturefile = "gfx/interface/goals/NLEB_Capture_the_Kaba.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Pro_conquest_of_Galb"
+		texturefile = "gfx/interface/goals/NLEB_Pro_conquest_of_Galb.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Eternal_day"
+		texturefile = "gfx/interface/goals/NLEB_Eternal_day.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_Last_Judgment"
+		texturefile = "gfx/interface/goals/NLEB_The_Last_Judgment.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_word_of_Allah_echoes_throughout_the_world"
+		texturefile = "gfx/interface/goals/NLEB_The_word_of_Allah_echoes_throughout_the_world.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Head_north_to_Anatoler"
+		texturefile = "gfx/interface/goals/NLEB_Head_north_to_Anatoler.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Ideals_triumph"
+		texturefile = "gfx/interface/goals/NLEB_Ideals_triumph.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_sorrow_of_Vilaye"
+		texturefile = "gfx/interface/goals/NLEB_The_sorrow_of_Vilaye.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Preparation_of_Kuriltai"
+		texturefile = "gfx/interface/goals/NLEB_Preparation_of_Kuriltai.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Establishment_of_military_posts"
+		texturefile = "gfx/interface/goals/NLEB_Establishment_of_military_posts.dds"
+	}
+	SpriteType = {
+		name = "NLEB_A_gunshot_rang_out"
+		texturefile = "gfx/interface/goals/NLEB_A_gunshot_rang_out.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Carry_through_heaven_and_earth"
+		texturefile = "gfx/interface/goals/NLEB_Carry_through_heaven_and_earth.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Recreate_the_1908_Revolution"
+		texturefile = "gfx/interface/goals/NLEB_Recreate_the_1908_Revolution.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Enver_is_in_charge"
+		texturefile = "gfx/interface/goals/NLEB_Enver_is_in_charge.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Assemble_the_Lightning_Legion"
+		texturefile = "gfx/interface/goals/NLEB_Assemble_the_Lightning_Legion.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Purge_the_opposition"
+		texturefile = "gfx/interface/goals/NLEB_Purge_the_opposition.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_second_attempt_at_modernization"
+		texturefile = "gfx/interface/goals/NLEB_The_second_attempt_at_modernization.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Enver_Guards"
+		texturefile = "gfx/interface/goals/NLEB_Enver_Guards.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Young_Turkey_Nirvana"
+		texturefile = "gfx/interface/goals/NLEB_Young_Turkey_Nirvana.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Advanced_militarism"
+		texturefile = "gfx/interface/goals/NLEB_Advanced_militarism.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Blue_Revolution"
+		texturefile = "gfx/interface/goals/NLEB_Blue_Revolution.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Laying_of_water_and_electricity_grids"
+		texturefile = "gfx/interface/goals/NLEB_Laying_of_water_and_electricity_grids.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Promote_a_cult_of_personality"
+		texturefile = "gfx/interface/goals/NLEB_Promote_a_cult_of_personality.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Enville_style_democracy"
+		texturefile = "gfx/interface/goals/NLEB_Enville_style_democracy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Erection_of_railways"
+		texturefile = "gfx/interface/goals/NLEB_Erection_of_railways.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Islamic_Pan_Turkic_Education"
+		texturefile = "gfx/interface/goals/NLEB_Islamic_Pan_Turkic_Education.dds"
+	}
+	SpriteType = {
+		name = "NLEB_La_Ilaha_Illallah"
+		texturefile = "gfx/interface/goals/NLEB_La_Ilaha_Illallah.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Enver_is_the_messenger_of_Allah"
+		texturefile = "gfx/interface/goals/NLEB_Enver_is_the_messenger_of_Allah.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Enver_The_sword_of_Islam"
+		texturefile = "gfx/interface/goals/NLEB_Enver_The_sword_of_Islam.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_orthodoxy_of_the_Turkic_spirit"
+		texturefile = "gfx/interface/goals/NLEB_The_orthodoxy_of_the_Turkic_spirit.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_living_space_of_the_nation"
+		texturefile = "gfx/interface/goals/NLEB_The_living_space_of_the_nation.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Break_the_backbone_of_the_Bedouins"
+		texturefile = "gfx/interface/goals/NLEB_Break_the_backbone_of_the_Bedouins.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Istanbul_again"
+		texturefile = "gfx/interface/goals/NLEB_Istanbul_again.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Riding_a_horse_towards_the_Maghreb"
+		texturefile = "gfx/interface/goals/NLEB_Riding_a_horse_towards_the_Maghreb.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Cut_off_the_neck_of_a_Copt"
+		texturefile = "gfx/interface/goals/NLEB_Cut_off_the_neck_of_a_Copt.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_question_of_the_Ottoman_royal_family"
+		texturefile = "gfx/interface/goals/NLEB_The_question_of_the_Ottoman_royal_family.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_flames_of_vengeance_swept_through_the_Maghreb"
+		texturefile = "gfx/interface/goals/NLEB_The_flames_of_vengeance_swept_through_the_Maghreb.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Eight_hundred_years_of_glory_reappeared"
+		texturefile = "gfx/interface/goals/NLEB_Eight_hundred_years_of_glory_reappeared.dds"
+	}
+	SpriteType = {
+		name = "NLEB_But_the_new_empire_of_Enver"
+		texturefile = "gfx/interface/goals/NLEB_But_the_new_empire_of_Enver.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Recreate_the_horror_of_the_Ottomans"
+		texturefile = "gfx/interface/goals/NLEB_Recreate_the_horror_of_the_Ottomans.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Unexpected_Turkes"
+		texturefile = "gfx/interface/goals/NLEB_Unexpected_Turkes.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_Industrial_Technology_Department_was_established"
+		texturefile = "gfx/interface/goals/NLEB_The_Industrial_Technology_Department_was_established.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Preferential_treatment_of_technical_officers"
+		texturefile = "gfx/interface/goals/NLEB_Preferential_treatment_of_technical_officers.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Reuse_of_scientific_and_technological_talents"
+		texturefile = "gfx/interface/goals/NLEB_Reuse_of_scientific_and_technological_talents.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Five_year_national_industrial_plan"
+		texturefile = "gfx/interface/goals/NLEB_Five_year_national_industrial_plan.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Establish_a_technical_administrative_system"
+		texturefile = "gfx/interface/goals/NLEB_Establish_a_technical_administrative_system.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Progress_of_Turkic_technocracy"
+		texturefile = "gfx/interface/goals/NLEB_Progress_of_Turkic_technocracy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Turkic_peoples_supremacy"
+		texturefile = "gfx/interface/goals/NLEB_Turkic_peoples_supremacy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Restructuring_of_the_executive_branch"
+		texturefile = "gfx/interface/goals/NLEB_Restructuring_of_the_executive_branch.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_Turks_take_precedence"
+		texturefile = "gfx/interface/goals/NLEB_The_Turks_take_precedence.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Apartheid"
+		texturefile = "gfx/interface/goals/NLEB_Apartheid.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Interracial_self_government"
+		texturefile = "gfx/interface/goals/NLEB_Interracial_self_government.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_race_of_Turkic_technocracy"
+		texturefile = "gfx/interface/goals/NLEB_The_race_of_Turkic_technocracy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Reclaim_ancestral_legacy"
+		texturefile = "gfx/interface/goals/NLEB_Reclaim_ancestral_legacy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Revive_the_glory_of_the_Pro_Guard"
+		texturefile = "gfx/interface/goals/NLEB_Revive_the_glory_of_the_Pro_Guard.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Contemporary_Ranger"
+		texturefile = "gfx/interface/goals/NLEB_Contemporary_Ranger.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Look_for_Helan_horses"
+		texturefile = "gfx/interface/goals/NLEB_Look_for_Helan_horses.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Light_armored_forces"
+		texturefile = "gfx/interface/goals/NLEB_Light_armored_forces.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_sharpness_of_Turkic_technocracy"
+		texturefile = "gfx/interface/goals/NLEB_The_sharpness_of_Turkic_technocracy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Fly_into_the_future"
+		texturefile = "gfx/interface/goals/NLEB_Fly_into_the_future.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Atsiz_is_in_control"
+		texturefile = "gfx/interface/goals/NLEB_Atsiz_is_in_control.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Contact_the_German_Empire"
+		texturefile = "gfx/interface/goals/NLEB_Contact_the_German_Empire.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Establishment_of_the_University_of_Turan"
+		texturefile = "gfx/interface/goals/NLEB_Establishment_of_the_University_of_Turan.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Request_for_a_German_military_advisory_group"
+		texturefile = "gfx/interface/goals/NLEB_Request_for_a_German_military_advisory_group.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Prussian_military_training"
+		texturefile = "gfx/interface/goals/NLEB_Prussian_military_training.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Turanian_nationalism_in_practice"
+		texturefile = "gfx/interface/goals/NLEB_Turanian_nationalism_in_practice.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Zajid_reforms"
+		texturefile = "gfx/interface/goals/NLEB_Zajid_reforms.dds"
+	}
+	SpriteType = {
+		name = "NLEB_German_investors_are_invited"
+		texturefile = "gfx/interface/goals/NLEB_German_investors_are_invited.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Abolition_of_the_Arabic_alphabet"
+		texturefile = "gfx/interface/goals/NLEB_Abolition_of_the_Arabic_alphabet.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Promotion_of_Turkic_languages"
+		texturefile = "gfx/interface/goals/NLEB_Promotion_of_Turkic_languages.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Show_loyalty_to_the_ottoman"
+		texturefile = "gfx/interface/goals/NLEB_Show_loyalty_to_the_ottoman.dds"
+	}
+	SpriteType = {
+		name = "NLEB_But_it_harbors_evil_intentions"
+		texturefile = "gfx/interface/goals/NLEB_But_it_harbors_evil_intentions.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Turanian_nationalism_in_culture"
+		texturefile = "gfx/interface/goals/NLEB_Turanian_nationalism_in_culture.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Revive_the_Tengger_faith"
+		texturefile = "gfx/interface/goals/NLEB_Revive_the_Tengger_faith.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Establishment_of_religious_segregations"
+		texturefile = "gfx/interface/goals/NLEB_Establishment_of_religious_segregations.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Raid_the_mosque"
+		texturefile = "gfx/interface/goals/NLEB_Raid_the_mosque.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Shamanic_visits_are_encouraged"
+		texturefile = "gfx/interface/goals/NLEB_Shamanic_visits_are_encouraged.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Worship_of_the_Immortal_Heaven"
+		texturefile = "gfx/interface/goals/NLEB_Worship_of_the_Immortal_Heaven.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Turanian_nationalism_is_based_on_faith"
+		texturefile = "gfx/interface/goals/NLEB_Turanian_nationalism_is_based_on_faith.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_wolf_howls_in_the_night"
+		texturefile = "gfx/interface/goals/NLEB_The_wolf_howls_in_the_night.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Reha_emerges_from_behind_the_scenes"
+		texturefile = "gfx/interface/goals/NLEB_Reha_emerges_from_behind_the_scenes.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Continental_voyages"
+		texturefile = "gfx/interface/goals/NLEB_Continental_voyages.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Meet_the_Red_Chief"
+		texturefile = "gfx/interface/goals/NLEB_Meet_the_Red_Chief.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Spread_the_Red_Race_Turkic_culture"
+		texturefile = "gfx/interface/goals/NLEB_Spread_the_Red_Race_Turkic_culture.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Deploy_Bozkuchu"
+		texturefile = "gfx/interface/goals/NLEB_Deploy_Bozkuchu.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Red_Turkism_is_homologous"
+		texturefile = "gfx/interface/goals/NLEB_Red_Turkism_is_homologous.dds"
+	}
+	SpriteType = {
+		name = "NLEB_El_Chellock_Act"
+		texturefile = "gfx/interface/goals/NLEB_El_Chellock_Act.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Molecular_biology_research_is_encouraged"
+		texturefile = "gfx/interface/goals/NLEB_Molecular_biology_research_is_encouraged.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Ethnographic_investigation"
+		texturefile = "gfx/interface/goals/NLEB_Ethnographic_investigation.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Planning_of_village_reserves"
+		texturefile = "gfx/interface/goals/NLEB_Planning_of_village_reserves.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Establish_a_racial_hierarchy"
+		texturefile = "gfx/interface/goals/NLEB_Establish_a_racial_hierarchy.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Red_Turkism_is_pure"
+		texturefile = "gfx/interface/goals/NLEB_Red_Turkism_is_pure.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Reform_the_administrative_system"
+		texturefile = "gfx/interface/goals/NLEB_Reform_the_administrative_system.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Mission_of_the_Turks"
+		texturefile = "gfx/interface/goals/NLEB_Mission_of_the_Turks.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Turks_take_precedence"
+		texturefile = "gfx/interface/goals/NLEB_Turks_take_precedence.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Establishment_of_nation_states"
+		texturefile = "gfx/interface/goals/NLEB_Establishment_of_nation_states.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Red_Turkism_in_the_state"
+		texturefile = "gfx/interface/goals/NLEB_Red_Turkism_in_the_state.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Four_thousand_years_home"
+		texturefile = "gfx/interface/goals/NLEB_Four_thousand_years_home.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_call_of_the_ancestors"
+		texturefile = "gfx/interface/goals/NLEB_The_call_of_the_ancestors.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_doctrine_of_the_superiority_of_the_Turkic_peoples"
+		texturefile = "gfx/interface/goals/NLEB_The_doctrine_of_the_superiority_of_the_Turkic_peoples.dds"
+	}
+	SpriteType = {
+		name = "NLEB_The_horse_opens_the_bow"
+		texturefile = "gfx/interface/goals/NLEB_The_horse_opens_the_bow.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Joint_Red_Race_Turkic_training"
+		texturefile = "gfx/interface/goals/NLEB_Joint_Red_Race_Turkic_training.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Fly_to_Arabia"
+		texturefile = "gfx/interface/goals/NLEB_Fly_to_Arabia.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Trick_the_Ottomans"
+		texturefile = "gfx/interface/goals/NLEB_Trick_the_Ottomans.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Conquest_of_Arab_stan"
+		texturefile = "gfx/interface/goals/NLEB_Conquest_of_Arab_stan.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Reforge_the_glory"
+		texturefile = "gfx/interface/goals/NLEB_Reforge_the_glory.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Overthrow_of_Osmanoglu"
+		texturefile = "gfx/interface/goals/NLEB_Overthrow_of_Osmanoglu.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Riding_a_horse_on_the_grassland"
+		texturefile = "gfx/interface/goals/NLEB_Riding_a_horse_on_the_grassland.dds"
+	}
+	SpriteType = {
+		name = "NLEB_to_the_Far_East"
+		texturefile = "gfx/interface/goals/NLEB_to_the_Far_East.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Across_continents"
+		texturefile = "gfx/interface/goals/NLEB_Across_continents.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Take_control_of_two_rivers"
+		texturefile = "gfx/interface/goals/NLEB_Take_control_of_two_rivers.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Look_to_the_New_World"
+		texturefile = "gfx/interface/goals/NLEB_Look_to_the_New_World.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Emancipate_the_red_race"
+		texturefile = "gfx/interface/goals/NLEB_Emancipate_the_red_race.dds"
+	}
+	SpriteType = {
+		name = "NLEB_Crossing_the_ocean"
+		texturefile = "gfx/interface/goals/NLEB_Crossing_the_ocean.dds"
+	}
+}

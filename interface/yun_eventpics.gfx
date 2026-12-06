@@ -1,0 +1,419 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_report_event_NAZIARY_flags"
+		texturefile = "gfx/event_pictures/NAZIARY_flags.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_GRK_flags"
+		texturefile = "gfx/event_pictures/GRK_flags.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_GRK_flags2"
+		texturefile = "gfx/event_pictures/GRK_flags2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_NFA"
+		texturefile = "gfx/event_pictures/FORM_AFR_NFA.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags1"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags1.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags2"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags3"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags3.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags4"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags4.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags5"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags5.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags6"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags6.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags7"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags7.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags8"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags8.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags_empire1"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags_empire1.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags_empire2"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags_empire2.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_AFR_flags_Red1"
+		texturefile = "gfx/event_pictures/FORM_AFR_flags_Red1.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_ALP_flags"
+		texturefile = "gfx/event_pictures/FORM_ALP_flags.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags2"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags3"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags3.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags4"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags4.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags5"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags5.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags6"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags6.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags7"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags7.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags8"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags8.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags9"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags9.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags10"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags10.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags11"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags11.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags12"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags12.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flags13"
+		texturefile = "gfx/event_pictures/FORM_EUR_flags13.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flagsv1"
+		texturefile = "gfx/event_pictures/FORM_EUR_flagsv1.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flagsv2"
+		texturefile = "gfx/event_pictures/FORM_EUR_flagsv2.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flagsv3"
+		texturefile = "gfx/event_pictures/FORM_EUR_flagsv3.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags1"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags1.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags2"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags3"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags3.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags4"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags4.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags5"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags5.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags6"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags6.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags7"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags7.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags8"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags8.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags9"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags9.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags10"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags10.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags11"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags11.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags12"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags12.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags13"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags13.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflags14"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflags14.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_Vflagssp"
+		texturefile = "gfx/event_pictures/FORM_EUR_Vflagssp.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_EMPIRE"
+		texturefile = "gfx/event_pictures/FORM_EUR_EMPIRE.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_Kobe_Hitler"
+		texturefile = "gfx/event_pictures/Kobe_Hitler.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_mydearlady"
+		texturefile = "gfx/event_pictures/mydearlady.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_mydearlady2"
+		texturefile = "gfx/event_pictures/mydearlady2.dds"
+	}	
+	spriteType = {
+		name = "GFX_report_event_Jeune_Europe1"
+		texturefile = "gfx/event_pictures/Jeune_Europe1.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_Jeune_Europe2"
+		texturefile = "gfx/event_pictures/Jeune_Europe2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_Jeune_Europe3"
+		texturefile = "gfx/event_pictures/Jeune_Europe3.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_Jeune_Europe4"
+		texturefile = "gfx/event_pictures/Jeune_Europe4.dds"
+	}	
+	spriteType = {
+		name = "Right_EUR"
+		texturefile = "gfx/interface/decisions/Right_EUR.dds"
+	}
+	spriteType = {
+		name = "Left_EUR"
+		texturefile = "gfx/interface/decisions/Left_EUR.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_flagpicker"
+		texturefile = "gfx/event_pictures/FORM_EUR_flagpicker.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FORM_EUR_redflag"
+		texturefile = "gfx/event_pictures/FORM_EUR_redflag.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_Germania_Marzrevolution"
+		texturefile = "gfx/event_pictures/Germania_Marzrevolution.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_Das_vatherland"
+		texturefile = "gfx/event_pictures/Das_vatherland.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags1"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags1.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags2"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags2.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags3"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags3.dds"
+	}			
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags4"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags4.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags5"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags5.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags6"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags6.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags7"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags7.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags8"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags8.dds"
+	}	
+	spriteType = {
+		name = "GFX_report_event_FORM_GDE_flags9"
+		texturefile = "gfx/event_pictures/FORM_GDE_flags9.dds"
+	}	
+	spriteType = {
+		name = "GFX_report_event_FORM_VGDE_flags1"
+		texturefile = "gfx/event_pictures/FORM_VGDE_flags1.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_VGDE_flags2"
+		texturefile = "gfx/event_pictures/FORM_VGDE_flags2.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_VGDE_flags3"
+		texturefile = "gfx/event_pictures/FORM_VGDE_flags3.dds"
+	}			
+	spriteType = {
+		name = "GFX_report_event_FORM_VGDE_flags4"
+		texturefile = "gfx/event_pictures/FORM_VGDE_flags4.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_VGDE_flags5"
+		texturefile = "gfx/event_pictures/FORM_VGDE_flags5.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_VGDE_flags6"
+		texturefile = "gfx/event_pictures/FORM_VGDE_flags6.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_VGDE_flags7"
+		texturefile = "gfx/event_pictures/FORM_VGDE_flags7.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_VGDE_flags8"
+		texturefile = "gfx/event_pictures/FORM_VGDE_flags8.dds"
+	}	
+	spriteType = {
+		name = "GFX_report_event_FORM_VGDE_flags9"
+		texturefile = "gfx/event_pictures/FORM_VGDE_flags9.dds"
+	}	
+	spriteType = {
+		name = "GFX_report_event_GER_IN_KX"
+		texturefile = "gfx/event_pictures/GER_IN_KX.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_GER_IN_KX2"
+		texturefile = "gfx/event_pictures/GER_IN_KX2.dds"
+	}	
+	spriteType = {
+		name = "GFX_report_event_GER_IN_KX3"
+		texturefile = "gfx/event_pictures/GER_IN_KX3.dds"
+	}
+	spriteType = {
+		name = "RSGDE1"
+		texturefile = "gfx/event_pictures/RSGDE1.dds"
+	}	
+	spriteType = {
+		name = "RSGDE2"
+		texturefile = "gfx/event_pictures/RSGDE2.dds"
+	}		
+	spriteType = {
+		name = "RSGDE3"
+		texturefile = "gfx/event_pictures/RSGDE3.dds"
+	}		
+	spriteType = {
+		name = "RSGDE4"
+		texturefile = "gfx/event_pictures/RSGDE4.dds"
+	}	
+	spriteType = {
+		name = "RSGDE5"
+		texturefile = "gfx/event_pictures/RSGDE5.dds"
+	}	
+	spriteType = {
+		name = "RTGDE1"
+		texturefile = "gfx/event_pictures/RTGDE1.dds"
+	}	
+	spriteType = {
+		name = "RTGDE2"
+		texturefile = "gfx/event_pictures/RTGDE2.dds"
+	}		
+	spriteType = {
+		name = "RTGDE3"
+		texturefile = "gfx/event_pictures/RTGDE3.dds"
+	}		
+	spriteType = {
+		name = "RTGDE4"
+		texturefile = "gfx/event_pictures/RTGDE4.dds"
+	}	
+	spriteType = {
+		name = "RTGDE5"
+		texturefile = "gfx/event_pictures/RTGDE5.dds"
+	}	
+	spriteType = {
+		name = "Fuji_Kiseki_flag"
+		texturefile = "gfx/event_pictures/Fuji_Kiseki_flag.dds"
+	}		
+	spriteType = {
+		name = "Latin_Europe_limit"
+		texturefile = "gfx/event_pictures/Latin_Europe_limit.dds"
+	}				
+	spriteType = {
+		name = "GFX_report_event_FORM_LAU_flags"
+		texturefile = "gfx/event_pictures/FORM_LAU_flags.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_LAU_flags2"
+		texturefile = "gfx/event_pictures/FORM_LAU_flags2.dds"
+	}		
+	spriteType = {
+		name = "GFX_report_event_FORM_LAU_flags3"
+		texturefile = "gfx/event_pictures/FORM_LAU_flags3.dds"
+	}			
+	spriteType = {
+		name = "GFX_report_event_FORM_LAU_flags4"
+		texturefile = "gfx/event_pictures/FORM_LAU_flags4.dds"
+	}	
+	spriteType = {
+		name = "GFX_report_event_FORM_LAU_flags5"
+		texturefile = "gfx/event_pictures/FORM_LAU_flags5.dds"
+	}
+	spriteType = {
+		name = "FORM_FRK_Charlemagne"
+		texturefile = "gfx/event_pictures/FORM_FRK_Charlemagne.dds"
+	}	
+	spriteType = {
+		name = "Zoo_Gunruoxuan"
+		texturefile = "gfx/event_pictures/Zoo_Gunruoxuan.dds"
+	}	
+	spriteType = {
+		name = "HAN_Liu_Bang"
+		texturefile = "gfx/leaders/funny/HAN_Liu_Bang.dds"
+	}																				
+}

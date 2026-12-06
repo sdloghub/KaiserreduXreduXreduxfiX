@@ -1,0 +1,1856 @@
+#PLA_ideas.gfx
+spriteTypes = {
+	#制造商
+	spriteType = {
+		name = "GFX_idea_CHI_military_engineering_department"
+		texturefile = "gfx/interface/ideas/idea_generic_infantry_equipment_manufacturer_2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_central_air_transport"
+		texturefile = "gfx/interface/companies/CHI/CHI_central_air_transport.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_cetc"
+		texturefile = "gfx/interface/companies/CHI/CHI_cetc.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_cfhi"
+		texturefile = "gfx/interface/companies/CHI/CHI_cfhi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_china_state_shipbuilding_corporation"
+		texturefile = "gfx/interface/companies/CHI/CHI_china_state_shipbuilding_corporation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_csic"
+		texturefile = "gfx/interface/companies/CHI/CHI_csic.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_faw_motors"
+		texturefile = "gfx/interface/companies/CHI/CHI_faw_motors.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_national_railway_corporation"
+		texturefile = "gfx/interface/companies/CHI/CHI_national_railway_corporation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_norinco"
+		texturefile = "gfx/interface/companies/CHI/CHI_norinco.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_sinopec"
+		texturefile = "gfx/interface/companies/CHI/CHI_sinopec.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_sinotruk"
+		texturefile = "gfx/interface/companies/CHI/CHI_sinotruk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_jinling_arsenal"
+		texturefile = "gfx/interface/companies/CHI/LEP_jinling_arsenal.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_CHI_qisuya_machinery"
+		texturefile = "gfx/interface/companies/CHI/QIE_wusong_locomotive_works.dds"
+	}
+
+	spriteType = {
+		name = "GFX_trait_CHI_left_kmt_officer"
+		texturefile = "gfx/interface/ideas/trait_CHI_left_kmt_officer.dds"
+	}
+#民族精神
+spriteType = {
+	name = "GFX_idea_PLA_zuofengyouliang"
+	texturefile = "gfx/interface/ideas/PLA/PLA_zuofengyouliang.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_xmzygm"
+	texturefile = "gfx/interface/ideas/PLA/PLA_xmzygm.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_nmjdzr"
+	texturefile = "gfx/interface/ideas/PLA/PLA_nmjdzr.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_zhujian"
+	texturefile = "gfx/interface/ideas/PLA/PLA_zhujian.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_zjwlzr"
+	texturefile = "gfx/interface/ideas/PLA/PLA_zjwlzr.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_gri"
+	texturefile = "gfx/interface/ideas/PLA/PLA_gri.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_yujieco"
+	texturefile = "gfx/interface/ideas/PLA/PLA_yujieco.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_jzyxjyhdn"
+	texturefile = "gfx/interface/ideas/PLA/PLA_jzyxjyhdn.png"
+}
+spriteType = {
+	name = "GFX_idea_PLA_gmgjd"
+	texturefile = "gfx/interface/ideas/PLA/PLA_gmgjd.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_gmjswyh"
+	texturefile = "gfx/interface/ideas/PLA/PLA_gmjswyh.png"
+}
+spriteType = {
+	name = "GFX_idea_PLA_wmdhy"
+	texturefile = "gfx/interface/ideas/PLA/PLA_wmdhy.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_tiedaobing"
+	texturefile = "gfx/interface/ideas/PLA/PLA_tiedaobing.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_geminjundui"
+	texturefile = "gfx/interface/ideas/PLA/PLA_geminjundui.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_zyjswyh"
+	texturefile = "gfx/interface/ideas/PLA/PLA_zyjswyh.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_jiandao"
+	texturefile = "gfx/interface/ideas/PLA/PLA_jiandao.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_tzbd"
+	texturefile = "gfx/interface/ideas/PLA/PLA_tzbd.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_junbian"
+	texturefile = "gfx/interface/ideas/PLA/PLA_junbian.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_farmer"
+	texturefile = "gfx/interface/ideas/PLA/PLA_farmer.dds"
+}
+spriteType = {
+	name = "GFX_idea_PLA_shumaidichan"
+	texturefile = "gfx/interface/ideas/PLA/PLA_shumai.dds"
+}
+	spriteType = {
+		name = "GFX_idea_PLA_worker_farmer_army"
+		texturefile = "gfx/interface/ideas/PLA/worker_army.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_gailiang"
+		texturefile = "gfx/interface/ideas/PLA/PLA_gailiang.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_saodu"
+		texturefile = "gfx/interface/ideas/PLA/PLA_saodu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_pidoutuhao"
+		texturefile = "gfx/interface/ideas/PLA/PLA_pidoutuhao.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_tdgm"
+		texturefile = "gfx/interface/ideas/PLA/PLA_tdgm.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_fentiandi"
+		texturefile = "gfx/interface/ideas/PLA/PLA_fentiandi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_grxs"
+		texturefile = "gfx/interface/ideas/PLA/PLA_grxs.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_grzz"
+		texturefile = "gfx/interface/ideas/PLA/PLA_grzz.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_whjy"
+		texturefile = "gfx/interface/ideas/PLA/PLA_whjy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_renmin"
+		texturefile = "gfx/interface/ideas/PLA/PLA_renmin.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_dy"
+		texturefile = "gfx/interface/ideas/PLA/PLA_dy.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_unitgov"
+		texturefile = "gfx/interface/ideas/PLA/PLA_unitgov.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_inter_coop"
+		texturefile = "gfx/interface/ideas/PLA/PLA_inter_coop.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_amry"
+		texturefile = "gfx/interface/ideas/PLA/PLA_amry.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_nnyyzm"
+		texturefile = "gfx/interface/ideas/PLA/PLA_nnyyzm.dds"
+	}
+	#军事顾问
+	spriteType = {
+		name = "GFX_idea_PLA_xiaojingguang_hog"
+		texturefile = "gfx/interface/ministers/PLA/PLA_xiaojingguang.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_liuyalou_hog"
+		texturefile = "gfx/interface/ministers/PLA/PLA_liuyalou.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Pengdehuai_hog"
+		texturefile = "gfx/interface/ministers/PLA/PLA_pengdehuai.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Zuoquan_hog"
+		texturefile = "gfx/interface/ministers/PLA/PLA_Zuoquan.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_su_yu_hog"
+		texturefile = "gfx/interface/ministers/PLA/PLA_su_yu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Nierongzheng_hog"
+		texturefile = "gfx/interface/ministers/PLA/PLA_Nierongzheng.dds"
+	}
+    #政治顾问
+	spriteType = {
+		name = "GFX_idea_CPC_Renbishi_hog"
+		texturefile = "gfx/interface/ministers/PLA/Ren_Bishi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Wang_Jiaxiang_sso"
+		texturefile = "gfx/interface/ministers/PLA/Wang_Jiaxiang.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Mao_Zemin_pic"
+		texturefile = "gfx/interface/ministers/PLA/Mao_Zemin.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Kang_sheng_pic"
+		texturefile = "gfx/interface/ministers/PLA/Kang_Sheng.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Pan_Hannian_pic"
+		texturefile = "gfx/interface/ministers/PLA/Pan_Hannian.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Wangmin_pic"
+		texturefile = "gfx/interface/ministers/PLA/Wang_Ming.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Xiang_Ying_pic"
+		texturefile = "gfx/interface/ministers/PLA/Xiang_Ying.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Liushaoq_pic"
+		texturefile = "gfx/interface/ministers/PLA/Liu_shaoqi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Li_gongpu_pic"
+		texturefile = "gfx/interface/ministers/PLA/LI_gongpu.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_PLA_GAogang_pic"
+		texturefile = "gfx/interface/ministers/PLA/Gao_Gang.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Bogu_pic"
+		texturefile = "gfx/interface/ministers/PLA/Bo_gu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Zhangwentian_pic"
+		texturefile = "gfx/interface/ministers/PLA/Zhang_Wentian.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Wangmin_pic"
+		texturefile = "gfx/interface/ministers/PLA/Wang_Ming.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Xiang_Ying_pic"
+		texturefile = "gfx/interface/ministers/PLA/Xiang_Ying.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Liushaoq_pic"
+		texturefile = "gfx/interface/ministers/PLA/LI_gongpu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Xie_Juezai_pic"
+		texturefile = "gfx/interface/ministers/PLA/Xie_Juezai.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Guo_moruo_pic"
+		texturefile = "gfx/interface/ministers/PLA/Guo_moruo.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Zhou_yang_pic"
+		texturefile = "gfx/interface/ministers/PLA/zhou_yang.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Li_kenong_pic"
+		texturefile = "gfx/interface/ministers/PLA/Li_Kenong.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Gao_Zili_pic"
+		texturefile = "gfx/interface/ministers/PLA/Gao_Zili.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Chen_Yun_pic"
+		texturefile = "gfx/interface/ministers/PLA/Chen_Yun.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Qiao_guanhua_pic"
+		texturefile = "gfx/interface/ministers/PLA/Qiao_guanhua.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_Liu_shaoqi_pic"
+		texturefile = "gfx/interface/ministers/PLA/Liu_shaoqi.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_PLA_zengsha_pic"
+		texturefile = "gfx/interface/ministers/PLA/Zeng_Shan.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_zengsha_pic"
+		texturefile = "gfx/interface/ministers/PLA/Zeng_Shan.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_dongbiwu_pic"
+		texturefile = "gfx/interface/ministers/PLA/Dong_Biwu.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PLA_dengfa_pic"
+		texturefile = "gfx/interface/ministers/PLA/Deng_Fa.dds"
+		}
+	spriteType = {
+		name = "GFX_idea_PLA_dingsheng_pic"
+		texturefile = "gfx/interface/ministers/PLA/Ding_sheng.dds"
+	}
+	#国策图标
+	SpriteType = {
+		name = "GFX_goal_PLA_ziyoudechuangzuo"
+		texturefile = "gfx/interface/goals/PLA_ziyoudechuangzuo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_ziyoudechuangzuo_shine"
+		texturefile = "gfx/interface/goals/PLA_ziyoudechuangzuo.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_ziyoudechuangzuo.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_ziyoudechuangzuo.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_tudigemin"
+		texturefile = "gfx/interface/goals/PLA_tudigemin.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_tudigemin_shine"
+		texturefile = "gfx/interface/goals/PLA_tudigemin.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_tudigemin.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_tudigemin.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_hunanqiyi"
+		texturefile = "gfx/interface/goals/PLA_hunanqiyi.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_hunanqiyi_shine"
+		texturefile = "gfx/interface/goals/PLA_hunanqiyi.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_hunanqiyi.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_hunanqiyi.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_datuhao"
+		texturefile = "gfx/interface/goals/PLA_datuhao.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_datuhao_shine"
+		texturefile = "gfx/interface/goals/PLA_datuhao.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_datuhao.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_datuhao.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_fentiandi"
+		texturefile = "gfx/interface/goals/PLA_fentiandi.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_datuhao_shine"
+		texturefile = "gfx/interface/goals/PLA_datuhao.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_datuhao.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_datuhao.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_jitihua"
+		texturefile = "gfx/interface/goals/PLA_jitihua.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_jitihua_shine"
+		texturefile = "gfx/interface/goals/PLA_jitihua.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_jitihua.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_jitihua.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_renmingongshe"
+		texturefile = "gfx/interface/goals/PLA_renmingongshe.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_renmingongshe_shine"
+		texturefile = "gfx/interface/goals/PLA_renmingongshe.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_renmingongshe.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_renmingongshe.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_gongfenzhidu"
+		texturefile = "gfx/interface/goals/PLA_gongfenzhidu.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_gongfenzhidu_shine"
+		texturefile = "gfx/interface/goals/PLA_gongfenzhidu.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_gongfenzhidu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_gongfenzhidu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_jiangxisuo"
+		texturefile = "gfx/interface/goals/PLA_jiangxisuo.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_jiangxisuo_shine"
+		texturefile = "gfx/interface/goals/PLA_jiangxisuo.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_jiangxisuo.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_jiangxisuo.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_funvneng"
+		texturefile = "gfx/interface/goals/PLA_funvneng.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_funvneng_shine"
+		texturefile = "gfx/interface/goals/PLA_funvneng.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_funvneng.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_funvneng.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_gongren"
+		texturefile = "gfx/interface/goals/PLA_gongren.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_gongren_shine"
+		texturefile = "gfx/interface/goals/PLA_gongren.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_gongren.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_gongren.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_gongrenxieshang"
+		texturefile = "gfx/interface/goals/PLA_gongrenxieshang.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_gongrenxieshang_shine"
+		texturefile = "gfx/interface/goals/PLA_gongrenxieshang.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_gongrenxieshang.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_gongrenxieshang.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_shengchanzhibiao"
+		texturefile = "gfx/interface/goals/PLA_shengchanzhibiao.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_shengchanzhibiao_shine"
+		texturefile = "gfx/interface/goals/PLA_shengchanzhibiao.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_shengchanzhibiao.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_shengchanzhibiao.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_jishubangfu"
+		texturefile = "gfx/interface/goals/PLA_jishubangfu.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_jishubangfu_shine"
+		texturefile = "gfx/interface/goals/PLA_jishubangfu.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_jishubangfu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_jishubangfu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_zouziadalushang"
+		texturefile = "gfx/interface/goals/PLA_zouziadalushang.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_zouziadalushang_shine"
+		texturefile = "gfx/interface/goals/PLA_zouziadalushang.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_zouziadalushang.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_zouziadalushang.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_wenyiweizhengzhi"
+		texturefile = "gfx/interface/goals/PLA_wenyiweizhengzhi.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_wenyiweizhengzhi_shine"
+		texturefile = "gfx/interface/goals/PLA_wenyiweizhengzhi.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_wenyiweizhengzhi.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_wenyiweizhengzhi.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_kuansongdehuanjing"
+		texturefile = "gfx/interface/goals/PLA_kuansongdehuanjing.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_kuansongdehuanjing_shine"
+		texturefile = "gfx/interface/goals/PLA_kuansongdehuanjing.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_kuansongdehuanjing.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_kuansongdehuanjing.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_guangfanjiaoyu"
+		texturefile = "gfx/interface/goals/PLA_guangfanjiaoyu.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_guangfanjiaoyu_shine"
+		texturefile = "gfx/interface/goals/PLA_guangfanjiaoyu.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_guangfanjiaoyu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_guangfanjiaoyu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_rebulid"
+		texturefile = "gfx/interface/goals/PLA_rebulid.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_rebulid_shine"
+		texturefile = "gfx/interface/goals/PLA_rebulid.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_rebulid.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_rebulid.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_zzzb"
+		texturefile = "gfx/interface/goals/PLA_zzzb.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_zzzb_shine"
+		texturefile = "gfx/interface/goals/PLA_zzzb.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_zzzb.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_zzzb.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_bayi"
+		texturefile = "gfx/interface/goals/PLA_bayi.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_bayi_shine"
+		texturefile = "gfx/interface/goals/PLA_bayi.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_bayi.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_bayi.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_junzheng"
+		texturefile = "gfx/interface/goals/PLA_junzheng.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_junzheng_shine"
+		texturefile = "gfx/interface/goals/PLA_junzheng.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_junzheng.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_junzheng.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_army"
+		texturefile = "gfx/interface/goals/PLA_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_army_shine"
+		texturefile = "gfx/interface/goals/PLA_army.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_army.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_army.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_shoufu"
+		texturefile = "gfx/interface/goals/PLA_shoufu.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_shoufu_shine"
+		texturefile = "gfx/interface/goals/PLA_shoufu.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_shoufu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_shoufu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_with_flag"
+		texturefile = "gfx/interface/goals/PLA_with_flag.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_with_flag_shine"
+		texturefile = "gfx/interface/goals/PLA_with_flag.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_with_flag.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_with_flag.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_yuebing"
+		texturefile = "gfx/interface/goals/PLA_yuebing.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_yuebing_shine"
+		texturefile = "gfx/interface/goals/PLA_yuebing.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_yuebing.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_yuebing.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_junrong"
+		texturefile = "gfx/interface/goals/PLA_junrong.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_junrong_shine"
+		texturefile = "gfx/interface/goals/PLA_junrong.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_junrong.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_junrong.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_zhizhanyuan"
+		texturefile = "gfx/interface/goals/PLA_zhizhanyuan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_zhizhanyuan_shine"
+		texturefile = "gfx/interface/goals/PLA_zhizhanyuan.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_zhizhanyuan.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_zhizhanyuan.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_renming"
+		texturefile = "gfx/interface/goals/PLA_renming.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_renming_shine"
+		texturefile = "gfx/interface/goals/PLA_renming.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_renming.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_renming.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_xiaobianzhi"
+		texturefile = "gfx/interface/goals/PLA_xiaobianzhi.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_xiaobianzhi_shine"
+		texturefile = "gfx/interface/goals/PLA_xiaobianzhi.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_xiaobianzhi.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_xiaobianzhi.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_delay"
+		texturefile = "gfx/interface/goals/PLA_delay.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_delay_shine"
+		texturefile = "gfx/interface/goals/PLA_delay.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_delay.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_delay.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_youth"
+		texturefile = "gfx/interface/goals/PLA_youth.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_youth_shine"
+		texturefile = "gfx/interface/goals/PLA_youth.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_youth.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_youth.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_nengli"
+		texturefile = "gfx/interface/goals/PLA_nengli.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_nengli_shine"
+		texturefile = "gfx/interface/goals/PLA_nengli.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_nengli.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_nengli.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_pingde"
+		texturefile = "gfx/interface/goals/PLA_pingde.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_pingde_shine"
+		texturefile = "gfx/interface/goals/PLA_pingde.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_pingde.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_pingde.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_jiebanren"
+		texturefile = "gfx/interface/goals/PLA_jiebanren.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_jiebanren_shine"
+		texturefile = "gfx/interface/goals/PLA_jiebanren.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_jiebanren.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_jiebanren.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_qingnian"
+		texturefile = "gfx/interface/goals/PLA_qingnian.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_qingnian_shine"
+		texturefile = "gfx/interface/goals/PLA_qingnian.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_qingnian.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_qingnian.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_shangye"
+		texturefile = "gfx/interface/goals/PLA_shangye.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_shangye_shine"
+		texturefile = "gfx/interface/goals/PLA_shangye.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_shangye.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_shangye.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_liangshipeiji"
+		texturefile = "gfx/interface/goals/PLA_liangshipeiji.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_liangshipeiji_shine"
+		texturefile = "gfx/interface/goals/PLA_liangshipeiji.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_liangshipeiji.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_liangshipeiji.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_liangzhong"
+		texturefile = "gfx/interface/goals/PLA_liangzhong.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_liangzhong_shine"
+		texturefile = "gfx/interface/goals/PLA_liangzhong.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_liangzhong.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_liangzhong.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_gnbj"
+		texturefile = "gfx/interface/goals/PLA_gnbj.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_PLA_gnbj_shine"
+		texturefile = "gfx/interface/goals/PLA_gnbj.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_gnbj.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/PLA_gnbj.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+}
+
+
+
+#PLA_decisions.gfx
+spriteTypes = {	
+	spriteType = {
+		name = "GFX_decision_category_PLA_gqzgx"
+		texturefile = "gfx/interface/decisions/PLA_gqzgx.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_xmzzygmws"
+		texturefile = "gfx/interface/decisions/PLA_xmzzygmws.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_unit"
+		texturefile = "gfx/interface/decisions/PLA_unit.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_jczz"
+		texturefile = "gfx/interface/decisions/PLA_jczz.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_jfzz"
+		texturefile = "gfx/interface/decisions/PLA_jfzz.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_tugm"
+		texturefile = "gfx/interface/decisions/PLA_tugm.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_gjd"
+		texturefile = "gfx/interface/decisions/PLA_gjd.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_gyfz"
+		texturefile = "gfx/interface/decisions/PLA_gyfz.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_rmdbdhzd"
+		texturefile = "gfx/interface/decisions/PLA_rmdbdhzd.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_decqtwyhy"
+		texturefile = "gfx/interface/decisions/PLA_decqtwyhy.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PLA_jsggzccfs"
+		texturefile = "gfx/interface/decisions/PLA_jsggzccfs.dds"
+	}
+}
+
+#PLA_decisions_categories.gfx
+spriteTypes = {
+	### Icons
+	spriteType = {
+		name = "GFX_decision_PLA_xmzzygm"
+		texturefile = "gfx/interface/decisions/decisions_categories/PLA_xmzzygm.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_PLA_star"
+		texturefile = "gfx/interface/decisions/decisions_categories/PLA_star.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_PLA_sge"
+		texturefile = "gfx/interface/decisions/decisions_categories/PLA_sge.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_landrev"
+		texturefile = "gfx/interface/decisions/decisions_categories/landrev.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_PLA_fongshou"
+		texturefile = "gfx/interface/decisions/decisions_categories/PLA_fongshou.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_PLA_gmgjd"
+		texturefile = "gfx/interface/decisions/decisions_categories/PLA_gmgjd.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_PLA_guohui"
+		texturefile = "gfx/interface/decisions/decisions_categories/PLA_guohui.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_PLA_uniti"
+		texturefile = "gfx/interface/decisions/decisions_categories/PLA_unit.dds"
+	}
+}
+
+#PLA_eventpics.gfx
+spriteTypes = {
+	spriteType = {
+		name = "GFX_report_event_gznanajing"
+		texturefile = "gfx/event/gznanajing.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_JAPrevolution"
+		texturefile = "gfx/event/JAPrevolution.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_kuaguchngjiang"
+		texturefile = "gfx/event/kuaguchngjiang.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_rmyxjnb"
+		texturefile = "gfx/event/rmyxjnb.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_dycrmdbdh"
+		texturefile = "gfx/event/dycrmdbdh.dds"
+	}
+}
+
+#PLA_Ideology.gfx
+	spriteTypes = {
+		spriteType = {
+			name = "GFX_ideology_mao_zedong_thought_subtype"
+			texturefile = "gfx/interface/ideologies/subideologies/mao_zedong_thought.dds"
+		}
+		spriteType = {
+			name = "GFX_ideology_socialism_with_chinese_characteristics_subtype"
+			texturefile = "gfx/interface/ideologies/subideologies/socialism_with_chinese_characteristics_group.dds"
+		}
+	}

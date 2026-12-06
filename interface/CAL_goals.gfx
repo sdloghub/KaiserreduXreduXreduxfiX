@@ -1,0 +1,396 @@
+SpriteTypes = {	
+	SpriteType = {
+		name = "GFX_CAL_hearst_win"
+		texturefile = "gfx/interface/goals/CAL/CAL_hearst_win.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_winner_takes_all"
+		texturefile = "gfx/interface/goals/CAL/CAL_winner_takes_all.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Media_Empire"
+		texturefile = "gfx/interface/goals/CAL/CAL_Media_Empire.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Eliminate_the_Red_Devil"
+		texturefile = "gfx/interface/goals/CAL/CAL_Eliminate_the_Red_Devil.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_excellent_ones_and_preferential_treatment"
+		texturefile = "gfx/interface/goals/CAL/CAL_excellent_ones_and_preferential_treatment.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_california_dream"
+		texturefile = "gfx/interface/goals/CAL/CAL_california_dream.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Roaring_Age"
+		texturefile = "gfx/interface/goals/CAL/CAL_Roaring_Age.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Wave_the_big_stick"
+		texturefile = "gfx/interface/goals/CAL/CAL_Wave_the_big_stick.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Tenney_Committee"
+		texturefile = "gfx/interface/goals/CAL/CAL_Tenney_Committee.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Yellow_Peril"
+		texturefile = "gfx/interface/goals/CAL/CAL_Yellow_Peril.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_investigation_of_two_parties"
+		texturefile = "gfx/interface/goals/CAL/CAL_investigation_of_two_parties.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Tariff_wall"
+		texturefile = "gfx/interface/goals/CAL/CAL_Tariff_wall.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_National_Industrial_Union"
+		texturefile = "gfx/interface/goals/CAL/CAL_National_Industrial_Union.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Nationalize_Liquor"
+		texturefile = "gfx/interface/goals/CAL/CAL_Nationalize_Liquor.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_hearst_friends"
+		texturefile = "gfx/interface/goals/CAL/CAL_hearst_friends.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Media_Regulation_Act"
+		texturefile = "gfx/interface/goals/CAL/CAL_Media_Regulation_Act.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_citizen_hearst"
+		texturefile = "gfx/interface/goals/CAL/CAL_citizen_hearst.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_hearstian_democracy"
+		texturefile = "gfx/interface/goals/CAL/CAL_hearstian_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_hughes_wins"
+		texturefile = "gfx/interface/goals/CAL/CAL_hughes_wins.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_house_council"
+		texturefile = "gfx/interface/goals/CAL/CAL_house_council.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_LasVegas_the_heart_of_the_West"
+		texturefile = "gfx/interface/goals/CAL/CAL_LasVegas_the_heart_of_the_West.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_let_us_fly_together"
+		texturefile = "gfx/interface/goals/CAL/CAL_let_us_fly_together.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Big_Acquisition"
+		texturefile = "gfx/interface/goals/CAL/CAL_Big_Acquisition.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_aviator_of_Nevada"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_aviator_of_Nevada.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_work_of_a_genius"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_work_of_a_genius.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Our_marionettes"
+		texturefile = "gfx/interface/goals/CAL/CAL_Our_marionettes.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_red_bandits_had_nowhere_to_hide"
+		texturefile = "gfx/interface/goals/CAL/CAL_red_bandits_had_nowhere_to_hide.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_Hermit_in_Las_Vegas"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_Hermit_in_Las_Vegas.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Above_all"
+		texturefile = "gfx/interface/goals/CAL/CAL_Above_all.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Mr_House"
+		texturefile = "gfx/interface/goals/CAL/CAL_Mr_House.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_our_microphone"
+		texturefile = "gfx/interface/goals/CAL/CAL_our_microphone.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Hughes_propaganda_machine"
+		texturefile = "gfx/interface/goals/CAL/CAL_Hughes_propaganda_machine.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_welldressed_business_empire"
+		texturefile = "gfx/interface/goals/CAL/CAL_welldressed_business_empire.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_avenue_leading_to_prosperity"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_avenue_leading_to_prosperity.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Mormon_Mafia"
+		texturefile = "gfx/interface/goals/CAL/CAL_Mormon_Mafia.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_only_guarantee_of_prosperity"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_only_guarantee_of_prosperity.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Eastern_Exploration"
+		texturefile = "gfx/interface/goals/CAL/CAL_Eastern_Exploration.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_hughes_the_creator"
+		texturefile = "gfx/interface/goals/CAL/CAL_hughes_the_creator.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_we_rule"
+		texturefile = "gfx/interface/goals/CAL/CAL_we_rule.dds"
+	}
+
+
+
+	SpriteType = {
+		name = "GFX_CAL_Disney_wins"
+		texturefile = "gfx/interface/goals/CAL/CAL_Disney_wins.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Disney_Security_Force"
+		texturefile = "gfx/interface/goals/CAL/CAL_Disney_Security_Force.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_we_start"
+		texturefile = "gfx/interface/goals/CAL/CAL_we_start.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Abandon_the_ills_of_democracy"
+		texturefile = "gfx/interface/goals/CAL/CAL_Abandon_the_ills_of_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Second_Red_Scare"
+		texturefile = "gfx/interface/goals/CAL/CAL_Second_Red_Scare.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_disney_propaganda"
+		texturefile = "gfx/interface/goals/CAL/CAL_disney_propaganda.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Cultural_imperialism"
+		texturefile = "gfx/interface/goals/CAL/CAL_Cultural_imperialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Technicalist_discourse"
+		texturefile = "gfx/interface/goals/CAL/CAL_Technicalist_discourse.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Technological_prosperity_that_discards_morality"
+		texturefile = "gfx/interface/goals/CAL/CAL_Technological_prosperity_that_discards_morality.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_to_tomorrow"
+		texturefile = "gfx/interface/goals/CAL/CAL_to_tomorrow.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_pacific_utopia"
+		texturefile = "gfx/interface/goals/CAL/CAL_pacific_utopia.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_farsighted"
+		texturefile = "gfx/interface/goals/CAL/CAL_farsighted.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_live_with_disney_forever"
+		texturefile = "gfx/interface/goals/CAL/CAL_live_with_disney_forever.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_drink_drink_drink"
+		texturefile = "gfx/interface/goals/CAL/CAL_drink_drink_drink.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Disney_a_man_of_myth_and_legend"
+		texturefile = "gfx/interface/goals/CAL/CAL_Disney_a_man_of_myth_and_legend.dds"
+	}
+	
+
+
+	SpriteType = {
+		name = "GFX_CAL_asio_wins"
+		texturefile = "gfx/interface/goals/CAL/CAL_asio_wins.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Pacific_shipping_lane"
+		texturefile = "gfx/interface/goals/CAL/CAL_Pacific_shipping_lane.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Connect_Jap"
+		texturefile = "gfx/interface/goals/CAL/CAL_Connect_Jap.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_past_sins"
+		texturefile = "gfx/interface/goals/CAL/CAL_past_sins.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Follow_pro_Japanese_groups"
+		texturefile = "gfx/interface/goals/CAL/CAL_Follow_pro_Japanese_groups.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Second_Golden_Rush"
+		texturefile = "gfx/interface/goals/CAL/CAL_Second_Golden_Rush.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Invite_Japanese_enterprises"
+		texturefile = "gfx/interface/goals/CAL/CAL_Invite_Japanese_enterprises.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_beginning_of_cultural_integration"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_beginning_of_cultural_integration.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_the_immigration_wave"
+		texturefile = "gfx/interface/goals/CAL/CAL_the_immigration_wave.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_dream_of_prosperity"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_dream_of_prosperity.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Japan_is_watching_u"
+		texturefile = "gfx/interface/goals/CAL/CAL_Japan_is_watching_u.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_fuck_u_jap"
+		texturefile = "gfx/interface/goals/CAL/CAL_fuck_u_jap.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_shadow_samurai"
+		texturefile = "gfx/interface/goals/CAL/CAL_shadow_samurai.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_U_are_not_one_of_us"
+		texturefile = "gfx/interface/goals/CAL/CAL_U_are_not_one_of_us.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Fasten_the_dog_leash"
+		texturefile = "gfx/interface/goals/CAL/CAL_Fasten_the_dog_leash.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_another_Tokyo"
+		texturefile = "gfx/interface/goals/CAL/CAL_another_Tokyo.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_the_loyal_country"
+		texturefile = "gfx/interface/goals/CAL/CAL_the_loyal_country.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Ode_to_the_Pan_Pacific"
+		texturefile = "gfx/interface/goals/CAL/CAL_Ode_to_the_Pan_Pacific.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Cultural_identity_not_bloodline_supremacy"
+		texturefile = "gfx/interface/goals/CAL/CAL_Cultural_identity_not_bloodline_supremacy.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Coexistence"
+		texturefile = "gfx/interface/goals/CAL/CAL_Coexistence.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_imperial_bridgehead"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_imperial_bridgehead.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Blood_transfusion_pump"
+		texturefile = "gfx/interface/goals/CAL/CAL_Blood_transfusion_pump.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Complete_integration"
+		texturefile = "gfx/interface/goals/CAL/CAL_Complete_integration.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Norton_wins"
+		texturefile = "gfx/interface/goals/CAL/CAL_Norton_wins.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Quell_the_riot"
+		texturefile = "gfx/interface/goals/CAL/CAL_Quell_the_riot.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Awaken_old_memories"
+		texturefile = "gfx/interface/goals/CAL/CAL_Awaken_old_memories.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_New_Emperor_ascends_the_Throne"
+		texturefile = "gfx/interface/goals/CAL/CAL_New_Emperor_ascends_the_Throne.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_royal_titles"
+		texturefile = "gfx/interface/goals/CAL/CAL_royal_titles.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Norton_cities"
+		texturefile = "gfx/interface/goals/CAL/CAL_Norton_cities.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_emperor_reform"
+		texturefile = "gfx/interface/goals/CAL/CAL_emperor_reform.dds"
+	}
+SpriteType = {
+		name = "GFX_CAL_Norton_democracy"
+		texturefile = "gfx/interface/goals/CAL/CAL_Norton_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Norton_rules"
+		texturefile = "gfx/interface/goals/CAL/CAL_Norton_rules.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_A_country_of_harmony_and_friendship"
+		texturefile = "gfx/interface/goals/CAL/CAL_A_country_of_harmony_and_friendship.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Citizens_participation_in_politics"
+		texturefile = "gfx/interface/goals/CAL/CAL_Citizens_participation_in_politics.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Tame_corporate_giants"
+		texturefile = "gfx/interface/goals/CAL/CAL_Tame_corporate_giants.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_contact_army"
+		texturefile = "gfx/interface/goals/CAL/CAL_contact_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Order_pragmatism_patriotism"
+		texturefile = "gfx/interface/goals/CAL/CAL_Order_pragmatism_patriotism.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Salute_to_the_emperor"
+		texturefile = "gfx/interface/goals/CAL/CAL_Salute_to_the_emperor.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_roots_of_American_culture"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_roots_of_American_culture.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_The_protector_of_Mexico"
+		texturefile = "gfx/interface/goals/CAL/CAL_The_protector_of_Mexico.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_Live_forever_in_glory"
+		texturefile = "gfx/interface/goals/CAL/CAL_Live_forever_in_glory.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_arnold_win"
+		texturefile = "gfx/interface/goals/CAL/CAL_arnold_win.dds"
+	}
+	SpriteType = {
+		name = "GFX_CAL_farsight"
+		texturefile = "gfx/interface/goals/CAL/CAL_farsight.dds"
+	}
+}

@@ -1,0 +1,1158 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_goal_Red_France"
+		texturefile = "gfx/interface/goals/KXX_COF/Red_France.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_Farmer"
+		texturefile = "gfx/interface/goals/KXX_COF/Farmer.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_Jump3"
+		texturefile = "gfx/interface/goals/KXX_COF/jump3.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_Worker"
+		texturefile = "gfx/interface/goals/KXX_COF/worker.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goals_FRA_deat_youth"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_deat_youth.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_goals_FRA_nazbol_gang"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_nazbol_gang.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_merge_all_trade_unions"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_merge_all_trade_unions.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_agricultural_collectivisation"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_agricultural_collectivisation.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_replace_industrial_leaders"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_replace_industrial_leaders.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_vanguard_commissars"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_vanguard_commissars.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_establish_secret_police"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_establish_secret_police.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_destory_reactionary_thought"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_destory_reactionary_thought.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_reeducation_camps"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_reeducation_camps.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_glorynew"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_glorynew.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_purge"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_purge.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_cult"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_cult.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_awake"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_awake.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_Eternal_President_Valois"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_Eternal_President_Valois.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_goals_FRA_easteurope"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_easteurope.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_ECSC"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_ECSC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_EEC"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_EEC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_end_internationale"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_end_internationale.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_fuck_galibaldi"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fuck_galibaldi.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_fuck_hobart"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fuck_hobart.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_fuck_monarch"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fuck_monarch.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_ICC"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_ICC.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_INFOR"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_INFOR.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_latvian"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_latvian.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_nizan"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_nizan.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_friend_or_foe"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_friend_or_foe.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_orthodoxy"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_orthodoxy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_LON"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_LON.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_fourteachers"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fourteachers.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_natcol"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_natcol.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_down_with_jacobins"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_down_with_jacobins.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_absorb_sorelians"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_absorb_sorelians.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_judomasonary"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_judomasonary.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_coop_deat"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_coop_deat.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_le_pays_libere"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_le_pays_libere.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_youth_union"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_youth_union.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_agv"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_agv.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_revnat_power"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_revnat_power.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_natcom"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_natcom.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_social_hero"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_social_hero.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_state_family_race"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_state_family_race.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_state_control"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_state_control.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_only_national_union"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_only_national_union.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_class_unity"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_class_unity.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_greater_europe"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_greater_europe.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_liberty"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_liberty.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_equality"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_equality.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_Fraternite"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_Fraternite.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_form_spain"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_form_spain.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_form_britain"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_form_britain.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_form_germany"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_form_germany.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_subdue_syndies"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_subdue_syndies.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_destroy_albion"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_destroy_albion.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_plunge_iberia_in_flames"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_plunge_iberia_in_flames.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_napoleon_tradition"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_napoleon_tradition.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_charlemagne_tradition"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_charlemagne_tradition.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_germany_question"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_germany_question.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_england_question"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_england_question.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_spain_question"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_spain_question.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bucard_europe_focus"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bucard_europe.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_ideal_france"
+		texturefile = "gfx/interface/goals/FRA_ideal_france.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_new_syndicalism"
+		texturefile = "gfx/interface/goals/FRA_new_syndicalism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_organic_socialism"
+		texturefile = "gfx/interface/goals/FRA_organic_socialism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_truly_french_doctrine"
+		texturefile = "gfx/interface/goals/FRA_truly_french_doctrine.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_all_under_one"
+		texturefile = "gfx/interface/goals/FRA_all_under_one.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_broad_but_narrow"
+		texturefile = "gfx/interface/goals/FRA_broad_but_narrow.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_remove_the_leeches"
+		texturefile = "gfx/interface/goals/FRA_remove_the_leeches.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_one_revolution_sorelian"
+		texturefile = "gfx/interface/goals/FRA_one_revolution_sorelian.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_class_rejuvenation"
+		texturefile = "gfx/interface/goals/FRA_class_rejuvenation.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_deat_europe"
+		texturefile = "gfx/interface/goals/FRA_deat_europe.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_three_leaders"
+		texturefile = "gfx/interface/goals/FRA_three_leaders.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_chad_sorel"
+		texturefile = "gfx/interface/goals/FRA_chad.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_doriot_in_charge"
+		texturefile = "gfx/interface/goals/FRA_doriot_in_charge.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_FRA_anti_japanese"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_anti_japanese.dds"
+	}	
+	spriteType = {
+		name = "GFX_goal_FRA_Japanese_socialism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_Japanese_socialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_FRA_Continental_System"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_Continental_System.dds"
+	}	
+	SpriteType = {
+		name = "GFX_goal_FRA_destory_portual"
+		texturefile = "gfx/interface/focus/Focus_FEJONS88.dds"
+	}
+
+	
+
+	SpriteType = {
+		name = "GFX_goals_FRA_commie_syndie_compromise"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_commie_syndie_compromise.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_expel_natjacobins"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_expel_natjacobins.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_cut_off_department"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_cut_off_department.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_revolutionary_syndicate"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_revolutionary_syndicate.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_memories_of_first_repubic"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_memories_of_first_repubic.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_eusure_retire_army"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_eusure_retire_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_beat_sorelians"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_beat_sorelians.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_approach_syndies"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_approach_syndies.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_civil_rights"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_civil_rights.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_oppose_radicalism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_oppose_radicalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_protect_civil_rights"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_protect_civil_rights.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_socdem_goverment"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_socdem_goverment.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_new_dawn"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_new_dawn.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_end_union_split"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_end_union_split.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_minor"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_minor.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_support_farmers"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_support_farmers.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_guerin"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_guerin.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_commune_solderity"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_commune_solderity.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_civil_servant_union"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_civil_servant_union.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_economic_federalism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_economic_federalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_end_government_split"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_end_government_split.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_dorgeres"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_dorgeres.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_natjac_support"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_natjac_support.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_west_europe"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_west_europe.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_herve"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_herve.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_tolstoy"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_tolstoy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_national_socialism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_national_socialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_pacific_millitarism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_pacific_millitarism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_FRA_land_of_lord"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_land_of_lord.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_fight_for_heaven"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fight_for_heaven.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_Federation_nationale_de_la_libre_pensee"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_Federation_nationale_de_la_libre_pensee.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_fate_of_chrisitan_socialists"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fate_of_chrisitan_socialists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_truth_of_churches"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_truth_of_churches.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_only_true_boulangerists"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_only_true_boulangerists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_economical_protectism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_economical_protectism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_enemy_of_gaul"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_enemy_of_gaul.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_fate_of_anarchists"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fate_of_anarchists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_celtic_unity"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_celtic_unity.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_gaul_resurruct"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_gaul_resurruct.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_oppose_new_caesar"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_oppose_new_caesar.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_return_to_past"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_return_to_past.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_de_latinization"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_de_latinization.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_chants_de_guerre"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_chants_de_guerre.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_boulangerists"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_boulangerists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_sorelian_communism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_sorelian_communism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_paternalism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_paternalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_fuck_bietry"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fuck_bietry.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_psuedo_social_democracy"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_psuedo_social_democracy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_Travail_Famille_Patrie"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_Travail_Famille_Patrie.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_yellow_syndicalists"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_yellow_syndicalists.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_Montagne_legacy"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_Montagne_legacy.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_europe_communism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_europe_communism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_abolish_prodic"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_abolish_prodic.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_french_communism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_french_communism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_humanistic_socialism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_humanistic_socialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_repair_window_no_stone"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_repair_window_no_stone.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_yellow_replace_red"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_yellow_replace_red.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_new_socialism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_new_socialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_liberal_socialism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_liberal_socialism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_synarchist_government"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_synarchist_government.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_social_feminism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_social_feminism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_liberal_syndicalism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_liberal_syndicalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_democratic_syndicalism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_democratic_syndicalism.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_L_Affiche_rouge"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_L_Affiche_rouge.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_experience_of_colonel_Gilles"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_experience_of_colonel_Gilles.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_experience_of_colonel_Gilles"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_experience_of_colonel_Gilles.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_Culte_de_lEtre_supreme"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_Culte_de_lEtre_supreme.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_start_privatization"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_start_privatization.dds"
+	}
+	###布拉西拉赫假国策
+	SpriteType = {
+		name = "GFX_goals_FRA_bulaxilahe_01"
+		texturefile = "gfx/interface/goals/FIU_france_east.png"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_bulaxilahe_02"
+		texturefile = "gfx/interface/goals/AUS_New_Age_Ariosophic_Artistry.png"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_bulaxilahe_03"
+		texturefile = "gfx/interface/goals/CHL_JUDEN.dds"
+	}
+	SpriteType = {
+		name = "GFX_goals_FRA_bulaxilahe_04"
+		texturefile = "gfx/interface/goals/CHL_protestas_crushear.dds"
+	}
+
+
+
+	###精神
+	spriteType = {
+		name = "GFX_idea_farmer"
+		texturefile = "gfx/interface/ideas/ideas/FRA_Farmer.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_natcol"
+		texturefile = "gfx/interface/ideas/FRA/FRA_natcol.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_camp_idea"
+		texturefile = "gfx/interface/ideas/FRA/FRA_camps_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_onefrenchway"
+		texturefile = "gfx/interface/ideas/onefrenchway.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_orderinsociety"
+		texturefile = "gfx/interface/ideas/orderinsociety.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_frenchchad"
+		texturefile = "gfx/interface/ideas/frenchchad.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_onedoctrine"
+		texturefile = "gfx/interface/ideas/onedoctrine.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_frenchhierarchy"
+		texturefile = "gfx/interface/ideas/frenchhierarchy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_vanguards"
+		texturefile = "gfx/interface/ideas/FRA_vanguards.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_vanguards"
+		texturefile = "gfx/interface/ideas/FRA/FRA_vanguards.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_cpai_idea"
+		texturefile = "gfx/interface/ideas/FRA/FRA_cpai.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_deat_cultnew"
+		texturefile = "gfx/interface/ideas/FRA/FRA_deat_cultnew.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_union_loyalty"
+		texturefile = "gfx/interface/ideas/FRA/FRA_union_loyalty.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_merlin_gerin"
+		texturefile = "gfx/interface/ideas/FRA/merlin_gerin.png"
+	}
+	#cof final
+	spriteType = {
+		name = "GFX_report_event_FRA_la_rochelle"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_la_rochelle.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_FRA_jacobin_collapse"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_jacobin_collapse.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_based_valois_lives"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_based_valois_lives.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_fonctions_tripartites"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fonctions_tripartites.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_BEL_neosocialist_belgium"
+		texturefile = "gfx/interface/goals/KXX_COF/BEL_neosocialist_belgium.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_FRA_legacy_of_deat"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_legacy_of_deat.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_FRA_rise_of_purism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_rise_of_purism.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_FRA_to_the_utopia"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_to_the_utopia.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_reject_authortianism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_reject_authortianism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_new_monied_system"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_new_monied_system.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_rebuild_union_system"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_rebuild_union_system.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_international_pacifism_appeals"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_international_pacifism_appeals.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_redress_anarchists"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_redress_anarchists.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_labor_protection_bureau"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_labor_protection_bureau.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_remove_oligarchy"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_remove_oligarchy.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_syndical_repubic"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_syndical_repubic.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_era_of_prosper"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_era_of_prosper.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_uniting_europa"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_uniting_europa.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_the_flesh_is_weak"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_the_flesh_is_weak.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_estabilish_COST"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_estabilish_COST.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_indivisual_marxism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_indivisual_marxism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_economic_humanism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_economic_humanism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_transhumanism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_transhumanism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_addtions_of_reason"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_addtions_of_reason.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_rationlize_economy"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_rationlize_economy.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_quality_beyond_numbers"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_quality_beyond_numbers.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_enhance_humans"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_enhance_humans.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_to_the_space"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_to_the_space.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_beyond_extreme"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_beyond_extreme.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_burhnamites_in_france"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_burhnamites_in_france.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_FRA_triumph_of_orthodox_technocracy"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_triumph_of_orthodox_technocracy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_FRA_relation_with_nationalists"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_relation_with_nationalists.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_FRA_johnny_comes_forth"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_johnny_comes_forth.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_edgars_orthodoxism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_edgars_orthodoxism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_pauls_agrianism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_pauls_agrianism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_union_of_socialist_party"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_union_of_socialist_party.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_infrasture_construction"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_infrasture_construction.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_technocracy_implement"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_technocracy_implement.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_intervene_economics"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_intervene_economics.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_medical_care"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_medical_care.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_absorb_moderate_jacobins"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_absorb_moderate_jacobins.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_municipal_reorganize"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_municipal_reorganize.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_FRA_embrace_paneuropeism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_embrace_paneuropeism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_united_west_europe"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_united_west_europe.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_liberate_the_colonies"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_liberate_the_colonies.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_goal_FRA_burhnamites_in_france"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_burhnamites_in_france.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_atlantic_totalism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_atlantic_totalism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_patriotic_socialism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_patriotic_socialism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_manageism_system"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_manageism_system.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_break_marxism_stereotype"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_break_marxism_stereotype.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_machiaville_enlightment"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_machiaville_enlightment.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_new_industrial_state"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_new_industrial_state.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_ultimatum_to_socdems"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_ultimatum_to_socdems.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_production_management_office"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_production_management_office.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_absolute_loyalty"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_absolute_loyalty.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_power_safety_honor"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_power_safety_honor.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_military_loans"
+		texturefile = "gfx/interface/goals/KXX_COF/FIU_loans_bailouts.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_pure_order"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_pure_order.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_pure_race"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_pure_race.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_technocratic_urbanism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_technocratic_urbanism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_erdicate_anti_france"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_erdicate_anti_france.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_eugenic_ideas"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_eugenic_ideas.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_nation_city_collective"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_nation_city_collective.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_new_human"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_new_human.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_perfect_system"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_perfect_system.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_geometry_hyigene_purity"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_geometry_hyigene_purity.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_order_strong_ration"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_order_strong_ration.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_thought_of_scott"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_thought_of_scott.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_implement_of_ford"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_implement_of_ford.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_council_not_sydicate"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_council_not_sydicate.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_introduce_taylorism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_introduce_taylorism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_relation_with_nationalists"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_relation_with_nationalists.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_Charte_du_travail"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_Charte_du_travail.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_industrial_science"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_industrial_science.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_revitalize_car_industry"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_revitalize_car_industry.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_perfect_technate"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_perfect_technate.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_justice_friendship_cooperation"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_justice_friendship_cooperation.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_nationalist_allies"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_nationalist_allies.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_dictator_of_social_democracy"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_dictator_of_social_democracy.dds"
+	}
+	spriteType = {
+		name = "GFX_goals_FRA_albertini_power"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_albertini_power.dds"
+	}
+	spriteType = {
+		name = "GFX_goals_FRA_ignite_jacobin_collapse"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_ignite_jacobin_collapse.dds"
+	}
+	spriteType = {
+		name = "GFX_goals_FRA_force_ouviere_people_union"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_force_ouviere_people_union.dds"
+	}
+	spriteType = {
+		name = "GFX_goals_FRA_social_national_liberal_revolution"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_social_national_liberal_revolution.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_trial_gouin"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_trial_gouin.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_cga_victory"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_cga_victory.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_paysan_party"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_paysan_party.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_fnsea"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fnsea.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_corporation_paysan"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_corporation_paysan.dds"
+	}
+
+	#圣西门&骑士团
+	spriteType = {
+		name = "GFX_goal_FRA_resurgent_of_sansimonism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_resurgent_of_sansimonism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_absorb_sorelian"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_absorb_sorelian.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_establish_BS"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_establish_BS.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_integrate_technocrats"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_integrate_technocrats.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_end_jacobinism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_end_jacobinism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_end_syndicalism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_end_syndicalism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_bulid_the_phalanstere"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_bulid_the_phalanstere.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_love_thy_neighbor"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_love_thy_neighbor.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_wave_of_industrialization"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_wave_of_industrialization.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_duty_of_national_defence"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_duty_of_national_defence.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_new_third_council"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_new_third_council.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_cult_of_science"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_cult_of_science.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_sansimon_dream_realized"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_sansimon_dream_realized.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_fraternal_europe"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_fraternal_europe.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_restore_calavry_spirits"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_restore_calavry_spirits.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_nationalist_allie"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_nationalist_allie.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_destory_socialist_bandits"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_destory_socialist_bandits.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_restore_christian_spirit"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_restore_christian_spirit.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_approach_agarians"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_approach_agarians.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_reestablish_templar"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_reestablish_templar.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_renaissence_of_france"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_renaissence_of_france.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_autonomy_of_ethnics"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_autonomy_of_ethnics.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_return_to_earth"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_return_to_earth.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_legionary_state"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_legionary_state.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_aristocracy_populism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_aristocracy_populism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_spritual_revolution"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_spritual_revolution.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_aryan_socialism"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_aryan_socialism.dds"
+	}
+	spriteType = {
+		name = "GFX_goal_FRA_towards_a_free_europe"
+		texturefile = "gfx/interface/goals/KXX_COF/FRA_towards_a_free_europe.dds"
+	}
+
+}

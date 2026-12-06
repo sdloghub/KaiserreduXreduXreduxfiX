@@ -1,0 +1,94 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_An_Ziwen"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Ai_Ziwen.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_Chen_Yi"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Chen_Yi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Chen_Yonggui"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Chen_Yonggui.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Chen_Yun"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Chen_Yun.dds"
+	}
+	spriteType = {
+		name = "GFX_Cheng_Zihua"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Cheng_Zihua.dds"
+	}
+	spriteType = {
+		name = "GFX_Deng_Xiaoping"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Deng_Xiaoping.dds"
+	}
+	spriteType = {
+		name = "GFX_Ding_Ling"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Ding_Ling.dds"
+	}
+	spriteType = {
+		name = "GFX_Gu_Shunzhang"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Gu_Shunzhang.dds"
+	}
+	spriteType = {
+		name = "GFX_Hu_Yepin"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Hu_Yepin.dds"
+	}
+	spriteType = {
+		name = "GFX_Li_Xiannian"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Li_Xiannian.dds"
+	}
+	spriteType = {
+		name = "GFX_Liu_Shaoqi"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Liu_Shaoqi.dds"
+	}
+	spriteType = {
+		name = "GFX_Qiao_Guanhua"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Qiao_Guanhua.dds"
+	}
+	spriteType = {
+		name = "GFX_Ruo_Shi"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Ruo_Shi.dds"
+	}
+	spriteType = {
+		name = "GFX_Wang_Dongxing"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Wang_Dongxing.dds"
+	}
+	spriteType = {
+		name = "GFX_Xiang_Zhingfa"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Xiang_Zhingfa.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Xiang_Jingyu"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Xiang_Jingyu.dds"
+	}
+	spriteType = {
+		name = "GFX_Zhang_Wentian"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Zhang_Wentian.dds"
+	}
+	spriteType = {
+		name = "GFX_Zhang_Yunyi"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Zhang_Yunyi.dds"
+	}
+	spriteType = {
+		name = "GFX_Zhou_Yang"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Zhou_Yang.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Kang_Sheng"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Kang_Sheng.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Zhang_Guotao"
+		texturefile = "gfx/interface/ministers/CNH/CNH_Zhang_Guotao.dds"
+	}
+	
+}

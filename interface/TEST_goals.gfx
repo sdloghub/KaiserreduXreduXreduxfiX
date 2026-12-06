@@ -1,0 +1,553 @@
+SpriteTypes = {
+
+	SpriteType = {
+		name = "GFX_goal_AST_AAPA"
+		texturefile = "gfx/interface/goals/AST/AST_AAPA.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_AAPA_unionisation"
+		texturefile = "gfx/interface/goals/AST/AST_AAPA_unionisation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_aborigonal_citizenship_achived"
+		texturefile = "gfx/interface/goals/AST/AST_aborigonal_citizenship_achived.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_aborigonal_land"
+		texturefile = "gfx/interface/goals/AST/AST_aborigonal_land.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_across_the_tasman"
+		texturefile = "gfx/interface/goals/AST/AST_across_the_tasman.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_ACTU"
+		texturefile = "gfx/interface/goals/AST/AST_ACTU.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_actu_big_union"
+		texturefile = "gfx/interface/goals/AST/AST_actu_big_union.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_all_for_me_grog"
+		texturefile = "gfx/interface/goals/AST/AST_all_for_me_grog.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_american_socialism_imported"
+		texturefile = "gfx/interface/goals/AST/AST_american_socialism_imported.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_Angaisnt_rascism"
+		texturefile = "gfx/interface/goals/AST/AST_Angaisnt_rascism.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_anti-conscription"
+		texturefile = "gfx/interface/goals/AST/AST_anti-conscription.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_australasian_iww"
+		texturefile = "gfx/interface/goals/AST/AST_australasian_iww.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_Australia_red_blood"
+		texturefile = "gfx/interface/goals/AST/AST_Australia_red_blood.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_auxillery_union_militarisation"
+		texturefile = "gfx/interface/goals/AST/AST_auxillery_union_militarisation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_awu_in_line"
+		texturefile = "gfx/interface/goals/AST/AST_awu_in_line.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_batler"
+		texturefile = "gfx/interface/goals/AST/AST_batler.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_beneath_the_southern_cross"
+		texturefile = "gfx/interface/goals/AST/AST_beneath_the_southern_cross.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_bennet"
+		texturefile = "gfx/interface/goals/AST/AST_bennet.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_bind_together_the_unions"
+		texturefile = "gfx/interface/goals/AST/AST_bind_together_the_unions.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_black_hand"
+		texturefile = "gfx/interface/goals/AST/AST_black_hand.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_bosses_picket_line"
+		texturefile = "gfx/interface/goals/AST/AST_bosses_picket_line.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_bumped_into_parliment"
+		texturefile = "gfx/interface/goals/AST/AST_bumped_into_parliment.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_capitalism_wrangled"
+		texturefile = "gfx/interface/goals/AST/AST_capitalism_wrangled.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_commited_aborigonal_rights"
+		texturefile = "gfx/interface/goals/AST/AST_commited_aborigonal_rights.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_CPA_victory"
+		texturefile = "gfx/interface/goals/AST/AST_CPA_victory.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_crush_cpa"
+		texturefile = "gfx/interface/goals/AST/AST_crush_cpa.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_css_turned_cheka"
+		texturefile = "gfx/interface/goals/AST/AST_css_turned_cheka.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_dreamtime"
+		texturefile = "gfx/interface/goals/AST/AST_dreamtime.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_Ecological"
+		texturefile = "gfx/interface/goals/AST/AST_Ecological.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_english_support"
+		texturefile = "gfx/interface/goals/AST/AST_english_support.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_every_capitalist_a_picket_line"
+		texturefile = "gfx/interface/goals/AST/AST_every_capitalist_a_picket_line.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_expand_ranks"
+		texturefile = "gfx/interface/goals/AST/AST_expand_ranks.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_expand_social_services"
+		texturefile = "gfx/interface/goals/AST/AST_expand_social_services.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_extinction"
+		texturefile = "gfx/interface/goals/AST/AST_extinction.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_factionalism_increases"
+		texturefile = "gfx/interface/goals/AST/AST_factionalism_increases.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_factional_collapse"
+		texturefile = "gfx/interface/goals/AST/AST_factional_collapse.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_federalise_unions"
+		texturefile = "gfx/interface/goals/AST/AST_federalise_unions.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_further_gender_equality"
+		texturefile = "gfx/interface/goals/AST/AST_further_gender_equality.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_Garveite"
+		texturefile = "gfx/interface/goals/AST/AST_Garveite.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_golden_miles"
+		texturefile = "gfx/interface/goals/AST/AST_golden_miles.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_hunting"
+		texturefile = "gfx/interface/goals/AST/AST_hunting.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_Industral_parliments"
+		texturefile = "gfx/interface/goals/AST/AST_Industral_parliments.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_industrial_congress"
+		texturefile = "gfx/interface/goals/AST/AST_industrial_congress.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_industrial_democracy"
+		texturefile = "gfx/interface/goals/AST/AST_industrial_democracy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_investigation"
+		texturefile = "gfx/interface/goals/AST/AST_investigation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_iron_fist_agaisnt_capitalism"
+		texturefile = "gfx/interface/goals/AST/AST_iron_fist_agaisnt_capitalism.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_iww_incorperated"
+		texturefile = "gfx/interface/goals/AST/AST_iww_incorperated.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_iww_in_place"
+		texturefile = "gfx/interface/goals/AST/AST_iww_in_place.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_i_slp"
+		texturefile = "gfx/interface/goals/AST/AST_i_slp.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_kill_afm"
+		texturefile = "gfx/interface/goals/AST/AST_kill_afm.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_labor_intergartion"
+		texturefile = "gfx/interface/goals/AST/AST_labor_intergartion.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_land_grants_to_supporters"
+		texturefile = "gfx/interface/goals/AST/AST_land_grants_to_supporters.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_land_socialisation"
+		texturefile = "gfx/interface/goals/AST/AST_land_socialisation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_leninism_down_under"
+		texturefile = "gfx/interface/goals/AST/AST_leninism_down_under.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_lockout_the_ruling_class"
+		texturefile = "gfx/interface/goals/AST/AST_lockout_the_ruling_class.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_maintain_fedralisation"
+		texturefile = "gfx/interface/goals/AST/AST_maintain_fedralisation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_maintain_local_autonomy"
+		texturefile = "gfx/interface/goals/AST/AST_maintain_local_autonomy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_mass_ACTU_unionisation"
+		texturefile = "gfx/interface/goals/AST/AST_mass_ACTU_unionisation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_mass_education"
+		texturefile = "gfx/interface/goals/AST/AST_mass_education.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_mass_nationalise"
+		texturefile = "gfx/interface/goals/AST/AST_mass_nationalise.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_mass_socialist_education"
+		texturefile = "gfx/interface/goals/AST/AST_mass_socialist_education.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_merge_the_unions"
+		texturefile = "gfx/interface/goals/AST/AST_merge_the_unions.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_militarised_unions"
+		texturefile = "gfx/interface/goals/AST/AST_militarised_unions.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_militarise_aborigonal_defence"
+		texturefile = "gfx/interface/goals/AST/AST_militarise_aborigonal_defence.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_nation_guided_by_army"
+		texturefile = "gfx/interface/goals/AST/AST_nation_guided_by_army.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_naval_power"
+		texturefile = "gfx/interface/goals/AST/AST_naval_power.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_never_defeated"
+		texturefile = "gfx/interface/goals/AST/AST_never_defeated.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_new_republic"
+		texturefile = "gfx/interface/goals/AST/AST_new_republic.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_non_syndiclist_big_union"
+		texturefile = "gfx/interface/goals/AST/AST_non_syndiclist_big_union.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_nzl_strike"
+		texturefile = "gfx/interface/goals/AST/AST_nzl_strike.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_one_big_union"
+		texturefile = "gfx/interface/goals/AST/AST_one_big_union.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_our_american_allies"
+		texturefile = "gfx/interface/goals/AST/AST_our_american_allies.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_party_ranks_expansion"
+		texturefile = "gfx/interface/goals/AST/AST_party_ranks_expansion.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_puppet_parliment"
+		texturefile = "gfx/interface/goals/AST/AST_puppet_parliment.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_rapid_socialisation"
+		texturefile = "gfx/interface/goals/AST/AST_rapid_socialisation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_red_trade_unions"
+		texturefile = "gfx/interface/goals/AST/AST_red_trade_unions.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_resumtion_of_monopoly"
+		texturefile = "gfx/interface/goals/AST/AST_resumtion_of_monopoly.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_return_children"
+		texturefile = "gfx/interface/goals/AST/AST_return_children.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_revenge_against_the_traitor"
+		texturefile = "gfx/interface/goals/AST/AST_revenge_against_the_traitor.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_rum_corp_enrichment"
+		texturefile = "gfx/interface/goals/AST/AST_rum_corp_enrichment.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_rural_development"
+		texturefile = "gfx/interface/goals/AST/AST_rural_development.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_rural_Incorperation"
+		texturefile = "gfx/interface/goals/AST/AST_rural_Incorperation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_save_our_culture"
+		texturefile = "gfx/interface/goals/AST/AST_save_our_culture.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_scabs_crushed"
+		texturefile = "gfx/interface/goals/AST/AST_scabs_crushed.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_scab_extintion"
+		texturefile = "gfx/interface/goals/AST/AST_scab_extintion.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_second_rum_rebellion"
+		texturefile = "gfx/interface/goals/AST/AST_second_rum_rebellion.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_seize_anti_socialist"
+		texturefile = "gfx/interface/goals/AST/AST_seize_anti_socialist.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_slp_vicotria"
+		texturefile = "gfx/interface/goals/AST/AST_slp_vicotria.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_SLP_victory"
+		texturefile = "gfx/interface/goals/AST/AST_SLP_victory.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_socialist_trade_unionism"
+		texturefile = "gfx/interface/goals/AST/AST_socialist_trade_unionism.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_social_security"
+		texturefile = "gfx/interface/goals/AST/AST_social_security.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_sovreignty_vanguard"
+		texturefile = "gfx/interface/goals/AST/AST_sovreignty_vanguard.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_strengthen_production"
+		texturefile = "gfx/interface/goals/AST/AST_strengthen_production.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_teacher_union_supported"
+		texturefile = "gfx/interface/goals/AST/AST_teacher_union_supported.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_Terra_Nullius"
+		texturefile = "gfx/interface/goals/AST/AST_Terra_Nullius.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_throw_out_blamey"
+		texturefile = "gfx/interface/goals/AST/AST_throw_out_blamey.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_unionisation_effort"
+		texturefile = "gfx/interface/goals/AST/AST_unionisation_effort.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_unions_in_every_workplace"
+		texturefile = "gfx/interface/goals/AST/AST_unions_in_every_workplace.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_unions_support_teachers"
+		texturefile = "gfx/interface/goals/AST/AST_unions_support_teachers.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_united_on_side"
+		texturefile = "gfx/interface/goals/AST/AST_united_on_side.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_usf_incorperation"
+		texturefile = "gfx/interface/goals/AST/AST_usf_incorperation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_white_australia_dead"
+		texturefile = "gfx/interface/goals/AST/AST_white_australia_dead.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_white_supremecy"
+		texturefile = "gfx/interface/goals/AST/AST_white_supremecy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_womens_rights_push"
+		texturefile = "gfx/interface/goals/AST/AST_womens_rights_push.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_workers_media"
+		texturefile = "gfx/interface/goals/AST/AST_workers_media.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_workers_rights_permanently_enshrined"
+		texturefile = "gfx/interface/goals/AST/AST_workers_rights_permanently_enshrined.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_workers_united"
+		texturefile = "gfx/interface/goals/AST/AST_workers_united.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_worker_democracy"
+		texturefile = "gfx/interface/goals/AST/AST_worker_democracy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_AST_wringed_with_menace"
+		texturefile = "gfx/interface/goals/AST/AST_wringed_with_menace.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_r"
+		texturefile = "gfx/interface/goals/AST/r.dds"
+	}
+
+}

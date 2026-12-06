@@ -1,0 +1,83 @@
+spriteTypes = {
+	### EUR ###
+	spriteType = {
+		name = "GFX_idea_EUR_mosleymarx"
+		texturefile = "gfx/interface/ideas/marx_mosley.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EUR_trial"
+		texturefile = "gfx/interface/ideas/TREMBLE.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EUR_eurobuild"
+		texturefile = "gfx/interface/ideas/eurobuild.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EUR_crusade"
+		texturefile = "gfx/interface/ideas/crusade.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EUR_shinybritain"
+		texturefile = "gfx/interface/ideas/centreofcivilization.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EUR_eurodream"
+		texturefile = "gfx/interface/ideas/eurodream.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EUR_atlandam"
+		texturefile = "gfx/interface/ideas/atlantrodam.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EUR_highway"
+		texturefile = "gfx/interface/ideas/highway.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_EUR_tucbuilding"
+		texturefile = "gfx/interface/ideas/mosleybuilding.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_italyreforge"
+		texturefile = "gfx/interface/ideas/italyreforge.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_italianmarketsocialism"
+		texturefile = "gfx/interface/ideas/italianmarketsocialism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_italianhierarchy"
+		texturefile = "gfx/interface/ideas/italianhierarchy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_italiancorporatism"
+		texturefile = "gfx/interface/ideas/italiancorporatism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_eternalmusso"
+		texturefile = "gfx/interface/ideas/eternalmusso.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_eternalbianchi"
+		texturefile = "gfx/interface/ideas/eternalbianchi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_mussolinism"
+		texturefile = "gfx/interface/ideas/mussolinism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_bianchism"
+		texturefile = "gfx/interface/ideas/bianchism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_peasantvanguard"
+		texturefile = "gfx/interface/ideas/peasantvanguard.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_revspirit"
+		texturefile = "gfx/interface/ideas/revspirit.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SRI_christiansocialism"
+		texturefile = "gfx/interface/ideas/christiansocialism.dds"
+	}
+}

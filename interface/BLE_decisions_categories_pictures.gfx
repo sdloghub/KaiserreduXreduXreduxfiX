@@ -1,0 +1,8 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_ideology_blessings_subtype"
+		texturefile = "gfx/interface/ideologies/subideologies/50_blessings_subtype.dds"
+	}
+
+}

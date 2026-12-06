@@ -1,0 +1,296 @@
+spriteTypes = {
+	#Montenegro
+	#News
+	
+	spriteType = {
+		name = "GFX_news_event_MNT_blazo_coup"
+		texturefile = "gfx/event_news_pictures/BOTDE/MNT/MNT_blazo_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_MNT_nat_coup"
+		texturefile = "gfx/event_news_pictures/BOTDE/MNT/MNT_nat_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_MNT_retvrn_alexander"
+		texturefile = "gfx/event_news_pictures/BOTDE/MNT/MNT_retvrn_alexander.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_MNT_retvrn_dioclea"
+		texturefile = "gfx/event_news_pictures/BOTDE/MNT/MNT_retvrn_dioclea.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_MNT_ripbozo_news"
+		texturefile = "gfx/event_news_pictures/BOTDE/MNT/MNT_ripbozo_news.dds"
+	}
+	
+	
+	
+	#Regualr
+	
+	spriteType = {
+		name = "GFX_event_MNT_illyria_map"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_illyria_map.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_MNT_podgorica_assembly"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_podgorica_assembly.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_event_MNT_trad_infantry"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_trad_infantry.dds"
+	}
+	spriteType = {
+		name = "GFX_event_narodni_obec_legionari"
+		texturefile = "gfx/event_news_pictures/BOTDE/MNT/narodni_obec_legionari.png"
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_event_MNT_chetnik_monument"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_chetnik_monument.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_tsar_bridge"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_tsar_bridge.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_podgorica_panoram"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_podgorica_panoram.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_passenger_air"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_passenger_air.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_air_show"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_air_show.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_budva"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_budva.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_nikola"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_nikola.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_Petar_Perunovic_Perun_Guslar"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_Petar_Perunovic_Perun_Guslar.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_cigarette_thing"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_cigarette_thing.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_butterfly"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_butterfly.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_green_medal"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_green_medal.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_mausoleum"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_mausoleum.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_mausoleum_2"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_mausoleum_2.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_royal_palace"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_royal_palace.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_cetinje"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_cetinje.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_major_partisans_crvenasi"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_major_partisans_crvenasi.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_tara_river_canyon"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_tara_river_canyon.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_durdevica_tara_bridge"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_durdevica_tara_bridge.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_stamp"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_stamp.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_bm"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_bm.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_njegus"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_njegus.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_cetinje_2"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_cetinje_2.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_trebjesa"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_trebjesa.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_alexander"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_alexander.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_alexander_2"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_alexander_2.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_charles_douglas"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_charles_douglas.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_tamo_daleko"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_tamo_daleko.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_soldiers"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_soldiers.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_partisans"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_partisans.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_palace"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_palace.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_zelenasi"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_zelenasi.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_trad_inf_2"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_trad_inf_2.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_coup"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_house_petrovic_njegos"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_house_petrovic_njegos.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_wounded_montenegrin"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_wounded_montenegrin.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_general_popovic"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_general_popovic.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_AUS_troops"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_AUS_troops.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_austrian_industries"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_austrian_industries.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_austrian_industries_2"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_austrian_industries_2.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_kotor_port"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_kotor_port.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_radio"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_radio.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_lazar"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_lazar.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_berane"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_berane.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_rebel_dead"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_rebel_dead.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_pavle_durisic"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_pavle_durisic.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_greens"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_greens.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_glas"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_glas.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_arso"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_arso.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_minutemen"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_minutemen.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_medi_map"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_medi_map.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_Baldacci"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_Baldacci.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_anthem_sheetmusic"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_anthem_sheetmusic.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_velimir_terzic"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_velimir_terzic.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_inn"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_inn.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_heritage"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_heritage.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_prince_milo"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_prince_milo.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_prince_mirko"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_prince_mirko.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_one_partisan"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_one_partisan.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_the_mascot_chika_herself"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_the_mascot_chika_herself.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_football"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_football.dds"
+	}
+	spriteType = {
+		name = "GFX_event_MNT_waterpolo"
+		texturefile = "gfx/event_pictures/Europe/Montenegro/MNT_waterpolo.dds"
+	}
+	
+}

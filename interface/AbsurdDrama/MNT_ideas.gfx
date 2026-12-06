@@ -1,0 +1,55 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_MNT_greens"
+		texturefile = "gfx/interface/ideas/MNT/MNT_greens.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_energy"
+		texturefile = "gfx/interface/ideas/MNT/MNT_energy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_dinaric"
+		texturefile = "gfx/interface/ideas/MNT/MNT_dinaric.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_dinar"
+		texturefile = "gfx/interface/ideas/MNT/MNT_dinar.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_DANU"
+		texturefile = "gfx/interface/ideas/MNT/MNT_DANU.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_bauxite_niksic"
+		texturefile = "gfx/interface/ideas/MNT/MNT_bauxite_niksic.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_serb_separatism"
+		texturefile = "gfx/interface/ideas/MNT/MNT_serb_separatism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_AUS_foderalismusplan"
+		texturefile = "gfx/interface/ideas/MNT/AUS_foderalismusplan.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_aryan_soul"
+		texturefile = "gfx/interface/ideas/MNT/MNT_aryan_soul.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_slavic_physique"
+		texturefile = "gfx/interface/ideas/MNT/MNT_slavic_physique.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_rome_heart"
+		texturefile = "gfx/interface/ideas/MNT/MNT_rome_heart.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_towards_true_freedom"
+		texturefile = "gfx/interface/ideas/MNT/MNT_towards_true_freedom.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_MNT_neo_slavic_nation"
+		texturefile = "gfx/interface/ideas/MNT/MNT_neo_slavic_nation.dds"
+	}
+	
+}

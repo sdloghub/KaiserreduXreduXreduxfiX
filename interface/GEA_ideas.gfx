@@ -1,0 +1,263 @@
+spriteTypes = {	
+	#国家精神
+	spriteType = {
+		name = "GFX_idea_ger_investment"
+		texturefile = "gfx/interface/ideas/gea/GEA_ger_investment.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_greece"
+		texturefile = "gfx/interface/ideas/gea/GEA_greece.png"
+	}
+	spriteType = {
+		name = "GFX_GEA_colonial_government_icon"
+		textureFile = "gfx/interface/autonomy/autonomy_colonial_government_icon.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_mucke_reform"
+		texturefile = "gfx/interface/ideas/gea/GEA_mucke_reform.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_loyal_officers"
+		texturefile = "gfx/interface/ideas/gea/GEA_loyal_officers.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_focus_econ"
+		texturefile = "gfx/interface/ideas/gea/GEA_focus_econ.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_focus_stab"
+		texturefile = "gfx/interface/ideas/gea/GEA_focus_stab.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_collapsing_colonial_finances"
+		texturefile = "gfx/interface/ideas/gea/GEA_collapsing_colonial_finances.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_collapsing_colonial_finances2"
+		texturefile = "gfx/interface/ideas/gea/GEA_stable_finances.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_support_from_ger"
+		texturefile = "gfx/interface/ideas/gea/GEA_support_from_ger.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_support_from_aog"
+		texturefile = "gfx/interface/ideas/gea/GEA_support_from_aog.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ger_oligopoly"
+		texturefile = "gfx/interface/ideas/gea/GEA_ger_oligopoly.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_tax"
+		texturefile = "gfx/interface/ideas/gea/GEA_tax.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_legal_exploitation"
+		texturefile = "gfx/interface/ideas/gea/GEA_legal_exploitation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_widen_trade_lines"
+		texturefile = "gfx/interface/ideas/gea/GEA_widen_trade_lines.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_amend_law"
+		texturefile = "gfx/interface/ideas/gea/GEA_amend_law.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_little_welfare"
+		texturefile = "gfx/interface/ideas/gea/GEA_little_welfare.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_little_welfare1"
+		texturefile = "gfx/interface/ideas/gea/GEA_little_welfare1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_industrial_complex"
+		texturefile = "gfx/interface/ideas/gea/GEA_industrial_complex.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_AOG_profits_idea"
+		texturefile = "gfx/interface/ideas/gea/GEA_AOG_profits_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_colonial_question"
+		texturefile = "gfx/interface/ideas/gea/GEA_colonial_question.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_admirality"
+		texturefile = "gfx/interface/ideas/gea/GEA_admirality.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_expropriation_of_land"
+		texturefile = "gfx/interface/ideas/gea/GEA_expropriation_of_land.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_best_of_colonies"
+		texturefile = "gfx/interface/ideas/gea/GEA_best_of_colonies.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_militarization1"
+		texturefile = "gfx/interface/ideas/gea/GEA_militarization1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_militarization2"
+		texturefile = "gfx/interface/ideas/gea/GEA_militarization2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_corporate_economy"
+		texturefile = "gfx/interface/ideas/gea/GEA_corporate_economy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_fordism"
+		texturefile = "gfx/interface/ideas/gea/GEA_fordism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Extreme_exploitation"
+		texturefile = "gfx/interface/ideas/gea/GEA_Extreme_exploitation.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_expropriation_enterprise"
+		texturefile = "gfx/interface/ideas/gea/GEA_expropriation_enterprise.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_secure_naval"
+		texturefile = "gfx/interface/ideas/gea/GEA_secure_naval.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_gea_army"
+		texturefile = "gfx/interface/ideas/gea/GEA_gea_army.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ordnance"
+		texturefile = "gfx/interface/ideas/gea/GEA_ordnance.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Fire_coverage"
+		texturefile = "gfx/interface/ideas/gea/GEA_Fire_coverage.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_anti_tank"
+		texturefile = "gfx/interface/ideas/gea/GEA_anti_tank.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_secret_army"
+		texturefile = "gfx/interface/ideas/gea/GEA_secret_army1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_marine"
+		texturefile = "gfx/interface/ideas/gea/GEA_marine.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_submarine"
+		texturefile = "gfx/interface/ideas/gea/GEA_submarine.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_repair_ship"
+		texturefile = "gfx/interface/ideas/gea/GEA_repair_ship.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Red_Baron"
+		texturefile = "gfx/interface/ideas/gea/GEA_Red_Baron.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_heye"
+		texturefile = "gfx/interface/ideas/gea/GEA_heye.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_governor_gaze_idea"
+		texturefile = "gfx/interface/ideas/gea/GEA_governor_gaze_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_labor_regulations"
+		texturefile = "gfx/interface/ideas/gea/GEA_labor_regulations.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_air_support"
+		texturefile = "gfx/interface/ideas/gea/GEA_air_support.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_air_army"
+		texturefile = "gfx/interface/ideas/gea/GEA_air_army.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_navy_bomber"
+		texturefile = "gfx/interface/ideas/gea/GEA_navy_bomber.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_large_bomb"
+		texturefile = "gfx/interface/ideas/gea/GEA_large_bomb.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_workers_market"
+		texturefile = "gfx/interface/ideas/gea/GEA_laborer.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_attack_ast"
+		texturefile = "gfx/interface/ideas/gea/GEA_attack_ast.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_attack_jap"
+		texturefile = "gfx/interface/ideas/gea/GEA_attack_jap.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_fuck_kmt"
+		texturefile = "gfx/interface/ideas/gea/GEA_fuck_kmt.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_mine"
+		texturefile = "gfx/interface/ideas/gea/GEA_mine.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_railway"
+		texturefile = "gfx/interface/ideas/gea/GEA_railway.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_attack"
+		texturefile = "gfx/interface/ideas/gea/attack.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_bomb"
+		texturefile = "gfx/interface/ideas/gea/bomb.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_land_army"
+		texturefile = "gfx/interface/ideas/gea/GEA_land_army.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_air_army_heye"
+		texturefile = "gfx/interface/ideas/gea/GEA_air_army_heye.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_navy"
+		texturefile = "gfx/interface/ideas/gea/GEA_navy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_heye_rule"
+		texturefile = "gfx/interface/ideas/gea/GEA_heye_rule.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_Vigorously_suppress"
+		texturefile = "gfx/interface/ideas/gea/GEA_Vigorously_suppress.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_schorner_rule"
+		texturefile = "gfx/interface/ideas/gea/GEA_schorner_rule.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_blood_eagle"
+		texturefile = "gfx/interface/ideas/gea/GEA_blood_eagle.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_Defend_indochina"
+		texturefile = "gfx/interface/ideas/gea/GEA_kill_them.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GEA_schorner_army"
+		texturefile = "gfx/interface/ideas/gea/GEA_schorner_army.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_Deutsche_East_Asia_Railway"
+		texturefile = "gfx/interface/ideas/gea/Deutsche_East_Asia_Railway.dds"
+	}
+}

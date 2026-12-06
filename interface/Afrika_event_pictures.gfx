@@ -1,0 +1,390 @@
+spriteTypes = {
+
+	# Afrika news events
+	spriteType = {
+		name = "GFX_news_event_leopoldville"
+		texturefile = "gfx/event_news_pictures/Africa/Mittelafrika/leopoldville.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_kenya_government"
+		texturefile = "gfx/event_news_pictures/Africa/Mittelafrika/kenya_government.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_german_nigeria"
+		texturefile = "gfx/event_news_pictures/Africa/Mittelafrika/german_nigeria.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_copperbelt"
+		texturefile = "gfx/event_news_pictures/Africa/Mittelafrika/copperbelt.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_sierra"
+		texturefile = "gfx/event_news_pictures/Africa/Mittelafrika/sierra.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_kumasi"
+		texturefile = "gfx/event_news_pictures/Africa/Mittelafrika/kumasi.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_uganda_crisis"
+		texturefile = "gfx/event_news_pictures/Africa/Mittelafrika/uganda_crisis.dds"
+	}
+	
+#More News
+
+	spriteType = {
+		name = "GFX_news_event_yucatan"
+		texturefile = "gfx/event_news_pictures/More/yucatan.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_ogaden"
+		texturefile = "gfx/event_news_pictures/More/ogaden.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_cuban"
+		texturefile = "gfx/event_news_pictures/More/cuban.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_parsley"
+		texturefile = "gfx/event_news_pictures/More/parsley.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_haiti"
+		texturefile = "gfx/event_news_pictures/More/haiti.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_news_event_guatemala"
+		texturefile = "gfx/event_news_pictures/More/guatemala.dds"
+	}
+
+	spriteType = {
+		name = "GFX_news_event_salvadore"
+		texturefile = "gfx/event_news_pictures/More/salvadore.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_honduras"
+		texturefile = "gfx/event_news_pictures/More/honduras.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_nicaragua"
+		texturefile = "gfx/event_news_pictures/More/nicaragua.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_panama"
+		texturefile = "gfx/event_news_pictures/More/panama.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_ulster"
+		texturefile = "gfx/event_news_pictures/More/ulster.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_brussels"
+		texturefile = "gfx/event_news_pictures/More/brussels.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_pacificwar"
+		texturefile = "gfx/event_news_pictures/More/pacificwar.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_kingston"
+		texturefile = "gfx/event_news_pictures/More/kingston.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_icelandic"
+		texturefile = "gfx/event_news_pictures/More/icelandic.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_montevideo"
+		texturefile = "gfx/event_news_pictures/More/montevideo.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_copenhagen"
+		texturefile = "gfx/event_news_pictures/More/copenhagen.dds"
+	}
+	# Event images
+	spriteType = {
+		name = "GFX_report_event_agronomics"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_agronomics.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_announcement"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_announcement.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_askari"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_askari.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_chiefs"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_chiefs.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_chiefs2"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_chiefs2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_church"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_church.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_church_lagos"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_church_lagos.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_coast"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_coast.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_coast2"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_coast2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_desert_huts"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_desert_huts.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_factory"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_factory.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_handshake"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_handshake.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_hmv"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_hmv.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_housing"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_housing.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_judges"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_judges.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_legco"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_legco.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_legco2"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_legco2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_lights"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_lights.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_nurse"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_nurse.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_oyo"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_oyo.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_port_big"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_port_big.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_port_city"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_port_city.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_port_goods"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_port_goods.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_port_military"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_port_military.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_port_rail"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_port_rail.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_port_river"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_port_river.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_railway"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_railway.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_railway2"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_railway2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_rural"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_rural.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_shop"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_shop.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_square"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_square.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_steamship"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_steamship.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_street"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_street.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_street2"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_street2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_street3"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_street3.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_streets4"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_streets4.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_streets5"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_streets5.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_tennis"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_tennis.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_troops"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_troops.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_troops2"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_troops2.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_house"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_house.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_lsb"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_lsb.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_bron"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_bron.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_sena"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_sena.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_magyar"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_magyar.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_casement"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_casement.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_afronaut"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_afronaut.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_africahouse"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_africahouse.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_hailey"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_hailey.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_uac"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_uac.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_stool"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_stool.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_elites"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_elites.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_teamaking"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_teamaking.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_picking"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_picking.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_farming"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_farming.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_sanders"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_sanders.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_andre"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_andre.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_felix"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_felix.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_mosque"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_mosque.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_lake"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_lake.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_nyoja"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_nyoja.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_gamer"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_gamer.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_pedro"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_pedro.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_windhoek"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_windhoek.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_sudwest"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_sudwest.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_samuel"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_samuel.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_schweitzer"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_schweitzer.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_stonetown"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_stonetown.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_duala"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_duala.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_krim"
+		texturefile = "gfx/event_pictures/Africa/Mittelafrika/GFX_report_event_krim.dds"
+	}
+}

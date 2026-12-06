@@ -1,0 +1,77 @@
+spriteTypes = {
+	#Ideology Bling
+	#NatSoc
+	
+	#nr
+	
+	spriteType = {
+		name = "GFX_ideology_anarcho_market_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/anarcho_market_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_military_anarchism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/military_anarchism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_falangism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/falangism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ledesma_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/ledesma.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ustase_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/ustase.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_national_programmatism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/national_programmatism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_eternal_revolution_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/eternal_revolution.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_popular_legionism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/popular_legionism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_revolutionary_chetnikism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/revolutionary_chetnikism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_ssnp_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/ssnp.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_arab_socialism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/arab_socialism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_regenerationism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/regenerationism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_pan_turkism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/pan_turkism.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ideology_technocratic_pan_turkism_bar"
+		textureFile = "gfx/interface/ideologies/ideology_bars/nr/technocratic_pan_turkism.dds"
+		legacy_lazy_load = no
+	}
+}

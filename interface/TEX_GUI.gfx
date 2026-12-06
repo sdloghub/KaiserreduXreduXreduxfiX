@@ -1,0 +1,122 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "AFP_PATH"
+		texturefile = "gfx/interface/TEXGUI/AFP_PATH.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "NPP_PATH"
+		texturefile = "gfx/interface/TEXGUI/NPP_PATH.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "NPP_PATH2"
+		texturefile = "gfx/interface/TEXGUI/NPP_PATH2.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "NPP_PATH3"
+		texturefile = "gfx/interface/TEXGUI/NPP_PATH4.png"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "AFP"
+		texturefile = "gfx/interface/TEXGUI/AFP.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "CP"
+		texturefile = "gfx/interface/TEXGUI/CP.dds"
+		transparencecheck = yes
+	}
+	
+	spriteType = {
+		name = "DP1"
+		texturefile = "gfx/interface/TEXGUI/DP.dds"
+		transparencecheck = yes
+	}
+	
+	spriteType = {
+		name = "DP2"
+		texturefile = "gfx/interface/TEXGUI/DP.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "NPP"
+		texturefile = "gfx/interface/TEXGUI/NPP.dds"
+		transparencecheck = yes
+	}
+	
+	spriteType = {
+		name = "pointer1"
+		texturefile = "gfx/interface/TEXGUI/pointer1.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "pointer2"
+		texturefile = "gfx/interface/TEXGUI/pointer2.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "pointer3"
+		texturefile = "gfx/interface/TEXGUI/pointer3.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "pointer4"
+		texturefile = "gfx/interface/TEXGUI/pointer4.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "pointer5"
+		texturefile = "gfx/interface/TEXGUI/pointer5.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "pointer6"
+		texturefile = "gfx/interface/TEXGUI/pointer6.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "smith"
+		texturefile = "gfx/interface/TEXGUI/smith.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "earl"
+		texturefile = "gfx/interface/TEXGUI/earl.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "coughlin"
+		texturefile = "gfx/interface/TEXGUI/coughlin.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "bingham"
+		texturefile = "gfx/interface/TEXGUI/bingham.dds"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "cutting"
+		texturefile = "gfx/interface/TEXGUI/cutting.dds"
+		transparencecheck = yes
+	}
+}

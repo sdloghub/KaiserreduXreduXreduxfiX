@@ -1,0 +1,616 @@
+spriteTypes = {	
+
+	SpriteType = {
+	name = "JONS_all_eyes_on_you"
+	texturefile = "gfx/interface/focus/JONS_all_eyes_on_you.dds"			
+	}
+	SpriteType = {
+	name = "JONS_eventful_period"
+	texturefile = "gfx/interface/focus/JONS_eventful_period.dds"			
+	}
+	SpriteType = {
+	name = "JONS_a_terrible_price"
+	texturefile = "gfx/interface/focus/JONS_a_terrible_price.dds"			
+	}
+	SpriteType = {
+	name = "JONS_conquista_el_pais"
+	texturefile = "gfx/interface/focus/JONS_conquista_el_pais.dds"			
+	}
+	SpriteType = {
+	name = "JONS_choke_tightly"
+	texturefile = "gfx/interface/focus/JONS_choke_tightly.dds"			
+	}
+	SpriteType = {
+	name = "JONS_no_step_back"
+	texturefile = "gfx/interface/focus/JONS_no_step_back.dds"			
+	}
+	SpriteType = {
+	name = "JONS_ruins"
+	texturefile = "gfx/interface/focus/JONS_ruins.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Labor_workers"
+	texturefile = "gfx/interface/focus/JONS_Labor_workers.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Regularize_the_militia"
+	texturefile = "gfx/interface/focus/JONS_Regularize_the_militia.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Spain_nationalism"
+	texturefile = "gfx/interface/focus/JONS_Spain_nationalism.dds"			
+	}
+	SpriteType = {
+	name = "JONS_The_National_Syndicalist_Revolution"
+	texturefile = "gfx/interface/focus/JONS_The_National_Syndicalist_Revolution.dds"			
+	}
+	SpriteType = {
+	name = "JONS_without_mercy"
+	texturefile = "gfx/interface/focus/JONS_without_mercy.dds"			
+	}
+	SpriteType = {
+	name = "JONS_regeneracionismo"
+	texturefile = "gfx/interface/focus/JONS_regeneracionismo.dds"			
+	}
+	SpriteType = {
+	name = "JONS_The_rebirth_of_the_nation"
+	texturefile = "gfx/interface/focus/JONS_The_rebirth_of_the_nation.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Popular_art"
+	texturefile = "gfx/interface/focus/JONS_Popular_art.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Against_feudalism"
+	texturefile = "gfx/interface/focus/JONS_Against_feudalism.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Anti_totalist"
+	texturefile = "gfx/interface/focus/JONS_Anti_totalist.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Protecting_artists"
+	texturefile = "gfx/interface/focus/JONS_Protecting_artists.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Reinventing_the_Revolution"
+	texturefile = "gfx/interface/focus/JONS_Reinventing_the_Revolution.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Faculty_of_Arts"
+	texturefile = "gfx/interface/focus/JONS_Faculty_of_Arts.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Pierced_to_the_heart"
+	texturefile = "gfx/interface/focus/JONS_Pierced_to_the_heart.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Cult_of_reason"
+	texturefile = "gfx/interface/focus/JONS_Cult_of_reason.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Free_your_mind"
+	texturefile = "gfx/interface/focus/JONS_Free_your_mind.dds"			
+	}
+	SpriteType = {
+	name = "JONS_manifesto"
+	texturefile = "gfx/interface/focus/JONS_manifesto.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Beyond_the_future"
+	texturefile = "gfx/interface/focus/JONS_Beyond_the_future.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Simplify_government"
+	texturefile = "gfx/interface/focus/JONS_Simplify_government.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Strive_to_be_a_pioneer"
+	texturefile = "gfx/interface/focus/JONS_Strive_to_be_a_pioneer.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Reason_and_Art"
+	texturefile = "gfx/interface/focus/JONS_Reason_and_Art.dds"			
+	}
+	SpriteType = {
+	name = "NCNT_friend_of_Anarchism"
+	texturefile = "gfx/interface/focus/NCNT_friend_of_Anarchism.dds"			
+	}
+	SpriteType = {
+	name = "NCNT_friend_of_JONS"
+	texturefile = "gfx/interface/focus/NCNT_friend_of_JONS.dds"			
+	}
+	SpriteType = {
+	name = "FE_Cover_the_sky_with_one_hand"
+	texturefile = "gfx/interface/focus/FE_Cover_the_sky_with_one_hand.dds"			
+	}
+	SpriteType = {
+	name = "FE_Deployment_of_the_Falangist_militia"
+	texturefile = "gfx/interface/focus/FE_Deployment_of_the_Falangist_militia.dds"			
+	}
+	SpriteType = {
+	name = "FE_Ransom_for_the_military_industrial_complex"
+	texturefile = "gfx/interface/focus/FE_Ransom_for_the_military_industrial_complex.dds"			
+	}
+	SpriteType = {
+	name = "FE_Defend_the_front_line"
+	texturefile = "gfx/interface/focus/FE_Defend_the_front_line.dds"			
+	}
+	SpriteType = {
+	name = "FE_Meeting_with_the_King"
+	texturefile = "gfx/interface/focus/FE_Meeting_with_the_King.dds"			
+	}
+	SpriteType = {
+	name = "FE_Victory_of_the_Falangists"
+	texturefile = "gfx/interface/focus/FE_Victory_of_the_Falangists.dds"			
+	}
+	SpriteType = {
+	name = "FE_Steady_Franco"
+	texturefile = "gfx/interface/focus/FE_Steady_Franco.dds"			
+	}
+	SpriteType = {
+	name = "FE_Eternal_Spain"
+	texturefile = "gfx/interface/focus/FE_Eternal_Spain.dds"			
+	}
+	SpriteType = {
+	name = "FE_A_new_path_for_the_Falangists"
+	texturefile = "gfx/interface/focus/FE_A_new_path_for_the_Falangists.dds"			
+	}
+	SpriteType = {
+	name = "FE_Anarchic_brothers"
+	texturefile = "gfx/interface/focus/FE_Anarchic_brothers.dds"			
+	}
+	SpriteType = {
+	name = "FE_Long_live_the_leader"
+	texturefile = "gfx/interface/focus/FE_Long_live_the_leader.dds"			
+	}
+	SpriteType = {
+	name = "FE_Military_government"
+	texturefile = "gfx/interface/focus/FE_Military_government.dds"			
+	}
+	SpriteType = {
+	name = "FE_Operation_Spain"
+	texturefile = "gfx/interface/focus/FE_Operation_Spain.dds"			
+	}
+	SpriteType = {
+	name = "FE_The_Falangists_remained_in_power"
+	texturefile = "gfx/interface/focus/FE_The_Falangists_remained_in_power.dds"			
+	}
+	SpriteType = {
+	name = "FE_The_Godfather_of_Anarchy"
+	texturefile = "gfx/interface/focus/FE_The_Godfather_of_Anarchy.dds"			
+	}
+	SpriteType = {
+	name = "FE_Indulge_Spain"
+	texturefile = "gfx/interface/focus/FE_Indulge_Spain.dds"			
+	}
+	SpriteType = {
+	name = "FE_Military_hierarchy"
+	texturefile = "gfx/interface/focus/FE_Military_hierarchy.dds"			
+	}
+	SpriteType = {
+	name = "FE_Spain_Legion"
+	texturefile = "gfx/interface/focus/FE_Spain_Legion.dds"			
+	}
+	SpriteType = {
+	name = "FE_Suppression_of_Catalonia"
+	texturefile = "gfx/interface/focus/FE_Suppression_of_Catalonia.dds"			
+	}
+	SpriteType = {
+	name = "FE_Abolition_of_the_Iberian_concept"
+	texturefile = "gfx/interface/focus/FE_Abolition_of_the_Iberian_concept.dds"			
+	}
+	SpriteType = {
+	name = "FE_Ahnenerbe"
+	texturefile = "gfx/interface/focus/FE_Ahnenerbe.dds"			
+	}
+	SpriteType = {
+	name = "FE_Celticization"
+	texturefile = "gfx/interface/focus/FE_Celticization.dds"			
+	}
+	SpriteType = {
+	name = "FE_Celts"
+	texturefile = "gfx/interface/focus/FE_Celts.dds"			
+	}
+	SpriteType = {
+	name = "FE_Destroy_Britain"
+	texturefile = "gfx/interface/focus/FE_Destroy_Britain.dds"			
+	}
+	SpriteType = {
+	name = "FE_Heart_of_the_Empire"
+	texturefile = "gfx/interface/focus/FE_Heart_of_the_Empire.dds"			
+	}
+	SpriteType = {
+	name = "FE_hierarchy"
+	texturefile = "gfx/interface/focus/FE_hierarchy.dds"			
+	}
+	SpriteType = {
+	name = "FE_Legacy_of_Galicia"
+	texturefile = "gfx/interface/focus/FE_Legacy_of_Galicia.dds"			
+	}
+	SpriteType = {
+	name = "FE_The_Blessing_of_Cu_Chulainn"
+	texturefile = "gfx/interface/focus/FE_The_Blessing_of_Cu_Chulainn.dds"			
+	}
+	SpriteType = {
+	name = "FE_Generalissimo_of_Spain"
+	texturefile = "gfx/interface/focus/FE_Generalissimo_of_Spain.dds"			
+	}
+	SpriteType = {
+	name = "FE_Uilleam_Uallas"
+	texturefile = "gfx/interface/focus/FE_Uilleam_Uallas.dds"			
+	}
+	SpriteType = {
+	name = "FE_Visigothic_rebirth"
+	texturefile = "gfx/interface/focus/FE_Visigothic_rebirth.dds"			
+	}
+	SpriteType = {
+	name = "FE_Abolition_of_Latin"
+	texturefile = "gfx/interface/focus/FE_Abolition_of_Latin.dds"			
+	}
+	SpriteType = {
+	name = "FE_A_new_home_in_Spain"
+	texturefile = "gfx/interface/focus/FE_A_new_home_in_Spain.dds"			
+	}
+	SpriteType = {
+	name = "FE_sindicatos_libres"
+	texturefile = "gfx/interface/focus/FE_sindicatos_libres.dds"			
+	}
+	SpriteType = {
+	name = "FE_Yellow_roses"
+	texturefile = "gfx/interface/focus/FE_Yellow_roses.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Embrace_ultra_nationalism"
+	texturefile = "gfx/interface/focus/JONS_Embrace_ultra_nationalism.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Be_wary_of_bureaucracy"
+	texturefile = "gfx/interface/focus/JONS_Be_wary_of_bureaucracy.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Expand_the_class_struggle"
+	texturefile = "gfx/interface/focus/JONS_Expand_the_class_struggle.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Factory_democracy"
+	texturefile = "gfx/interface/focus/JONS_Factory_democracy.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Fight_against_extremism"
+	texturefile = "gfx/interface/focus/JONS_Fight_against_extremism.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Full_syndication"
+	texturefile = "gfx/interface/focus/JONS_Full_syndication.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Kick_out_the_nationalist_movement"
+	texturefile = "gfx/interface/focus/JONS_Kick_out_the_nationalist_movement.dds"			
+	}
+	SpriteType = {
+	name = "JONS_New_nationalism"
+	texturefile = "gfx/interface/focus/JONS_New_nationalism.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Pursue_national_rejuvenation"
+	texturefile = "gfx/interface/focus/JONS_Pursue_national_rejuvenation.dds"			
+	}
+	SpriteType = {
+	name = "JONS_The_Falangists_and_the_National_Syndicalists"
+	texturefile = "gfx/interface/focus/JONS_The_Falangists_and_the_National_Syndicalists.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Social_Renewal_Movement"
+	texturefile = "gfx/interface/focus/JONS_Social_Renewal_Movement.dds"			
+	}
+	SpriteType = {
+	name = "JONS_The_rise_of_Spain"
+	texturefile = "gfx/interface/focus/JONS_The_rise_of_Spain.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Triumph_of_national_syndicalism"
+	texturefile = "gfx/interface/focus/JONS_Triumph_of_national_syndicalism.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Cleaning_of_the_CNT_FAI_Group"
+	texturefile = "gfx/interface/focus/JONS_Cleaning_of_the_CNT_FAI_Group.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Forward_Spain"
+	texturefile = "gfx/interface/focus/JONS_Forward_Spain.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Ledesmas_folly"
+	texturefile = "gfx/interface/focus/JONS_Ledesmas_folly.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Liquidation_of_the_internal_national_liberation_movement"
+	texturefile = "gfx/interface/focus/JONS_Liquidation_of_the_internal_national_liberation_movement.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Marginalized_national_syndicalists"
+	texturefile = "gfx/interface/focus/JONS_Marginalized_national_syndicalists.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Mass_arrests_of_Jews"
+	texturefile = "gfx/interface/focus/JONS_Mass_arrests_of_Jews.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Merge_the_Falangist_Party_of_Spain"
+	texturefile = "gfx/interface/focus/JONS_Merge_the_Falangist_Party_of_Spain.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Promote_class_cooperation"
+	texturefile = "gfx/interface/focus/JONS_Promote_class_cooperation.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Propaganda_of_Spain_supremacism"
+	texturefile = "gfx/interface/focus/JONS_Propaganda_of_Spain_supremacism.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Suppression_of_the_workers_movement"
+	texturefile = "gfx/interface/focus/JONS_Suppression_of_the_workers_movement.dds"			
+	}
+	SpriteType = {
+	name = "JONS_Sweep_away_the_influence_of_the_red_thugs"
+	texturefile = "gfx/interface/focus/JONS_Sweep_away_the_influence_of_the_red_thugs.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Anarchic_military_martial_law"
+	texturefile = "gfx/interface/focus/CNT_Anarchic_military_martial_law.dds"			
+	}
+	SpriteType = {
+	name = "CNT_between_anarchism_and_syndicalism"
+	texturefile = "gfx/interface/focus/CNT_between_anarchism_and_syndicalism.dds"			
+	}
+	SpriteType = {
+	name = "CNT_between_anarchism_and_syndicalism2"
+	texturefile = "gfx/interface/focus/CNT_between_anarchism_and_syndicalism2.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Occupy_the_Streets_Movement"
+	texturefile = "gfx/interface/focus/CNT_Occupy_the_Streets_Movement.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Rely_on_the_Black_Army"
+	texturefile = "gfx/interface/focus/CNT_Rely_on_the_Black_Army.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Stability_brings_freedom"
+	texturefile = "gfx/interface/focus/CNT_Stability_brings_freedom.dds"			
+	}
+	SpriteType = {
+	name = "CNT_The_horror_of_anarchism"
+	texturefile = "gfx/interface/focus/CNT_The_horror_of_anarchism.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Get_rid_of_the_lazy"
+	texturefile = "gfx/interface/focus/CNT_Get_rid_of_the_lazy.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Harmonious_symbiosis"
+	texturefile = "gfx/interface/focus/CNT_Harmonious_symbiosis.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Malthusianism"
+	texturefile = "gfx/interface/focus/CNT_Malthusianism.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Revelation"
+	texturefile = "gfx/interface/focus/CNT_Revelation.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Personal_independence"
+	texturefile = "gfx/interface/focus/CNT_Personal_independence.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Sound_the_clarion_call_for_change"
+	texturefile = "gfx/interface/focus/CNT_Sound_the_clarion_call_for_change.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Spring_in_Spain"
+	texturefile = "gfx/interface/focus/CNT_Spring_in_Spain.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Decriminalization_of_sexual_minorities"
+	texturefile = "gfx/interface/focus/CNT_Decriminalization_of_sexual_minorities.dds"			
+	}
+	SpriteType = {
+	name = "CNT_An_attempt_at_mutualism"
+	texturefile = "gfx/interface/focus/CNT_An_attempt_at_mutualism.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Follow_Proudhon"
+	texturefile = "gfx/interface/focus/CNT_Follow_Proudhon.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Godwins_Wish"
+	texturefile = "gfx/interface/focus/CNT_Godwins_Wish.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Harmony_equality_fraternity"
+	texturefile = "gfx/interface/focus/CNT_Harmony_equality_fraternity.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Soulist_speculation"
+	texturefile = "gfx/interface/focus/CNT_Soulist_speculation.dds"			
+	}
+	SpriteType = {
+	name = "CNT_A_second_chance_for_national_syndicalism"
+	texturefile = "gfx/interface/focus/CNT_A_second_chance_for_national_syndicalism.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Absorption_of_national_liberation_movements"
+	texturefile = "gfx/interface/focus/CNT_Absorption_of_national_liberation_movements.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Criticism_of_the_Standardists"
+	texturefile = "gfx/interface/focus/CNT_Criticism_of_the_Standardists.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Market_oriented_thinking"
+	texturefile = "gfx/interface/focus/CNT_Market_oriented_thinking.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Revolutionary_unity"
+	texturefile = "gfx/interface/focus/CNT_Revolutionary_unity.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Solidarity_comes_first"
+	texturefile = "gfx/interface/focus/CNT_Solidarity_comes_first.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Syndicalism_and_democracy"
+	texturefile = "gfx/interface/focus/CNT_Syndicalism_and_democracy.dds"			
+	}
+	SpriteType = {
+	name = "CNT_The_goods_go_out_and_the_money_comes_in"
+	texturefile = "gfx/interface/focus/CNT_The_goods_go_out_and_the_money_comes_in.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Develop_a_five_year_plan"
+	texturefile = "gfx/interface/focus/PCE_Develop_a_five_year_plan.dds"			
+	}
+	SpriteType = {
+	name = "PCE_New_victory"
+	texturefile = "gfx/interface/focus/PCE_New_victory.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Promote_Marxism_Leninism"
+	texturefile = "gfx/interface/focus/PCE_Promote_Marxism_Leninism.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Strengthen_the_shackles_on_the_party"
+	texturefile = "gfx/interface/focus/PCE_Strengthen_the_shackles_on_the_party.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Sweep_up_the_domestic_opposition"
+	texturefile = "gfx/interface/focus/PCE_Sweep_up_the_domestic_opposition.dds"			
+	}
+	SpriteType = {
+	name = "PCE_The_last_end_of_the_road"
+	texturefile = "gfx/interface/focus/PCE_The_last_end_of_the_road.dds"			
+	}
+	SpriteType = {
+	name = "PCE_The_principle_of_democratic_centralism"
+	texturefile = "gfx/interface/focus/PCE_The_principle_of_democratic_centralism.dds"			
+	}
+	SpriteType = {
+	name = "PCE_The_tiger_sat_in_front_of_the_temple"
+	texturefile = "gfx/interface/focus/PCE_The_tiger_sat_in_front_of_the_temple.dds"			
+	}
+	SpriteType = {
+	name = "PCE_A_true_vanguard"
+	texturefile = "gfx/interface/focus/PCE_A_true_vanguard.dds"			
+	}
+	SpriteType = {
+	name = "CNT_Viva_la_revolution"
+	texturefile = "gfx/interface/focus/CNT_Viva_la_revolution.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Watered_with_enthusiasm"
+	texturefile = "gfx/interface/focus/PCE_Watered_with_enthusiasm.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Regulatory_discord"
+	texturefile = "gfx/interface/focus/PCE_Regulatory_discord.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Tolerate_intra_party_dissent"
+	texturefile = "gfx/interface/focus/PCE_Tolerate_intra_party_dissent.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Expose_the_falsehood_of_anarchy"
+	texturefile = "gfx/interface/focus/PCE_Expose_the_falsehood_of_anarchy.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Stabilize_the_regime"
+	texturefile = "gfx/interface/focus/PCE_Stabilize_the_regime.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Adhere_to_the_dictatorship_of_the_proletariat"
+	texturefile = "gfx/interface/focus/PCE_Adhere_to_the_dictatorship_of_the_proletariat.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Against_revolutionary_violence"
+	texturefile = "gfx/interface/focus/PCE_Against_revolutionary_violence.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Alternative_string_rhythms"
+	texturefile = "gfx/interface/focus/PCE_Alternative_string_rhythms.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Apprentice_of_the_World_Revolution"
+	texturefile = "gfx/interface/focus/PCE_Apprentice_of_the_World_Revolution.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Friend_of_the_peasant_class"
+	texturefile = "gfx/interface/focus/PCE_Friend_of_the_peasant_class.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Maintain_the_workers_and_peasants_union"
+	texturefile = "gfx/interface/focus/PCE_Maintain_the_workers_and_peasants_union.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Petty_traders_are_allowed"
+	texturefile = "gfx/interface/focus/PCE_Petty_traders_are_allowed.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Raise_the_flag"
+	texturefile = "gfx/interface/focus/PCE_Raise_the_flag.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Reshuffle_political_parties"
+	texturefile = "gfx/interface/focus/PCE_Reshuffle_political_parties.dds"			
+	}
+	SpriteType = {
+	name = "PCE_Strike_hard_at_capitalism"
+	texturefile = "gfx/interface/focus/PCE_Strike_hard_at_capitalism.dds"			
+	}
+	SpriteType = {
+	name = "PSE_Regaining_national_identity"
+	texturefile = "gfx/interface/focus/PSE_Regaining_national_identity.dds"			
+	}
+	SpriteType = {
+	name = "PSE_Decentralization"
+	texturefile = "gfx/interface/focus/PSE_Decentralization.dds"			
+	}
+	SpriteType = {
+	name = "PSE_Reorganize_the_vanguard"
+	texturefile = "gfx/interface/focus/PSE_Reorganize_the_vanguard.dds"			
+	}
+	SpriteType = {
+	name = "PSE_Complete_elimination_of_private_ownership"
+	texturefile = "gfx/interface/focus/PSE_Complete_elimination_of_private_ownership.dds"			
+	}
+	SpriteType = {
+	name = "PSE_Rallier_of_the_revolution"
+	texturefile = "gfx/interface/focus/PSE_Rallier_of_the_revolution.dds"			
+	}
+	SpriteType = {
+	name = "PSE_Vanguard_in_the_Black_Mist"
+	texturefile = "gfx/interface/focus/PSE_Vanguard_in_the_Black_Mist.dds"			
+	}
+	SpriteType = {
+	name = "RIF_Rise_up_the_flag"
+	texturefile = "gfx/interface/focus/RIF_Rise_up_the_flag.dds"			
+	}
+	SpriteType = {
+	name = "RIF_Second_Rif_Uprising"
+	texturefile = "gfx/interface/focus/RIF_Second_Rif_Uprising.dds"			
+	}
+	SpriteType = {
+	name = "RIF_Seek_support"
+	texturefile = "gfx/interface/focus/RIF_Seek_support.dds"			
+	}
+	SpriteType = {
+	name = "RIF_Fortify_the_line_of_defense"
+	texturefile = "gfx/interface/focus/RIF_Fortify_the_line_of_defense.dds"			
+	}
+	SpriteType = {
+	name = "RIF_Freedom_or_death"
+	texturefile = "gfx/interface/focus/RIF_Freedom_or_death.dds"			
+	}
+
+}

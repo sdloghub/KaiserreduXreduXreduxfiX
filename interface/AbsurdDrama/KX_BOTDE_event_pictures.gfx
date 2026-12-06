@@ -1,0 +1,80 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_report_event_andrej_hlinka"
+		texturefile = "gfx/event_pictures/SVK/andrej_hlinka.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_angry_hungary"
+		texturefile = "gfx/event_pictures/SVK/angry_hungary.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_extremist_militants"
+		texturefile = "gfx/event_pictures/SVK/extremist_militants.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_i_love_the_parliament"
+		texturefile = "gfx/event_pictures/SVK/i_love_the_parliament.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_slovakia_is_safe"
+		texturefile = "gfx/event_pictures/SVK/slovakia_is_safe.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_united_rightwing"
+		texturefile = "gfx/event_pictures/SVK/united_rightwing.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_czechoslovak_legion"
+		texturefile = "gfx/event_pictures/SVK/czechoslovak_legion.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_rightwing_coup"
+		texturefile = "gfx/event_pictures/SVK/rightwing_coup.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_rightwing_protest"
+		texturefile = "gfx/event_pictures/SVK/rightwing_protest.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_slovak_national_party"
+		texturefile = "gfx/event_pictures/SVK/slovak_national_party.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_ukrainian_insurgent_army"
+		texturefile = "gfx/event_pictures/SVK/ukrainian_insurgent_army.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_communism_dream"
+		texturefile = "gfx/event_pictures/SVK/communism_dream.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_yellow_union"
+		texturefile = "gfx/event_pictures/SVK/yellow_union.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_revolutionary_congress"
+		texturefile = "gfx/event_pictures/SVK/revolutionary_congress.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_stefan_bastovansky"
+		texturefile = "gfx/event_pictures/SVK/stefan_bastovansky.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_laco_novomesky"
+		texturefile = "gfx/event_pictures/SVK/laco_novomesky.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_vasi_bliak"
+		texturefile = "gfx/event_pictures/SVK/vasi_bliak.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_gustav_husak"
+		texturefile = "gfx/event_pictures/SVK/gustav_husak.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_alexander_dubcek"
+		texturefile = "gfx/event_pictures/SVK/alexander_dubcek.dds"
+	}
+	
+}

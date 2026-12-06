@@ -1,0 +1,822 @@
+#Head of Government
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_BAY_AUSTRIAN_ALLIES"
+		texturefile = "gfx/interface/ideas/ideas/BAY_AUSTRIAN_ALLIES.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAY_GERMANY_BUT_AUSTRIAN"
+		texturefile = "gfx/interface/ideas/ideas/BAY_GERMANY_BUT_AUSTRIAN.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAY_HEIRS_TO_CHARLEMAGNE"
+		texturefile = "gfx/interface/ideas/ideas/BAY_HEIRS_TO_CHARLEMAGNE.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAY_SOUTH_GERMANY_COOL"
+		texturefile = "gfx/interface/ideas/ideas/BAY_SOUTH_GERMANY_COOL.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAY_NEW_SOUTH_GERMANY"
+		texturefile = "gfx/interface/ideas/ideas/BAY_NEW_SOUTH_GERMANY.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAY_CORPORATE_MONARCHY"
+		texturefile = "gfx/interface/ideas/ideas/BAY_CORPORATE_MONARCHY.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAY_EMPOWERED_MONARCH"
+		texturefile = "gfx/interface/ideas/ideas/BAY_EMPOWERED_MONARCH.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAY_A_PURE_MONARCHY"
+		texturefile = "gfx/interface/ideas/ideas/BAY_A_PURE_MONARCHY.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Stasi"
+		texturefile = "gfx/interface/ideas/GRU/GRU_Stasi.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_FDJ"
+		texturefile = "gfx/interface/ideas/GRU/GRU_FDJ.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Inlandsabteilung"
+		texturefile = "gfx/interface/ideas/GRU/GRU_Inlandsabteilung.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_VKC"
+		texturefile = "gfx/interface/ideas/GRU/GRU_VKC.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_red_ufa"
+		texturefile = "gfx/interface/ideas/GRU/GRU_red_ufa.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_blackbook"
+		texturefile = "gfx/interface/ideas/GRU/GRU_blackbook.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_breitspur"
+		texturefile = "gfx/interface/ideas/UBR_breitspur.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_guard"
+		texturefile = "gfx/interface/ideas/GRU/GRU_guard.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_lager"
+		texturefile = "gfx/interface/ideas/GRU/GRU_lager.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_new_germany"
+		texturefile = "gfx/interface/ideas/GRU/GRU_new_germany.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_deutsche_architecture"
+		texturefile = "gfx/interface/ideas/GRU/GRU_deutsche_architecture.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_heavy_industry"
+		texturefile = "gfx/interface/ideas/GRU/GRU_heavy_industry.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Bismarckian_Social_Policy"
+		texturefile = "gfx/interface/ideas/GRU/GRU_Bismarckian_Social_Policy.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_naval"
+		texturefile = "gfx/interface/ideas/GRU/GRU_naval.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_OK_NVM"
+		texturefile = "gfx/interface/ideas/GRU/GRU_OKNVM.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_air"
+		texturefile = "gfx/interface/ideas/GRU/GRU_air.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_OK_NLW"
+		texturefile = "gfx/interface/ideas/GRU/GRU_OKNLW.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_panzers"
+		texturefile = "gfx/interface/ideas/GRU/GRU_panzer1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_panzerstwo"
+		texturefile = "gfx/interface/ideas/GRU/GRU_panzer1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_masses"
+		texturefile = "gfx/interface/ideas/GRU/GRU_mass1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_massestwo"
+		texturefile = "gfx/interface/ideas/GRU/GRU_mass2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_OK_NVHP"
+		texturefile = "gfx/interface/ideas/GRU/GRU_OKNVHP.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_OK_NVHM"
+		texturefile = "gfx/interface/ideas/GRU/GRU_OKNVHM.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_pol_off"
+		texturefile = "gfx/interface/ideas/GRU/GRU_pol_off.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_skill_off"
+		texturefile = "gfx/interface/ideas/GRU/GRU_skill_off.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_elected_off"
+		texturefile = "gfx/interface/ideas/GRU/GRU_elected_off.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_MFSP"
+		texturefile = "gfx/interface/ideas/GRU/GRU_Mfsp.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_DSR"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DSR_Welfare"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_Welfare.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DSR_education"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_education.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DSR_universities"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_universities.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DSR_integration"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_integration.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DSR_oneunion"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_oneunion.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DSR_fortschritt"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_fortschritt.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DSR_COMITTEE"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_COMITTEE.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DSR_industrialunions"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_industrialunions.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DSR_ressources"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_ressources.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_FAUD_Universities"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_student_communes_b.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_FAUD_Education"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DSR_free_brain.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_FAUD_Congress"
+		texturefile = "gfx/interface/ideas/GRU/GRU_FAUD_congress.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_SPD_FAUD_EINIGKEIT_RECHT"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SPD_FAUD_EINIGKEIT_RECHT.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SPD_FAUD_WOMAN_RIGHTS"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SPD_FAUD_WOMAN_RIGHTS.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SPD_FAUD_TOLERANT_SOCIETY"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SPD_FAUD_TOLERANT_SOCIETY.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SPD_FAUD_FREIHEIT"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SPD_FAUD_FREIHEIT.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SPD_SOCIAL_MARKET"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SPD_SOCIAL_MARKET.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SPD_WORKER_RIGHTS"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SPD_WORKER_RIGHTS.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SPD_SOCIAL_MARKET_MIRACLE"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SPD_SOCIAL_MARKET_MIRACLE.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SPD_LIBERAL_EDUCATION"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SPD_LIBERAL_EDUCATION.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SPD_EDUCATION_GRANTS"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SPD_EDUCATION_GRANTS.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_SYNTHWAVE"
+		texturefile = "gfx/interface/ideas/GRU/synthwave.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gru_red_imperialism"
+		texturefile = "gfx/interface/ideas/GRU/RED_IMPERIALISM.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_volkssturm_idea"
+		texturefile = "gfx/interface/ideas/GRU/VOLKSSTURM.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GGB_german_dictate"
+		texturefile = "gfx/interface/ideas/GRU/GGB/german_dictate.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GGB_economic_collapse"
+		texturefile = "gfx/interface/ideas/GRU/GGB/economic_collapse.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GGB_Illegitimate_king"
+		texturefile = "gfx/interface/ideas/GRU/GGB/Illegitimate_king.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GGB_waning_military"
+		texturefile = "gfx/interface/ideas/GRU/GGB/waning_military.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GGB_old_lion"
+		texturefile = "gfx/interface/ideas/GRU/GGB/old_lion.png"
+	}
+
+	
+	spriteType = {
+		name = "GFX_decision_category_breitspurbahnen"
+		texturefile = "gfx/interface/decisions/breitspurbahn.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_volkskomissariats"
+		texturefile = "gfx/interface/decisions/vk.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Soldatenkonig_Legacy_idea"
+		texturefile = "gfx/interface/ideas/GRU/GRU_Soldatenkonig_Legacy.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_lebensraum"
+		texturefile = "gfx/interface/decisions/lebensraum.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_bunkerger"
+		texturefile = "gfx/interface/decisions/bunker.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_scandidip"
+		texturefile = "gfx/interface/decisions/scandinavia.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_subvertfrance"
+		texturefile = "gfx/interface/decisions/subvertfrench.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_gerrivals"
+		texturefile = "gfx/interface/decisions/killgermoney.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_killcolonies"
+		texturefile = "gfx/interface/decisions/remants.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_killentente"
+		texturefile = "gfx/interface/decisions/bonkedward.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_killlibs"
+		texturefile = "gfx/interface/decisions/strikeliberals.dds"
+	}
+	spriteType = {
+		name = "GFX_kaukasusVK"
+		texturefile = "gfx/interface/decisions/Kaukasia.dds"
+	}
+	spriteType = {
+		name = "GFX_ruthenienVK"
+		texturefile = "gfx/interface/decisions/ruthenia.dds"
+	}
+	spriteType = {
+		name = "GFX_baltenlandVK"
+		texturefile = "gfx/interface/decisions/baltenland.dds"
+	}
+	spriteType = {
+		name = "GFX_moskowienVK"
+		texturefile = "gfx/interface/decisions/moskowien.dds"
+	}
+	spriteType = {
+		name = "GFX_hypoboreaVK"
+		texturefile = "gfx/interface/decisions/hypoborea.dds"
+	}
+	spriteType = {
+		name = "GFX_judeaVS"
+		texturefile = "gfx/interface/decisions/judea.dds"
+	}
+	spriteType = {
+		name = "GFX_turaniaVS"
+		texturefile = "gfx/interface/decisions/turania.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_pangermanic"
+		texturefile = "gfx/interface/decisions/pangermanism1.dds"
+	}
+	spriteType = {
+		name = "GFX_pangermanicone"
+		texturefile = "gfx/interface/decisions/pangermanism1.dds"
+	}
+	spriteType = {
+		name = "GFX_pangermanictwo"
+		texturefile = "gfx/interface/decisions/pangermanism2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gru_millenium"
+		texturefile = "gfx/interface/ideas/GRU/gru_millenium.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_paganism"
+		texturefile = "gfx/interface/ideas/GRU/GRU_paganism.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_family"
+		texturefile = "gfx/interface/ideas/GRU/GRU_NW_FAMILY_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_eye"
+		texturefile = "gfx/interface/ideas/GRU/GRU_eye.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_credit"
+		texturefile = "gfx/interface/ideas/GRU/GRU_credit.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gru_world_rev"
+		texturefile = "gfx/interface/ideas/GRU/GRU_redworld.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_gru_arsenal_syndicalism"
+		texturefile = "gfx/interface/ideas/GRU/GRU_arsenal.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_gru_red_trade"
+		texturefile = "gfx/interface/ideas/GRU/GRU_redtrade.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_category_export_revolution"
+		texturefile = "gfx/interface/decisions/exportrev.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_gru_genetics"
+		texturefile = "gfx/interface/ideas/GRU_bad_genes.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_KOMMANDOWIRTSCHAFT"
+		texturefile = "gfx/interface/ideas/GRU/GRU_KOMMANDOWIRTSCHAFT.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_5_YEAR_PLAN"
+		texturefile = "gfx/interface/ideas/GRU/GRU_5_YEAR_PLAN.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_BRUTALISM"
+		texturefile = "gfx/interface/ideas/GRU/GRU_BRUTALISM.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_WOMAN_WORKER"
+		texturefile = "gfx/interface/ideas/GRU/GRU_WOMAN_WORKER.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_RED_NEWS"
+		texturefile = "gfx/interface/ideas/GRU/GRU_RED_NEWS.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_RED_GUARD"
+		texturefile = "gfx/interface/ideas/GRU/GRU_RED_GUARD.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_HEROISM"
+		texturefile = "gfx/interface/ideas/GRU/GRU_HEROISM.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_FEMALE_SOLDIER"
+		texturefile = "gfx/interface/ideas/GRU/GRU_FEMALE_SOLDIER.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_RED_PATRIOT"
+		texturefile = "gfx/interface/ideas/GRU/GRU_RED_PATRIOT.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_PARLIAMENT"
+		texturefile = "gfx/interface/ideas/GRU/GRU_PARLIAMENT.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DIRECT_CONTROL"
+		texturefile = "gfx/interface/ideas/GRU/GRU_DIRECT_CONTROL.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_GESTAPO"
+		texturefile = "gfx/interface/ideas/GRU/GRU_GESTAPO.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_COMMUNAL_HOUSE"
+		texturefile = "gfx/interface/ideas/GRU/GRU_COMMUNAL_HOUSE.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_UNION_DEMOCRATIC"
+		texturefile = "gfx/interface/ideas/GRU/GRU_UNION_DEMOCRATIC.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_MINORITIE_QUOTA"
+		texturefile = "gfx/interface/ideas/GRU/GRU_MINORITIE_QUOTA.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_RED_MILITIAS"
+		texturefile = "gfx/interface/ideas/GRU/GRU_RED_MILITIAS.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SUCCDUMS"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SUCCDUMS.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_VK_COLONYONE"
+		texturefile = "gfx/interface/ideas/GRU/VK_COLONYONE.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_VK_COLONYTWO"
+		texturefile = "gfx/interface/ideas/GRU/VK_COLONYTWO.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_VK_COLONYTHREE"
+		texturefile = "gfx/interface/ideas/GRU/VK_COLONYTHREE.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_VK_INDUSTRY_ONE"
+		texturefile = "gfx/interface/ideas/GRU/VK_INDUSTRY_ONE.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_VK_INDUSTRY_TWO"
+		texturefile = "gfx/interface/ideas/GRU/VK_INDUSTRY_TWO.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_FUTHARK"
+		texturefile = "gfx/interface/ideas/GRU/FUTHARK_IDEA.dds"
+	}
+#	spriteType = {
+#		name = "GFX_idea_HYP_HYPOBOREAN_IDEA"
+#		texturefile = "gfx/interface/ideas/GRU/HYPOBOREA.png"
+#	}
+#	spriteType = {
+#		name = "GFX_idea_HYP_NORDMANNEN"
+#		texturefile = "gfx/interface/ideas/GRU/Normannen_IDEA.png"
+#	}
+	spriteType = {
+		name = "GFX_idea_HYP_NATURE_PROTECT"
+		texturefile = "gfx/interface/ideas/NATURE_IDEA.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_XINET_MAINFRAME"
+		texturefile = "gfx/interface/traits/TERMINATOR.png"
+	}
+	spriteType = {
+		name = "GFX_trait_XINET_TERMINATOR"
+		texturefile = "gfx/interface/traits/TERMINATOR.png"
+	}
+	spriteType = {
+		name = "GFX_trait_XINET_TERMINATOR_SEA"
+		texturefile = "gfx/interface/traits/TERMINATOR.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FAUD_ANARCHO"
+		texturefile = "gfx/interface/ideas/GRU/FAUD_ANARCHO.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FAUD_FAMILY"
+		texturefile = "gfx/interface/ideas/GRU/FAUD_FAMILY.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FAUD_DRUGS"
+		texturefile = "gfx/interface/ideas/GRU/FAUD_DRUGS.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FAUD_GENDERS_SEXES"
+		texturefile = "gfx/interface/ideas/GRU/FAUD_GENDERS_SEXES.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FAUD_ANRCH_DIPLO"
+		texturefile = "gfx/interface/ideas/GRU/FAUD_ANRCH_DIPLO.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FAUD_HELP_OTHERS"
+		texturefile = "gfx/interface/ideas/GRU/FAUD_HELP_OTHERS.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_conservative_society"
+		texturefile = "gfx/interface/ideas/ideas/christian_education.png"
+	}
+	spriteType = {
+		name = "GFX_idea_conservative_democracy"
+		texturefile = "gfx/interface/ideas/GRU/condem.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_banned_tobacco"
+		texturefile = "gfx/interface/ideas/UBR_no_smoking.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Basic_animal_rights"
+		texturefile = "gfx/interface/ideas/savetheanimals.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_mandatory_sport"
+		texturefile = "gfx/interface/ideas/GRU/volkssport.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_STATE_CHAUVINISM"
+		texturefile = "gfx/interface/ideas/GRU/GRU_STATE_CHAUVINISM.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_MEDIA_GENERIC"
+		texturefile = "gfx/interface/ideas/GRU/GRU_MEDIA_GENERIC.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_GRU_THE_OLIGARCHY"
+		texturefile = "gfx/interface/ideas/GRU/GRU_THE_OLIGARCHY.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_FDP_secular_state"
+		texturefile = "gfx/interface/ideas/GRU/GRU_FDP_secular_state.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_GRU_FDP_THE_GAY_IS_A_OK"
+		texturefile = "gfx/interface/ideas/GRU/GRU_FDP_THE_GAY_IS_A_OK.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SOCIALIST_MARKET_ECONOMICS"
+		texturefile = "gfx/interface/ideas/GRU/GRU_SOCIALIST_MARKET_ECONOMICS.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_Volkswagen"
+		texturefile = "gfx/interface/ideas/GRU/volkswagen.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Volksempfaenger_two"
+		texturefile = "gfx/interface/ideas/GRU/volksfernseher.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Volksempfaenger"
+		texturefile = "gfx/interface/ideas/GRU/Volksempfaenger.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_Der_Volksgenosse"
+		texturefile = "gfx/interface/ideas/GRU/Volksgenosse_newspaper.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_DAF_KDF"
+		texturefile = "gfx/interface/ideas/KDF.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_PV"
+		texturefile = "gfx/interface/ideas/GRU/PV.dds"
+	}
+
+
+	spriteType = {
+		name = "GFX_Volkswagen"
+		texturefile = "gfx/interface/decisions/volkswagen.dds"
+	}
+	spriteType = {
+		name = "GFX_volksfernseher"
+		texturefile = "gfx/interface/decisions/volksfernseher.dds"
+	}
+	spriteType = {
+		name = "GFX_Volksempfaenger"
+		texturefile = "gfx/interface/decisions/volksempfaenger.dds"
+	}
+	spriteType = {
+		name = "GFX_Volksgenosse_newspaper"
+		texturefile = "gfx/interface/decisions/Volksgenosse_newspaper.dds"
+	}
+	spriteType = {
+		name = "GFX_KDF_A"
+		texturefile = "gfx/interface/decisions/KDF.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_KDF"
+		texturefile = "gfx/interface/decisions/KDF.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_NATSOC_ECONOMICS"
+		texturefile = "gfx/interface/ideas/GRU/NATSOC_ECONOMICS.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_category_PV"
+		texturefile = "gfx/interface/decisions/PV.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_NATCORP_ECONOMICS"
+		texturefile = "gfx/interface/ideas/GRU/NATCORP_ECONOMICS.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_GRU_RUINED_ECONOMY_IDEA"
+		texturefile = "gfx/interface/ideas/GRU/RUINED_ECONOMY.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_CIVIL_WAR_IDEA"
+		texturefile = "gfx/interface/ideas/GRU/GERMAN_CIVIL_WAR.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_VST_GOKTURK"
+		texturefile = "gfx/interface/ideas/GRU/GOTURK_IDEA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_VST_TURANIA_ICON"
+		texturefile = "gfx/interface/ideas/GRU/TURANIA_IDEA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_VST_TURANIA_NEW"
+		texturefile = "gfx/interface/ideas/GRU/THE_NEW_IDEA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_VST_TURANIA_OLD"
+		texturefile = "gfx/interface/ideas/GRU/THE_OLD_IDEA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_VSJ_JUDEA_IDEA"
+		texturefile = "gfx/interface/ideas/GRU/JUDEA_IDEA.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_VSJ_ASHKENAZI_IMMIGRATE"
+		texturefile = "gfx/interface/ideas/GRU/JUDEA_immigration_IDEA.dds"
+	}
+#	spriteType = {
+#		name = "GFX_idea_VSJ_ASHKENAZI_SUPREMACISM"
+#		texturefile = "gfx/interface/ideas/GRU/ASHKENAZI_SUPREMACY_IDEA.png"
+#	}
+	
+	spriteType = {
+		name = "GFX_idea_natmarxdiplo"
+		texturefile = "gfx/interface/ideas/GRU/natmarx_diplo.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_Germania_building"
+		texturefile = "gfx/interface/ideas/GRU/germania_IDEA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_decision_category_germania_stadt"
+		texturefile = "gfx/interface/decisions/germaniabuilding.dds"
+	}
+	
+	
+	spriteType = {
+		name = "GFX_idea_gru_meth"
+		texturefile = "gfx/interface/ideas/GRU/meth_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_gru_cops"
+		texturefile = "gfx/interface/ideas/GRU/cop_idea.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_gru_riot_cops"
+		texturefile = "gfx/interface/ideas/GRU/riot_cops.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRU_SOON_DEAD"
+		texturefile = "gfx/interface/ideas/GRU/germany_soon_dead_idea.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_PRC_COVID"
+		texturefile = "gfx/interface/ideas/GRU/PRC_COVID.png"
+	}
+	spriteType = {
+		name = "GFX_idea_PRC_HUNTER_DRONE"
+		texturefile = "gfx/interface/ideas/GRU/PRC_HUNTER_DRONE.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PRC_HUNTER_TANK"
+		texturefile = "gfx/interface/ideas/GRU/PRC_HUNTER_TANK.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PRC_JUDGEMENT_DAY_ICON"
+		texturefile = "gfx/interface/ideas/GRU/PRC_JUDGEMENT_DAY_ICON.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_PRC_TERMINATOR"
+		texturefile = "gfx/interface/ideas/GRU/PRC_TERMINATOR.dds"
+	}
+
+	#FAUD
+	spriteType = {
+		name = "GFX_idea_FAUD_Roar_of_a_black_cat"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Roar_of_a_black_cat.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Schwarze_Scharen"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Schwarze_Scharen.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Universal_Tolerance"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Universal_Tolerance.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_UGVR"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_UGVR.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Labor_Democracy"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Labor_Democracy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Soviet_Freedom"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Soviet_Freedom.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Free_Education"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Free_Education.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Rehabilitation_Instead_of_Shackles"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Rehabilitation_Instead_of_Shackles.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Cult_of_Reason"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Cult_of_Reason.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_New_Family"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_New_Family.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Absolute_Legalization"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Absolute_Legalization.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Communal_Housing"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Communal_Housing.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Anarchist_Diplomacy"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Anarchist_Diplomacy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Road_to_True_Freedom"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Road_to_True_Freedom.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_Kindness_will_Save_the_World"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_Kindness_will_Save_the_World.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_FAUD_We_are_Free"
+		texturefile = "gfx/interface/ideas/GRU/FAUD/FAUD_We_are_Free.dds"
+	}
+}

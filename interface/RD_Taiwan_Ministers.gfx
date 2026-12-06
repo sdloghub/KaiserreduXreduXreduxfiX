@@ -1,0 +1,230 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Xie_Xuehong_hog_tot"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Xie_Xuehong_hog_tot.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Shi_Ming_hog_tot"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Shi_Ming_hog_tot.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lian_Wenqing_hog_syn"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lian_Wenqing_hog_syn.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Jian_Ji_hog_rso"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Jian_Ji_hog_rso.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lai_He_hog_rso"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lai_He_hog_rso.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Jiang_Weishui_hog_sde"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Jiang_Weishui_hog_sde.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lin_Xiantang_hog_sli"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lin_Xiantang_hog_sli.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Wuyong_Yadawuyukana_hog_sli"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Wuyong_Yadawuyukana_hog_sli.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Nakagawa_Kenzo_hog_mli"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Nakagawa_Kenzo_hog_mli.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Minami_Hiroshi_hog_sco"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Minami_Hiroshi_hog_sco.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lin_Xiongzheng_hog_ade"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lin_Xiongzheng_hog_ade.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Yapasuyong_Yulunana_hog_pau"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Yapasuyong_Yulunana_hog_pau.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Ando_Rikichi_hog_pau"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Ando_Rikichi_hog_pau.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Kiyoshi_Hasegawa_hog_pau"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Kiyoshi_Hasegawa_hog_pau.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Yasuhito_hog_npo"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Yasuhito_hog_npo.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Cuong_De_hog_npo"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Cuong_De_hog_npo.dds"
+	}	
+	spriteType = {
+		name = "GFX_idea_TAI_Mona_Rudao_hog_npo"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Mona_Rudao_hog_npo.dds"
+	}	
+	
+	##ECO##
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lin_Dui_eco_tot"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lin_Dui_eco_tot.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lin_Mushun_eco_syn"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lin_Mushun_eco_syn.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lin_Youbang_eco_rso"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lin_Youbang_eco_rso.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Cai_Peihuo_eco_sde"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Cai_Peihuo_eco_sde.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Gu_Xianrong_eco_mli"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Gu_Xianrong_eco_mli.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lan_Gaochuan_eco_sco"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lan_Gaochuan_eco_sco.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Chen_Qichuan_eco_ade"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Chen_Qichuan_eco_ade.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Seizo_Kobayashi_eco_pau"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Seizo_Kobayashi_eco_pau.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Xu_Bing_eco_mli"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Xu_Bing_eco_mli.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Seeqi_Tribal_Council_eco_pau"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Seeqi_Tribal_Council_eco_pau.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lexin_Wattan_eco_sli"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lexin_Wattan_eco_sli.dds"
+	}	
+	
+	###FOR###
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Weng_Zesheng_for_tot"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Weng_Zesheng_for_tot.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Watanabe_Masanosuke_for_rso"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Watanabe_Masanosuke_for_rso.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lin_Chenglu_for_sli"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lin_Chenglu_for_sli.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Hong_Huolian_for_sco"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Hong_Huolian_for_sco.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Ota_Masahiro_for_ade"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Ota_Masahiro_for_ade.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Lahu_Ali_for_npo"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lahu_Ali_for_npo.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Wang_Qingshan_for_sli"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Wang_Qingshan_for_sli.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Chen_Zhixiong_for_pau"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Chen_Zhixiong_for_pau.dds"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_TAI_Li_Chunqing_for_tot"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Li_Chunqing_for_tot.dds"
+	}
+
+##SEC##
+
+
+spriteType = {
+		name = "GFX_idea_TAI_Yang_Kehuang_sec_tot"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Yang_Kehuang_sec_tot.dds"
+	}	
+	
+spriteType = {
+		name = "GFX_idea_TAI_Wang_Wande_sec_rso"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Wang_Wande_sec_rso.dds"
+	}	
+	
+spriteType = {
+		name = "GFX_idea_TAI_Xie_Nanguang_sec_sde"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Xie_Nanguang_sec_sde.dds"
+	}	
+	
+spriteType = {
+		name = "GFX_idea_TAI_Huang_Madian_sec_mli"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Huang_Madian_sec_mli.dds"
+	}	
+	
+spriteType = {
+		name = "GFX_idea_TAI_Xu_Jiefu_sec_ade"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Xu_Jiefu_sec_ade.dds"
+	}	
+	
+spriteType = {
+		name = "GFX_idea_TAI_Lamada_Xianxian_sec_npo"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Lahu_Ali_for_npo.dds"
+	}	
+	
+spriteType = {
+		name = "GFX_idea_TAI_Yapasuyong_Yulunana_sec_sde"
+		texturefile = "gfx/interface/ministers/TAI/TAI_Yapasuyong_Yulunana_sec_sde.dds"
+	}	
+		
+	
+}
